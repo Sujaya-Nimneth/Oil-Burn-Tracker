@@ -1,589 +1,5 @@
 [
   {
-    "id": "auto-oil-prices-rebound-as-shipping-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Oil Prices Rebound as Shipping Risks Persist",
-    "description": "Via WSJ. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkpRNmtac0F4dkZ2QTRqVEhSc2piS0Vpd1JNaHVScnZZYmRfdzBEbWZXOUFjb0dhR29XZURYZnRUcTVkQW41Y3pOT1plS0ZDOU5NTm1Qel9OUWRMNU53Y2ZoUjBWU045YUczZFRfZGswa0UtY2hVMVJMS2g0b29qUmw3YjN4VHF0aGVTYjVZdl94WjcwdXkxZ3diaVNXSWZwcE9tM2V3b3JLcTRTU0o0aw?oc=5",
-    "source": "WSJ",
-    "fetchedAt": "2026-11-24T22:01:45.852Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-athlete-swims-strait-of-hormuz-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Athlete swims Strait of Hormuz to highlight Iran war's toll on wildlife",
-    "description": "Via ABC News - Breaking News, Latest News and Videos. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6dDVwNGI3NndkRUdocGNnVTREZTA3NGhyVkIwN2xKMVI4ZFJ0Y3hVNFBEaXQ5SVIwSnc0M0RvbmxVai1GcWpvbmw1NEE?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "fetchedAt": "2026-11-24T22:01:45.853Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-guards-say-container-ship-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran Guards say container ship hits mine on ‘unauthorized’ route near Strait of Hormuz",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkpKRmV1dFdGcVVTZFN5M1dDZWFXOHpRWHJ1TFNkenRPX2VIYWNfdnRuMWZzNmZNS25zd29KZ1hJZ3g0SGxPVGlkQVFyZ25nVUtOM3hyYlBkQXRtblhtcVp3QXFwclVyNC1KZmszMGNMNjh6M1JOQnlTOGRvRUN0S1VQN1NsNldJV053dlViNUN4Yjg0VC1KRlgwa3k1V0R3aktrenhpVFlwc2Q2SnpFcnpDdzdXRm1zTTZFenN0QWlxN0MtNVNlZm93?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-11-24T22:01:45.854Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-galatasaray-say-israel-government-reported-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Galatasaray say Israel government reported Turkish club to UEFA over Palestinian support banners",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY1BSLURWNlhDVWlwM3ktTVBtbFBPUzQ1TXA5ZFhvR0lET0ZxbXBnbGlvNGhoVFVFaU5OaTZwWHpuaWlweHpLVDBWb2dQU2ZMd1FiXzJWNnFTMV9FVHJYZnVnT1ZCZVF3X01mVjlVc0p1dnpRTDVDRll4d2RWRHhadWlGM0JNMHlrU0NQODdRV0s0d29jODBkQm15UnA?oc=5",
-    "source": "The New York Times",
-    "fetchedAt": "2026-11-24T22:01:45.855Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-says-offending-vessel-targeted-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran says 'offending vessel' targeted in southern Strait of Hormuz",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOVJfMF9IcjZsUmRhTER3YjFsSlRaOGZkWDJaVWxlNXR2S1FrVWlSUjdacktMZTdyOWl2VzFSdXh5UUdMN2hOektJamxEenFTa3JLNU15WUUwQzNJV1JNSTI5WmNidEp5ckRUN0xpMW5hN1haeGNPWjFnTWtDNTZ2ek4xT00zc1lNS3V3bVRodWx1Vi1KRkIxZEtJZDdDdmdTeFhybmVkeEdRcVZwbXc?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-11-24T22:01:45.855Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-irgc-says-it-attacked-container-2026-11-24",
-    "date": "2026-11-24",
-    "title": "IRGC says it attacked container ship in Strait of Hormuz",
-    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUFPV2pONENWNXR6bEQ4ZHBZT0xfV3k5N2tuMXZfVlJVWWZ1Z0lGM0RndXhSSFZMTF9lcnBybDgwNXVqZ0J1VjdRVHo0SEpBbjRSTE5URDhxV0I1Tzc3ejJBRWFUcFhqZnNWMnZ6Q0NqTGtEdEhHcDZHZEhpVnJiY204dm1oR3lOSjhDSm5XY0pvR2s0T09mTFY4ckp4MXZrdVE?oc=5",
-    "source": "Middle East Eye",
-    "fetchedAt": "2026-11-24T22:01:45.855Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-updates-iran-developing-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran War Updates: Iran developing chemical weapons, Israeli defense minister says",
-    "description": "Via CBS News. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORUlsRWg2Szd1Z3JjWkRCcFVMdTh1cDhrT0lxUEZ0UXRHVjZ5QWJaSWRFVmxfT2Nlcnp5UjZPOG9MaFE0SmZ5UndIejdacWRYT3hGVHZiNVQ1a1lOa0tUZVdjRm1rVDZkMWRPTWd2R0JLamZfYm1lcEREbE12ajRCNTZSdERlMFpObDVFSkowV2h3THRkdlFoMUxR?oc=5",
-    "source": "CBS News",
-    "fetchedAt": "2026-11-24T22:01:45.856Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-air-strike-kills-senior-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Israeli air strike kills senior Hamas security official in Gaza",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NNLUVXTEdiZkdkb2VjX3RaZzNkdUNVbUlkbEVmOWE2QU5tRmRad0ZyeElhdDRGRjR0a2RBX0tVaFlNZlpGT0k2VExkTmthT000YWY1c2dFQzliVjZiWFJvX2djd1AwZk1BQk1SMjZaMzhGejU0SnF3ZGtXZHpRTVVTcXpaQ3NEbjlGbVgyeXpWT0FFcTlVUVF1Smx5ZEREc2VGNjQ1OVTSAa4BQVVfeXFMTThCTWx1bnk2WXlVeWtzQk56ZUJVVVNlNkFrWkF5cnNUaE9RdW54TzBVZ25JZkc1TXJVRzhBUGo1T081MGdheWdwajh1YlNQZE1mT0NsYUo2SGFpOWhlTnluYmxhRlVDdEE0dlg4MEZaS3V0cWx1aWdYbE1fOG0xX19JTlY1Z1NudW1oYjhnVXBkWGRQTjZ5VmRaVEhMM3BfT1VTSEstaHJ4ZnBnMFZn?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-24T22:01:45.856Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=RvpmYkfF0lA",
-        "label": "Senior Hamas security official killed in Israeli drone strikes"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "RvpmYkfF0lA",
-      "title": "Senior Hamas security official killed in Israeli drone strikes",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-adds-tugboats-to-hormuz-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran Adds Tugboats to Hormuz Blacklist as Pressure on Shipping Grows",
-    "description": "Via Bloomberg.com. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTDNSNndVNkJ1ZmxnQVNJUUhiYi1PRnEwU0gtY3hpM2dVcjJkaElablVWTVB3RTRjNTRjUnU2NnF4U2JkSTlwbTV4MkNhdUJ4a3g3akVhcWxEQm1XSjFhRURJTU5kU2FRUk1wOXVSWUhnSVJQTmUtdVN6SzJIemRsbGRQZjNoc0pMYXVodW5TRjktaUQyWUt2SExZV3Bfc1FBZURBNzNheGx6eHVxRGtuaXFCYklHUQ?oc=5",
-    "source": "Bloomberg.com",
-    "fetchedAt": "2026-11-24T22:01:45.856Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-blacklists-26-tugboats-operating-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran blacklists 26 tugboats operating in Strait of Hormuz",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUGlFZEVDX0ZqZGRwM1ZjRG9JVkRQcVFtX09hQW9sa1kxSXRKYzRIcHFna0JtOE0wa25MZDBOMkdkekwtYldaUV9ZMTVWZU5tZUVibnhWQ2xyZ3ZRQ2RXUElHQ1R4a0VFUDgwUlJlUHd2MExFdXV6djhkcVY4aWhlTGtRWXQtNHRiNjdDdUJmdUFuX0p0bnJORUZ2UGFYbE0?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-11-24T22:01:45.857Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-sanctions-on-lebanons-hezbollahaffiliates-2026-11-24",
-    "date": "2026-11-24",
-    "title": "US sanctions on Lebanon’s Hezbollah-affiliates may have limited impact",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS2tROWdMd1FVXzdpNlVjQmdnSmd5WVd3ZkREb29ObGY1TTZmVVA3bFc3OWt6X2FUMDc0akhPTG1PN0lua2I3NWc0aUE4dVhyOHJvZEZWSTVQVnNhT2ItWVJ3RUtLWnN4WjVxRmdMeGRpdkVUbFJna3pZWnZ1UDJkRFNaU1paZ3p0T2dlb2kzX3lLZGh0Vlp5eDg2cWZuMG8zWWNBVzg5Szl5aHQwdU1wctIBtgFBVV95cUxNeE1fcVBGcHktVGNpcmNLdm9jekhQVk5EdnV1Rk5JNlpUMGZoclIzbzJXQW1fZzRJeXZrVWZDaEJxcm56T21PVEsycHJwMTBzSU40SzdCc015a0l6Rmp6VmYzN2pyUlNKUkhNUXlOVlRobmZxSE10M3FnSnBGQ3JlY0pycnZfcU1yVE5WWktoaUdYM3MwY0xFMjJRWEZlYnJNMjVxZ2JJdlhVclZGNUxkTHJ5aGtvQQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-24T22:01:45.857Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-insists-on-7-demands-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran insists on 7 demands as Hormuz crisis deepens, IRGC targets tankers",
-    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQek9DWWZxblNxTnNiOVU0MHV1dzZiMmtqYmozWjNFQlNjQTR2eE1KdEVobUhEbjNSTzlKbXpSdTRtMy1vZXZBcTZBb3F4TjRCMVhpa1BIdEViREsyM0FBbTRldS11YzNtclBPdzFCa1N5RUp1MzBRb0NPUWlvZmxfR01zcGFIYVNjdlp6bVg0UDAyeGpSMXpueEh2QndhNEVZUmRlRmtRU3N4cHVYVWI4?oc=5",
-    "source": "Al-Monitor",
-    "fetchedAt": "2026-11-24T22:01:45.857Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hormuz-oil-traffic-is-down-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Hormuz oil traffic is down 40 percent: Are Iran’s tanker attacks working?",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeWtaYWl0aXk3bE1SVS1CWDdMUy1NSmNQTUxHbTFRbFlFemVOS0FkZDE4TjVZWDNUODUycDJHTXpfaGp6SWwya2gxWVhJUlk1bWUxTmpjSk5UZm5wME5ZYWc5SkJsM1I2Vmx2c2paS3owWTdPX0pDN0ZXUUtQck11OHFfSVhwd18yakNEM3NBaTBPbmtTRjVNSnNISklHTUE3ZkJLclh4LXQzbUNZOGx3dC1n0gG3AUFVX3lxTE9yaW03aWdDZFBjTUh0YXhVMk5hdy0ybmpGQXZ5UVkwN3N3M0NrQkRTTVVwQkpEY3BBQ3ZxS0c2cmdyMUlNSlZrbmNWUzQzc05SN29ZS2h4dXJuVzdyWVFOcGVmbEFfaWxPNlpTT1JVdDJqdHRkaTE4QTZMZkFqNFl5RURUOHB6SWR5WmFTSldZcWhSa25SSVBjYkJhT09Od2Jvb2gzQzktYjZJWUxObGFoaW1kbjN1cw?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-24T22:01:45.857Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-maritime-agency-3-vessels-struck-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Maritime agency: 3 vessels struck by projectiles in Strait of Hormuz yesterday, all crew accounted for",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdVR5ZWJ0ZzZ0azJnOFNodG4zeXJrbjhHb1RUOER5RDJXU2Jvb1l3ZWlacmJCOEwzQ1VpVjNBSjIwRTU0aVlTdjlhYktxN2cydDNHS3F6QU5MWU1GdGwxbXU3VEU3X081QzU4bHdMLWpiS0dfYnB2M1J2bVVwcmo3TnFwUHBuVlk5N0ZBS1R4NnVhNlNUZVF2S0JZUlpPS0NDekhHQlJBYUdtTng2eFU3R29PUkkybUJFMlFsTUs5VUhzdkw0Nm9OOTU4WUVnelJPcjN3RDBUdEpYRXl5emhr?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-11-24T22:01:45.858Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-says-fourth-tanker-hits-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran says fourth tanker hits mine in Strait of Hormuz",
-    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU05JZ1VUWGN5N2txU2NtR1hqelZfejhlQVlDSTVTblV4ZnFkdHVvMnQyRldIYVp5YnRzZHlNWVFEa2paUTVPSzJ1RUVwRzBLcVpQYnhHdTVnZlUxLTNvNVRmeFBqMWdvM0tkTnFiYW5yZDhfTHp5VXVtaWFIZjlhWktkeEN6bWRQVnhSMTF3bF9DaWFZSmk5WUt0Ujh4OU1IX09NSnJ2SQ?oc=5",
-    "source": "Middle East Eye",
-    "fetchedAt": "2026-11-24T22:01:45.858Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-projectiles-strike-three-vessels-in-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Projectiles strike three vessels in Strait of Hormuz on Monday, UKMTO says",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TV3hQbVNQd2lTQmdmS2ppdXZwa1c3UE13LUx4R2dKeWphdGMyVTNLNWR4dkhYQzc1Und5aEJtcTVIRzdlbzRRSjVzWmt0SEE0V2hEM0s3dktEQjMy?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-11-24T22:01:45.858Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-live-irgc-targets-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran war live: IRGC targets tanker in Hormuz; Houthis attack Riyadh tower",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ2VLZ21qM3Z5ajRWcGFjUDQzd2o2UzZSekRtckRvS21LTWlaZEUxamJjUzRkaDNhZWhRQzQ3QWltSFBNdzhEUEZGb1hPZkJYUndJM2RwZXJjYW5YSjJkQS1pejR3UHUwUzNIbFJwc0E3Yy1BNV9LQlE2Q2tVakpmRkhWYmdMdWJGY00wcTctbGZtdmhiRGNJeVV5Y19YMDh2QVR3WHQ1b0QzOGxRWlNXMnhHMEFkX2lUbnFuRmswdFRlQdIBxwFBVV95cUxNVUZPQXI4U2hVN2N4TVJiSkNtTUJiWGxCVjFpUHJQSXcyV0gzdWpTWjR2dDhJSVpBNWFOODNZMWdGb2U5QTJxMlN3WDFyd19TYzN1VERuc0FOOTgzLXVRY0x3UFpTM1o1SEY5dDFQaXhiS0RXcEhwSUg0U2tWeEFQaVU4YkVTbXd0c2xaZ0ZvRUl5ZHJHU3p3RFBadXg1U1JCVVBEbGluMHlLaFdIMUR5c09yc1RZc3hmcm13Y3JSUzBockgyTVRN?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-24T22:01:45.859Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=AEqOQ88hbhg",
-        "label": "From war zones to the White House: Alan Fisher’s 20 years at Al Jazeera"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "AEqOQ88hbhg",
-      "title": "From war zones to the White House: Alan Fisher’s 20 years at Al Jazeera",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-air-strikes-in-gaza-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Israeli air strikes in Gaza kill 7 as doctors warn of meningitis outbreak",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTQ1NF9jeUk1SS00N2xBNUpqdjlVeHE3Uk9hbTFUNHVPZUZ3M3JNc2NtSTBERHUwSVl4eHR6UTN3ak1yVldULXpaazJiQk80Rnl3MllsaHRLSVJtUnFzcXh2WjBlMGNneFJOcnI3YWhJeHhJNzRsMmVFMmI4eG1ycHNhU2QwenNKZVZqRklNZjF0SG1wTVd3RWp0RmFGTFljTGNCa2drTFFMQk9pRmpJREx6T3lBQdIBuwFBVV95cUxQTFc1WlFSY2dET3dJOEhfUUZwSHhiZ1k2M2FULXhCRHM0NEFZY3dZRkdERS1TS3E1VlgxaGdNYnJ2aDMybFNTdUY4YUJMM3FmMGlKMjc2QWFuRXZCZGF1b3daSDB6dE9DWloyalJxazRYYW5TSDFUWWtrQmlHSzdqQXJmOWQzcWpaV2t1LXVKRUZjX2JTd1NjNnJLSFNzTmVyaE5wNXV3UkZ1M1o3WEtPOFZGTnRYRHpXd3RZ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-24T22:01:45.860Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=5odrOW_XiaA",
-        "label": "Israeli strikes kill 7 in Gaza despite ceasefire"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "5odrOW_XiaA",
-      "title": "Israeli strikes kill 7 in Gaza despite ceasefire",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-orders-hormuz-shut-further-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran orders Hormuz shut 'further' as Qatar seeks to revive peace talks",
-    "description": "Via Euronews.com. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN3ljTzNTZTlBc1VpcGZrb2ZGVmtfZW9GYXJPLXAxZGtLdTZUVGM4ZWtWWERMTGxSZnZYN0NZbUYtdHd6MDJMT0h0QmNJcHptblRTeU50Wkw3eHJZZFVfUU1FOW9Sc21lekZhX2tIUDNKZ1IxVXVuLW1mSGtpNFg1dGNRTXd1bUR6VkQyeUhzWmlmOFVYOHVEMkNrd0N1ZnlQckZnTDhLcFRQVUNaVFRqVlhMMGZLQnZo?oc=5",
-    "source": "Euronews.com",
-    "fetchedAt": "2026-11-24T22:01:45.860Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-oil-slicks-in-the-strait-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Oil slicks in the Strait of Hormuz are harming the environment",
-    "description": "Via NPR. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY2Y2b3pIYWRFTkMtQ29Lb0wxQ1ZtTUR6ZXBzcVRSQkd6Qm5ZOUdmTy1JNXZsclcyX2FMZlNqdjA3Q3A2eEdlR1FVQnhWSDZOOXRCRVNPZVljOXM4cXBMS1EwMGRhVzFidGpMLTRPUGNNYW56YldWQ2Z6RUdQZjJnS0VzUWg4WFBZeWhoXzZ6dUFMbE5VYTBhbExUUU85THRNNUg1X2lZY2ZiYUk?oc=5",
-    "source": "NPR",
-    "fetchedAt": "2026-11-24T22:01:45.860Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-says-2-oil-tankers-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Iran says 2 oil tankers hit naval mines, catch fire in Strait of Hormuz",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcVJsMkNBLXY2RlhkLUwtNWsyUUNQc21QaE9JU3BVbzZ4RUFUeUdBS090TXJTRk9KTFgzb3ctMHhuMnkyZFY4VFhWUkJ3MmpSWTdJOWZNRmZMb3RYUkZIOUtZZ3Q3Ym12R3ZRaWFjOC1uX055ZGx5dGpWdXlWZzZyVWx5NEY3ZGI5SlY2UXpnRFIxXzRYZlBQYTVEV1RXMFZ2ci1TNUI1cjQyRkVHWnJTMA?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-11-24T22:01:45.860Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-writers-launch-alternative-to-2026-11-24",
-    "date": "2026-11-24",
-    "title": "US writers launch alternative to PEN America amid divisions over Gaza war, Israel boycotts",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVgxZGVWdl96MUxHUUFoNHd5eEQyclY3SEpKNi13YXBHYWE4UXlYeFlJUjNqcHljSzJ3M2FzN2NFVEMxck02S3FZMnh2WU1icUR1eFJnYndlXzJ5aWZ0SmlyMk0tRHNhenFUTUJYeFdjVXBnalp1elJMMU0wZmtvbDZHNy02eHVzVHo2T0pFa3FoV0tibFh0OUlURmFnbVRGb256eTlFTGdwRERoZW02UkpocTZseEN2aUQwVl9keEtia0k5T3p5TFkwOA?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-11-24T22:01:45.860Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-oil-settles-up-2-as-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Oil settles up $2 as traders weigh continued Hormuz ship attacks",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDQ4RU9qMFd6TWl0WkFDUGVsdk5Gb3Q1dURMcjcwbGxUV3ItdjhZUGdQUTBZOVUyZEZlRzdmSEtjM3EwQTNUam1nRVZNdXFRbmNfeHhpUnNVQjNPbjNyOGtSZHVnNEZmbnpJdC1VdVA5X25rWndhMnZqemNGVWdVU1Y5OE8ybExyT2xLelF6dnZsNkM0OU55b1dKc1NuNF9sWkVGSGZJaUNxLXc4eEdGZTl3LUtFTDFuUUE?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-11-24T22:01:45.860Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-briton-swims-length-of-strait-2026-11-23",
-    "date": "2026-11-23",
-    "title": "Briton swims length of strait of Hormuz to highlight environmental cost of war",
-    "description": "Via The Guardian. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbEhGa045V054T0pYTUNZTHMyZFFuYmkxM2w5V0dYOFFYZHVlbzcyel96TGc0Yzh4c3hUMnhtOC04QkotYVhpV2pzOW8xZEFnbTR1dHh6cmtFS3dHcFhFaEQ5aVVhQlplR2YwRTREREYtcjR5Rk85dFFVVEdjN2EzZUNRdHZnSFJmbmxZTFhKTkM1MVUxZmNqWW5ZNk1vQk9RaEx3Zw?oc=5",
-    "source": "The Guardian",
-    "fetchedAt": "2026-11-24T22:01:45.861Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=X9eaXmz1sOE",
-        "label": "British endurance swimmer passes burning ships in Strait of Hormuz"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "X9eaXmz1sOE",
-      "title": "British endurance swimmer passes burning ships in Strait of Hormuz",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-strikes-kill-at-least-2026-11-23",
-    "date": "2026-11-23",
-    "title": "Israeli strikes kill at least three, including UNRWA worker, in Gaza",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbVhQRXhoM1MxOGc4bnZiY08wYjByc3Z3c1JhNWhLTEtsODYtLXVmamZ3Q0VkRl82Rnh6b2t4X0xaSDlLVldTVGFvOE9nLUtfT3NpWC04endQMVlmWkFNY19pNm1ZY1RzXzRLR1lxcWVWS3ZNRGkwWkRwREpzZGlUQ1FkdV9vc2pFQlVHRFZzYnVCbkXSAZgBQVVfeXFMT3NaS0tWMXNadHFKa29ScHFwZy1CQTQ2QVpRbF81Rms1eHFxRlBnVkJDaTRYaEZ6SDFJVEI2WHQ5MUpiZWpzTTlNaTVUQ2dEUFNkNnNmN25qUGxSbTVpbmxyVXg1dDlKdjNpZFVwMk0tNGV0bWtsS1k4UjFqZTBVUWVZQ0FtSHRzNGFadWUzcGZWZnJsWkhzRzE?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-24T22:01:45.861Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=5odrOW_XiaA",
-        "label": "Israeli strikes kill 7 in Gaza despite ceasefire"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "5odrOW_XiaA",
-      "title": "Israeli strikes kill 7 in Gaza despite ceasefire",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-where-is-the-usisraeliran-war-2026-11-25",
     "date": "2026-11-25",
     "title": "Where is the US/Israel-Iran war heading?",
@@ -3957,5 +3373,555 @@
     "zoom": 8,
     "casualties": null,
     "status": "draft"
+  },
+  {
+    "id": "auto-iranian-army-says-it-shot-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Iranian army says it shot down ‘enemy reconnaissance drone’ over Strait of Hormuz",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdWQwYnBpMFRkWHdxWERTb2kySEhwaXQtMU9BYVIyQzlnMjd3MVI3X3JJclVyMlZ5MUE5REpzR2RRdUszTVRKZmIwWWo0MVNQMHVSQ3pZVG1PcGE3d2gyZWdlNi1BR19NUjRMMDdmWDdvbXU1SENrcm9CN2F1SmdzdDdNRy01eDBSbGNVa2JNeE14UmxBVnpxN2IzV0NGWEN0YzRZT1VRdng3WXpockp6ckNwem9pM0x6dGRWS2x3Uk1xQQ?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-11-28T19:40:26.580Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-points-to-europes-war-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-11-28T19:40:26.581Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=zwvLKQKsPIE",
+        "label": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says. #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "zwvLKQKsPIE",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says. #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 29.376,
+    "lng": 47.977,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-says-it-shot-down-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Iran says it shot down reconnaissance drone over Strait of Hormuz",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObjVINTEyX2lVY1lCQ0liUWRLOVF2M2gtTnJzTTZfLWRPSFNHU3NIRWhsUEc4WDVmVXVicjRiTGk5RXhFOE9pcXppS0pxUmFQOW9fdV9aZmhJam9KYmNUbzdwZFRGVzctNVVHb0w3dTNaSG04NzlBRkN3X05USjBWamZpNWZNWkZPZUVETVJMUDBtUTlOZXNUcUtRSHFGX3VMSTQ5c3VoVmhwNlR1WkM0YlRHallMSGlyVFln?oc=5",
+    "source": "Middle East Eye",
+    "fetchedAt": "2026-11-28T19:40:26.581Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-us-denies-iran-claims-over-2026-11-28",
+    "date": "2026-11-28",
+    "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVno4ZGNJOTJnb0FqX0Y4b01iSTNibTNxS2ctVG5FRHRCLTBGQUlkbWVvNndwRGh1VTJnY3pRQmN5em9iSDZxbnlLY3BKWGlYM29HM09MZVRvbEx3alZEVkhIb0xYZ0lGYTh3M05ucG1TMEV6UUpJY2Q1NWNYSnBFeE5mX2RBTnFaSHJkR3V4QdIBlAFBVV95cUxQeEw4SDI0Y2JsUEUzTG9SakRtc0JJY3hxeUhDMGZLN2VCT2hod1kyTDhueUVibHMtZ3lHWHFfeXhfaS1ybEtDdDc3ZzJ0NTJaTF8xNUlkX1Z4V0tlejc5c2JvSEMyTXIwRTgzV1A2OGo0eHJLRnAwenp3N25RcDlPREs1cHVTVWJjb01mWFdfZmdxZmQ4?oc=5",
+    "source": "CNBC",
+    "fetchedAt": "2026-11-28T19:40:26.582Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-swimming-the-strait-of-hormuz-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
+    "description": "Via UN News. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UbkZWWmo1Q3hhZzlOd3BMdFpUSVQxNnBzWllvX25jeU1jVGd5dDNBQ0t5cHpfSm5fX29wWGN2aGRkSWZYQlNuVjZoSS1SOWlTMVJ1NVotNA?oc=5",
+    "source": "UN News",
+    "fetchedAt": "2026-11-28T19:40:26.582Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-palestinian-killed-5-others-wounded-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Palestinian killed, 5 others wounded in Israel’s ongoing ceasefire violations in Gaza",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDRFYXJzV3RQRU50SnlRNFBSeW1hbmR0OFlUeG43NkhJZGxJd2tabk8wbGdmS1ltM29GbnozTTQ4cUtSYTMteTlZYTBDSHNKMURTcG1QZ2dremVlMTRZUW9mejZoRnBYcFJEZlVLM3VXSVBxZjBCSjZmdi1odUl1ZWdvN0oycHY5WUdpa2xhNTFWV0ZLRmhHMkZKQ2JES21VVy1oYXFVdWlETTU4S1g2NUx4YzVCUTl1X2pFTUl2OVg?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-11-28T19:40:26.583Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=zwvLKQKsPIE",
+        "label": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says. #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "zwvLKQKsPIE",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says. #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-strike-on-gaza-kills-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakYtQ1hZQWJZWjFhSEExcmt5TkNYaW9DQ2stLUdaTVFpa0dEUDNuVGNOTm9DbUpOSS1CajQ4RG8wOWVPYU91QjBSNUZfaE5iZ2J1Q0xQX0s2RHlWZDlCdnI3Tnh6QmZMbmlzYzVwVF9qd3laNVJYMHRVRU9DUzV1VTJpS3Z3S1gtbEJRaG1HZlA0YkF4QXhjWjdJS3JwdDJBUFZDTjV6UjNzSG5aUnc3WmpwLWlKaWo3?oc=5",
+    "source": "France 24",
+    "fetchedAt": "2026-11-28T19:40:26.583Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=H9qcwW21gPM",
+        "label": "Israeli 'direct hit' on Doctors Without Borders Gaza clinic kills 2 staff"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "H9qcwW21gPM",
+      "title": "Israeli 'direct hit' on Doctors Without Borders Gaza clinic kills 2 staff",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-why-is-trump-backing-iraqs-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdDBERmJHMFNMMkJiWWNfblc0QTVQNzQ5cmFWWlpQZk5rWkxIeGlwMWJiOHlHVlJnMV9rblNkc0JoekxTT1ZSTld0Ui03TGJJR2lIeWVWMXE0SHEydXFyUGRqYUFSZEFxU2ZSdWZKd3RXRXpXQ0hiandBdlRqZUNsdGItcGlmbnI3S1hoaGxFS1NrWk0zV0c40gGcAUFVX3lxTE5NTjI5ZDBNZjlVMGlCSmVESENudmdVS2Zkd1g5YTVFdkNmNnlhZk10aWZoeUdaTS1kbDN0aGZ0bVRGSHJwWXNsMU5ZcnRmRmVqZ2dwc2U0T0ZnWUVCSXVDZ1RDYnpMWGRWbURTdGlGMFJCZ2VQY25MeGdtbXhScjJqUmU1LXdscFJIcHJYZERLOVFtNXJLdkdxSGpNVQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-11-28T19:40:26.583Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.315,
+    "lng": 44.366,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-direct-hit-on-doctors-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdW1RQnZRUXJic0tMdzhnSUhnRE43YWk3SWhDRkQ4OXdWd1IwcHN6eGNELXNnUGtSaXdjclBCV3pEYThHTVNNcFMxTVFOMlpCb3dOVXp1ZVlGOE9nNGZoV3ZQcVgyeU1hZjgxVEJzSE1Hd3lJMGJzMElwejd5NzZuclptaU5SbE95cmY0Q3BsbngyWjFCNFEwcEF2MUR4dG51cFZDQ2VUZFE1YW0tVEhIN0RCbkTSAboBQVVfeXFMT1RFX1hHdGdmWThISG94RHcxSFJnaWJjcjdYcEtVbDVYVVJpV1VOOFZKd3Q0NUVTNTJ6anpuV0JIanMyV0puR2lrUlVfbVNQTFFRLXVBQ0VWQk1BR2x6aTFTTmFsZE9VTHowdm5INGNEMjhuZElIa29hcVZUMFBlZ09JOTdVNFdyMkhnaEVnbWhmV1JrQ2VSdi1XOGFSTGluSmFuNE9Ycm96SE5WT1pta2tfY1A1QmZPS3JB?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-11-28T19:40:26.584Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=H9qcwW21gPM",
+        "label": "Israeli 'direct hit' on Doctors Without Borders Gaza clinic kills 2 staff"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "H9qcwW21gPM",
+      "title": "Israeli 'direct hit' on Doctors Without Borders Gaza clinic kills 2 staff",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-norse-atlantic-ends-flights-how-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONW1XWWlCQURrWEh2RFVqLXBiZ09SOWJhdjJ1eVYtSXY0OXo1czU1d3R5TUthXzgzS2Y3TXJHT0E2ZUM5NGRvQVJMYTRoN3pFeXlULUt4WjdIbFEzRVF1SUxqckp3VUJ3QlkyZUJzRkJWSV80ajlqdC1KaGd2eVRFWW9DMXV3eC1JYmxVOUZ3ZFZtV2o1NmJrQU9aR004eml6QzFuSG1IZmVWazI0YlVnetIBtgFBVV95cUxONlpDd29xMFlpUThoZVctV2ljTEhqY0R1MUI1Q1l1cEJaQ0FVUk9LQ01xY1RSckdiWHhxSTZhYzQ1cW1JNnBVX0djWmY0LVBGczNmUEpDY3p1ZDFXWERiWmJqUF81ci1DcEFNQWZmbTJvcHZCYmlReEFRMHo2R0VTS1k2aEVHRFd5QUw2d2wtZm5ySmVfMXJSMmpCZ3lJZ2puRDVUSm5LU0hUMEk0UjN6b0dlbV9vQQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-11-28T19:40:26.584Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=5MX21Y0IMTU",
+        "label": "How Trump's war with Iran and the Houthi conflict could change Saudi Arabia | Global News Podcast"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "5MX21Y0IMTU",
+      "title": "How Trump's war with Iran and the Houthi conflict could change Saudi Arabia | Global News Podcast",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-idf-on-high-alert-for-2026-11-28",
+    "date": "2026-11-28",
+    "title": "IDF on high alert for potential Iranian surprise attack, strengthening coordination with US",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VdmNoaFRTYk04S2N0andBc1dTMFFuMXE4bGlHMnVjdTNEbFpOX2YwRkx1ZkV6RndYUVlaVjdPcVdoU0VJejJ1UlNmT1RZSjh2XzRwd0xpUXRuTFd6YXdYRDdTQlNDOUFsMnN4bWdR?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-11-28T19:40:26.585Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-pompeo-predicts-us-blockade-will-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel, US strikes on regime",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52dkVtZENUcnVDa1h2b0o0YkkzZXowWGVxV1FOWEhHYl9mUl9oVG9rVXRVMHY5eVJkWFYzVmlJTkdTdHBoT1VyZFl3TmRWQ2dwN0VSUFJRNUl2aEprN3UyLVJCbXQ?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-11-28T19:40:26.585Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Wag2IH8yAUs",
+        "label": "Jerusalem Daily: Israel kills MSF staff In Gaza | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Wag2IH8yAUs",
+      "title": "Jerusalem Daily: Israel kills MSF staff In Gaza | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-live-khamenei-adviser-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Iran war live: Khamenei adviser warns Iraq not to become ‘tool of Trump’",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzBBRkZMZURBWnVObzlNUWJSQ2RMMmRtSUdWN1QwMVpaZExyRVNwOFBHRXRnTDhvaG1mR3dITTdJSUdVclFUcEwtQkx3RDYtVjA1LXpjZkFJcDdaTVR3RUQxZWZWTzRmSUdYRUNyWHNoc1dnM0JhQVhnM0NOaHNRa0hJLWQtSUJzalFCVUNRNWxDaVhYemRoYjV5MnZGSUw1ODY2ZE5NNkU5dHBSTFdFcGdhaUZjcFB5YXIyZ3dzc9IBxAFBVV95cUxPX0I3SFpIUU1YREVJdEV3MjFZd2VtcjRlQmFTd3lBYUxub295Qk5WX25vbEdMNlQ3clhNZmdRUjZOUGJab0Z3b1IwTlRuSEM4NmRyajJteUFWQnBQWTZrbWRPOW8wU2Eyb0Fxc0ZFNVVkV0Iwd3RXbkxtWEZjdGZRcEZUR1BveHg4RkF1MjNIMnE2Mkg2Si1vVnBaUTVqWkdFaUtJUUhXMmRSUFhMMTZjZllDQTRHa1ZSTE44WVJJMUZnX05F?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-11-28T19:40:26.585Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=5MX21Y0IMTU",
+        "label": "How Trump's war with Iran and the Houthi conflict could change Saudi Arabia | Global News Podcast"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "5MX21Y0IMTU",
+      "title": "How Trump's war with Iran and the Houthi conflict could change Saudi Arabia | Global News Podcast",
+      "confidence": "auto"
+    },
+    "lat": 33.315,
+    "lng": 44.366,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-nine-months-into-iran-war-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Nine months into Iran war, why US Hormuz insurance plan is still idle",
+    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3BxSHRSNnpLNzJYS3VxYWpjWG5qclJrTjhiZWVRa0JIU1ZidWlVZno2c2hXNUczX2dCUFJ0ZXFaOFpKYVhwb0NyZW9hd0FFOUI0NUF0TEJsQmdMYktYT0R6ZHBydTBKRXNQdWNGUTdTdXBmZXplYjg2YzBWRUZaMjNPdnl5cFhkX0lKcDFtTnJMTllUQ2V0dmtVVk5LZFBzQlZlOWdVMEw?oc=5",
+    "source": "Al-Monitor",
+    "fetchedAt": "2026-11-28T19:40:26.586Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=5MX21Y0IMTU",
+        "label": "How Trump's war with Iran and the Houthi conflict could change Saudi Arabia | Global News Podcast"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "5MX21Y0IMTU",
+      "title": "How Trump's war with Iran and the Houthi conflict could change Saudi Arabia | Global News Podcast",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-irans-flogging-of-singer-was-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-11-28T19:40:26.586Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Xx1EPVsFY80",
+        "label": "Iran's flogging of singer was warning from anxious hardliners, insiders say"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Xx1EPVsFY80",
+      "title": "Iran's flogging of singer was warning from anxious hardliners, insiders say",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hebrewlabeled-chocolates-in-lebanon-prompt-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Hebrew-labeled chocolates in Lebanon prompt Israeli export questions",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbzdJMTc4bGp0d2VBOGFZUkEtNnJmbHZHb3o3bWJNMmJ2dDhieDBIM0hwUVVYRW1XaURBY1g2T0lobVpSN2I2Q1JrVjFMd0p3b0xsZU81Z19VcHhDa281dDl2bnFmUEJPVVBnV2cxemtjWjNhdXB0cUkwXzhOYlJqR2VMdHJnX05TTDYtejdqMjR0ck8tZ1RfOUxsc1dFb3Q3OWhBYUVKamlmZ9IBrwFBVV95cUxPdjRCNzQ4WjBDb0YtOFN3RjVQYmlCVXBTQ0UtRE5pSWRQbVRYWEo4Qm1vdmNMaVpMV1JpVGx6US1vUmhaVVFhbWJuZmhpQTNZdUZvRERCN01hSXFMcWV1M0FnM1Z6YWlabnlhWGtDZVFYRmVQM1ZHWjdNcnQ4dnFrZS01NzdhSkNhMERZc0VxZUdfOFBrdXktdFdQSFpUb1d1V0V6Nkdya0EwUWdHak5N?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-11-28T19:40:26.586Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-areas-near-bahrain-us-military-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Areas near Bahrain US military base largely deserted months after Iran attacks",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQZWllbWhjM1U1LTlIaHo0Qk9hbS1TOVF6bFZwZ0prTnYyTFQ5Wk4yNUcyc2tKSXM2NGZkZjVTZ01FOEU2aElPUkhNTk1sOEFITkNiM0k4NEkwc2dR?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-11-28T19:40:26.587Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.228,
+    "lng": 50.586,
+    "zoom": 9,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-gaza-strike-kills-two-doctors-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Gaza strike kills two Doctors Without Borders staff Israel links to Hamas",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0x6eVVEdkRxc18wc0VjSDFwcjcxbWgtUVZKclg0M3lZbmMwbV9ZSW1VUEo0NVV5WGd0bWk1Z2d3TkdkWFdEOVpscHRrMU9ZVzJqYWJyY0JDRFlrQWVKTmpiVUtVdm9tYk14cjVsS2xOang5MjhVbFE5eGlBLW54eVFwZ0ExYU1zWHNIbkVnRGxsVm5EbzNLTlZnZFBKM1BQMS1UdQ?oc=5",
+    "source": "France 24",
+    "fetchedAt": "2026-11-28T19:40:26.587Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=H9qcwW21gPM",
+        "label": "Israeli 'direct hit' on Doctors Without Borders Gaza clinic kills 2 staff"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "H9qcwW21gPM",
+      "title": "Israeli 'direct hit' on Doctors Without Borders Gaza clinic kills 2 staff",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-live-updates-2-msf-2026-11-27",
+    "date": "2026-11-27",
+    "title": "Iran live updates: 2 MSF workers killed in Israeli strike in Gaza",
+    "description": "Via ABC News - Breaking News, Latest News and Videos. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1BGOERUU2w0SW1pM2JId3A4aGZCcEhnMHg2TU5mOXpPa3MycFl3VU1SSlkxSmRnbUJxaF9HaElhaFdoUmVzNjJnc3lxc083OEF4WHUya3JNTlB2ek5CellXdUp4VUlOVjRqY0xzMGVWOERrOThXTko0WEtHdVR4OXNIWHN0VC1pT0RYeHhNNHJzRjI0cE1tMDhzcGpqTS00UkpoQjM1SlJKUzFFRGpTWFVB0gG3AUFVX3lxTE12V1BWVTBIMUpHMEFDV0g2N25CVkd3dWtoOWtiOUQ0b0UtM0ZRTWtrYmZPMDVLamR1c25RYng0ZHhlaDZ4T00yc0pqbEhIdFlpMmxKb2JtYlBxSXR0UDdXd0FhSlpOOFRvTXd2TWZSYlhSNEZ4VlNKb28teHp2Zk1OeG1BQ2lWaDEtN3FMVDNoS1ExN2drTUg1SEdrMWo0YUJCRW5Bc01Ld3RPbXZIU3dJLUlJOTYwWQ?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "fetchedAt": "2026-11-28T19:40:26.588Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=zwvLKQKsPIE",
+        "label": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says. #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "zwvLKQKsPIE",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says. #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-analysis-who-will-guard-lebanons-2026-11-27",
+    "date": "2026-11-27",
+    "title": "Analysis • Who will guard Lebanon's border with Israel after the UN peacekeepers leave?",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb0tRSDhRaDlJekw5Ynk5VTl0TkxTT3ZxTmpaZkJYSm5DM3ZlSl9ya2YtWk0zTUNxRVFlWW1QTFMwT0pMVjd2SGIwQ0lCY1BrWVU1aU5saWU5YkNOYlFFX1A4bk9ULUw1Ni15VHFTT0JoYkZObWlpZmVjNDllYW1wdGM5QmswQWo0Nl9IWHJNUzZqZmZ5aG5UODFCcjhzQkpfZjRZR2c2LXdQODVmd3dwcWllZFMzenhCUmJQVjZaZzctRDZJNll4RnhhZktWdW1fZTdIV1pTQ1pEMG1rT1BIRGZScHpyRzBKbU9jbXRNQVBfNXNlU1JyTGVzRm5Wd1ZT?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-11-28T19:40:26.588Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=EMtFvs9o8o4",
+        "label": "Marco Rubio v JD Vance: who will take over from Donald Trump? | BBC Americast"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "EMtFvs9o8o4",
+      "title": "Marco Rubio v JD Vance: who will take over from Donald Trump? | BBC Americast",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-oil-notches-first-weekly-gain-2026-11-27",
+    "date": "2026-11-27",
+    "title": "Oil notches first weekly gain in November on supply fears",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kTXJCQkh3RDcyMTRTOVNxdUFGSmZvbVFSRzVFaE0wUkFVVTRPWG9meW11b2pENGhMQzZxa19qcW9nb0FkLUs4N2ZldWptV2ZfcWpEZzFXZTdNWnVQTV9odHFaZW0zRzU4Vm9yMTAzejhLS09SRnAxctIBfkFVX3lxTFBzMEYwNlZnVHRQWjdYX1YxYlVuNTFUYXV6SlJTb0lialVTb1hXbElvMnR6dkFuRjNiVXNpUXRrMTZ2NFpBYUhwUHpRMF9zNnVRODhEZk9JaUZrUF9fNmtKRDl1b3E2M0NzWTFYdVlKN29uUHBncUROcFNONjRmdw?oc=5",
+    "source": "CNBC",
+    "fetchedAt": "2026-11-28T19:40:26.589Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 29.5,
+    "lng": 48.5,
+    "zoom": 5,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-opinion-where-is-the-usisraeliran-2026-11-24",
+    "date": "2026-11-24",
+    "title": "OPINION - Where is the US/Israel-Iran war heading?",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX25KTGRxWXRpb0JjMU0yakFKLXJhbW51c0FQQUFqcjdhRXVRQ1A3QV9IQXFYT2dmS08wamcxOFNfbUw0LUE3V0VmNUduenhGRERNWmlYQmVfMDFORVFYZkl4VWp0REstQUhOVUE1NzlHTmhXNlMzTlBqR1ROMko4UmQ2Znp1TmJJX0tEZFpXNA?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-11-28T19:40:26.589Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-tankers-hit-in-strait-of-2026-11-17",
+    "date": "2026-11-17",
+    "title": "Tankers hit in Strait of Hormuz as drone raises alarm at Iraq gas field",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "facility_damage",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSWFGd3ktYlF2emZzeXI2bTVaemZMNW1WRl9meXBBVHJIWkgxVGh6Vml3RGkxS0lJeWtaNXhfQmQzN21IZnJVZ0FEcUZZb0dkenJOdk9tZjRoNkNUalJQdXpXaVhhZkp4MVF2Mkx5RE5LVlI4TmI2ZWpPM3ozTURQMVQ1ZjhocjZWUTh4YS16N1ItMmR5NmFJZm9ZZkZIOV9TdkdtdzhVRExMc0xkZGhRMnpDNNIBuAFBVV95cUxQNm5ZRWY1TnA3YjlNWkpRemlWX184cFFZdlBwMzROcFVpY2VFaVZIaTAzMERONmF5U1ZRT1hDeHNTWk94dk1qWXk5ZzM0c2dPdjhFRWxKc3pfTlUwcWtzZ3UzcnE0dktxSjBrX0JJSDdMV1h2cXJSc1hEYURDNDNBRVZ1dmtJNGpUVzlGQ0h3RlAya3hVSFVoanhZLWxZRS16eDYydW9uNXVWbWFnSHREZWJyMXlUazdP?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-11-28T19:40:26.589Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-qeshm-island-and-hormuz-hit-2026-11-07",
+    "date": "2026-11-07",
+    "title": "Qeshm island and Hormuz hit, as mediators try to prevent US-Iran escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjV6aVJxVlA0d3ZHU0VBY1JjTHBjcDF3dXF6dy0wV21mdkpERXp3WmtXc1VkNEx2bnlBN3h5YlRKWndGS3RKUGotSklFc2doeV9VWmYxWTlWOEZSeENUajB1STE4RVMxYW5DZ21acUxZMGtXN1M1UngyaFFtU0NUQTB1elJSZTctYVlxaE9UeWNVellKbFZUUUdmemZxdnNsTnpZMmloV3VRTUpZZzBzZ2pOZGdPd9IBuwFBVV95cUxQSDh5VUM3TVRybThfVllFeG05YjJHQXRLZWtFUWFraWg3T1dvRHFhdHlBNzZrMmVsSlpTVk9hcE1JbjYydXlOUmNSeXF2TTQ0RU1qSHQ3WDN6a3BOcXlmS0xVR3JqRFRvY3RiYV9iNXdtZXJPdUczeU1ucUZBM2ktY3duRzYwT3YyM2ZaSmh1NjRNbG56RzBabG5vWUtSM25MUUV2MEJwVWNMY3c0ZmV5VmVOWmJEbFJCTllJ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-11-28T19:40:26.590Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-why-is-iran-exempting-india-2026-11-06",
+    "date": "2026-11-06",
+    "title": "Why is Iran exempting India, China, Qatar, Iraq from Hormuz restrictions?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQREVEWGlac01nYWJUY3lwTUdnLXI2WW9mbWlmYkZzOVNxc2hoVWdnWXFtVWNXUVZ4cnpuUnFySWo0cDMwYU9HVndHRmt0ZTg5Uy02TDdxa0x4RXlLY1NQMUdSUkxGV2l5emNVX0dKaUlsV0F4dXkzUzRBQVdldGRxYlkweEZ6OUVOYXE0Ymtla3VCLVYtbzhucXNIYlp6OGkzNDdTTEg0eWlDUnp1c09B0gG0AUFVX3lxTFBzbG90aHg5TTdmRVd6bEI2Y2NsVUJUa1c4Ml81eno0LWVSbXM1R3RMVl9CR1RrNzBVeEk5UVpRQy0xU2xkZ0dPQm1VT0NTeFAyVXVySmJIYlRJNzBOb01oaklFeHdQeTdRcTFlS1BPb3oyWm5OS3BsZXZEc3dPLWNPbURLZXJTTEg3Nk1kN2ZCTUZFQnFPbWZYWVFpaERtY2tWTFN2NlhMa0g0dHFuRHVPNzVraw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-11-28T19:40:26.590Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
   }
 ]
