@@ -20650,6 +20650,34 @@
     ]
   },
   {
+    "id": "auto-spacex-says-washington-post-reporting-2026-11-28",
+    "date": "2026-11-28",
+    "title": "SpaceX says Washington Post reporting Iran used Starlink to attacks US forces is 'patently false'",
+    "category": "military_strike",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Q5vxPBjlXeE",
+        "label": "Hackers hit Air Force cloud as Musk unveils SpaceX share giveaway | Reuters World News"
+      }
+    ]
+  },
+  {
+    "id": "auto-oil-tanker-catches-fire-after-2026-11-28",
+    "date": "2026-11-28",
+    "title": "Oil tanker catches fire after hitting mine in Strait of Hormuz: Iranian army",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLUl5dVcxWUtKVVJHQlEtVmpqYzZEY2RoU3NHY0MzZGpQRUUxY2ltQmJNM0hBYWJ5WFl1U3l5ZmYzOVFVSEFuX29WQzdzUFdNTFlzc1RyUEM0cU0xY1dZckFBLXMxWV9PWW91dXFkWUNxdTBXdi0ydFI4U1p0S2Uyd3RMV3Y0RUdHa2JIclZ5NW0wRGFCLUZScDRLTDlGN1M2TnNPMzN3QzlGdTB2T2JPTXBtTU9VcnBQN0l6dg?oc=5"
+  },
+  {
     "id": "auto-live-iran-says-us-drone-2026-11-29",
     "date": "2026-11-29",
     "title": "LIVE: Iran says US drone struck boat as fighting rages in Yemen",
@@ -20702,5 +20730,268 @@
         "label": "How Trump's war with Iran and the Houthi conflict could change Saudi Arabia | Global News Podcast"
       }
     ]
+  },
+  {
+    "id": "auto-lebanons-legal-paradoxes-hunting-hezbollah-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Lebanon's legal paradoxes: Hunting Hezbollah, arrest over Nasrallah poster, Israel-linked funds",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fOFpka0hRVWN1a1U5NTN1U0lCOEhnQWFUWXVTWjRoYmxiaGtBaDFvU3JSYWx3enlyWjFJaTlrcndCaXVFcWhDUm5qcnJQREQxUGdxNF9UV2w2Z05Y?oc=5"
+  },
+  {
+    "id": "auto-how-eisenkots-potential-rise-to-2026-11-29",
+    "date": "2026-11-29",
+    "title": "How Eisenkot's potential rise to power could reshape Israel's approach to striking Iran - analysis",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yQmdsSl9XcmdfUGJnZEktUzJ0eWNLQ09KUndKRE45Y3FJUkdvSjhDMXJEVTlVUUV2bnZCaTJJZXltRFllSkdEQXdFQ1RMVmkzNlhQZ3NfaVJuLThxMkVuLTFFMHVmbW13LWY3MFVn?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Ivc_H_zDtok",
+        "label": "War of words: Israel’s ‘Jewish terrorism’ debate | The Listening Post"
+      }
+    ]
+  },
+  {
+    "id": "auto-irans-supreme-leader-orders-intelligence-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran's supreme leader orders intelligence overhaul as Tehran demands IAEA condemns strikes",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uQjZuRmFvQmktUm5tWnZOSzVqLW9tX0o0NlpYRlVjMjFkWmJBV21Sc0dZcEpwZTQwSU9jOEFIbnpXOThqWk5qVWhKdDk1MW8xUFBaWlJvdmt5Y1R6N25pbVNjR3dKeWxjcEE?oc=5"
+  },
+  {
+    "id": "auto-mossad-chief-backs-israeli-strike-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Mossad chief backs Israeli strike on Iran, but not necessarily without US support, 'Post' learns",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uNDU3X2dmSkNoU1hWdDJwWTlwQ1padDZmX2hjbUlYQ0w1VjlXMUl3WktJVWdWMkhISU9NNXliamJ5UjFiWk9RcjJGNUY1ZmJrWmowWjkwREEzNndlYXVhWDNyZ3hQUFJwMUEyVWVn?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vKRwdY8DcsI",
+        "label": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership"
+      }
+    ]
+  },
+  {
+    "id": "auto-irans-currency-hits-grim-new-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRUV5SHVqTkd5WmZyakgxOVFpQ21HdndRVVc0NGtwSDhzaGxXWG1vUkEtV0dKSG91WDlPRm9odHRQenFLQUJHYnBuTEt6T2VXaHgwa3VMX0N4cm1SNHpJbmZTMV9TRXhzTHc1VHlyZTZITFpFWUdlbVNLaWdxRGJ3NVZXbTJ5S05obzZmd3RxZDI0NGdRaGFnQXdhNUZSX19KUWhwYjNwY1FJSXZEZVFRam56Ylplb0HSAbwBQVVfeXFMUHJ2b0lacmFTNWJrQXotWkdSVlVrVUxlZkRLZkxxOEtoSldqZlNnSlZ2YVN0MjBmN2ZUZWs4bmlMa2xBYkpiLTg2TU00cHczdjV5cUJUYmhwbmNCT1pzSjl1MkVHa2MyaEJSblBJd2ZEdTBGMkZsN2pIeTNvRmN4eXJYZVpfbHJIU0J5NGN6U2tQV3hNTVZuSndKTHpidnkzd3RVeGNXV2tOSmN5OGhacExkbFJkSzFScmZCRzE?oc=5"
+  },
+  {
+    "id": "auto-saudiled-coalition-strikes-houthi-targets-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+    "category": "chokepoint",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "lat": 15.369,
+    "lng": 44.191,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeE9ETXhlQk53OWQ4ZUw1MmN1V3A4TGdraDBQZHlPcEZlQVFVcm05dFhfZFJ2eTZTWnJTa3plcGRBYkdTSm52WDRWVko3NDNLVEI5SFZ0ZElCeS1iLWpWRkNWeVNRckhtTDRDZlBtMnM3UmNibmNNSzhvSkJ6dHR1eFRyd3LSAYoBQVVfeXFMT0ZRdW5hU0dRdHJsWHNaN1FkOWY2UnY5akR6dW1mWFlYaUllNGF6VVNLdzIwaXhrRE1KZXBFNWJCUUdfWTZfQ3NXbmtaVFloMm8zeDdval9GY2ZIM3JqMDM3M0F4S3dsZ1h2WWJfVzMwdGo0NWdmT1R4NXltTTZYdGp4U216TEtqSW13?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=rW_iwniuOqg",
+        "label": "Saudi-led coalition urges Houthis to return to negotiations"
+      }
+    ]
+  },
+  {
+    "id": "auto-flames-rise-from-burning-ship-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Flames rise from burning ship near Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1pSRFZpN2dIZ25EWkNqUjUxUUhhcE1FTXUxbDNUVUJjNW1ueVJhOUdXc0JNbWw3Tk5hV0U3Skw1N3BhakI2T2dtVjlMRlFQcktrSllfVmQwb3JOUEpVSmZZcms1ZFd2TVhPV3hYSHhNRXVpU2JURDZsdF9GR1dVVmNXTkFvOHpXYVZhUlpKNHdYR1pqUWxJQzdVSHBIdmoyYmd5ay1n0gGrAUFVX3lxTFBxNm9zX1h5amtabURCOE1abS0xZTVTM0E3THpzVTFmeHpQa3llZWpjVTRDMlo1MmJpZ2JuYllTODFTRmFIWlgzbjFVbjlmam1Qd2NQeWFaXzVqQWp0Z1pVbGV1RXNWUjUzU1NmVHVLRjctV2NyaXVmVmxCNDVOTmU3bkZsMm1rcWxhZ0QtYTMwU1RhTmpuVHFfdklIWXFvdkkxTW9mRjBVeE9CNA?oc=5"
+  },
+  {
+    "id": "auto-israeli-developers-threaten-to-abandon-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Israeli Developers Threaten to Abandon Iran War Reconstruction Projects",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSVRuVWx3NGxmd1ZndVc3TE5aQXRvZ1cwdzNVeGdpSGk5dURlWFczSzNLc1ZRQmw0QnVMWFY5M01UVXZRbl9lUnI3dWh1Rl9YQjlmQ0E1U1ZpT1dPdDhSQmdJb1QzSnJSY2V6bzBTYk5Qa3dxOW9KWGIyUGpMM1dlbktQckhuYzA0UjZ3OWpPZEkybmN3NDB6a1FhY0lZc1NqVXZkbU9LQmx1OTl1X1dPejJBcHVIRkRTZkRrV1dTY0tHQXJMUWFFT2JiY25sVDRxLUMwenVzeW16a1BYWHpKNlNVTXBvallDcGFBRDh1OFZUanpqdDFJcnZqNGVqZmVwT3p6VXBWek9nekRkWXk4NEFuUkhwaGFaOGZaSQ?oc=5"
+  },
+  {
+    "id": "auto-iran-says-un-watchdog-cannot-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran says UN watchdog cannot demand inspections without condemning strikes on nuclear sites",
+    "category": "diplomatic",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdC1CeFZlY3JRZUZtX002ck9rZWRtaUZnUklxUzhTZ3ZEazBpejhSbFgtU0g5dmVzREw5Ujk0dzJnX3VTUDByaFplM2VvekFBQ3pOUWIxdXo1T0Vzb0J1VDI0QjZnSElXdjZOS0cwTE56Sm1wemVScDJjdjdSTjk5ZnhWSnpFcFJwNGdPZUM0c214d2JHREd1QmVTUnMtVXV3WVRpZTJqdzRXbS1mZ29RdnVUUnFDcENKaFU4MkwwU0cxdy13c2lENUJZbng1VzlDQnF3?oc=5"
+  },
+  {
+    "id": "auto-israel-says-iran-is-developing-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Israel Says Iran Is Developing Chemical Weapons. How Real Is the Threat?",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUkF3NXRMcDliLWpZd2xNWGJNd01leXJCRVlZdHZncW84TUYwd2ZtbVpHaG5BMndfQVRlcjl2STRVMDhNRTRTOUlxS25FaEdLX3pROHNuT0NQX2RVaWJySWNyRjBSbXVJQXlFOFlRWFM5aWJfWUVYTlp4STE0QjBEZE8wcjVOUjJhLVN5SUY2UFpWcTRJZ3VXMmNsM2x6ZTRTSFRnSWpmZlRsREpsNWdGRlVuWjNLeXJJRmliX0NsQVpBWUpvSFdfWTExSGpOWS0tOUljeGw3dFZnNlQwcktrSlRiQjRNZE1SQkF2UU1BT1Vzbk8wamQ1LVpfSnZCZW9OeFYwaUE4bkpsOVF0RHQtMVpGNk5wS0U?oc=5"
+  },
+  {
+    "id": "auto-iran-war-live-tehran-says-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran war live: Tehran says ‘reasonable’ proposal to US still on table",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueNIBwgFBVV95cUxPLWFDMUlqZDJfaTV3Y2RmWlQwT0JZQ1ctUVgwelhQODRLSVlYa1dycjROUEE5VjlYemdHTHZJa1YzUWwwWE1fN0c0ZFJkYl92WUs5QkZrMmR6T1VyR3JTa3ZqN3c2YjhNSkE1Zmd3bDNibFkwSmhvX0J4UHpHcmFCbE1WbjBvck16SXZpclJRSXlvZ2djUWJKNVRXVjNiRFJyZ05HUFhzU2VlM0RpR3NXeENPUE8xVEdDbkVaVFlCR2RIUQ?oc=5"
+  },
+  {
+    "id": "auto-iran-warns-ships-against-using-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran warns ships against using 'unauthorised' routes in the Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaFdLemo2clAzRnZaaTNWbVRzcVVhakJBbVRITThMdUhEQUFVcXhKVVVJOGVvNGRIVlVXX3p4QXpGNE5hc29XQVZ2VnZKa2s2QnN5cUpCdTI2di1DZGR6eGwtLTQxT0VjamdDMmt1U0lDNlY1QVB1QVpTZExxSjNaNlg2a0drSVBYMVE2SkphX1dFeURXOFd4NkZoaHFwNkdhcHRBQ1c2U3RTdzVNT0hySGtjeEMtek1Panp0a2tR?oc=5"
+  },
+  {
+    "id": "auto-did-iran-use-musks-starlink-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWhYVDFRMDUtN1Z1eTJNZzRReHJhdjFwa3BRbE02dkNxM2RMZ0tmNEhmMDFQamJUaS02S2NBRFhHSGY2bmNtaFBaMHRUbzFoT0N5TEF4ODB3NGpEdmt2VGlEQTNsajBHaTVObE9BMWVjTTZIRHd3THdsX1JrdmpNNmdseWtxcjlRZ1NTM010Zmd2REFJOFFLeEFiOUpvN3fSAaQBQVVfeXFMTTh2dmp2UXFHbHNHejlwU3hmME9LcXVlb3V5ZGlkLU0teVEwSnRld1F5OTdoeHFiOXNtWU04LWRWaHhSbkZGN0lmaHhuRXR3b2otTjNtMXdHSnFHWm9ISTJ2eUZEbGFsRDdzRk4yalR1ekwtMlN6OVd0ajR2N1ZtZjJkWkVBY0I4aEZUQmViZDNPQUFWZ1p4OGRhcTUzak5obWduUUQ?oc=5"
+  },
+  {
+    "id": "auto-iran-live-updates-irgc-navy-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran live updates: IRGC Navy claims 2 tankers hit mines in Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via ABC News - Breaking News, Latest News and Videos. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1BGOERUU2w0SW1pM2JId3A4aGZCcEhnMHg2TU5mOXpPa3MycFl3VU1SSlkxSmRnbUJxaF9HaElhaFdoUmVzNjJnc3lxc083OEF4WHUya3JNTlB2ek5CellXdUp4VUlOVjRqY0xzMGVWOERrOThXTko0WEtHdVR4OXNIWHN0VC1pT0RYeHhNNHJzRjI0cE1tMDhzcGpqTS00UkpoQjM1SlJKUzFFRGpTWFVB0gG3AUFVX3lxTE12V1BWVTBIMUpHMEFDV0g2N25CVkd3dWtoOWtiOUQ0b0UtM0ZRTWtrYmZPMDVLamR1c25RYng0ZHhlaDZ4T00yc0pqbEhIdFlpMmxKb2JtYlBxSXR0UDdXd0FhSlpOOFRvTXd2TWZSYlhSNEZ4VlNKb28teHp2Zk1OeG1BQ2lWaDEtN3FMVDNoS1ExN2drTUg1SEdrMWo0YUJCRW5Bc01Ld3RPbXZIU3dJLUlJOTYwWQ?oc=5"
+  },
+  {
+    "id": "auto-iran-says-2-violating-oil-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWkJxbkxoYlp0eDRJTXpFb0xCZ0s2dFZHY1hheWMzTS0yeldtLWl3YUxXakxJRVBFSWkwVlZ2Q3MyY1NkeVVOWVFZRkZLMk5vbjJxalpWYkFDdWcxUFNMMmZWVm94WVBLajdLQW5kV0hDZ3d3WDloT0FTYjNTY2pBQmI1V3hOWXFGVmZxZ08tT08yTWVBVHo0RjlEOGRUVktjUWJ5ZWYyWWUzVlFFb2FYd1Y3blpqVkRMbWlxRUNhcG0?oc=5"
+  },
+  {
+    "id": "auto-2-oil-tankers-hit-naval-2026-11-29",
+    "date": "2026-11-29",
+    "title": "2 oil tankers hit naval mines in Strait of Hormuz, Iranian media says",
+    "category": "chokepoint",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3N6VzR1ZnV0U2V2X3FQZ2hQbWVObUQ1cHhtLVQ3RjloRkM2WnczOU01VzFDd3FWdWhhaFVNajVCLTI0TXFhdl8xVU5KaEptZ3daNi1kbHZJbHNpRVVsOEhFdzJzOW56VHZ3SEwwMzZXeW1GclJQWGRpcTRNVGFGd0I1dHVZdGtsTUNxV1FJVU1QRExHMkpDTHo0Y2taajRhLTVnOVZjbFZuVDZxQUJoemNJbG0?oc=5"
+  },
+  {
+    "id": "auto-israels-gasoline-prices-to-drop-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Israel's gasoline prices to drop by 24 agorot, remain above prewar levels",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CWHQ4anM4RWkyNm0tbnM2bVZmRnh5WldweHBZUGJvU2hfVnotMmkyY2pIdktwQTk1ZWlIaEJhNk1hSG04ZWh1Y3VDN2ZSeDk4a2xQZDN6b3E3aWZOUExHcXNsZ1k4WUtiZWgtQw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Ivc_H_zDtok",
+        "label": "War of words: Israel’s ‘Jewish terrorism’ debate | The Listening Post"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-says-two-tankers-hit-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran says two tankers hit naval mines in Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcHNSS1JqejZPU3VuRUt2Y0VubHNiQnRmVGJlUTF2VE8weFlPcm91NnY3Tmk2RnhsVHk1cmZDek1STUdfZ3lXMm1GaXZ1ZHE4THpDYzBXYnNFVmhLdzEwMVlsdnNERXpwQllQQnUyNF9adVpTRlVwWHZFMUxLdVhqbURJSFpKN2RlN3J5bDZZZHU2c2RwT0pwWGR2a3RWRVJzcVdRd0EyZERqa0pL?oc=5"
+  },
+  {
+    "id": "auto-iran-reels-from-silent-war-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Iran reels from ‘silent war’ as Trump’s blockade hits hard",
+    "category": "escalation",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFlJa09MQzUzcTZWbEZQb0NZWXFSTlUyUk85cWpyNGlSSDdDQU1DdkpoRDNtSndjY0hMc3JEMUItM0hFbHpUSV9fU05TQ1RrMXFtUG1NYzBMN2hkdHBmaWFFbUFFUkRXbC0wVk44c3FpclBfV1RZamEwYzhjN2V4U0l2YW5IT1BhMzE4NnZqcXJKQzlqVzlDYQ?oc=5"
+  },
+  {
+    "id": "auto-gulf-oil-recovery-masks-growing-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Gulf oil recovery masks growing environmental crisis in Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTmNPNUNXcDRyVG8xMDRpNDU3dGxhV3E3ZEF3Qi00SlpLdVZTMlRGYmVzNEFPd1JOeW14bVJoU2d6TktQVFh2RW1FU1dwdDhjUlkwckdNeUl3TC1wT3ZOdTdYX3N1cVVCU2hyNG1KOWVTTzI2SGh5S2t6V2t5R2VOSTAtY3BtajZSc3N5SnBDLTVaT2lhbmptektjcEdMMGFRMVU1bThRN1dOalVMUzRkWA?oc=5"
+  },
+  {
+    "id": "auto-2-palestinians-killed-others-wounded-2026-11-29",
+    "date": "2026-11-29",
+    "title": "2 Palestinians killed, others wounded in Israel's ongoing attacks on Gaza",
+    "category": "military_strike",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbnlKRmI3MGRvNjJrc05rcjREeXM3YkRpbkhNVFQ2RnVYSEdZZW9MV1VlS3JnVDVxdFVjWXd5NUpuWHcyekUyb3R2aFFpeDRldW0zUmxZUFRHZG8wUUVKS0lyUXVDQWZLbUlGY2xuTVJtd2Rxa0g2VzQ3YTZlMXR2UGtLbDJ0Ym5Ra3VnUlRNQUxsazV5bnh5S01fR2ZUdktxVjhjaVJlYXJHU05ZdFdxejhrZkZWTVU?oc=5"
+  },
+  {
+    "id": "auto-opinion-i-went-to-harvard-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Opinion | I went to Harvard Book Store and saw where Israel stands in America",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNjNFX0pLNHVWNUdkUU5wOWNRbnA4QmpaRTgyS1hLU1lqdDlCMmxva2d3S0lYdmlJQ2hPZVJtaXl2YWN3ZmpwR014YV9FODBCbWZENWNSckJXM1VEUDY3SEUtRExybXlwTXRwV2s5QkUxZFczUkJ2T1FGSERjeHRUeGIxekRyV0xucFMzUGhOS2kyYjZjZ2tGVE4xNXJoOEZGeUIyMU1Dc01jcHRhQkZKN2tscjAzenRGVVRPUk9FZ0gwTEpPVWh0MXBpTkhnYlktTEI5U3ZLdnMyRjN3a2lVMjFQOWNhZUVKYWFVUF9yN2hsMHg0LVF3MVRYZWl5MWNKMDBkOW5JVF8wS0FrQ2c?oc=5"
+  },
+  {
+    "id": "auto-russianpalestinian-dual-citizen-killed-in-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Russian-Palestinian dual citizen killed in IDF strike on Khan Yunis hospital, says TASS - report",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNeXhRS05hR3NWWElzU1BxSHFfNG5pUVZxZnU0VG9ETDdRRFNhYUYyak9KNHRGby02YW1iZDk1eF9fQ1l3c2pTaHduZ2hPTklHOXhFSGlxY1FXNGpvQW9v?oc=5"
   }
 ]
