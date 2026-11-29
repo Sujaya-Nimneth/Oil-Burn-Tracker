@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-22T12:05:37.818763+00:00",
+  "generatedAt": "2026-11-29T12:44:20.595943+00:00",
   "regions": {
     "gaza": {
       "killed": 72835,
       "asOf": "2025-06-15"
     },
     "west_bank": {
-      "killed": 1132,
-      "asOf": "2026-10-12"
+      "killed": 1133,
+      "asOf": "2026-11-16"
     },
     "lebanon": {
       "killed": 4047,
