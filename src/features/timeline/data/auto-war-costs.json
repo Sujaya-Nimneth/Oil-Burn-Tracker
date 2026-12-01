@@ -686,31 +686,17 @@
     "source": "[OBT model: oil risk premium + shipping rerouting drag]"
   },
   {
-    "date": "2026-11-16",
-    "category": "weapons",
-    "label": "3-day period through Day 261 ongoing operations (~$0.2B/day)",
-    "amountBillions": 0.6,
-    "source": "Pentagon / CENTCOM operational tempo estimate"
-  },
-  {
-    "date": "2026-11-16",
-    "category": "economic",
-    "label": "3-day period through Day 261 economic drag — energy & maritime war-risk premium",
-    "amountBillions": 1.2,
-    "source": "[OBT model: oil risk premium + shipping rerouting drag]"
-  },
-  {
     "date": "2026-11-17",
     "category": "weapons",
-    "label": "Day 262 ongoing operations (~$0.2B/day)",
-    "amountBillions": 0.2,
+    "label": "4-day period through Day 262 ongoing operations (~$0.2B/day)",
+    "amountBillions": 0.8,
     "source": "Pentagon / CENTCOM operational tempo estimate"
   },
   {
     "date": "2026-11-17",
     "category": "economic",
-    "label": "Day 262 economic drag — energy & maritime war-risk premium",
-    "amountBillions": 0.4,
+    "label": "4-day period through Day 262 economic drag — energy & maritime war-risk premium",
+    "amountBillions": 1.6,
     "source": "[OBT model: oil risk premium + shipping rerouting drag]"
   },
   {
@@ -892,6 +878,20 @@
     "date": "2026-11-30",
     "category": "economic",
     "label": "Day 275 economic drag — energy & maritime war-risk premium",
+    "amountBillions": 0.4,
+    "source": "[OBT model: oil risk premium + shipping rerouting drag]"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "weapons",
+    "label": "Day 276 ongoing operations (~$0.2B/day)",
+    "amountBillions": 0.2,
+    "source": "Pentagon / CENTCOM operational tempo estimate"
+  },
+  {
+    "date": "2026-12-01",
+    "category": "economic",
+    "label": "Day 276 economic drag — energy & maritime war-risk premium",
     "amountBillions": 0.4,
     "source": "[OBT model: oil risk premium + shipping rerouting drag]"
   }
