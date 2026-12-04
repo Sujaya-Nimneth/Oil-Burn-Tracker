@@ -22449,6 +22449,23 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOTFnZkVLVXptLXFyTEVmbE9rWGtUYUE3TFRNVTVWVkF5RFRMU2tfV01WaU1Sc3QyRmt1X0w0OHFBbUxweTFhQU51dU1XQTdsQ2tlLU9PbURkWGNWbVFBalZmWWR4eTA0YXF0VTZMQ0laM0JleXZjTnNqemR5aXpaeHpoOUdESWN2d1dzMFlrRzh4c01wV3ZR?oc=5"
   },
   {
+    "id": "auto-a-checkpoint-stop-explosives-and-2026-12-03",
+    "date": "2026-12-03",
+    "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+    "category": "escalation",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXQzcjdUR2I1dE9NQlROYkNESkdVSWN5RTBGZzg1dUR1VTNaVUN6eXU1Z19qSEFFUXR5WWxxZVFIWmZwTEJHckdCVFdsNUFpa2I4UlEwTnlPVnZ1bkwxc2t1V1BUT1BZT29pNzlLRmZSUlQ0RkIzdkwwT0NxTE8xMkY4a1B6T2xCaFNsamxhb3gzYTZTOUxiXzI0R2dPTF83aUx4cjFn?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=S7wypdcgUrE",
+        "label": "Beirut protests intensify as Hezbollah weapons case referred to court"
+      }
+    ]
+  },
+  {
     "id": "auto-iran-war-live-saudi-air-2026-12-04",
     "date": "2026-12-04",
     "title": "Iran war live: Saudi air defences intercept Houthi missile over Riyadh",
@@ -22510,6 +22527,282 @@
     "id": "auto-live-updates-iran-claims-more-2026-12-04",
     "date": "2026-12-04",
     "title": "Live Updates: Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
+    "category": "chokepoint",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ1F3bWItdktsQ1d1NzROeVBUSmZyZE90TG5nR2pqV0cyU1dsS0NEUGhlamwwVDk4MVdKRmNHc1Q4UXZjcllIUzl3QjEzTVN2QXNfNUt3aWEtUzNkOE0xUklwSjBUSkZ6dTlRT3RuM0VaanJNTW5ISG8waVdSMzh2dFVMRXBvbXRqTm1ERFRDRUNfTUstNzlDS1hacHMxTkkySGxtWTFLYkc?oc=5"
+  },
+  {
+    "id": "auto-iran-seeks-collective-cooperation-as-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+    "category": "diplomatic",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTlxSm9JWk9GLUMtQ2JIMDRlV2hUMDAxaS1PVmkxRElZYkVhZF9LWFRhUTZMa2hYcHR2Y0VEUU13b2ZYNDgtRldBVFNEaDRzWVl3UmI5bnVsbTNJYThHcnBSckhqU1ZyVkJFenR1Q1lPeGtBLUU1UVh4QjVDUVNFRnYyMVZJZFZBWnpJdHAtRGFadjR1RTl1REZoblBXZzZudG9sYWJsVUlZYWZsbGEtWGdtb9IBuAFBVV95cUxNVkEyQk5naGlIb3ZQY3JFRENiZVEwcDBFb19sMnZVUC1udDB6Mm5CNzFrYjI1NWoxSUJzX3lhZHBaN1BOaHhNT3c4TnRKTVVaMldQdUJTSW1UTTU2N29vN29RM2oycXhFbEx4OE1URmlkVndQY1ZDT3NnbFM1aXhMczF1X0VrMWpSS3hNWVU4bkNScjBTNEstZzBXMnRiUm9BVmR6cU5nQWlwcUdubUhQM08tR25NdWFP?oc=5"
+  },
+  {
+    "id": "auto-israeli-fire-kills-child-wounds-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Israeli fire kills child, wounds 3 Palestinians in Gaza despite ceasefire",
+    "category": "diplomatic",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1Q5OHlocUR0NW8teGpnU25SWXZSYWZCOWJVdUZuR0VnT3paMVdQRm9nQnhIQ0o0cDhCZl9BY2Zia29sX1NodXN2WXpwWGtxa2NvVjZ4SElieUp1UlBkdXNKejd0eXhkTVVmSV83TVlPQUt2R05tT0s3TnpJUkxjSnJQQzd5OG5yM3FPNDFRVHNpM0phOUE0cXF5emV5M1lOWEVNNGZDaGhPSk5vUnExVF9CZ1VsLVBa?oc=5"
+  },
+  {
+    "id": "auto-live-updates-iran-doubles-down-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Live Updates: Iran doubles down on demands to end war as Trump says new Israeli strikes would \"make sense\"",
+    "category": "military_strike",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5"
+  },
+  {
+    "id": "auto-antigovernment-protesters-gather-across-lebanon-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Anti-government protesters gather across Lebanon in 'day of rage' called by Hezbollah",
+    "category": "escalation",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOODc0b014V1hHcERwRG5MX0FnM1ZUbUVOY3A3aUpzbHdWT1E2QjNqVXFhTWZMZGlOQ0xGdEowaUNfRVd5dEwwYUVUalB4bjgzem9YeE5VNlJ2aV9CTXhucTZ3RWVkakxrTjM2Z1l4bkM1cDJoa2ZkeFFSRmRxbFpaaHFFeVdHSXdac1ZTbGFCOUVZT1Z6Z01NTXNTbVR3VVdWYTF4WlJPTVI3Slk3MDVRRW1tSU1yclJJdHgzSFpJVzFNMExwQ3hQdnQ4R3A4TzQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=i6Cv2mtYlQg",
+        "label": "Hezbollah supporters hold 'day of rage' rally against government"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-threatens-lebanons-government-in-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Hezbollah threatens Lebanon's government in clashes over disarmament push",
+    "category": "escalation",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRE5MeE9lWU9qR1VmdmhOU0QxNU03aHptR25nTVBHYWRDRXdYOS1hQXowQmF3cmxLSkhBTkRhLU9vdl91Y2l5SXFZSmtKMm1FeXdWLTRkMFVQOFhsMkd1RHBnbGduZnJRQzVsOW1IeEtZQk81WTVXQmpEQkNFYUxET0ZvR0VaUXRLTnpYV3Vac1FTa2pja0HSAZYBQVVfeXFMTmVWdnpQeVdCaU82M0xVa0tZWWVCaVNVcFRXV1VfRWo0RTFEbi1GX2RRZG1vY19LMFBxMVduVWt3eE9vNjNlU1pEemczNEJiY1RCcm5majJ1QmxSTG91T1BUVGc5dEZiMEswSm1sY0ZFTnAzNnVMNDNNUkphaktUNDFDZmdNRE05N3BVUGI0XzhUbklaNW5R?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=i6Cv2mtYlQg",
+        "label": "Hezbollah supporters hold 'day of rage' rally against government"
+      }
+    ]
+  },
+  {
+    "id": "auto-idf-to-present-katz-with-2026-12-04",
+    "date": "2026-12-04",
+    "title": "IDF to present Katz with Iran assessment amid warning of shrinking strike window",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZRk5tVkVOWjNIcVNpS0JiMHJNc2RERDl6aFZDRDNNcnNlR3dVNUxkNC00RXd3ekh0MGE5OHZxdWNPdkNUMlVUZm5VWGQxT25FQ3FnOUtNTFBjM204?oc=5"
+  },
+  {
+    "id": "auto-when-false-claims-about-israel-2026-12-04",
+    "date": "2026-12-04",
+    "title": "When False Claims About Israel Outrun the Facts",
+    "category": "diplomatic",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTGxLSG1CTU9IT2ZzRDFWcEtKeGNaM3dHNk5NbEdubFBscEgxOE42NktrOEJrcWg0dEVlejRnak5DdWNCODF1ODliblBwZDBnZFBUOHp1QlZJeUxrX1hlQV9jbFY1V2VaQjVVclFIR1lOR2Y4d1N1OFZ2U296d01SZTdpWExkOEE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9eslEFxgJgs",
+        "label": "David Jason says online claims of being sex predator are false | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-fire-at-russian-nuclear-research-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ3RTRjlyWjI5MkhxNGJENXJKWFB5VHpVQjFiVFNsM0hIaDM2NmZqMEJ4VTNOUmZpWEJYQWtsTDhTRm1uNWotSEpMR0VIVTY3ZExoV3pkOUJMdXBFZ0xKR3k3b1NCSHNKMl91NHpuT2w0Yzg0TmtYWGkzT3I0YVNVOVhEbmlFRUQ3VUVLMnBzdjBxSXdjTlFFX0xmYWU4b3NwQ3pmU0ZYdFbSAa4BQVVfeXFMTnlSRjZvOTdTaGR0UWhOSkV4WVM4VnhPSTVLUnkzNi05U1RiV3MzRnRzYVpVY2NvUU5uOFpYazdBSzdMcDhKOWNMSnp4NkoyVmR6cjlOdWNrMmh5NWFIdTBXNFhrU1pIYTRIUDU5NC1DOUhiVXRGSjk4bkQ5bDNoUXJSSHdnTVFvRmlaWXZKQnJYQmlzcUU3T0RnbUhQc2hLVG55UVk1d0dSeHFiZkdR?oc=5"
+  },
+  {
+    "id": "auto-usbacked-peacekeeping-force-to-enter-2026-12-04",
+    "date": "2026-12-04",
+    "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
+    "category": "diplomatic",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbmtTZFlUT3N0dDJXeUZjQzRvSkFQUkNrRG9iQUhZcllzekVfcmJ6Zk1GSXJLLTNUYzB0ZUJSTnZMaktJalM1TGRRQjM5SzYwQWFPR2pkbzRBYVBHcjl1VHRycjZqWDBuT1BIcWNRR3VYdU9uNU5BeVNiVW1MdFFGOFdSQnFTMmU3M3d5TmtqcUNfX1NtUGFsNDZSNUg3RzAwQ3Jtb9IBqgFBVV95cUxQbnFpd25VZEZ3UHliZnUxZ0tqR2pKNExaSDR3aHA5MlZDa1B5RHI1SU9FNzBjS25PS2F5SE1Hb0hYS3cyOW5SYVhaaDdhVkxUWGhlOGpCaVo3aTZiYVE4SGJ6Q2dwQ253MGxWdVhSdVl3Mzd6X3d4bDhiZWQtZVhkVW5lMVphNng5OExEOEdST1pTb2luTTQ2Xzk4N1FwdmxpaWxzdERmbGFqQQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=hmzwwTxUk0U",
+        "label": "Huge prayer crowds are a show of force behind Iraq's US-backed Zaidi"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-claims-sea-mines-struck-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Iran claims sea mines struck oil tankers in Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObUI2VVFYeWVjQ2g5UGZFdm9TQzBZNEdReV9kTHFOSDY5RU44Y0tNVTVtUEliSy1GM0hlY3pFaldBQng0UWZmeFlRZFBoQWloZm15cnFJVFZ6ZHI2NVlNNmVFNFBCRFJwVk1OS1hVQ0VTRG1oR25zX2NzQ2ZFRVhvYWxsWjZjQmFxcVZGX2IwamFMa1diRzZKNDFZX1Q5M3NqT2pzMW5iZnA?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-calls-for-day-of-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Hezbollah calls for 'Day of Rage' following clashes with Lebanese army",
+    "category": "escalation",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWUhQYXBPVFZlZG1ELV80WTBweXVZOE54dmExS3dIZWUwQmlTZVFaV1FQU2NoQWY1ZktUN21FSW5UU2l5NmdxN2ZhNkFFMmItdFdCNzRHbTFTVkh4Ml9zaUFOSHh5d29GYS01a2pXMnpsZFdoWUpBbHNzdDB0UWpGUWlrVEJJa1hCNU1DM1FGX2pKNmZnd3c?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=i6Cv2mtYlQg",
+        "label": "Hezbollah supporters hold 'day of rage' rally against government"
+      }
+    ]
+  },
+  {
+    "id": "auto-why-are-attacks-intensifying-in-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXVwZmM4aF9UR1dPZjVPVkNBTS1GaGtJQlZ6dHlaS0lnSjJtR3ZENmh0T0ZQaTYwbHhUZjFmWW5Ha0dUUU54MF9pdVBib050T3RON1NDbEkxQnpDZGJaUHcxbTN1Y290cTJTYVhra1M3WWROZWMyTzFGcE9Nbkk2S3V6WHVmdEZsUVhnQUEtOWs0OG9MMkFQVTVuV05WQjNmSENtUG9pZDlzR2s10gGyAUFVX3lxTE9Xd0d1ZWdqejVpNkgxNkU0dE1WX0p0VU9QOVRGWW90eXFCZGI2T0xVR19manVjM1NTT3d2MjJQU1hWUElwM3Y2dm1hemp0T19CNjVuNTBNcUZZYmFOVHVYazYtenBFRnNGTENuOEQ3ZUZjVmZrWlFScE94N254MDJqZ0UxUGcyYk5IMlBRQTFfaU5nbWctTWFiN3FodVpEeWJhTGc4cjhUbkZtaTZrOWQ5c0E?oc=5"
+  },
+  {
+    "id": "auto-bp-uses-us-shale-strategy-2026-12-04",
+    "date": "2026-12-04",
+    "title": "BP uses US shale strategy to lift Oman gas output to record amid Hormuz crisis",
+    "category": "chokepoint",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV0VmQk94MWlCaUNad3RSdV9ydndxNTBxNXJiOWJiUVlwd2NLSkE5X1hyRlI2ZXpJWU1MM0xnR3Q5bTN5c3pyeVVVWmdZeFQwV1hjd1FXZmVCZnVqR1BSWUNwbFowRUlOakFHUUZabDNRNU5HcFNENUJuRU45NFpSNnc0MkJweFItckVTZzVDTzF0cXdyU0NiS29BQjFLV2VFaUh4dmNIVkxyWGtBc3ZQaVQ5T1BjZUcyVzM2OHNwTVAzZw?oc=5"
+  },
+  {
+    "id": "auto-senators-call-for-subpoenas-of-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+    "category": "military_strike",
+    "description": "Via NPR. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFBkYnY1UUQwd21RVFE3ZW1yQ3N1NGFlT3g5VlMtczhXdW9kd2M1LXZYdXZmeEdkeElKa1hTeWFWSEIzSENzTk03RXJaWlNEZHpnbjRTMHhjdlIwOE8wNTQ5cE9kWDdHRnE5eWd2azhfeWhqZTFBdlFpOXRKZnhqMnFZVFQ5N3RROUptcTB1TkxEcVZQR3NtZ21pdU1ibld4S2tNV2M0cDcza19EbFQteGUyZTg?oc=5"
+  },
+  {
+    "id": "auto-iran-war-live-iran-insists-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Iran war live: Iran insists on peaceful resolution to war, says Pezeshkian",
+    "category": "diplomatic",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTB2UThiMndRZTdmdVllQmRET2FaWnBqSnJ2dEJodHRpbnQ1UGlWV3lsQi1oQ3UwVzB6MTNuQlVXYzUxaDZFdUc3a29HLXpWZjJuNDF0NUF0eEYzU0x5SWxmMmtyYzRlLXJjUG1zVHBuLU9GS0NyX2FNUDFLZDhva0t2bzVvSzF6WS14emwybWdoWEFUb0txdGR4U3p6SkR0RE9JUHlFbFA5TERFNFBIVXlqR2lKM2xmWEHSAb8BQVVfeXFMTzFaZFlVLUFxc0o0blVjaDJOZVd0WHdPaUNqd1pwY3NsTVJqbmJMOG5nSVN4N1NTZ0dwbE9hSDNBZ3VjWjRkUXZvSlJWOU9yaEppOWNJdHhqZFVqdDlKZmttcU80RzFHR3lrQlZyZWp1RTI3c0ZFTlBJYkVGQmN0ZkVtWkY1TnA0ZHV6QXRjUGJMM1B1WDdfVGxOOG90Y01feUlBQnN2ZzJVelcxVWtYM3dHTWlicVY2clVWOFpyamc?oc=5"
+  },
+  {
+    "id": "auto-senators-grill-jensen-huang-ai-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Senators Grill Jensen Huang, AI Threat to Encryption, Strait Of Hormuz Fighting",
+    "category": "chokepoint",
+    "description": "Via NPR. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNXzU0SmpQcWtKRmcxeXFmRGhFN2VaWW1DeEVaY1VXLWdFSlZ6TWFHWVFXWEU5ajU4RkFHMmpxblpLalhLTDJpSmdGN09QSHE4MnBoSzQzMWkzMnlVVGFUaDk4OUdJcS1DdjFLQUdZMzQ5V2xNby0xa1BmdF9VWFRDbjVaYUpBN25nZU5qY3BZTi1wTmphc1lPcndrb0J2MnhPTV9zRlpzRlJOUXBZaFJSck41RDFXMGlfRUFjVHE2WQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=nSJq9n2ss2s",
+        "label": "What did Jensen Huang tell Congress about his affair? | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-half-of-young-american-adults-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Half of young American adults view Israel as an enemy; 60% don’t want US to send it arms",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUxQU3dfekZEVnJ3YmFBaDZUajJPQmdrcDg0alJsbWZmMk9vbFBZcFFTSlZZRjFScGZHMVF0eVNNVzRYY1VtZkF1cnpjckRiNmhNalA2NldZbXBna3ZwUU9fbElXNHItLVdCX0Znb2ZzeWxaQU9BQ2o4SFhKR3dMV3lhMXBVRE50QmYxMjFkbHJ4QlZzaTVJUjJtZ3pxNy1nUDRJN1RnSWhJRU3SAbABQVVfeXFMTmpTY1pEUEVHVjNjcVF5ZEFoWlphMDMwSl83WlA4d09iMjcyeHBGakpOVnJwTGlEdS1DQ2JmRmFsUTR1ZkN1WkxuS3Fwa21VZzM5eGdXQVJodUtONWZISUxsMHFlREVQdXdfQnpqRGR6amMxdWN2M1RicE9oLW93YXZ4V25id3hkdkJFSWJiSmJmVG52MF9TZk5sRThhS2N5ekhkNW5fVFhVUzFBMGpEdEo?oc=5"
+  },
+  {
+    "id": "auto-iran-says-3-oil-tankers-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Iran says 3 oil tankers exploded in Strait of Hormuz after striking naval mines",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1B1Mzl4T2syZGF1b0dRT25QNE5HOWJrUVpvYkxpRnVOa3IwX1FzcVJnQzBVX3hPQlpCbTRlVlJSWjJHY3VPelBmRlRoT2tlWFk0X0hSc0tOR3lRdzgyVGRQVEkteTd4VTlPa2lNbVZFZndzMXJ3YzFuRzQ5N1J0RWZLSzRBeGZiZU1qcFRzYkNuM1ItaG1iSVFzcExZYVRGOFVLMEhISnR4cmduNTBGZE9SRlV4UG01cTNLS2hoeTZXdw?oc=5"
+  },
+  {
+    "id": "auto-israel-and-hamas-urged-to-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+    "category": "humanitarian",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkxDZERLdExHR0xHN1pQX3BFMTdnTzFqOGpzUl9tY2k3Q1FxTlJfcmsyNVN1UTNiaEF5emJob0Nid3RKeGp4S05keEVoYVdYdkdxUm0yY0MzcldnMkpzQmRoMXJCZHZLNWRwdjkyYnNGeS1YZ1l1M3FmZi1aMmo5akt1TVNtb2hXcXpWRkg1dHJPTEZfZmZDX3dCWld0QzduZzlRcDg0TmFIdFFiMUVsMGZB0gG3AUFVX3lxTE1PSXdvZHk1MGpuMTZ3bXlpT3Z0cUl3TTZXUlRURXczTEZYNE1aQy1PX1doTnZRX0lkXy1lN2h5R2MzbTVaTUs0X3ViUXJEUEhOTE15UFBGdTZDTm9zUVBwOFo1dDlIQ29LTjhDRjJHNmJpTFZBSGRKdzN3eXJjWk1nb3VwRG1HNVoyejdDNGItNEpvRjROcXA3ZzFVWG1TdVkweElWYU5jdll5VWRPYXBTbWRxblUybw?oc=5"
+  },
+  {
+    "id": "auto-us-soldiers-accounts-reportedly-dispute-2026-12-04",
+    "date": "2026-12-04",
+    "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+    "category": "military_strike",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "lat": 29.376,
+    "lng": 47.977,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sMnZJYU85MGlCSTVNRWFmcnpybGY5RUxfcFBHNGllX29hQVp1NFdXNGRTeXlIZlBmV1RNS2xyV0dyMlFnbkZLZm5lSzdORDJvdkpHYTE5LUZKbGs4bjNDcmdUNkEyY2xHVXlMMTdnX2zSAXZBVV95cUxOLTNKX2lncHIxM2R1MFJxWEpxaF9QelpIT01Ka0gycHpQeGNJRTgtSHhnQnpuWDExS0txazYwX0NBT1JMYXFvWE1lQ0VXR0d1aTJxYmRLTmlWaG9oYWwxWFZNWmpMTDRXakxiNVk2UTFUenBod2FB?oc=5"
+  },
+  {
+    "id": "auto-in-gaza-quail-farming-becomes-2026-12-04",
+    "date": "2026-12-04",
+    "title": "In Gaza, quail farming becomes a lifeline for families trying to survive",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVVpFSC0tNF9yY01QZHphbFVReS1HR3pWM3UxOXNrZHdNeTg0TWdZV3R2Z1ZIMmVNZHlsbi1LbXdTanBqc09NWUhJOUxkMWp0WlptN21hN0txQmw4TzdsWkVQNEJldkV4MTRMNXViR29TQ29LcFQ2RFUxSmhiREtkczNMb3ZCWW9LTkVrU2d3VDlPVlFLX29rV2R2N0doZVVW0gGmAUFVX3lxTFBfVnlpcXNpSHdjSFJPSnk0Tm92ZWlralVzbkd1MllCSjdJZjF2YkdOYlpCdjFmZVhHRFY5bjJTWW5RdWlzWXlvN0NnNy00YmRTeUdiaGZLeU9VNkd3OWc4YnFWZjA5UzcwRWI5eVRENjFHblpCaDdUc0ZpdlMwajRRbVI4aEpYSElNbk5xNTBka2RscnJTU0ZVNTFsTFZyLUNtNzhBZkE?oc=5"
+  },
+  {
+    "id": "auto-how-a-us-strike-on-2026-12-04",
+    "date": "2026-12-04",
+    "title": "How a US strike on a school came to define a small Iranian city",
+    "category": "military_strike",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGpMa0ZyNGI1STZEVk15cFhWUGRqZkxLQ0R0OVBYRnJieENDM0tMbVJlenk3eWQxTWpoQ2tZSkh5dThxVHZLeHMyRkw1NHBxcWJsWGV3VVNqQXYtdC1JVFhDQkpiZjB3cUZNRW5IdDJzaXUtbENVX2ROSXV4X3VOcU9pai1xOW84eVE?oc=5"
+  },
+  {
+    "id": "auto-iran-claims-more-tankers-hitting-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Iran claims more tankers hitting sea mines in Strait of Hormuz despite U.S. military protection",
     "category": "chokepoint",
     "description": "Via CBS News. Auto-detected by headline monitor.",
     "lat": 26.566,
