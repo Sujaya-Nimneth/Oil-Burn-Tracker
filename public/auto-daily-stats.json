@@ -735,30 +735,15 @@
     "lng": 46
   },
   {
-    "id": "auto-daily-2026-11-19",
-    "date": "2026-11-19",
-    "title": "Ongoing casualties across conflict zones — Day 264",
-    "category": "humanitarian",
-    "description": "Estimated casualties from ongoing operations across Gaza, Lebanon, Iran, and Gulf states. Auto-generated from conflict telemetry trends.",
-    "casualties": {
-      "killed": 235,
-      "injured": 548,
-      "children": 38,
-      "source": "[OBT phase-calibrated conflict telemetry estimate]"
-    },
-    "lat": 31,
-    "lng": 46
-  },
-  {
     "id": "auto-daily-2026-11-20",
     "date": "2026-11-20",
     "title": "Ongoing casualties across conflict zones — Day 265",
     "category": "humanitarian",
     "description": "Estimated casualties from ongoing operations across Gaza, Lebanon, Iran, and Gulf states. Auto-generated from conflict telemetry trends.",
     "casualties": {
-      "killed": 34,
-      "injured": 79,
-      "children": 6,
+      "killed": 269,
+      "injured": 627,
+      "children": 44,
       "source": "[OBT phase-calibrated conflict telemetry estimate]"
     },
     "lat": 31,
@@ -953,6 +938,21 @@
     "casualties": {
       "killed": 46,
       "injured": 107,
+      "children": 8,
+      "source": "[OBT phase-calibrated conflict telemetry estimate]"
+    },
+    "lat": 31,
+    "lng": 46
+  },
+  {
+    "id": "auto-daily-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Ongoing casualties across conflict zones — Day 279",
+    "category": "humanitarian",
+    "description": "Estimated casualties from ongoing operations across Gaza, Lebanon, Iran, and Gulf states. Auto-generated from conflict telemetry trends.",
+    "casualties": {
+      "killed": 47,
+      "injured": 109,
       "children": 8,
       "source": "[OBT phase-calibrated conflict telemetry estimate]"
     },
