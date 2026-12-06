@@ -1,521 +1,5 @@
 [
   {
-    "id": "auto-iran-is-now-attacking-the-2026-12-01",
-    "date": "2026-12-01",
-    "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
-    "description": "Via WSJ. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnVuQmRZaUdMV0RCMndwVDc2R2RIQmRmeTBXVjBFWGJyem1sUVFyQXNRZDhiSDFxVTk2QUx3YTZhQ04weEE0Z213QUFfUXVWZG9GTVhyX1doeGppLVBmdnlsdUUwS0lmNTQ2S2JEVUpHODAzVFViNEE4b2VwQVhMWlZ6cmFpM1VwbktQb0d4emV3bmxnczFaQUFnY3lEeExReVB3VWp5MnhId2h0Wmpv?oc=5",
-    "source": "WSJ",
-    "fetchedAt": "2026-12-01T01:22:14.792Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-the-latest-from-the-board-2026-11-30",
-    "date": "2026-11-30",
-    "title": "The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza",
-    "description": "Via NPR. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1V1TTY1OC1RSm5GTzMzdF9KNm9yb1VxR3NSN0ZlTXpPd1VEZjNEclF6ODZqc1M2NW5QbkVYOXowRkVaVTV1MGhmZndENGxBeTRBdi1vNUZhd0F1dEhTc1o0MXU0SjJrVnNQWTJzT0IzM1JKOWZJcldpWFZ4WUFLRjlpUjA0UzJOZUtPbnVsNDBKYWJaaXJtWTQ3M2ZJdElBSFFaZnFaUm01aEhTNlYwZDFEZl83WlB3aHFEOHhR?oc=5",
-    "source": "NPR",
-    "fetchedAt": "2026-12-01T01:22:14.793Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=CK-fnEtREnU",
-        "label": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "CK-fnEtREnU",
-      "title": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-badar-khan-suri-set-to-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Badar Khan Suri set to be deported over criticism of Gaza war",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93cW5xcU1QYU9nMF81SE5mUXhhdzFsUEgyODRQOWUtYlgweDBPaWQ0S0hPZ3g0ZGpwY0pJeHhiVEtQdHdsNUx2SmpHdlpQdnRWcm1NZVd0aFhBa3BRMlRj?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-01T01:22:14.793Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-foreign-peacekeepers-expected-to-enter-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-01T01:22:14.794Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=OaO_DTNSGW8",
-        "label": "What Palestinians in Gaza say about the ‘stabilisation’ force"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "OaO_DTNSGW8",
-      "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-gaza-peace-envoy-urges-israel-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Gaza peace envoy urges Israel to restrict strikes to immediate threats",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFVMT3FhcmdkYS1yaUNMWUtlb2FXQTlBc2RhcDBjSXJnN1ZGdm5hUXp5azhNTmNCWF8xZHJFUFZjVWwzUkxuUHFKWG5MUVVTNGxOZDRIUUdBTTlHNTEyeE9qc2hjRTJIVUpUb096V0xCUXc3cEY0MXlNamo0dWxMbFJYV2xUY2Vic29ONEdCNFg5MDFRckNVUWhwV1gwWkFsRTVDbmZ0MnlCMTVabXc?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-01T01:22:14.794Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=CK-fnEtREnU",
-        "label": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "CK-fnEtREnU",
-      "title": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-board-of-peace-officials-brief-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWk1mcFZrSlYwUGtycmp6aTR2Q3ZTODVkNVZkdnIzY2RZUDlJcUpRcTlTMUNPUVNfOGlLdzczUWxCM3k0WjlkV18zY3FrQTZEb0N2azBoVFFORk5fTENFV2U4VmJSMXM0TlBOSDJDNUwyQktZMnZUVkpWSV9UT1RsUnpOM01La3F3QjZyZHB2R2p3Ry03SloyMDZpY1gxdVZJTTFackozSjU4UTdiOGUxdF9MMC1TZzVtdXgwcG9vMWV6bFZhdjVKRklqclZ6MjZ6WVVQMWVFSDV1SUxnZ3JN?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-01T01:22:14.794Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=CK-fnEtREnU",
-        "label": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "CK-fnEtREnU",
-      "title": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-amid-israelhezbollah-conflict-how-life-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamlDNGhscExGUXJyZXMxY05QU19nbkxwMExiR0l5SW1yN1FoV3ZNSWJRQ29LckxxMDE1VmxIVTdFOWlyaVE4SHZBMlJwX2ZPMURMUGl3MEhzMHRXdWItTU5yTDYyQ3Nza01ZZU43OGZWV21hZ1BoY05qRjVMTmpXYXgya3ZiVGdLSU1kamFXUUpMZEU?oc=5",
-    "source": "The New York Times",
-    "fetchedAt": "2026-12-01T01:22:14.795Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=-NOH4dgYtec",
-        "label": "How do conflict negotiators broker peace in a war zone? | The Art of Negotiation #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "-NOH4dgYtec",
-      "title": "How do conflict negotiators broker peace in a war zone? | The Art of Negotiation #shorts",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-attacks-kill-3-palestinians-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Israeli attacks kill 3 Palestinians, wound 19 in Gaza despite ceasefire",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTHBjVlFtUExXaW00UUxuTFpaNTQwbmRFSEg5aTBKYW5GY3Y3c0RSeUJHblZQSk5mamFacHBzOS1pdlIySDVnWXFhd24tZkluR1lXMnUwRm4tekpnVDFaVFpUZkJUZTNvWkcycnowZ2F6OWJoMDliN3RKenQ3LVpLZ1BwTV9vb3hENk9RQ1JMbldVbVM3RGhxTDdYUXBrbnplZG5fcHFkS0ZlQTJraENXQjZoU2UzZw?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-01T01:22:14.795Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=OaO_DTNSGW8",
-        "label": "What Palestinians in Gaza say about the ‘stabilisation’ force"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "OaO_DTNSGW8",
-      "title": "What Palestinians in Gaza say about the ‘stabilisation’ force",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-argentina-greenlights-24-billion-gas-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Argentina greenlights $24 billion gas export project as Iran war shakes markets",
-    "description": "Via AP News. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT0hMdGlERzB2aEFHUnZreFFuWWlQeWhleXQ4a2hZeHVweng1M3diY2N1XzBURVJEYS1IMFFrTkpXS2NFUVdiN2tjLW81U24zN0h0R1ZhS1pjNDNYYzFBNGUyMEpCQnhuMG1yV3MxR3dhbXh2VWNqUWVuU1E3YWIyMXpqUmhONGs4VXhEd0lTdXdaVkFOcE5PaVItd0pfdXZ2aXU0YldBLVpsOGFxWHdyOWVGUEhiRmdycEVYTjFzdk9HdE4ydXVpRnlxVQ?oc=5",
-    "source": "AP News",
-    "fetchedAt": "2026-12-01T01:22:14.795Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-troops-from-uganda-morocco-would-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Troops from Uganda, Morocco would be part of stabilization effort in Gaza, and other Mideast news",
-    "description": "Via AP News. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSW1rVlVLVFJ1VVMzazRoYTJxdWVzbVdHT21veUtSZ2NqZHlVODdGeVpyRTdWeTE1eV9tMXFUNGFYYTRrWUJHQUk2M2EzdTQ5Y0NDaXhRamM4MkxBSk8tNnlGR0tTSDFJeHRXRlMzNGQwYmhGNEROZFlPYW5pYmY3SGJYM00tTS02TkhJODhoSGJIdFNldVAzSHktckF0MnlRcXZwRkVCb0Z4NWs4RGxXaWJpWXhLdWk5Zk45M0Q5dXgtRG8?oc=5",
-    "source": "AP News",
-    "fetchedAt": "2026-12-01T01:22:14.796Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-benjamin-netanyahu-criticizes-trumps-delay-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Benjamin Netanyahu criticizes Trump's delay in Iran strike decision as decision not to",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DdGxSTE1pRnV1RDNjSUwxNVZ0a3pfcFM3YkxZRXZMdmFDNWF4dE1YZ1pnaGJuMlMxby15NDZPNi1uNEx4S2l4TUFSVlY5VkhTVmhTNDQ5cF93bFk2X2l0d0ZSV0Q1bWhpbnBlYmpB?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-01T01:22:14.796Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-new-israeli-government-is-opportunity-2026-11-30",
-    "date": "2026-11-30",
-    "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-    "description": "Via BBC. Auto-detected by headline monitor.",
-    "category": "humanitarian",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5adnRqTTBTVzFoSUVIT3kwazZack1TYnY3VW00OWk2TklqLWxXaWttcU1iOVZKd2VTLWhldXNzYXcwYWVRMHNpSEFHNmNNUXZqa1ROTlI0ZnNZUVU?oc=5",
-    "source": "BBC",
-    "fetchedAt": "2026-12-01T01:22:14.796Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-live-updates-iran-threatens-to-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Live Updates: Iran threatens to inflict \"greatest economic crisis of the century\" if U.S. restarts war",
-    "description": "Via CBS News. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fc205UlFWb0JsQ3RoWFlzQ1RnZGNLMnVnWU8wbms2S2tUVmg3QnhLYlNqcThGLTM3Vm5CTkN0bzVQR21ac1RfZkE5cGRlcHlnRkxEc3lkeDA5M3RHc2gwTDZSeEZRYjdyZHVRU1c4VndTdTBlY2lzeDNiQQ?oc=5",
-    "source": "CBS News",
-    "fetchedAt": "2026-12-01T01:22:14.797Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-netanyahu-backed-off-from-striking-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Netanyahu backed off from striking Iran this week after failing to get US support, officials say",
-    "description": "Via AP News. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkpFUDIxUEljeW5nX2FiQ3pLaHlQZFlKeG8tamsxS3ctMVVtbGxxZ3JzeGYyOHJDeW1yZXdxTlNPbjZfRWNTeWlGT0hzZzZtN2I4ZDh5YjVyQ3pKcTJhVkZGb2xBM1dkRFVMTkk2TjNOVE1NNlJ1RWozUXNJNkRtZld3NzRPMlhzX0NBT05sVFNZU0RUWDhDTk5SR0ZUVXFWYXhR?oc=5",
-    "source": "AP News",
-    "fetchedAt": "2026-12-01T01:22:14.797Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=nSguae60CqY",
-        "label": "About 2,000 migrants arrived in Crete by boat since Friday, Greek officials say. #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "nSguae60CqY",
-      "title": "About 2,000 migrants arrived in Crete by boat since Friday, Greek officials say. #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-explainer-is-israels-eisenkot-close-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Explainer: Is Israel's Eisenkot close to forming a government?",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-01T01:22:14.797Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-ukmto-reports-two-tankers-struck-2026-11-30",
-    "date": "2026-11-30",
-    "title": "UKMTO reports two tankers struck transiting through Hormuz",
-    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdW5hVFBjSVJuQVF3MFZKSWMxN2xGdDJDbEJVTTkwa2lURW5sM1FlN0wzeUZCMVRLNnlsOTlLeUN4eWx6Mk9HUWdaQVA4Si1lNFl6a1czY0stOGc1Zlg4eWlMVWw2azh0TS00QVB6MU9DMzlLQ1RoZThEbElLUDNYR1E1TGpFb01YRUk0MDJkY05BRFZGdGJVajc3Y2E1NkJUemtKNFZST0QyRW9mcFE0OGw4X0ZsdkdOZnlLaEx6SQ?oc=5",
-    "source": "Middle East Eye",
-    "fetchedAt": "2026-12-01T01:22:14.798Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-israel-shouldnt-attack-iran-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Trump: Israel shouldn't attack Iran before new government is formed",
-    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXYwRXo4ZEMtUUZmSGd4QXRFdmxGdC1GRU44eDIyS3Y4c2FVSHJuOXNsa3N1em8tdWJ0OTRmbFM5NmtrQUd0aDhvT085aE81Tmc3Znh2UWxSU3BSbEtYUmltZE45cjU3Qkd0aEwyTkVqNnF5V2FkY2lIN2NhTEdORThpSW9UYVZ3eDEtZkdFN0duMS0wZ1g3ZURxc25EVDRxcGhzQ25pVlktcXVOQTBaZUZB?oc=5",
-    "source": "Middle East Eye",
-    "fetchedAt": "2026-12-01T01:22:14.798Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-jerusalem-daily-israel-approves-foreign-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkxOaUlkMWxOZWNCZnZUeVBxYlRiRVRYTlFTS0ZqaU9IOF9tMDI3cllYZndzR1hGRkZrU0ZsamJoS0pJenhQdXk0YUpCbTZRYWhhUzNmNHJtb1hndGJjLVNfcGRIMlhqSzdtQVpCZlpsYnZ4T3Yzc3dVdFZBVkFSN1dYbkxWa0hRUkdjanBJT0RCRXk0bmtxVkdSTHNfZklkSnNrbG5Mb0RnaHJwYTM1bzF1Qk1UUdIBuwFBVV95cUxNQzVOaWt3N1FiMG9QdG5aXzFJZVYyb3VISTRkMG04S1pQVnZXMUFMZUhGVHpuTXpldkprb0RMajJLRVdTd1JCeVM3S2RyTWlURDdqWEVlaHhnVHp1WnpHVDJkNENOZXpodzVaU2o1SHNCTDJGa1J2T3lYQll5WnZwWGkzQWRaTXFURTBnaFFhRmZuRUdCTHpFMVNhaFl0Mk1PQUprTm1PWlNCVUtyNmh5MGp5bTVCRXk1WGIw?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-01T01:22:14.798Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=CK-fnEtREnU",
-        "label": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "CK-fnEtREnU",
-      "title": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-how-the-outgoing-israeli-government-2026-11-30",
-    "date": "2026-11-30",
-    "title": "How the outgoing Israeli government keeps jeopardizing the US-Israel relationship - opinion",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OMFgxUFhPc1lRWVRKYTQ5RFFvTHRGeXlFUkluNEl0ampmTFl2LVEtOUtvMm9yM1V4dlhrVnFnaTRWbGZBVVZKTXJ4VEtsOTJucC00WWNydw?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-01T01:22:14.799Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-security-shakeup-in-iran-hints-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzVHTnVxZXhORVFkNlJ3WC01LXdONlRoVlZteUtDRV9oQ0ZWY21HcmtYdDF5a1ZiSTFNN1JjekpOTDNmTHNQLUdnUWMzTkNocjhZLUxlV3FCOHo3STNtSldwQjh5aDl1UXdrbW43ZGg3XzNWWnoxV1VHdnotMU5Ra3htQWltQzdfS0gwM2NlSlZCM2RJaHB6eDYtcUNfS0NCSkVLeERSSzZSNG9Xb2pIV0MydGtrdXPSAbwBQVVfeXFMTnZMY1BnT09ZVkNiTXFJakRnUklmLW1tNTR6RTJHU1p0emxmdnBvZzRPcjRWM3BsTm55aVZUWjNuNmRfVnlYZS1hUHgwRlpZZEp3X0VBMjJZQW5rdUJsandYSVdxc3I5d3Mwb2EydUY4bzlxb0VFSTY2c3kwLUZLMnpIeW5yNmV6MHplUmltTGMzZEZoeDNENnFlN0p5T3l2NXFJc3BfLUh4a3F5UkVtcUNDSV9SdWstMDF6aGs?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-01T01:22:14.799Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-clears-stabilisation-force-to-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOW9JeGlHVXhwc3p3TzI3R2ZhWE84V214a21Oa0FCMWtnaEFtWERHZ1pxUGJLU1ZpaHRMa2hmUlhTdVctbWY3UFJUdzdKdVdsUFhhTDRicGI3Vm85WExLZ05pMDdGOVNWLVIwYlczU2o3bjBCZVdBci03SURrdnhKdjdmeUQ5M0xZVEZnamFYNzVjcGtyMDRmNllXVEptRmEwQVNBZ2VSUFNKdk3SAbABQVVfeXFMTTF5N3U1R3FCRWoyWDQ5ZzVIb0c4VHZQLWlKWms1eWVGNzBjXzFfWDBtbGE1ZnZYM281VEwzZ0diZTNzMFFoVFByVVpuWFJpSnRUZlBaczdBNVY0WjZzSTRNWDg2dWUxRmJqb3BiLWhLN3NGTkx4Wm9lWk0zSEJIRFRBSGt5Y3ZKalFRY3k5cnM2TUtPRnhUZDZMdFoxUkQ2bkE4a2NDRTltZUhfOEE0UDM?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-01T01:22:14.799Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=CK-fnEtREnU",
-        "label": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "CK-fnEtREnU",
-      "title": "Israel greenlights Board of Peace plan: Will Gaza stabilisation force put reconstruction on track?",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-netanyahu-tried-to-sell-an-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
-    "description": "Via CNN. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVlkNGhPQ0VqdXRSNk1CNlRTVmtOY1FWb3RWMVh1aXBuNmVlZEFlRUVOSzJNSXMtVDBETjY5RzdhNHhTTWU5UXBzNmR5eG5vMFgtc0R3Q1ltRzZfZkhiSE9iTVJBekxNN3A3cFlqQzR1QW1oNndROWRTMEdzRHVkeVRCTzFFOXdBUjhKSUF3?oc=5",
-    "source": "CNN",
-    "fetchedAt": "2026-12-01T01:22:14.800Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-to-axios-israel-shouldnt-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
-    "description": "Via Axios. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGlpT3ZzTGZ6T0JXd284aElCdkNFb0RzaVBwRUhmZWV0R1M1NWRJdWV0aGtjOGViMjlScnhzU1ZjYW1KRURSVmRSbWRZVGUyeHQ0ekFoaTZ6NEo5RGpjX1pCc0lDRmpPU3RNTm15NzJnbTUwYWM2OFhPSXluMnVuMEV3?oc=5",
-    "source": "Axios",
-    "fetchedAt": "2026-12-01T01:22:14.800Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-says-he-doesnt-support-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Trump says he doesn’t support an Israeli strike on Iran until new government in place",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3hwQm9CXzRsOGwtSlJFUHNjTEUwa1FTbW1zNlhpU043TTRUYnVfektoVUlZUklSbXdKM0REc0ZJVDFOZDJ2WDB6T3NLMkNkQmhfZVJvVjRrb1BnZl93UEcwR04xdWhtMHFQcFZOYUt3dWtTQnBydndtdzBaOEV4SmVJRkpKRXhZZnBQYVdMdVNiS0hmWC1BTl8xTV82RzNYOFZSQ0JLbllldDFnS1Z2WlZTSnJid9IBuwFBVV95cUxNS29SQmlPSXRYOGMtTWI5X3lLTG5lLTlwbnpIV3c0VXpQQW00VUI5UmdRU0FHMVd4V3lZZDRvQWplUDJsbHlILTN2T3lVekJmX2RxUzhOSGZRcmM5Y2NWVk1EdkRmZkx1R0ltRnRHWGFrYVM4SDNCZ29kSnJUbU9jOGxGa29EaF83TnNxRk8zMVdDUkJ0TVp2YlNTSXNFSk4yc0lMc3VTNWVKc1FpajVpUGJSODlBY1FVbjRJ?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-01T01:22:14.801Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-opposes-renewed-israeli-strikes-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Trump opposes renewed Israeli strikes on Iran before formation of new government",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNXo1Qm5Ia1NVZUsxbVVBZG9IRm8wemJxVjdubXVOZmVsZjlwMi1sU0VWWWhDdlEtOTQwUEJSQ3lHVlM0VDZhUXMyTWlFLWxXaTlGTjJ1TVVzWHJQNFJMekhKTUgwTlM4eWs5c3kxam5pelRVMWtFckk4a0tiUEdua0pMby1PcURBemtLb2ZYTjd2WlNvTWltT3g2U1ZXMmY3WGc5c2NRa3E2UmxUSkxFWHQxRF9GXzRzWjVkSmdJZEpvbmNXRnNiQ3cxZUk?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-01T01:22:14.801Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-un-cites-reasonable-grounds-to-2026-12-02",
     "date": "2026-12-02",
     "title": "U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon",
@@ -4247,6 +3731,527 @@
     },
     "lat": 26.566,
     "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-escalates-as-all-eyes-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Hezbollah escalates as all eyes fall on Lebanon's next moves",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VelVqNHE0M0tQWVBQaGd2TWpfaEJqcGZ1S1p5MkhUOXFJN1NTcjdLS2NtUTM0S0Z0YzNVR0Z0UjNwSjFBRExtYXBCZ1ZwTkVKV0RrRHhjRTBxYXdr?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-06T19:59:49.563Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-live-updates-trump-is-exercising-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
+    "source": "CBS News",
+    "fetchedAt": "2026-12-06T19:59:49.564Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-the-guardian-view-on-lebanon-2026-12-06",
+    "date": "2026-12-06",
+    "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVI4LS1Vb0JaY1pFMjlRSGlnb1FjemhHV1VWLWdFajJtaFZpbmJ6YWVIM05xQ05rQWtOUG5aMThmU2h0VERFZXE5dDVueTJSSnpLOVc2cDk5NVlZZ0t4bkhscUJhcXNlWGNKbnRrT1ZlZXBaYlk4bTRMTGFrS01oR0ZDWjVlZnhzN0lNYzRvSXhyMEo2REk5cHF4OFVwSzdlc09ralRKVXpFOW5qT1hSMzgxQUZBcHgtcW51Qld5T0o0YjZlcEYtMWtJOVRjM3czN3AxOHBPc1o5QkFaVWlmY0M1aHJaYllqcmo2TQ?oc=5",
+    "source": "The Guardian",
+    "fetchedAt": "2026-12-06T19:59:49.565Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-launches-longdelayed-motorcycle-licensing-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iran launches long-delayed motorcycle licensing scheme for women",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-06T19:59:49.566Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=GggMuTg9RHU",
+        "label": "Fort Hood shooter executed by firing squad, Reuters witness describes scene | Reuters World News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "GggMuTg9RHU",
+      "title": "Fort Hood shooter executed by firing squad, Reuters witness describes scene | Reuters World News",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-gulf-mediators-urge-us-democrats-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGJzaWFhaW9oOEhiOVFGZHFWQS1RZ0tIRVRldU5yMGxkLWdvakExb0VkLXBNZkNTU1dOajVWMFRHdGxqU2pyVUFpOHVHZWNGOFVrbWFQLU04UVFUZjRzWG9pUzZ0YlhlNFdBWHduSUthd0FJcFlJLUk0VzZGNEFUSUR3SFk5Uy1ESGl1TXk3WjY?oc=5",
+    "source": "The Guardian",
+    "fetchedAt": "2026-12-06T19:59:49.567Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanons-president-urges-deescalation-after-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Lebanon's President urges de-escalation after clashes with Hezbollah supporters",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWk83NTRXUjVsMTZ2d2JqZkVudXRqU1VYUlRKMC1QcGtyQWVxeTJBMlVUelA0Tmw3NkZLT19NS3p0OGpleDIyaURkQWpNbnBEcFFXMXRjYWx1Z1NwME1vZER2N3VhVUhpRDZqWFUtYzREblZ5VC1fTVJNc1lHQ09vZnBwMlNRSi1xX0ZGMVZGZm94ci16dDZRSUs2b3RMd1plUXBaU29lcExiT3dpSTAwdS1KS0tITWRGUnEwSW4xT3k1V2NBWEhuSjFEMU1SZDQ0VF9vSk9TMGVwazdTLWVoYldZOUtHZ1M3T0ZKLXF1RTVtZVpZM2pHN1UyY2l0YnE3TlBkZERwbzdZZlpZTzV2Y0tBR0U5TTROR0E?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-12-06T19:59:49.568Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-pope-renews-appeal-to-end-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Pope renews appeal to end Ukraine war, urges humanitarian response in Gaza",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "retaliation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkdfOTlMM0hvYURMc1FsWUpWbHVwSmw0TlVrODhwOEZES3pGTkVSNDFXV01kNnpoU3VNd3AtdjRmUm8xbXFDQjkxTmlfNDg3R2RacTlWbW1TNHg0UnVvZzhXLVQ2eklYcXpXNzVheWZ5cXF3YXpCRF82SGhjRjM5M3FQV2h6TmRjOVNvSThkTUJtbGlLSl9SWVBmd2R4VVUtYmxfZnhuVUZ0ZndCeWg3MGxR?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-06T19:59:49.568Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=uY8GaFNr3lk",
+        "label": "Pope Leo XIV expresses ‘solidarity’ with people in Gaza, condemns Ukraine attacks"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "uY8GaFNr3lk",
+      "title": "Pope Leo XIV expresses ‘solidarity’ with people in Gaza, condemns Ukraine attacks",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-what-brought-down-the-us-2026-12-06",
+    "date": "2026-12-06",
+    "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYktJWFJ3aHN4OFU4OTJLT0tHT0U2dTFYWUNEcE5uWW5lV01nTUxjanNNR1BMYjg4NWNPYkpRUjdTcVRKb0xPdGxoYkJPZThlQXFOZGRLUE04enlEZG5aSUZfck5uUnBXQVc0SHdvUlhtWUtJR1RxMVFHdTE5TExKX1QzaHFRb3BKOXgySDlyY2F0U2NRM0NuRTF6cWZHYTg0bmdfd1Iya9IBrAFBVV95cUxQN3VGejRhOHc4a0tPRF9wRDE3cEstRk9JYklYYlpwTXJYenNyQnFFVUNrQkFObUZXTkVvMWl2S3Y1WDFBQVgyVkN4ZklpNHRjZTFSTFBnX0NrSFNnUVM0U2pxS1Y5LXZJeU1PTi1jbkJDUWNpWjRfYkNhZm00NjFSQzNtcmJDT0NBNXFhSkJ4S3NyTE9mdUhaSmJmZ3NOcFliUGwzQXVCSGd4WG5w?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T19:59:49.569Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanon-on-edge-as-hezbollah-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2Q5T1dZRVRXNzNodkpJVWxVd290bWZUWEJkcDVXTkJ2cndKbmxybmhRQjd3Ny1Ub3MyMzJoVnpQRk9DMnVnX3QxLTY2VlNKOV9yTDhrNzBtWEdHVG1GV0VhTDUtdzkyUXc0TUJjcjc3YmFPY0l4NHVUOUNLS1NxdlIxajBqdnctR3lyemVCaWtlbTBjVHo1TXZndDBkUWMzUnhXR2RRNFJQczFleG14MmNuV21xQdIBuwFBVV95cUxNTmhmcVp3akg2Ui1tMzhqRnNQYzlpSXBZU1E0d2FmY1pCSlBJb2ptOGozN0xYUVlxTU9DWWs0dE5abG1mel9KSVRvSDdNY25JbU51SktwS3FNMUJhLWJzYnE3d09VQzc3c1hqMnNaZW91QmFPZ191V3luSXdqQ0tyYllYU0RGaVhNLWVIQTZ3R0YzQ3FuTjRZcDMzRzJYVGhyTmtBcmt5Zl9FMEFNd1RSSGVNVEVhWWtKSVBn?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T19:59:49.570Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-kills-fifth-hamas-commander-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdDFTa2JfaUpYdTFFS3hOZUlzVzQ4RDdHcXh0VXB1eVNLZkQwSm5jbkgxQjFtUmFEWGNUdWptUEJtT2R3clVpc29WUDFtYy1veWJsMzU4REg0TkJDYlBRV0lTSmx0bFMtZEtMQWRSM0lBMWxYU2c0T0xhYzhnT1VKV19MbDg1cG8xQzVjUGIyMEFsMV9Ea0pPRG5PNnBiNlgtZnlGS3JPX0dvZ3AtSjhv0gG0AUFVX3lxTE1Zc1V4UjUwcHV1LS1xWl9LcTBmQlBLTXdZVmN0b2hRbzdpR1F2Z0N1dTlLeHptVEZiSXlfVjdLWXlnbTdCMDctUkowSWZTNFFkUHZRZDJyNjlMUEpZWHlIcW80ZXBObE9fX0hIaFZfTDBIbGEyTUtyYWFDOVp1aTB6ZGlHdXU1dnR3T3FBRzhQVl9zMW5hYl9XeFhyczJzWjltcXlzMFJZeW5mUHNVdXpEUGxNdw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T19:59:49.571Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Syk2K0HBCOQ",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-is-iran-using-oman-cove-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNm1tbDY0dWVMMUJwR2JZTlVWZUdYeVFRaF8zQktYX1NtbTJSVmFyUU5CbXk5eFVYLUI3LVRydldpcUxlZWdra180cGxuMnJOYm1vVFVXS0JnenNWU0hydkNXQUl4b0hsdWw4ZUlzMzJoUUI1Qy1KYkNYTm5WcFdCeERjQURBRExqR0RVNWw2M29DeXpLc3RVLWo0c3dfdk1ydmRjMl9mekh0MmFkeThxMdIBtgFBVV95cUxNakJVeXdjNmF4azdfVnpPM0swUHRieWwwLXp2NWJHWjZObWZTT3Fqemt3bWR6akF2ajdXQmpJMl9qbWNOQlhxVnRRbnFiY3ZoUzFzZU5Zbjg1R2w1aXJtVkZEdm53SmhjVlpISmFxaE5HaHhKVW5ybUY4X0QwZUlab0ZLeUJUY204a21aU0VMRG0xZHRwa0U1RkdmZzFWYVpjb1cydW5nNF9Dd3QtNl9pN0JLY1Fsdw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T19:59:49.571Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hamas-military-chief-killed-in-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Hamas military chief killed in overnight Gaza strike",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
+    "source": "BBC",
+    "fetchedAt": "2026-12-06T19:59:49.572Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Syk2K0HBCOQ",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iranian-army-says-tanker-hit-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iranian army says tanker hit mine east of Strait of Hormuz",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG02LVlXZzB6blNqT0VrMmR4a01tS1BSVG9pSUhxQkdSTzJYQXNjMDN2VXZMMVhuLU01UTdiUDJtYlFhOEJmMk1HclVhdjVnUmE5d0VhZV9NU0llTERta1FTUDJjbXpHN2R5VXdGV3c3RHR4SVdjX3JvelRmVWoxSHZpZWJESURPSy0xWHdBQ2hGcmd4TXVPMnJQTF9RQy1BY1A1NFlOanU?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-06T19:59:49.573Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanons-aoun-urges-calm-after-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFhKWjMwNkt6WHFDeWtQNjJpRTY3Mm01YmtFYjhKVGk3TU0tMEJlVHRvTG9RbzdkWGRheTVNZk1GMXFYazBfWGFENnpFMEM3YVdHYzZOY1dTczNtaEhOaFBhUmdrWmIySl9ZY3ltcDFTOWhpX1N6SGV2UkxHVVdsbG05UGxWT05xN2szdUdEY0ZWS2RuQ0NJRnZmV1o1UVp2VlNhRdIBqgFBVV95cUxQTVgweld5Q3ZraGJneUx4RkZLeTlTZy1kcHQwZ1AxUmhfNG92dU10R1FmdnVqWV9NQTR3RkpOdVdlS1R6d25YODc1RGJsa1hjNmRkRlpMZjlYazFZRUI4eXB5cG12WExRNEJ0ZkVkUVhyM0w2UVFMVzBSRnZsLWUwLUhoUTYydGtSbm5pSUxfWml0NGg4bklsb3ZFTVloMy0xLU13cVptdXA4QQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T19:59:49.573Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-says-it-killed-latest-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israel says it killed latest Hamas leader in Gaza as deadline looms for push to oust Netanyahu",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjZ4NmhzTVdPa3k3WXZwQzIzZm1VUFZ6STJ5OU9sQWQ2S2MtRlRsSVZuTFV6TnJoNVRpYXVoOFBBMTlOUUR3SWZyLUZmWnhjT19JUWVGa1FPWTNyX1JNbHV6b3F3cy1aaXFWU0pQTENJNkUzeFZwMkZwVW5nRjA0a3l5VXpENUlvUm1OUzkzMDZVMmJUTUtwZ2xoOGJOQQ?oc=5",
+    "source": "NBC News",
+    "fetchedAt": "2026-12-06T19:59:49.574Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Syk2K0HBCOQ",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-says-it-killed-hamas-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israel says it killed Hamas military chief in Gaza strike",
+    "description": "Via POLITICO.eu. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHpYTFZMSGtLN0JVclZlRTJudDliSmNQMGJGOHJfcEtxUXRPSVFwSnl1bkF1b0lwWlVwWTZFdnRGUWd5bDE2Y3JGUUNKY05JVkF4UkYzRldjbVQ1UFY4NE1oOXo4UHlfSjV0eWsxSnNBZzgzcU1ObHZPbXFLbEE3cEE2T210ZUtLOUNjblQxRFlJRFhfVUE?oc=5",
+    "source": "POLITICO.eu",
+    "fetchedAt": "2026-12-06T19:59:49.574Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Syk2K0HBCOQ",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-says-it-kills-hamas-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRFdZcnFlWmFVOC05ZGFOeW1YV2pCRzJiZS15eV9WbDhYMjF3c3hoR2NfV2o2aHQ1cjRYcExaalVfQTE5SUFIRkU4ZDI1WFpYU21Dalc3VVNQUU4zQ2NkcU9rZ2x2Ulh5NlB5dFF2QjZCVjJ1TVU0VUJpUWVsT1JQQXJRa3o3OHg2SjlEZ2JoWUNvd1l6dm5kbkVYY0ZjYnZmUUlaSVEtWjfSAa4BQVVfeXFMUHc0MGRlclpaeVR4MDM0M25RdV9GU0tBMHdSaXUyc0E4cGpsaXBZQ0pWRkRBcVlGQ0pFZ2hid1VDbkNva0dKM0RvZE9ZWVlPR040T1BST0t6M18yMFVtNm1ocHhBQVl0aW8tcjRxa0p3QkJuSzFnQ2lfV1FGREl2eGtDQjRGcS1zOVd0VlN2Ti1CWS1CaldzLUlMUmtDOXROZzk5SWt0d1hGMnRKTkdn?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T19:59:49.575Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Syk2K0HBCOQ",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-strike-kills-hamas-military-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israeli strike kills Hamas' military chief and 3 others in Gaza",
+    "description": "Via The Washington Post. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSmpfc3hjRWJlMjdqcWdaZlJOWkxaZXZ5WjRVZlNQd3dpblNqNGtucVpKbTN6M2V2Tms4Wk9KVnl6MW9xVzFMMFNFTmpSU1FNbDlWWGNRdzRuZnVpWjJBRzNRWFZKVXB5S1NVTDZkNnFVcEhkaVQ3aVZPbVhKM2ZSaFN0d040TXNTa1FVSWpETjdOQUtST1puVnB6M05IZUtvR0lkc1dzRG1tTXRuQTJBSTItcVhsM0xYUEVzUkdNZDZzMzRtQnR0bklSaFB5eC0zaDlEN1JNbw?oc=5",
+    "source": "The Washington Post",
+    "fetchedAt": "2026-12-06T19:59:49.575Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Syk2K0HBCOQ",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-live-office-tower-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iran war live: Office tower hit in Riyadh; tankers on fire in Hormuz",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T19:59:49.576Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-vows-campaign-to-defend-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Hezbollah vows campaign to defend its ‘existence’ as street clashes persist",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW5YSUozMk5hckIzc0pJN1F2MDl5YXp5MWw0X2tJMDhYQUV5dnFoeHNZS2FxVUh6Y3lKaHBQYzNMajE1clJDX2tuVFNMdjgwZDJNeGl2R2dWTFNRWEZpYTBYMnRYb0NrdGlmbTI1TkV0bXUyV0Q2bzhwRG1hdmFXX2J6WnYzNFlKWVA4SzN0MVA2V1A1RFVVckE2ZFNCQdIBowFBVV95cUxNMWtzVEZRVVp3eTRyeVZpazR1aXdqS1VjcnBjeXNEOWhPZmpkWm9KZnRuQnNkMWN3dWtlejRybUhLdVNRTXAxdElYeDlLSzBZSDROaS1MWUQwOC03M2p3U1VKajFEemVvMWpRZnFzSDVhTmxWX3I2NUZHWTN5ei16emdzZTFuU2sxU3lnWHk3ZXV4LUV6N3JVWnpYRHNVSmd0STg0?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T19:59:49.577Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-claims-5-oil-tankers-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iran claims 5 oil tankers exploded trying to cross Hormuz, as Araghchi meets Saudi FM",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1lNNU83NEJpc2xVWVZWYkVLbmVYTzZXRl9kbDQteHFyaWlUQzNPRU9CM0NtY3ZkVmpadTl6Y2RuYXNFWDhORGUzSEx0OTRJbmxmUkNfLTBwVjJHZWFOOXJ0UGtsRHBMOE1Bam16QWxjOHNOQTd6ekttSkgtMzluTmY4dGg2MHgtX0ZMSTRSSVN4V3VHdDNYSXZaQ0lVUEg4U2tCOTRYWlBzUGNzSUloV1FXeGxOd9IBuwFBVV95cUxNcmpNVGpkY2gzUWdRYnVUR3lGeDBtTVA0eVZFcV9BNHV1VXlUM3dTRlNlc2NkTkRwWHZSZGxHRmhmREtlY2dGalh4RTBSVzhaV0xCc1Rmc1l4dEU0c1dRUDdYaEdjQmsyZVhQa3hUSDV1NjJhVlh1LWcxTWQ5UE1hdUxzdzl5dVlUbVc5WldZOHRXVnE3M1gwUmczak5BNjRrZjlEY2YxQmRWN2JNQlVOWnI2MnBfVlFDUW5n?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-06T19:59:49.577Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-f16-that-crashed-over-strait-2026-12-05",
+    "date": "2026-12-05",
+    "title": "F-16 that crashed over Strait of Hormuz may have been downed by friendly fire, sources say",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkZ0WG50eHdlYkJtbE02WUllanpZaGg1VTgyTXJUeVRqMThGRDI1VDEyTlFYSldleUV1UnRKUWhxU2RqRVN6VHpLZVRNNnRaZzcteUNTSUt1YjU2QUF3dXB6blFUU1JVVEg4QUtzOEdheGJWeThtM290TXpaeE5UdmdUX0NaaXJOZkhZOW5ZajJIMDYzVlZXbEU3dU1YQXYx?oc=5",
+    "source": "NBC News",
+    "fetchedAt": "2026-12-06T19:59:49.578Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanese-pm-says-hezbollah-riots-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Lebanese PM Says Hezbollah Riots 'Acts of War,' Says 80 Troops Wounded",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONnJJaVVGMlVUdDJqbUVpZmlsV1RBb0p1Q1o3b2JzX0R0dzFoUnNLUzh6MmFmQUdrTnIyRXFXLWtfUGtJSE9rVWhoempGM18zd3pyVzRTSnRXMG5UTGpURG5Dd0JKanR2TkhmcjVpZDR6R3Z2LWktV3hyZm0tT1N5Rng5ZXF4TlZHTEZTMmYyUkduOHpiamVya0tRUmpfVmRzMWVGbHJuZXhReVljb2tCQkRWQ2dLTm55ZDRhY0czTE54VXlocWkxRFZoV1JkUUdDRjZtU0xsV25zVWxFVFpTUlp1Nk1STVZwR3F5NUZDbmZFUlFhSHlJckJldnB2cktEZm5aaEphQXZuV01xcDdYUGJzeUxxeE0zVjRj?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-12-06T19:59:49.578Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-chief-vows-to-protest-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNi05bU1tc3YxcnJ5a1o5bGoxQmpwalBzSnVJSDZZdkhOZ3AtRDdINER0Q21yWk1hbTlMd0ZwdWd6SXhfZ09oNGV1Q3VSQ0VKSkNjRHlWV3d2dDhYM1FEbWhDQVpJOTFQVlQ4eXVnaGNkb2x4YUhlQWJ4NjFFcVB6UHliQUExOVd0NWlNTEozVktZNmN6eDFDdVdHM1lsVkNIYUNiaTJLaFZwMGZMSDM0OFg4QV9UdWxLTUt4VklsaXVtSWhPWE5uYjZQMVI?oc=5",
+    "source": "France 24",
+    "fetchedAt": "2026-12-06T19:59:49.579Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-says-it-is-launching-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Hezbollah says it is launching political campaign to defend its existence",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM3l6dlRTaTNBR2NmME9GVzNwSmNLUEZoZmVVYkcxclkzWTlHZ1BVT1NoTEhMbmlNaFBraDAxZTdLb3lHYVVnV2ctbnhUcWVpblo0X3VXQU92UHM?oc=5",
+    "source": "BBC",
+    "fetchedAt": "2026-12-06T19:59:49.579Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=RyuXyLnWBBY",
+        "label": "Has JD Vance just launched his 2028 campaign? | BBC Americast"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "RyuXyLnWBBY",
+      "title": "Has JD Vance just launched his 2028 campaign? | BBC Americast",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
     "zoom": 8,
     "casualties": null,
     "status": "published"
