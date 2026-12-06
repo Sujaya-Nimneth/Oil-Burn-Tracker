@@ -23843,6 +23843,54 @@
     ]
   },
   {
+    "id": "auto-f16-that-crashed-over-strait-2026-12-05",
+    "date": "2026-12-05",
+    "title": "F-16 that crashed over Strait of Hormuz may have been downed by friendly fire, sources say",
+    "category": "chokepoint",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkZ0WG50eHdlYkJtbE02WUllanpZaGg1VTgyTXJUeVRqMThGRDI1VDEyTlFYSldleUV1UnRKUWhxU2RqRVN6VHpLZVRNNnRaZzcteUNTSUt1YjU2QUF3dXB6blFUU1JVVEg4QUtzOEdheGJWeThtM290TXpaeE5UdmdUX0NaaXJOZkhZOW5ZajJIMDYzVlZXbEU3dU1YQXYx?oc=5"
+  },
+  {
+    "id": "auto-lebanese-pm-says-hezbollah-riots-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Lebanese PM Says Hezbollah Riots 'Acts of War,' Says 80 Troops Wounded",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONnJJaVVGMlVUdDJqbUVpZmlsV1RBb0p1Q1o3b2JzX0R0dzFoUnNLUzh6MmFmQUdrTnIyRXFXLWtfUGtJSE9rVWhoempGM18zd3pyVzRTSnRXMG5UTGpURG5Dd0JKanR2TkhmcjVpZDR6R3Z2LWktV3hyZm0tT1N5Rng5ZXF4TlZHTEZTMmYyUkduOHpiamVya0tRUmpfVmRzMWVGbHJuZXhReVljb2tCQkRWQ2dLTm55ZDRhY0czTE54VXlocWkxRFZoV1JkUUdDRjZtU0xsV25zVWxFVFpTUlp1Nk1STVZwR3F5NUZDbmZFUlFhSHlJckJldnB2cktEZm5aaEphQXZuV01xcDdYUGJzeUxxeE0zVjRj?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-chief-vows-to-protest-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
+    "category": "escalation",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNi05bU1tc3YxcnJ5a1o5bGoxQmpwalBzSnVJSDZZdkhOZ3AtRDdINER0Q21yWk1hbTlMd0ZwdWd6SXhfZ09oNGV1Q3VSQ0VKSkNjRHlWV3d2dDhYM1FEbWhDQVpJOTFQVlQ4eXVnaGNkb2x4YUhlQWJ4NjFFcVB6UHliQUExOVd0NWlNTEozVktZNmN6eDFDdVdHM1lsVkNIYUNiaTJLaFZwMGZMSDM0OFg4QV9UdWxLTUt4VklsaXVtSWhPWE5uYjZQMVI?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-says-it-is-launching-2026-12-05-2026-12-05-2",
+    "date": "2026-12-05",
+    "title": "Hezbollah says it is launching political campaign to defend its existence",
+    "category": "escalation",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM3l6dlRTaTNBR2NmME9GVzNwSmNLUEZoZmVVYkcxclkzWTlHZ1BVT1NoTEhMbmlNaFBraDAxZTdLb3lHYVVnV2ctbnhUcWVpblo0X3VXQU92UHM?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=RyuXyLnWBBY",
+        "label": "Has JD Vance just launched his 2028 campaign? | BBC Americast"
+      }
+    ]
+  },
+  {
     "id": "auto-iran-war-live-saudi-iran-2026-12-06",
     "date": "2026-12-06",
     "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
@@ -23896,5 +23944,276 @@
         "label": "Why are Israeli quadcopters dropping cigarettes on Gaza? | AJ #shorts"
       }
     ]
+  },
+  {
+    "id": "auto-hezbollah-escalates-as-all-eyes-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Hezbollah escalates as all eyes fall on Lebanon's next moves",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VelVqNHE0M0tQWVBQaGd2TWpfaEJqcGZ1S1p5MkhUOXFJN1NTcjdLS2NtUTM0S0Z0YzNVR0Z0UjNwSjFBRExtYXBCZ1ZwTkVKV0RrRHhjRTBxYXdr?oc=5"
+  },
+  {
+    "id": "auto-live-updates-trump-is-exercising-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Live Updates: Trump is exercising \"strategic patience,\" Iran's oil revenue will run out by end of year, CIA says",
+    "category": "diplomatic",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5"
+  },
+  {
+    "id": "auto-the-guardian-view-on-lebanon-2026-12-06",
+    "date": "2026-12-06",
+    "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+    "category": "military_strike",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLVI4LS1Vb0JaY1pFMjlRSGlnb1FjemhHV1VWLWdFajJtaFZpbmJ6YWVIM05xQ05rQWtOUG5aMThmU2h0VERFZXE5dDVueTJSSnpLOVc2cDk5NVlZZ0t4bkhscUJhcXNlWGNKbnRrT1ZlZXBaYlk4bTRMTGFrS01oR0ZDWjVlZnhzN0lNYzRvSXhyMEo2REk5cHF4OFVwSzdlc09ralRKVXpFOW5qT1hSMzgxQUZBcHgtcW51Qld5T0o0YjZlcEYtMWtJOVRjM3czN3AxOHBPc1o5QkFaVWlmY0M1aHJaYllqcmo2TQ?oc=5"
+  },
+  {
+    "id": "auto-iran-launches-longdelayed-motorcycle-licensing-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iran launches long-delayed motorcycle licensing scheme for women",
+    "category": "escalation",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=GggMuTg9RHU",
+        "label": "Fort Hood shooter executed by firing squad, Reuters witness describes scene | Reuters World News"
+      }
+    ]
+  },
+  {
+    "id": "auto-gulf-mediators-urge-us-democrats-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+    "category": "escalation",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGJzaWFhaW9oOEhiOVFGZHFWQS1RZ0tIRVRldU5yMGxkLWdvakExb0VkLXBNZkNTU1dOajVWMFRHdGxqU2pyVUFpOHVHZWNGOFVrbWFQLU04UVFUZjRzWG9pUzZ0YlhlNFdBWHduSUthd0FJcFlJLUk0VzZGNEFUSUR3SFk5Uy1ESGl1TXk3WjY?oc=5"
+  },
+  {
+    "id": "auto-lebanons-president-urges-deescalation-after-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Lebanon's President urges de-escalation after clashes with Hezbollah supporters",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWk83NTRXUjVsMTZ2d2JqZkVudXRqU1VYUlRKMC1QcGtyQWVxeTJBMlVUelA0Tmw3NkZLT19NS3p0OGpleDIyaURkQWpNbnBEcFFXMXRjYWx1Z1NwME1vZER2N3VhVUhpRDZqWFUtYzREblZ5VC1fTVJNc1lHQ09vZnBwMlNRSi1xX0ZGMVZGZm94ci16dDZRSUs2b3RMd1plUXBaU29lcExiT3dpSTAwdS1KS0tITWRGUnEwSW4xT3k1V2NBWEhuSjFEMU1SZDQ0VF9vSk9TMGVwazdTLWVoYldZOUtHZ1M3T0ZKLXF1RTVtZVpZM2pHN1UyY2l0YnE3TlBkZERwbzdZZlpZTzV2Y0tBR0U5TTROR0E?oc=5"
+  },
+  {
+    "id": "auto-pope-renews-appeal-to-end-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Pope renews appeal to end Ukraine war, urges humanitarian response in Gaza",
+    "category": "retaliation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkdfOTlMM0hvYURMc1FsWUpWbHVwSmw0TlVrODhwOEZES3pGTkVSNDFXV01kNnpoU3VNd3AtdjRmUm8xbXFDQjkxTmlfNDg3R2RacTlWbW1TNHg0UnVvZzhXLVQ2eklYcXpXNzVheWZ5cXF3YXpCRF82SGhjRjM5M3FQV2h6TmRjOVNvSThkTUJtbGlLSl9SWVBmd2R4VVUtYmxfZnhuVUZ0ZndCeWg3MGxR?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=uY8GaFNr3lk",
+        "label": "Pope Leo XIV expresses ‘solidarity’ with people in Gaza, condemns Ukraine attacks"
+      }
+    ]
+  },
+  {
+    "id": "auto-what-brought-down-the-us-2026-12-06",
+    "date": "2026-12-06",
+    "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYktJWFJ3aHN4OFU4OTJLT0tHT0U2dTFYWUNEcE5uWW5lV01nTUxjanNNR1BMYjg4NWNPYkpRUjdTcVRKb0xPdGxoYkJPZThlQXFOZGRLUE04enlEZG5aSUZfck5uUnBXQVc0SHdvUlhtWUtJR1RxMVFHdTE5TExKX1QzaHFRb3BKOXgySDlyY2F0U2NRM0NuRTF6cWZHYTg0bmdfd1Iya9IBrAFBVV95cUxQN3VGejRhOHc4a0tPRF9wRDE3cEstRk9JYklYYlpwTXJYenNyQnFFVUNrQkFObUZXTkVvMWl2S3Y1WDFBQVgyVkN4ZklpNHRjZTFSTFBnX0NrSFNnUVM0U2pxS1Y5LXZJeU1PTi1jbkJDUWNpWjRfYkNhZm00NjFSQzNtcmJDT0NBNXFhSkJ4S3NyTE9mdUhaSmJmZ3NOcFliUGwzQXVCSGd4WG5w?oc=5"
+  },
+  {
+    "id": "auto-lebanon-on-edge-as-hezbollah-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2Q5T1dZRVRXNzNodkpJVWxVd290bWZUWEJkcDVXTkJ2cndKbmxybmhRQjd3Ny1Ub3MyMzJoVnpQRk9DMnVnX3QxLTY2VlNKOV9yTDhrNzBtWEdHVG1GV0VhTDUtdzkyUXc0TUJjcjc3YmFPY0l4NHVUOUNLS1NxdlIxajBqdnctR3lyemVCaWtlbTBjVHo1TXZndDBkUWMzUnhXR2RRNFJQczFleG14MmNuV21xQdIBuwFBVV95cUxNTmhmcVp3akg2Ui1tMzhqRnNQYzlpSXBZU1E0d2FmY1pCSlBJb2ptOGozN0xYUVlxTU9DWWs0dE5abG1mel9KSVRvSDdNY25JbU51SktwS3FNMUJhLWJzYnE3d09VQzc3c1hqMnNaZW91QmFPZ191V3luSXdqQ0tyYllYU0RGaVhNLWVIQTZ3R0YzQ3FuTjRZcDMzRzJYVGhyTmtBcmt5Zl9FMEFNd1RSSGVNVEVhWWtKSVBn?oc=5"
+  },
+  {
+    "id": "auto-israel-kills-fifth-hamas-commander-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+    "category": "diplomatic",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdDFTa2JfaUpYdTFFS3hOZUlzVzQ4RDdHcXh0VXB1eVNLZkQwSm5jbkgxQjFtUmFEWGNUdWptUEJtT2R3clVpc29WUDFtYy1veWJsMzU4REg0TkJDYlBRV0lTSmx0bFMtZEtMQWRSM0lBMWxYU2c0T0xhYzhnT1VKV19MbDg1cG8xQzVjUGIyMEFsMV9Ea0pPRG5PNnBiNlgtZnlGS3JPX0dvZ3AtSjhv0gG0AUFVX3lxTE1Zc1V4UjUwcHV1LS1xWl9LcTBmQlBLTXdZVmN0b2hRbzdpR1F2Z0N1dTlLeHptVEZiSXlfVjdLWXlnbTdCMDctUkowSWZTNFFkUHZRZDJyNjlMUEpZWHlIcW80ZXBObE9fX0hIaFZfTDBIbGEyTUtyYWFDOVp1aTB6ZGlHdXU1dnR3T3FBRzhQVl9zMW5hYl9XeFhyczJzWjltcXlzMFJZeW5mUHNVdXpEUGxNdw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-is-iran-using-oman-cove-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNm1tbDY0dWVMMUJwR2JZTlVWZUdYeVFRaF8zQktYX1NtbTJSVmFyUU5CbXk5eFVYLUI3LVRydldpcUxlZWdra180cGxuMnJOYm1vVFVXS0JnenNWU0hydkNXQUl4b0hsdWw4ZUlzMzJoUUI1Qy1KYkNYTm5WcFdCeERjQURBRExqR0RVNWw2M29DeXpLc3RVLWo0c3dfdk1ydmRjMl9mekh0MmFkeThxMdIBtgFBVV95cUxNakJVeXdjNmF4azdfVnpPM0swUHRieWwwLXp2NWJHWjZObWZTT3Fqemt3bWR6akF2ajdXQmpJMl9qbWNOQlhxVnRRbnFiY3ZoUzFzZU5Zbjg1R2w1aXJtVkZEdm53SmhjVlpISmFxaE5HaHhKVW5ybUY4X0QwZUlab0ZLeUJUY204a21aU0VMRG0xZHRwa0U1RkdmZzFWYVpjb1cydW5nNF9Dd3QtNl9pN0JLY1Fsdw?oc=5"
+  },
+  {
+    "id": "auto-hamas-military-chief-killed-in-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Hamas military chief killed in overnight Gaza strike",
+    "category": "military_strike",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQWVZZ0oxb2FjYkxtUmdzcFR5UEtPZk1xdDlKa1kzZ3RfZlpqcVZVbWpCdno5SnVPMzN1bGtPN1hwRVp6VlFiWXR3UHV5cmROSnBvZkxXeFZIb3c?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-iranian-army-says-tanker-hit-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iranian army says tanker hit mine east of Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG02LVlXZzB6blNqT0VrMmR4a01tS1BSVG9pSUhxQkdSTzJYQXNjMDN2VXZMMVhuLU01UTdiUDJtYlFhOEJmMk1HclVhdjVnUmE5d0VhZV9NU0llTERta1FTUDJjbXpHN2R5VXdGV3c3RHR4SVdjX3JvelRmVWoxSHZpZWJESURPSy0xWHdBQ2hGcmd4TXVPMnJQTF9RQy1BY1A1NFlOanU?oc=5"
+  },
+  {
+    "id": "auto-lebanons-aoun-urges-calm-after-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "category": "diplomatic",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVFhKWjMwNkt6WHFDeWtQNjJpRTY3Mm01YmtFYjhKVGk3TU0tMEJlVHRvTG9RbzdkWGRheTVNZk1GMXFYazBfWGFENnpFMEM3YVdHYzZOY1dTczNtaEhOaFBhUmdrWmIySl9ZY3ltcDFTOWhpX1N6SGV2UkxHVVdsbG05UGxWT05xN2szdUdEY0ZWS2RuQ0NJRnZmV1o1UVp2VlNhRdIBqgFBVV95cUxQTVgweld5Q3ZraGJneUx4RkZLeTlTZy1kcHQwZ1AxUmhfNG92dU10R1FmdnVqWV9NQTR3RkpOdVdlS1R6d25YODc1RGJsa1hjNmRkRlpMZjlYazFZRUI4eXB5cG12WExRNEJ0ZkVkUVhyM0w2UVFMVzBSRnZsLWUwLUhoUTYydGtSbm5pSUxfWml0NGg4bklsb3ZFTVloMy0xLU13cVptdXA4QQ?oc=5"
+  },
+  {
+    "id": "auto-israel-says-it-killed-latest-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israel says it killed latest Hamas leader in Gaza as deadline looms for push to oust Netanyahu",
+    "category": "escalation",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSjZ4NmhzTVdPa3k3WXZwQzIzZm1VUFZ6STJ5OU9sQWQ2S2MtRlRsSVZuTFV6TnJoNVRpYXVoOFBBMTlOUUR3SWZyLUZmWnhjT19JUWVGa1FPWTNyX1JNbHV6b3F3cy1aaXFWU0pQTENJNkUzeFZwMkZwVW5nRjA0a3l5VXpENUlvUm1OUzkzMDZVMmJUTUtwZ2xoOGJOQQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-says-it-killed-hamas-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israel says it killed Hamas military chief in Gaza strike",
+    "category": "military_strike",
+    "description": "Via POLITICO.eu. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNHpYTFZMSGtLN0JVclZlRTJudDliSmNQMGJGOHJfcEtxUXRPSVFwSnl1bkF1b0lwWlVwWTZFdnRGUWd5bDE2Y3JGUUNKY05JVkF4UkYzRldjbVQ1UFY4NE1oOXo4UHlfSjV0eWsxSnNBZzgzcU1ObHZPbXFLbEE3cEE2T210ZUtLOUNjblQxRFlJRFhfVUE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-says-it-kills-hamas-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRFdZcnFlWmFVOC05ZGFOeW1YV2pCRzJiZS15eV9WbDhYMjF3c3hoR2NfV2o2aHQ1cjRYcExaalVfQTE5SUFIRkU4ZDI1WFpYU21Dalc3VVNQUU4zQ2NkcU9rZ2x2Ulh5NlB5dFF2QjZCVjJ1TVU0VUJpUWVsT1JQQXJRa3o3OHg2SjlEZ2JoWUNvd1l6dm5kbkVYY0ZjYnZmUUlaSVEtWjfSAa4BQVVfeXFMUHc0MGRlclpaeVR4MDM0M25RdV9GU0tBMHdSaXUyc0E4cGpsaXBZQ0pWRkRBcVlGQ0pFZ2hid1VDbkNva0dKM0RvZE9ZWVlPR040T1BST0t6M18yMFVtNm1ocHhBQVl0aW8tcjRxa0p3QkJuSzFnQ2lfV1FGREl2eGtDQjRGcS1zOVd0VlN2Ti1CWS1CaldzLUlMUmtDOXROZzk5SWt0d1hGMnRKTkdn?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-israeli-strike-kills-hamas-military-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israeli strike kills Hamas' military chief and 3 others in Gaza",
+    "category": "military_strike",
+    "description": "Via The Washington Post. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSmpfc3hjRWJlMjdqcWdaZlJOWkxaZXZ5WjRVZlNQd3dpblNqNGtucVpKbTN6M2V2Tms4Wk9KVnl6MW9xVzFMMFNFTmpSU1FNbDlWWGNRdzRuZnVpWjJBRzNRWFZKVXB5S1NVTDZkNnFVcEhkaVQ3aVZPbVhKM2ZSaFN0d040TXNTa1FVSWpETjdOQUtST1puVnB6M05IZUtvR0lkc1dzRG1tTXRuQTJBSTItcVhsM0xYUEVzUkdNZDZzMzRtQnR0bklSaFB5eC0zaDlEN1JNbw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Syk2K0HBCOQ",
+        "label": "Hamas military chief killed in overnight Gaza strike, says IDF. #Israel #Gaza #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-war-live-office-tower-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iran war live: Office tower hit in Riyadh; tankers on fire in Hormuz",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-vows-campaign-to-defend-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Hezbollah vows campaign to defend its ‘existence’ as street clashes persist",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW5YSUozMk5hckIzc0pJN1F2MDl5YXp5MWw0X2tJMDhYQUV5dnFoeHNZS2FxVUh6Y3lKaHBQYzNMajE1clJDX2tuVFNMdjgwZDJNeGl2R2dWTFNRWEZpYTBYMnRYb0NrdGlmbTI1TkV0bXUyV0Q2bzhwRG1hdmFXX2J6WnYzNFlKWVA4SzN0MVA2V1A1RFVVckE2ZFNCQdIBowFBVV95cUxNMWtzVEZRVVp3eTRyeVZpazR1aXdqS1VjcnBjeXNEOWhPZmpkWm9KZnRuQnNkMWN3dWtlejRybUhLdVNRTXAxdElYeDlLSzBZSDROaS1MWUQwOC03M2p3U1VKajFEemVvMWpRZnFzSDVhTmxWX3I2NUZHWTN5ei16emdzZTFuU2sxU3lnWHk3ZXV4LUV6N3JVWnpYRHNVSmd0STg0?oc=5"
+  },
+  {
+    "id": "auto-iran-claims-5-oil-tankers-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iran claims 5 oil tankers exploded trying to cross Hormuz, as Araghchi meets Saudi FM",
+    "category": "chokepoint",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1lNNU83NEJpc2xVWVZWYkVLbmVYTzZXRl9kbDQteHFyaWlUQzNPRU9CM0NtY3ZkVmpadTl6Y2RuYXNFWDhORGUzSEx0OTRJbmxmUkNfLTBwVjJHZWFOOXJ0UGtsRHBMOE1Bam16QWxjOHNOQTd6ekttSkgtMzluTmY4dGg2MHgtX0ZMSTRSSVN4V3VHdDNYSXZaQ0lVUEg4U2tCOTRYWlBzUGNzSUloV1FXeGxOd9IBuwFBVV95cUxNcmpNVGpkY2gzUWdRYnVUR3lGeDBtTVA0eVZFcV9BNHV1VXlUM3dTRlNlc2NkTkRwWHZSZGxHRmhmREtlY2dGalh4RTBSVzhaV0xCc1Rmc1l4dEU0c1dRUDdYaEdjQmsyZVhQa3hUSDV1NjJhVlh1LWcxTWQ5UE1hdUxzdzl5dVlUbVc5WldZOHRXVnE3M1gwUmczak5BNjRrZjlEY2YxQmRWN2JNQlVOWnI2MnBfVlFDUW5n?oc=5"
   }
 ]
