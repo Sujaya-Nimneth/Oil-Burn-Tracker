@@ -1,518 +1,5 @@
 [
   {
-    "id": "auto-iran-war-live-us-claims-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbTFRV0Q4QTNwcHFjVGtvZ0NlSXpDZHpjWkxXeFlNdEYyQmZhWUY2RVotaVFtZnJjUlF3R1RlWXdUeC1ZNy1KYjFYdFpMTHJSNnNYVU9VOHlHTkU1eE5kVWgwWG9HLWVYeVhoSS1vdjhvMndqRkxJYm81R3hmQ0lnN2N2N3ByMTZDQXVIMkZxc3RPR0I3TUQ0VFdQd2YwU0x1MUVJTWNQdVZONGRQdHI1YkVkYlNQWnRLN1pn0gHAAUFVX3lxTFA1bGxkYUFYZGFpSGlPOGw2bzVkVlN5TWRNeDhqWktaa3pnYlBoaVROU29iQ0EtTTZqVjNSSmc2TkY4WUY0d0VJYm15bFhYSk1vQUJJVFE5TGhiQnJTZmozbXpZUWZnTGxDQU1lNHl2RVl0QUxDU2wwRGJkVXBVVTg2dXV4RlI1cVBCMmF2cGF5RGJVS1V2dEJ1eU1rUUR1ZE14SmVFTFFNZ3owWFRlRHZIbWRrdGNZODl6MVdQWVROOQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-30T06:51:11.819Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-gaza-isf-force-israel-approves-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Gaza ISF Force: Israel Approves Pilot Entry of Foreign Troops to Disarm Hamas",
-    "description": "Via theopenpress.in. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0c4eVdRM0haeGp4Y29lcnNTai1sUUNwZkVHME1Hd1JjcUtMWXBURGExUVlyS19DNzJHRmdwaUtkNmdxbGpQNm1icFVDR3BoZmU2Y1UxekR6MzR3WFQ5UTZ6XzUwdVJZdk5lUFNYbldRb3V5OWtMSGl3cDdOc054cQ?oc=5",
-    "source": "theopenpress.in",
-    "fetchedAt": "2026-11-30T06:51:11.820Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=03U83Rzz69E",
-        "label": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "03U83Rzz69E",
-      "title": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-military-says-it-destroyed-2026-11-30",
-    "date": "2026-11-30",
-    "title": "US military says it destroyed Iranian drone boat trying to lay mines in Strait of Hormuz",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQelU1NzJvUXlyYW95ZXhzaDlkaTRTeEVyekdjUG01YWRTMUxaTDBqUlNRNW9TcmZTZE1wcjFucmJGbTJLZl96cmxmeVdLYjMyRmpPMjdWZ1N6azRNM0xBc05WUUVKS2lJTFFoV2R1Um9DU1ZlWlprQzFHZkd3Y2RXcDdmd2ZsTXhobTh5UjNzcEdzcXd2Q2kwOGU1R2lZNmozZ0N5VXZabUtOcm9lWUV1azE4dzk0Ymppc1hMZjZVSnpIMURKRUI1VGlwYldRQQ?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-11-30T06:51:11.821Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-approves-pilot-entry-of-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGNOLWx2LUlQR2NrdUI3Nl9xRjAyUUJJSy1vUVAxZmszd2hXQktOYmFHRnpsc01wX2liQkRPcFFSUEplSXk0c2RFVTJBZnR5UkRiSXJFQTJOeGF3LUllWkpRaVdFem1WdDdydE9NWmp5R0RraDNWei02ek1Zc2ZXbXVkNHNiaWhuSzdrQ1NhekQyN2owWi1FN19kdWtUQ0d5ZVE4Q3EtYWJUR1IyZjdDbEhDYWbSAboBQVVfeXFMUDN6WVZCcHBGeldxMUtJalN3N09iMlFZcUlfQ0RsVDhWa3NiVUktdWQ2WGlJUGtYTU5PbHNfWUEyOTBiSGR0c01XdnI4UlFXR242djJiRWxHOEdwTjBVdEJSbUd1V1JCU2t4SmwyckVBb3pVWGtXSHhUWkJWNUN6dkhuaWl1M2UwRXhyQ3BpM0xGeFV3QkRKT1dEUXVZQ28taG1KcG80YlVRZURhcEZDdi1XdVhaNjlKdXhn?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-30T06:51:11.822Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-gaza-peace-plan-can-international-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Gaza peace plan: Can international forces disarm Hamas?",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DOThWdThTaGI2SThvZkNKMG11Wk45a1lYZFRZUnctUjlLVlhza05PV0stbXRLZWdPVGhfeWFMeXFhNk55RkE4M2hGaUtpaTdmdnRvWXdwZW9IaEJ2?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-11-30T06:51:11.822Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=MY2vgdGBKYw",
-        "label": "Saudi official says Yemen war could end if Houthis agree to peace plan"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "MY2vgdGBKYw",
-      "title": "Saudi official says Yemen war could end if Houthis agree to peace plan",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-irans-twoday-proposal-to-open-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXlYck9Kb0RpbnpKd1V1eGRqM3FYRjlYLVR6X3VhX0YydTZrVmdlNWd5SjV2Zy1yanUwaUc0N1ZZdWUxMlhOLWRHUmgza242ejZIMGpCOVhOYy10U0g0NmYyNEhUMXM3aUFxb2xCQXVSV2ZjSmlwOTNrZXk2SDhTckhscVZqUllOTlVtenh6ZTBYX1FLS2YwTXVFTlh2TGFoVUNuSlhGZkVfR0lwRlM2UDBB0gG3AUFVX3lxTE42ZWQyTTZ6V2dERjFqOHhDZVVLUWZLa3VqVGgyekE3Rm1mWlZXTXhqYXltanNoaVNuNzFaX1dZT1JNQnR3T1hEZ3pNUmtZX050T0N3QzkzN2swNVFMTndZWlZ2UUx5OXQwUThKR1NmWG5FRFpSQkR3aEFhNl9CaVFBZkpKSTFQTlRIRkN6WXU0SHNaM3hELVZRcW5nNzJpbjNpRjhoRnN0MWRGUXFqUnA0MXpiTm9oWQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-30T06:51:11.823Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-forces-strike-iranian-drone-2026-11-30",
-    "date": "2026-11-30",
-    "title": "US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVhXQ0QwY1VsVzlodm1PTEtXQWljbjg0ZlNlQUo5V21zanpFQ0YzcGhSX00wTWdnWGJPREdVOVNuTkNPdmZvTWpZdWhoeFRtRy0zaGNWMTdxdk5SMUk1M0x0azhrdVAyWDBZWV9nQlNXM0JWSjRES1JiY3cxVjlwMXdvYzZYVDkzOFBqMWozYzlEZ2NHZjVrRjBZMDRieHc0SWY2MEZteFAyNjM2MUVLaG5xZEoyaGdKNkYzSndTclp0MTQ?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-11-30T06:51:11.823Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-updates-spacex-denies-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S.",
-    "description": "Via CBS News. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
-    "source": "CBS News",
-    "fetchedAt": "2026-11-30T06:51:11.824Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-third-tanker-hits-naval-mine-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "description": "Via CNBC. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcDJfbC1GLXJiWGxuWS15c0hGcTZiNGpkdDFERDgyRUctT2k2T0xQVjg3NWhsREl0Tjl2OGhCaERFYVdmNE9WVlFFUi1pYlhNQXhYeFZjMWVoaEkyS1U0Y2NiX2hKTnVOaXJPUkpaYjNPSC1zSlowd0tIcXRDX2YyUG1ZSk3SAYoBQVVfeXFMTjBTcUtiMng3STQtT2tHQ2VvenRseDJ4VC1XcmttSXh3Ny1JaEtycDNtSmhRMzRHQk9UUk13UXltT0ZFLWJFWE1YenJPaXMya2RMMGdMWk56dTl0dGJhWDdEWFpUa0JzYmMwSkpBVi1YUndFd19EMUJHOU1CWEVyVHRHS2JaVjhFRXlB?oc=5",
-    "source": "CNBC",
-    "fetchedAt": "2026-11-30T06:51:11.825Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-approves-pilot-deployment-of-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Israel approves 'pilot' deployment of Gaza stabilisation force",
-    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWk1QMVMybmFNYzdBUU55N25kUWhsakdaZ0RpM3phRGcxU2dRSFh5SkE3UnhjTnliWVZ5eF9JTDdMbkpfME9jVWhWNTZTNGJOdkludU04VklZcm1HajN1WDFBR29na3FMTjlvdFl2WlFfd0xXMHIybnlGQi1RZ3RlSDhvV3RTM2JSclVRN2RITDhPUDNnRFN6SmRkak9GRjRTYzAwZQ?oc=5",
-    "source": "Al-Monitor",
-    "fetchedAt": "2026-11-30T06:51:11.825Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=03U83Rzz69E",
-        "label": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "03U83Rzz69E",
-      "title": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-oil-heads-for-first-monthly-2026-11-30",
-    "date": "2026-11-30",
-    "title": "Oil heads for first monthly loss in five on Middle East exports",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-11-30T06:51:11.826Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-ghalibaf-claims-iran-ready-for-2026-11-29",
-    "date": "2026-11-29",
-    "title": "Ghalibaf claims Iran ready for another war, was victorious over Israel, US",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GM1ZDNWVIakVUc1FjUFhuazFiVUx6WElZQ2RhWUc3aTJLVXNkNVN4dGlYNXJSNG5pek1PX2hZejNVZ1lCcXJ5Um5IVnN6d1RWZUctR19ZLXNQbGV0WW1sREp0Rng5MDJiVHc?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-11-30T06:51:11.826Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-says-it-will-accept-2026-11-29",
-    "date": "2026-11-29",
-    "title": "Israel says it will accept international force in Gaza",
-    "description": "Via Politico. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSE1lWjBpMF8wYlgyU29TcG5DUEhtRzdnQ2kyZi05NDNySDBpZER2VTRoamlZeFhLWk9tc3F0MFgxbVVfbC16a2xuaWNTeDEzc3d4dzZBTW1xQlhVYlNWaTVzb3BOU3gxU2ZFQVZhdXpfODEzOGF2dF9GVndacnQ2MjZDMmJjbGFyb0pNenZ2SWlUeTFOaFVIMU5B?oc=5",
-    "source": "Politico",
-    "fetchedAt": "2026-11-30T06:51:11.827Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=03U83Rzz69E",
-        "label": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "03U83Rzz69E",
-      "title": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-patently-false-spacex-denies-claims-2026-11-29",
-    "date": "2026-11-29",
-    "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjgzTGV5ZzMzOGtGajd1MUlDVHREUko0dTVMbmtoUWNCSjB6ZHFBTnNMZGhDUk5vNjVWY3BPanQtX3VwckZMSHdZN1hsYkpxZklKSFBSUVh4NFg0aXNyOUIwbmhYRmRtSlZKSTMwaVlDZUF5MjU5QXpIck5zRWZra3ZzR0ozZFRGR1g3ZnY2dTVnWGxXZWxqZGdfLXhtNDgwWmRGdG9Oc21KcmdTdlNqOWJ6S1_SAboBQVVfeXFMUFBQckF3WnNZc29lM1FyWnFDYmtFMTlTVHU1LW42cUROSy1HMDF3Y0FIbzJRcE9GTWRDV1ozTlMtcDFsTkVfT0Z4YzdZRlhBREtqUm1KXzhDNkx2eTJfdmI4ZFVWOS15UjNLSWpQUXVtU2txckFpRDhiTW1LZmpWNG5HeDNKYlBJWmk2T1A0UkE5dnk1bGxUMmZQYnBWNzF3c2ZIUHdBZG1jN3A0Y19oT1p3OFYwSndNaVJR?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-30T06:51:11.827Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-says-third-oil-tanker-2026-11-29",
-    "date": "2026-11-29",
-    "title": "Iran says third oil tanker caught fire after hitting mine in Strait of Hormuz",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3pja2ZfSVVpTnowWXdXSjNFc0J6Y1JsRUxOT0R1TWNsNHBPTEV6RGpoLUNLTDc4U2lkdVpvMmZWbFcxTHBVR2otaUJBdVRUV2h5LUtmY2tXTWotZXpnZHVmOXV6ckhjZm1OWWIxTlFNWTNrNE1OcmFjbmUxbHpHRzNQcjdRYk5xdFNVUTNLdFY2OWhuLTdjQXJKLXE3VEZESkdaYVp2a2VyS0tQVTV3bTlBR3RoNjA5czZhRzhtRQ?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-11-30T06:51:11.827Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-authorises-pilot-deployment-of-2026-11-29",
-    "date": "2026-11-29",
-    "title": "Israel authorises pilot deployment of Gaza stabilisation force to ‘disarm Hamas’",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0NRQ25wX3FWSVNJSlg0RGY5MU1PZWlTRmlYc1V2ZzF6VVJEVFQxU0poYkplSTI4UDliY0ZKUmdFcnBWZDFrWmxGTzNMTWpqdjQ3YXdGSUtZc0Y5UUkxQ0psTTl6Y0VlUWFhbXdHTks5SGlnbTY1aVRnUC10SlhBNU5Kd3drNnk4SndRaEVkN1BKQ3hna1h0bVhjRHo0MEtlTS0tUlBXZkdScjJtcUpRTW9NZlZodWxDZ3hhNi1QeXJxeG9FbVM3OThMNFBGdw?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-11-30T06:51:11.828Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=03U83Rzz69E",
-        "label": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "03U83Rzz69E",
-      "title": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-mossad-chief-backs-israeli-strike-2026-11-29",
-    "date": "2026-11-29",
-    "title": "Mossad chief backs Israeli strike on Iran, but not necessarily without US help",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uNDU3X2dmSkNoU1hWdDJwWTlwQ1padDZmX2hjbUlYQ0w1VjlXMUl3WktJVWdWMkhISU9NNXliamJ5UjFiWk9RcjJGNUY1ZmJrWmowWjkwREEzNndlYXVhWDNyZ3hQUFJwMUEyVWVn?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-11-30T06:51:11.829Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-updates-irgc-claims-2026-11-29",
-    "date": "2026-11-29",
-    "title": "Iran war updates: IRGC claims third ‘violating’ tanker hit mine near Hormuz",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVphYTl1YnpKYjg0WFJuOEVJTS1aOUZmTWN6TVFLSTIyMnlGUWM0VDNkSU9uSWdUVzdpa3F2bGFFMjBOUHQ2R3dZZnc3aG1KeTlLNENHeW05Y3BZcGZVWkQybkpPaks4bDl5T1oxYnlqRThkeUZwRWZFd2hRX0NMU2FRT21zQkFlcVNGY0F4b0FReFc1eWtIOXlKQUxlWXRCOU1hZ19QNlBNME13bHFNTHZBenNwYTlLWDZueNIBwgFBVV95cUxPLWFDMUlqZDJfaTV3Y2RmWlQwT0JZQ1ctUVgwelhQODRLSVlYa1dycjROUEE5VjlYemdHTHZJa1YzUWwwWE1fN0c0ZFJkYl92WUs5QkZrMmR6T1VyR3JTa3ZqN3c2YjhNSkE1Zmd3bDNibFkwSmhvX0J4UHpHcmFCbE1WbjBvck16SXZpclJRSXlvZ2djUWJKNVRXVjNiRFJyZ05HUFhzU2VlM0RpR3NXeENPUE8xVEdDbkVaVFlCR2RIUQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-11-30T06:51:11.829Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-pakistan-will-send-troops-to-2026-11-29",
-    "date": "2026-11-29",
-    "title": "Pakistan will send troops to Saudi Arabia to strengthen defenses after Houthi attacks",
-    "description": "Via ABC News - Breaking News, Latest News and Videos. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWtKVFFPNDNGVjllcFFuWTdQTExHMUZsYVk0S2lQa0R4X25LYUpmWjR1OTZpYmtYOFBmRmkwLTFwWHlPTVpqRC1vZkRyUVFBUUFHTUZ6VzNfbndWRkZ0dmZJRHZKeHVzSFVMbURrOU1BTTZsckE3NFNIMVBhY1MyaTF2V3RtOVo1T2xyd1Fkd3l1c2pUajRwbHctZUptTHpYeVVHOTlCQy1GV3BmcWtLTtIBtgFBVV95cUxQcDd6dGlMc3QyZXFjX2JCWkhTUDh3VjNiOGxRNHhMbVV0amlGT2N2UG11WlpsOHU1ZzlDN3VnbWJiTXVoMFR4SGhZUUNlcUhkM0hDdFNjWDNadVZ4VlMwVC1TT1R2X3dyTXVNNjVXS2gtbXZBTFpyajFDYlFweHo5SnROMUswd09kb1VSeDVxdGpJMHpMVndwWmd1ajA5UUZWa3NxWGVRTExadlpUOWdseFF4amVFQQ?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "fetchedAt": "2026-11-30T06:51:11.830Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=WSGA3csoVzw",
-        "label": "Pakistan's troop deployment to Saudi Arabia signals deterrence: Analysis"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "WSGA3csoVzw",
-      "title": "Pakistan's troop deployment to Saudi Arabia signals deterrence: Analysis",
-      "confidence": "auto"
-    },
-    "lat": 15.369,
-    "lng": 44.191,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-approves-initial-pilot-deployment-2026-11-29",
-    "date": "2026-11-29",
-    "title": "Israel approves 'initial pilot' deployment of Gaza stabilization force",
-    "description": "Via Le Monde.fr. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbDZzSmRjWWJHZWJPd3Mxd1JTRXJvVm1KNmVnZzREX2ExV0ZfRk4wTGxmR0xKeV9BLWVmSkVia3ZQbVlBZ0EwOEZ0eGpjemxSQXAxcWtSbXM4Q012U0hZM3dCQnBSVTVERTlMeDZBc2owTEhtSEJVQTlFVGlwZVY4WHNLVXJyUHgwOEljRDl1bl8xT1gzeElDRkZTNXdwU1hsSnVpSDlPZzE4TEd3eEI3X1daVzNUV1RVaGUwYk14Zkd2ei03SUVkZ04zSjFMaEROOUlNa0t0M2hFdw?oc=5",
-    "source": "Le Monde.fr",
-    "fetchedAt": "2026-11-30T06:51:11.830Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=03U83Rzz69E",
-        "label": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "03U83Rzz69E",
-      "title": "Gaza stabilisation force must lead to Palestinian self-determination: Analysis",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-could-shatter-rising-2026-11-28",
-    "date": "2026-11-28",
-    "title": "Iran war could shatter rising expectations of surplus oil supply in coming months",
-    "description": "Via CNBC. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5",
-    "source": "CNBC",
-    "fetchedAt": "2026-11-30T06:51:11.831Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=MY2vgdGBKYw",
-        "label": "Saudi official says Yemen war could end if Houthis agree to peace plan"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "MY2vgdGBKYw",
-      "title": "Saudi official says Yemen war could end if Houthis agree to peace plan",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-central-command-denies-iranian-2026-11-28",
-    "date": "2026-11-28",
-    "title": "US Central Command denies Iranian commander's claims about seized tankers, carrier strike, Hormuz toll",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWXZKQ0RlYTBuUDAzbWRKMThZVlNvWWVYUDVnMkU2TE8xMkxXWGpKUHlTZXFRbW10eTZENnhDS3lDSC10Z1J3ZUo2SmZqZERVME5tOV9jM1Z5anFhWVFLV0RILWw1SmVOMnVNTVVpbF9XclF2T3JCUE9uLWFnVTF5M2hha2pqNEhvNEpoUFYwMXBPcGJvS0lTcmNLYlFtV2tjb0lFWFF4aHA0MnVwdjJXUkMyU3dEVlh5em01QWYtT1RXTVlFcUtPSWo4N0N0WjF1c0QyNHF6LXVjbURNREwzR05EY21kUQ?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-11-30T06:51:11.831Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-un-peacekeepers-are-preparing-to-2026-11-27",
-    "date": "2026-11-27",
-    "title": "UN peacekeepers are preparing to leave southern Lebanon. There’s no plan for what comes next",
-    "description": "Via AP News. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnNUTXowV0lWVzlwOXo5WC1DUlFLT3BhNUF0NGk3MWdfQndxS0JCNzVLNTlUVGpwekxKMThzZ2JHZFF6QklLX082RlhqaFFINkRDLUdYY3M5QldXRTFPeEhNUGREUEtCNWY4cEFTY0RYR1BvT2RiWDhzY2QzanlSM2hQbjh4RWM4WWkyaENjUWZIRnE0Ry1TN0JoaDdyNnZkQ1FIcHg5WQ?oc=5",
-    "source": "AP News",
-    "fetchedAt": "2026-11-30T06:51:11.832Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-tanks-cross-yellow-line-2026-11-18",
-    "date": "2026-11-18",
-    "title": "Israeli tanks cross ‘yellow line’ boundary into Hamas-controlled central Gaza | Israel-Gaza war",
-    "description": "Via The Guardian. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT3dEX09BWVR0NUZGYTNZNXNvYl85V1JfbDdYZzk5SDZ1OUVpTDN5SS1RaXZRMWNmNTNsM0VzeHFsMUtORTlyZ2xIVE1pS0RDVE9yQVVTMVhrTUJmNFFHcllVRk5ucTVfci1hV3FHakFhWlVZUm14MXctelI3aTdHVTg4TXpjcWZteHl0WkFiQzR4Zmg1eTRYcTE4YWN2UHJmZVp4cVYza2U4dlpsNW84N0JkQlVFMzNwRklnLXJB?oc=5",
-    "source": "The Guardian",
-    "fetchedAt": "2026-11-30T06:51:11.832Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-tankers-hit-in-hormuz-as-2026-11-05",
-    "date": "2026-11-05",
-    "title": "Tankers hit in Hormuz as Iran keeps up pressure after US vote",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS25WaGR6RHltaldweFlqblRLWTQwanRGbVY4Vm5YZXBVdUVacG5DSTU3SXd1N00zTDROTTlYaGlnQzZPQUlmeUNPRlExc01kSUUwTFkwQUpWTWlXZEtkdTZmQktpWXUwcGt6dVBHbjkyb25ISjB1N0tOaWNJRHBoNk9iSzBJMURrM2dlemVvVnU5aHplVko3aGlQc296enRpdDlLNWJDWGtLWDZZVWc?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-11-30T06:51:11.833Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-iran-is-now-attacking-the-2026-12-01",
     "date": "2026-12-01",
     "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
@@ -4221,6 +3708,546 @@
     "lng": 56.25,
     "zoom": 8,
     "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-live-saudi-iran-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNM3hmS3RaZy04a1dhc25ndXlPRGlkZ25UemM5UFMxdkItdEFSd2dNamlTM0oxVUw4VzdzTW1fQ21HLUFEWFR1YldKdWlUTXQwUmdtLW1HMjlfMHNSRms5MzdDa2pTSnppc0d0cW03YXU4QjNYM0NIRXpBdXV1V084NnBwcUx2SGg0djY1eGkyamduQ1htWDFKWElDSTcyVFhrcVo3dlRWdG1EdTJMdWdTN3pmaFhtNGRXZnfSAb8BQVVfeXFMT0tsUEdEdWhfYzhtNG01SnRueUVZNEZPTzNDcUZCZkdTcE9keDdRLW82ME1EaTEzUlBzUGZCTjlsSy05cG9PMnFTVS1SWUpRbVJBVENZa2lLUy0xdmhyR19HZW45TzFyVDBSUm9GYXIyMnpZaEhFZk1qcmVGaEdkZ0NGdVRPRE9maVBxT3pQLUtUVGVMYzNKOFlUaTVkbGVmR0taT0pWcUpzZXFqMUxMYU1HTnczNFlkenltNFIxLUE?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T06:21:53.721Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 24.714,
+    "lng": 46.675,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-irans-revolutionary-guards-say-they-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Iran's Revolutionary Guards say they hit 5 tankers in Strait of Hormuz",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5",
+    "source": "DW.com",
+    "fetchedAt": "2026-12-06T06:21:53.722Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-why-are-israeli-quadcopters-dropping-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmZQZ0xMZThwSDRNcGRHTzdwUGNWU1ZjeHJGX0NKYnlKLWRZaUxlc2Z4QkpTN3RSLWZjM2xpaDQ4MFdUQnBhcEktT2JNQkVWQVVoWXNuVHRkdkVKWF9BQ2JBNEJzM3VLbVg1N0hVelBiR3ZEWXdCdGszeDVxN2RKV0hDYVI5XzlrZWZ1UTVrVkJ3d0dNZTlWcER2eHU5MnphbVBXeS1qZDBHQdIBrwFBVV95cUxNZ3pXYi1iM2xyd21CVFJjeklVQ3V5djNSZzFEVWRhRFdYRDA4TjAyUjhQQl9IWmJWU0NhVHhUZ0RiZmJBbWlPY25hX09kWUJMVXBIcmRCcEJPOUloempTTVZGVHBmb1l6Y1NQVkFRaWV3OXY3ZDk5dC0zVWdBZGU0U3BXUXdkbG9mQlZIRE5ST19OdlRGSDBiM245TXctSXpPNHVScTF1bXhVVzBEY2lz?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T06:21:53.723Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=7I4Bc2rAFME",
+        "label": "Why are Israeli quadcopters dropping cigarettes on Gaza? | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "7I4Bc2rAFME",
+      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza? | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-gunfire-wounds-7-palestinians-2026-12-06",
+    "date": "2026-12-06",
+    "title": "Israeli gunfire wounds 7 Palestinians across Gaza in latest ceasefire violations",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZDZqblNDLXN3U3RBVzhNOF9HNWYyNDNZTWlvWmJBNUF4bGFZNnd6ZWtNRFo2SFdXVGZYWlhNeldFYlJRSVE0dk9SSldVamc1azNnUWZtUWJsSzVHZjN6QzYwNTNCR3ZVU01RSGQ2aWF5ZFB6YkRuTVF0a2ZwWm05amNzeUJzeEZINkZUMDFKQ1JPNGJqSjRPTmw0NGtZNjNiS2FCOWdZdldmS3hrbzF6bDZMOUlZWG9BUG1kREdpT244cWs?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-06T06:21:53.724Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=7I4Bc2rAFME",
+        "label": "Why are Israeli quadcopters dropping cigarettes on Gaza? | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "7I4Bc2rAFME",
+      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza? | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-five-oil-tankers-catch-fire-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYlhuNi11aHFFNTIyYlY2bzFzRUhoMzBKVDJnMnpUV0JIRFVrNmlITGRrTkFIaXJqWV9hVzdmQ2daZHM4YUJ1X2VlVTg4MGY1cm1EUXB4eTZYbm5RczR3MGVUX2wwZmwwZ2hiY0sxbDlXbmNTcGk5WHJtOGRCSktqY1ExNEhwaXNUMWVvSFBBamVWOG5CQ2hZQk5hOWRMWldTU2VXVGt30gGrAUFVX3lxTFBEYWV4RlRsSWRWUERLT01OSXRRVVgwbktOeUNEdHd0QjdrdEJELXNvYUJZdlhIVklvYXdJbGY4TUtaRVBvOWZHLUh3SV9YSWlPWl9IaURiU2Z0Y3I1N05XeFlxTzllTTQxT3Btd1NySkN0cVBvTU5WMnh3dGFMSGtJZEZpZ3RPbDRLcDFnNktMeXdBS1Q0dFpIYWwzS2VEYTBmVXRJUU1BQW45OA?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T06:21:53.725Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-live-updates-initial-indications-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Iran live updates: Initial indications F-16 went down due to friendly fire, sources say",
+    "description": "Via ABC News - Breaking News, Latest News and Videos. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNXYzVmtLMmhwNjljUmtMejBPOTRVVnJySmxHdXJHZnhINWxQcGZjcVlmWld5cG95LVNCdE1wYTlmalg4RG5xbXpPRElEcG43ekM1RWlLOVh6Y251ZU5sal9ucTRJYlRlNTNycHk2VjB2WllnZjZCeHVKZWR6dTd1YUY1MVNCZ0lVVWkxbmY5M3k3UWdmX25BV3pxTlRfZzhSemtVOTE0SWE5aHdrWF92cEoyOGxybEFXN1Q00gHAAUFVX3lxTE5STGJDRVp2RGRWcWcxSm9JczVqaEZISmUxOE1seXRIOFplTnFGNk5JQUZYU0N0NEtBUlV4X3NGdzMzX01JOTI1NmE2dmRTOURvZXJNaENuS01RYlNrNEpQTEhkNGthd3gtOU9idmtCNFBWaGhDUEQ5UFlHVGw0SDRRcGpvNTVIOWcwRHk3bTJJeURvckFhYnNTbUpmRm5QRXpQM2ZPMmdVck5WRE1MVHlPbDJneU04cFJ6TDN2T2VIaA?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "fetchedAt": "2026-12-06T06:21:53.725Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=uIdD7TL9jmc",
+        "label": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "uIdD7TL9jmc",
+      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanon-pm-calls-hezbollah-protests-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Lebanon PM Calls Hezbollah Protests 'Acts of War,' Says 80 Troops Wounded",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONnJJaVVGMlVUdDJqbUVpZmlsV1RBb0p1Q1o3b2JzX0R0dzFoUnNLUzh6MmFmQUdrTnIyRXFXLWtfUGtJSE9rVWhoempGM18zd3pyVzRTSnRXMG5UTGpURG5Dd0JKanR2TkhmcjVpZDR6R3Z2LWktV3hyZm0tT1N5Rng5ZXF4TlZHTEZTMmYyUkduOHpiamVya0tRUmpfVmRzMWVGbHJuZXhReVljb2tCQkRWQ2dLTm55ZDRhY0czTE54VXlocWkxRFZoV1JkUUdDRjZtU0xsV25zVWxFVFpTUlp1Nk1STVZwR3F5NUZDbmZFUlFhSHlJckJldnB2cktEZm5aaEphQXZuV01xcDdYUGJzeUxxeE0zVjRj?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-12-06T06:21:53.726Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1jmfTEMesH4",
+        "label": "Hezbollah leader vows protests will continue as unrest in Lebanon enters fifth night"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "1jmfTEMesH4",
+      "title": "Hezbollah leader vows protests will continue as unrest in Lebanon enters fifth night",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-as-f16-downed-near-hormuz-2026-12-05",
+    "date": "2026-12-05",
+    "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T06:21:53.726Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-us-military-is-investigating-friendly-2026-12-05",
+    "date": "2026-12-05",
+    "title": "U.S. Military Is Investigating Friendly Fire in F-16 Downing",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkRXU3pIUzZEa2QyRXBmWUJneTRUNHJiU214aDdHaFdWNmtzMXRzbVk2WDhaVW1TT2ZSa2FCaWpKR0M0SHJzMXNIWWk3NFRWRnBVS1pKV0ExV3VmTnQ5ekhPSDVwa20wWXhZZFRvUVBQeFp0Zzg0R2hYSmdvYWl5Z2tfc01WOVpLNUd6cTZ2aFRCQnFxQV9aZDJOMA?oc=5",
+    "source": "The New York Times",
+    "fetchedAt": "2026-12-06T06:21:53.727Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 29.5,
+    "lng": 48.5,
+    "zoom": 5,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-claims-5-oil-tankers-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Iran claims 5 oil tankers have exploded trying to transit Strait of Hormuz",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR1Jlbm5YNVhtbm9iZzFZTDRTRGpxT2kyVmJrTnc1eWdBWEcyMHZDM0FrX1BNbV9mNVJjWjRWclNZUFZaaXpvbHZoWXg0RnR1NFNXd1k3YnVlZ3gtZ3ZiY3UzOTVlZ0UwQmRoZzQ4TUNSeENObEQ2SFVOWm80RzRfVlR0dDZodE1Ra1FUa3RDZlZuOVVoNS1SWjBMX3VBdVRYWlIwZkwyQ0JLTVc3SnY3UUYwWTNMeUVPaFRBLQ?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-06T06:21:53.727Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-claims-5-oil-tankers-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Iran claims 5 oil tankers have exploded, and other Mideast news",
+    "description": "Via AP News. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlJXTGVNWkpUOWtUU0NBMG55aGFkQXNLeXpVVVpoLWZldDd4MGVpTmxqQUF1UEVuMmMtdGtveHJPNDdrN2FDa3BwYzUyUTVpVjdMUG9Oa0hYcVVYXzZkMExrZVlZa2w1UE13M0s5UDRUdGdDY1JfRVg1Z3dBaXc0cld2cXlnanR4ZFZGNUxqUFZraHNyeUVIRzJPQTF2Qnl6U3dUZjlVbG5vbllxR1E?oc=5",
+    "source": "AP News",
+    "fetchedAt": "2026-12-06T06:21:53.728Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-investigation-underway-into-how-us-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Investigation underway into how US F-16 jet crashed near Strait of Hormuz",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkhTa2dLUXRaRVVKaDFGVmxpNjdPSUFiR1FYNFdkTUg2SHpJS01CdVdyVXhmVG9RS3RMa3o1MWh0djhuUG40d0Y4NnUzMjFYRmw0MWMtZ3VMZzk0MXZPS0I4VmdWTVd3Vy1rYjFFZTBuYTJkWHZvZ3ZNamlZem9EbV9TTUx0MC1sUkc4T1paU1o0d0lSSFpqejlTejdKZFoxVEdfQXkxb0k?oc=5",
+    "source": "CNN",
+    "fetchedAt": "2026-12-06T06:21:53.728Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-serbias-next-govt-to-stop-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVGx3YU0zRjJrYnBRR3NuUldTWXpFMlM1V0c1aVhZNW03Rk1TZ1p5cmNsN3pZNC1KZi1MWmgxREIwLUx1YWRxbjRCZFU3X0M1TVdldG13N2lnRXpXdEJ5bFpmTndLZlA4S3VfVDc5OExvMzE4ZGZmV0NWdmF2dG5OX3BaTnZPdGRIZm5IN1R1dTJPaHRUNGl1ZmtwTkJMTk9pU2w1LUREVG5HRDhlbG1kM9IBtgFBVV95cUxObThvV0F0WXNzaFVmUzZCcmpUM20wTWptUnZFR1BZWVZVeTAxZGxPbGYxZTdaLU51N3FvVlgyMDBuN2dRVlZRM05WRF8yMjc1MTVpQlludVFIb1Q4YWIwWGVmMm1USkhXNXNpbnQ0R3d1WkdWSGdseWxaT3BZLUNRSTBjeVFnMUdmaU9DUmV2dE5LUnVSZWlQUDI4Q0JpamxlaTBpMUpUYjhnSVhqalE3ellSTjgwZw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T06:21:53.729Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-belgian-king-meets-unifil-chief-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Belgian king meets UNIFIL chief in south Lebanon town where Israel struck Hezbollah",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjJBQ1dxOUFfdWNkY1dBU2hqUVluY0JkTy12S3VSN1FXOG5ETXdpMG5yTXdGeWt3WV9PbURHdVY4d1pkNHJiYjZHd3pmRVRYbGdzOVVrV2M2WlUtaU9xdFpVZGk0Wk5HOEU0ZzJpcmRXX0ZvWHBrTUQ3VUJFSTdoNDFRejB5Nm5GTWhmWk0wa0xkWFBkUjYzQnZGUEdtOXNVUVZnMzdxOV9rM0hqRlIzOHV6WjjSAboBQVVfeXFMUG1HTEhRTmI0aVNaM0JFb08yUDdNWDVYTVh2bnhWNjVNZ05kRDl1RVZIMHpTS2xjRFpaVUpDUDZpZ0NDYjRPT0JoM3R3emM0cjFaNFlyMnJHZG55NGpCWGRhQmZLSGs0UzJSRFZKaE9pWmlCckZNajRPYXh0a0ZmMVhXMXpQaVB2VXh6RUs2Q1otLWdVNkxBOUhfM2o2RGZpZFdwM2VoVi11Mlp4eDd6LXhxYVZmblRvNVBn?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-06T06:21:53.729Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1jmfTEMesH4",
+        "label": "Hezbollah leader vows protests will continue as unrest in Lebanon enters fifth night"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "1jmfTEMesH4",
+      "title": "Hezbollah leader vows protests will continue as unrest in Lebanon enters fifth night",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-explosions-fires-reported-aboard-5-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Explosions, fires reported aboard 5 oil tankers in Strait of Hormuz: Iran",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLWFxR1RFNHRtY1hDd1VLRVA1UldaVW9zbXA2emZIS1pHc3pvWWNDcDNJd3pod3JtSjFDXzdOQ2JqbU5rdVE3U2IxcUFqemhnbXRBZExjYWg0LTJQSVhEZ0Q1cnpwbUVQQzNER3NVdkVmX3d3V1hGYXdjQXNaVUluczhZZ0hNZ1Z4dTExT1Z4bTk0OHV2cjFqd2s0Ykl6NEc1SERvS1I3QXFMNXZWQ2hQWDFNWVdnY0E?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-06T06:21:53.730Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-guterres-says-iranus-war-can-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Guterres says Iran-US war can end if Hormuz reopens and Iran keeps enrichment",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JUmdRZ1pEd2tBSm1JTTE3LV9CcnRiclRZX3ZOWnhQdE1DQTgtbzBINGhvQ25VUWNzNFV2M1pxU3lBeGVsdEdPQUNDMFRqMER4SWxVd1dpZUF2NWt0TkZmdElJV3ZKLXVSWEE?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-06T06:21:53.730Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-says-it-is-launching-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Hezbollah says it is launching political movement to defend its existence",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM3l6dlRTaTNBR2NmME9GVzNwSmNLUEZoZmVVYkcxclkzWTlHZ1BVT1NoTEhMbmlNaFBraDAxZTdLb3lHYVVnV2ctbnhUcWVpblo0X3VXQU92UHM?oc=5",
+    "source": "BBC",
+    "fetchedAt": "2026-12-06T06:21:53.731Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-idf-shin-bet-kill-two-2026-12-05",
+    "date": "2026-12-05",
+    "title": "IDF, Shin Bet kill two Hamas operatives in Khan Yunis, Gaza City strikes",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3cnl2djY0cGFlY1RDZ3VaNlhFT2J2Q2NlZzVvd0hpSEQ0c0lYSU5lZjZHaEQ3bS02NWhhVnBDSzdyakI4UWFVU0c0RmhkSkh1UXpVUlNJNUpxclNCdmc2d2FkTGE5VVZjMVNHd2xn?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-06T06:21:53.731Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-chief-casts-showdown-with-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOHJwWkJuYWtobTdaMXF1TldCdERTZHRRN2dwcVZBNzJ3ZU5CdW9vNjNpc2FDNGU2VG9iRkd5dmlkdDNFb0xMbGJudXJpVVdCc2luSW1NLU1Hdm41WGJCTWZUOGU2cXNLS2NKTmFpTW5tV2hDam56bFNDSVFQSnRIZ0lDVzFPVTFXOEdnbkZyeEJpa2Q1?oc=5",
+    "source": "The New York Times",
+    "fetchedAt": "2026-12-06T06:21:53.732Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=IjZDjCrG_cI",
+        "label": "Grenade injures Lebanese security forces during Hezbollah protests"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "IjZDjCrG_cI",
+      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-updates-araghchi-tells-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Iran war updates: Araghchi tells Doha Forum that US failed to achieve goals",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-06T06:21:53.732Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FXZDaDqFQkc",
+        "label": "Araghchi: Gulf needs 'new collective security arrangements' | Full interview at Doha Forum"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "FXZDaDqFQkc",
+      "title": "Araghchi: Gulf needs 'new collective security arrangements' | Full interview at Doha Forum",
+      "confidence": "auto"
+    },
+    "lat": 25.285,
+    "lng": 51.531,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-missiles-not-mines-why-more-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Missiles, not mines: Why more and more ships are being attacked in the Strait of Hormuz",
+    "description": "Via Le Monde.fr. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMVJEQ3FmWmRlLWpVQ0tyVWhRdG1FYTgtY2MxVVVlQThSbGx3UktHSDF3RDdYY3loS2tHTndqZnZKZ0x3NkZHRXdmUFJfV1NidDlRbDhQOEEzZm5EQjc3LXZNcDRCOXBfWnR6dTFlWjJSRHZ5bmwyeXZ4RWc2UUJrU0pMcC12Q2dkQ1VIemZJVXF5Y1VwWmdUWmt2SWp1bjlmLUxuNzVSSTg1MldZTkl6UUpJUGlDWl9VTGxETnI2aUdVUUwtZS1hZ0g2NWhrWGpSakVmU2ZrdWFmRlUzWGNGSE9ld1dqdUkzYTFUOTB1WXI?oc=5",
+    "source": "Le Monde.fr",
+    "fetchedAt": "2026-12-06T06:21:53.732Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-us-f16-pilot-rescued-after-2026-12-05",
+    "date": "2026-12-05",
+    "title": "U.S. F-16 pilot rescued after fighter jet went down near Strait of Hormuz, sources say",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTzVPZW52cUpHMk4yMnNWMXpYaGdhYVJmd1Z0OEV1NEVLQVhOX1lPRU1CMGRiTWxER0dUeWJJbThEQzNKdUdWMnctZVZuanQ3WGVOcnNhWFdiYXQ5cjR4dmZ0eXItR1QzOW0xNEZBeWRkYTFlczVSV25VN2ZUc1FVZ0czUExINm8zRzVKQVZrZThJQlN5ZUI1dldtZEhNOGh6dXdkY2Ezc19QSWZCcGZ6WVZJdG1MLW5zTUo3MElBb04xSndncy1NbA?oc=5",
+    "source": "CNN",
+    "fetchedAt": "2026-12-06T06:21:53.733Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=uIdD7TL9jmc",
+        "label": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "uIdD7TL9jmc",
+      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-exclusive-f16-goes-down-near-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+    "description": "Via WSJ. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp?oc=5",
+    "source": "WSJ",
+    "fetchedAt": "2026-12-06T06:21:53.733Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=uIdD7TL9jmc",
+        "label": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "uIdD7TL9jmc",
+      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-american-pilot-rescued-after-f16-2026-12-05",
+    "date": "2026-12-05",
+    "title": "American pilot rescued after F-16 goes down near Strait of Hormuz, officials say",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXdObVlYZTc1dFA5S0dISGQ4UDJ3MkRfVmFjMUZzVldGYkFzTHNfU18tX2FFS2JnT3F0ZEstWGtkbnEzYzc3S1MtbE5SNE1OMnZWalFvMmJhWjJOank4bHdQWV9XaDRNdjQzYzhHWk9Hbm8xWUxqTlBscEJfTm13VEFpQ2lxeERNeDRvTy12bnEtVG9kTnRjVUxadEtNN04tbzBmZmVVb3dWcm03dGk4?oc=5",
+    "source": "CBS News",
+    "fetchedAt": "2026-12-06T06:21:53.734Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=uIdD7TL9jmc",
+        "label": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "uIdD7TL9jmc",
+      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-pilot-rescued-after-us-fighter-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Pilot rescued after US fighter jet went down near Strait of Hormuz, sources say",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNVA5ZGZHMnIxV1NMVXo1Y2pNbXBqa2owZ3RYUW02U2kzQ1Q3NE1IUjJvWlZBY0Z2dk5jVWJTSnFWQ1RJYWQ2eXFuSnN0TFRUa1J1Y1YyNXY4cEJfdUYyNV9KWEpUQXd5TDZGbVZ4U3dNNTFCUjc0QTRMUy1TWk84cHRWWnZBSUV2MWMtOWUyNXhZTzRfd3M0V3RkVjNmdlpEUEE?oc=5",
+    "source": "CNN",
+    "fetchedAt": "2026-12-06T06:21:53.734Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=uIdD7TL9jmc",
+        "label": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "uIdD7TL9jmc",
+      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
     "casualties": null,
     "status": "published"
   }
