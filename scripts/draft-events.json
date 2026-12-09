@@ -1,636 +1,5 @@
 [
   {
-    "id": "auto-iran-war-live-us-air-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T06:35:20.477Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-fighter-jet-goes-down-2026-12-05",
-    "date": "2026-12-05",
-    "title": "US fighter jet goes down over Strait of Hormuz",
-    "description": "Via Sky News. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaE95ZGJDeWRlS1ZzTWpKc2tfMVVPb1kwa3ZqLVBpYXJYTzc5ZG1jUVBlXzdxOWdjdExVOWlFYXdMVkMweFNrQUxBZWx3c2FsSUYwYzVQNXVhbTZpdG1fbl9JWU4yQTE1NjJqSjRnODRZTV9QcmFzdnVyR0FqOE14WGF6RzBNbkFBM3c?oc=5",
-    "source": "Sky News",
-    "fetchedAt": "2026-12-05T06:35:20.478Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=pKmf6ONRpgU",
-        "label": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "pKmf6ONRpgU",
-      "title": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-says-pilot-of-f16-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3RZVzZ0VTJhWjg5NldEV2xDaFYwd1Noa2duLU5zc1c4SEw5eTZkUUlEWGloRlJpbGwxVjNULUxHcjg2Q1I2UmVMN1ZwUUR2X1ZEbFhIcF9qSFp3LVpVdHlfOTdmTXFGNEZvZFlqV3ZQTFc1NDRQN2lEbG5yYzBoZTR5Sk1DSG1fajVwcXQ3b0ZackxJV3k4QnYzZGhXZ1FUakJYVmU5cEExaEM2LUw4RW50Y9IBuAFBVV95cUxNM2gxdF9GQ2R6c29yVVBFWFJDTHM2STFfVWIwRGN5amREVTFMaDB4OWZ4bmpfWS1PYmpiaWhXVE1QYWdBc2w4UWpoRkVKQmxpaUVEaVRJQjRwNUxTakhENU1WZmswRXhZSUdGNHE3dDR4cGtrNDRLOGctLVhxV29VRjBXa3hjaWQ5RkZ5T3JHRUhOcWIzcDRWcFFPVUUzVGx4M0prUEJWNlRVcUl5cTE1Sk1nY2N0VjRq?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T06:35:20.478Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-f16-pilot-in-good-2026-12-05",
-    "date": "2026-12-05",
-    "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-05T06:35:20.479Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=lNskOwGkVwc",
-        "label": "Unconfirmed reports say missile downed US F-16 near Hormuz as Trump says pilot was rescued"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "lNskOwGkVwc",
-      "title": "Unconfirmed reports say missile downed US F-16 near Hormuz as Trump says pilot was rescued",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-f16-crashes-near-strait-2026-12-05",
-    "date": "2026-12-05",
-    "title": "US F-16 crashes near Strait of Hormuz; Pentagon said to suspect Iran downed it with missile",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdUtKQzJDWjEzSTJPTFdxVU9kdXhzSzZnZlFPNXdfVk1pQ0xxVFZ4cF9FNm5wbE94WmFEd3Bna2k1MnNmSEw4YW5zUVpadXZuU3lEZWwzQW1uUkJCc1VJTG90VGhNdjhVdkZRZ2xieUdSbHY0ZTFYQWNHZEN5TlpkQzM4WnB5RFRObGNLM21mejB0bEhMQjNiVjRRaTVrMnN6c0Rsc0VlMHBZb18yWWFjMXZqTlI4djhRd0E4aV930gHDAUFVX3lxTFBYNjNkM0dOb2ZDRTNxZkVTQ2dvcnczWlp0NmI4MVlWWU9nNEpQUlEya3UydmlLd3lsYlg3ejl3UUxYNjV1TktnLUhvdktrc2pCTThHQlhmMTlpWUdRM2lvbENBeXNtYlhNbm9rQWdMekg1WHF1ZXdLRlM3VkI5cVo0UnhWZThrVkJaU1RoNnN1VGFJLVZyYUItTkZ0aWtFRzRaQWxDMGx2V1NHTV83RndfUmtYZm44MldGQ0E2ZS1EVDRxbw?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-05T06:35:20.480Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=lNskOwGkVwc",
-        "label": "Unconfirmed reports say missile downed US F-16 near Hormuz as Trump says pilot was rescued"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "lNskOwGkVwc",
-      "title": "Unconfirmed reports say missile downed US F-16 near Hormuz as Trump says pilot was rescued",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-says-us-f16-pilot-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR1lFdkxEOFBqQmVLdWJmbU1uRFpqaE9oX0dCQlN4WFo3cmJBcFNTVld6VmpqZmk4cEJwSGZtWjZrNGwtUWk3aUdqVXhkclhGblhOMFJZdUFoMzFIQk94QW5tVGFzQTZCN0JiMEZhTjFoRjlfX2FkX1BDSW5OMkhnVmlnMFFnX285dzQwaEdUSzJJMmpMaXpXUzd2alpJS1pDOS1DUWZ2UWE3NEt0YmRENzlVaTdUXzFp0gG-AUFVX3lxTE1yQmpELUstdWJlcllSelVoT1lmM0hQcjhwQ0lxaGNrR3BKaUkxa2NUVThWeVNhQkpHYmZnMk5lVXoyUTB5MzNZaEd4WTN4V2Vudm8zSXhveF9DTW0zc1RZZ1ZMOTgzc0hRMENTMFc3Tm5aV3IwZ0x4Vkxtak1idjlrSVYxWnM3Ty1jeVdSajB0SG5QMldTc2FaZzdjRFFtOEtlbDczUWxsV2k1VE92QVpxZkJYYWNrbG8tOWJCTXc?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T06:35:20.480Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-the-pilot-was-rescued-by-2026-12-05",
-    "date": "2026-12-05",
-    "title": "The pilot was rescued by a drone boat, US media report.",
-    "description": "Via BBC. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5",
-    "source": "BBC",
-    "fetchedAt": "2026-12-05T06:35:20.481Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-f16-fighter-jet-goes-down-2026-12-05",
-    "date": "2026-12-05",
-    "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
-    "description": "Via AP News. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRnJwQTluWDN3NW53dmFIM1A5X2VzRU5hbU9oSjJEaXhVbUNSbm1QM05SSl9Nd210eWc5V19rRVdiY3Y2Rl9JbF9MVW9STWh2QzFHQUhKRDVYaDRONGZBM0F3TGlyMHV4aFYyZ0tEWXZjdlMwdk8yVU42Q3ZzaTY2bk40Nm1VUGtMdzgwZ2NlSUxIb2oxZ1E?oc=5",
-    "source": "AP News",
-    "fetchedAt": "2026-12-05T06:35:20.482Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=pKmf6ONRpgU",
-        "label": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "pKmf6ONRpgU",
-      "title": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-military-f16-goes-down-2026-12-05",
-    "date": "2026-12-05",
-    "title": "US Military F-16 goes down near Strait of Hormuz, Trump confirms pilot rescued",
-    "description": "Via DW.com. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFFuWTd3VGRqVUt0S292RERmTzNXOUp5VFJTcm5TWlhseEY3NWY5VHJkNjFJX0tOR0VlVjgwVGdrTVlpalY1S3NYQTA2NDBHQ1Zmc2xGUXVtU0FPMngxVkVtbUJXYldZa3V1MkpVYnRRZE9heXRQdTB1NFlFY3lBQm5HYnB0MXN0dkRsMtIBjAFBVV95cUxPcVBNVEFPNnliZHloWTNXd1pabGtZb2w0ZWRPdGRwV1g3emRyWkVCS1htdHd0YV94NV9QNnZoYmlWTWgxYU4tUkY5RlZRNnFxaktkSExrX0hoQWJPaW85ekl6Rm1ralpFb3BlbkRUVjA4WGNFa3ROc2NQS0F3M2dYWjU4TjA2TnJPM2x4aw?oc=5",
-    "source": "DW.com",
-    "fetchedAt": "2026-12-05T06:35:20.483Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-from-uaes-f1-to-qatars-2026-12-05",
-    "date": "2026-12-05",
-    "title": "From UAE’s F1 to Qatar’s Doha Forum, Gulf tests return to normalcy despite Iran war",
-    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN0dONV9fTFhwWU9TMVNpc0FSeFExU2R0T0tBcmZZaDU1UU90N2xhZGdPVV9hY0s5a3d3b0ZXbFhIN3daRnRfOUM0ZHFHYXIxVjh5SmI4SzJlUjZna211Q3hyRTRIeGF1V3BDanZ3dkNMYnBHaHpnSzF2UzR0eHhDMURYR0owcU1wODBNNGhJaHVrbWI2OWZWVFpQV2Rld1RfSDczWDQ0LXo2ZVR1TGwxZHI5dXY?oc=5",
-    "source": "Al-Monitor",
-    "fetchedAt": "2026-12-05T06:35:20.483Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=jbkcH0WYQSA",
-        "label": "Qatar's emir receives call from Trump to discuss regional tensions and maritime navigation"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "jbkcH0WYQSA",
-      "title": "Qatar's emir receives call from Trump to discuss regional tensions and maritime navigation",
-      "confidence": "auto"
-    },
-    "lat": 24.454,
-    "lng": 54.377,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-calls-iran-wars-political-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUJnUVFXQzBoZGMyOHNxc2d1akVnV05RZnRQcGxKelZhT2tWdTYxQndUaXRkVDlTMUNKdnVUUGJFRFVVU0JkdnFlOFhfVkI3V19lRktWSHlhSTJfS1daX1M2QkI1NXo1VWp3RzRobUVJWVVHaGJGdVlPRmFJSlZZbEdPT25nUEdF?oc=5",
-    "source": "The New York Times",
-    "fetchedAt": "2026-12-05T06:35:20.484Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-top-lebanese-official-distances-himself-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Top Lebanese official distances himself from Hezbollah amid U.S., Saudi pressure",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOdWdoOUV3RmF2ZV9OY0pSMGFiNVhGUFNYb0RkUXNyNWR4eTh0V1dkMTAteS1iU2ZtY2RlUVRSUmhNX0JWaFQ5WTVMQ1YyOEtaS3VsNjJIeWlpTTFvMFppLWF6NWh6T1dwQkd0M3B0SnlkVi11bGtpd18wdFFLT25JbzRNaTIxc3VqUWxDQ1BOU21YVTVGcTNkRWVya05sTjRlVFIyMTVtS3JFczFvU01YQWxlNWM4bk5kLTBuTFk4TXdUaFdZOTBrWVVFS0sxMjI5UWRpV05lQ0dtWnhDbGN4SWF5TVphOUFNbzlWVzhOSld3MU90R0RCemlqNzB6WG9FNFZhQnpGbF94bFVYTGZpeXNJdFprTTRDclE?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-05T06:35:20.484Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-vows-to-keep-up-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Hezbollah vows to keep up pressure on Lebanon as its backers again clash with security forces",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXcxczJ1QVNobUVMV1N2TTBqazhKZTJIMVVQUnQtSHRlRnNtMkRpN0UxTzFfZU1IS1FaV1hDWi05czJ2SEc2TkhtWmF3aHUwVzY4cUFCZVo0UExJR3VKLWNHNGtWTEZJRkFCUHJoM1oySGlBLTdESGZRSjFrbnJ5TnRtTGt4SXBqVXFfajcxaTJveUxSUjhLSjBNS2tyMFN3a0J1TG42TlFJLWdWTnh5X3RoVmxlRXBWSnJZNjdjLUZ6QdIBxwFBVV95cUxQUHBQWEwwdFdlLTNzQVlxSG5laVdFZnJkY2lkM0VYWTlPWnlYYUpRZmx0dzJTc2h5LTMtaDhrYm5pb0ZYSXBsSnFveDZfTVJqdldPVDhkOVdoMGRJanB1NlBYRFhrdXczYWtqTDdzX09BMy1ZNmNlYzZIY3pDU2ZmV2UyaDc2ZVhsOEhfb21YTHlsb3ByQTVGV0lEN2xGN0JneDhYVjhidEJZeTF4MTViX1VvZmFybmRDS2tPdHgzRDNYS1JFMVBR?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-05T06:35:20.484Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-rights-group-urges-probe-into-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1BpZ1R4S1hqWlJva2hDb01wbHJVRjdFOEFqb2dvWERVYkRMUG5YRkRPZmhKYlN0VzFEbHhJOXhZaFNQdHdQV2Fjdzgwc0drZU85V2dWVVZPTWx3VlZrek9mRWU4cjIxR3ZqMTZHU0hKeW54RExMVTZnYnBSZ1lLbkh5U0NTR2dBSHpuSEthc2NKYXJ2dWROYVc0OXpyOGF5X1UtdHAzR0pacV9nZk5La25WaU9fYVnSAbwBQVVfeXFMTW53ZW5pZU0wQ1V1OEwycGxkSHIzWFhzQTBTbC1qVnR6V29PSnkyOEZCZkxUXzJFSXdoM1VHV0I2NE9za29VWTd2R2tjLWJwMXkzMGc5OG5tb2tkQmFMY0cyZzJQY0w3RUVvVnk3azNyNlBsNjlPLU5PRF9yWndUS1hiYVJYak1PYzhqZ0V3NGVKWWJ3Wmp5a1ZsZEZQRVloYWdBUDUzTDU0cEc2UGk5MklkM1RpOE9QVXY0NG4?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T06:35:20.485Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-pilot-rescued-after-f16-fighter-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Pilot rescued after F-16 fighter jet goes down over the Strait of Hormuz",
-    "description": "Via AP News. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Gb0x0X2h4ZG82dzBtM1IzamJHWUViNGhVeFdpejVtM2gxQjlOYlpaQTBZSHNBSDB5cU9teWpyaFlibXBBaXpUSHJvWDZyNWJodnpDMmxhS1VpWDJnWERLQmtYczV1NUg5elBMMTJB?oc=5",
-    "source": "AP News",
-    "fetchedAt": "2026-12-05T06:35:20.485Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-live-updates-f16-went-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran live updates: F-16 went down in Strait of Hormuz, pilot rescued by drone boat, sources say",
-    "description": "Via ABC News - Breaking News, Latest News and Videos. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNXYzVmtLMmhwNjljUmtMejBPOTRVVnJySmxHdXJHZnhINWxQcGZjcVlmWld5cG95LVNCdE1wYTlmalg4RG5xbXpPRElEcG43ekM1RWlLOVh6Y251ZU5sal9ucTRJYlRlNTNycHk2VjB2WllnZjZCeHVKZWR6dTd1YUY1MVNCZ0lVVWkxbmY5M3k3UWdmX25BV3pxTlRfZzhSemtVOTE0SWE5aHdrWF92cEoyOGxybEFXN1Q0?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "fetchedAt": "2026-12-05T06:35:20.485Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-air-force-pilot-rescued-after-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa284QVBZYnR5NDFCWXRfblJ5a3dRLTJVeHRPLVZTZE1XeHEtZWJCRURXMUhzODQyUTJEU21wZkFmWWs4blE1VXFtRUZMdjduSTJJdjNLdmh4NjJHTEtDOUJNTTl0ckJYek1VdEsyQ25VcUNkRWFDaTB3eXQ0dmw0cFBKQWFpczlQMFRSUFBLcmNwV0Q2T2hOTHFOTG5sTTA?oc=5",
-    "source": "The New York Times",
-    "fetchedAt": "2026-12-05T06:35:20.485Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-f16-fighter-jet-pilot-2026-12-05",
-    "date": "2026-12-05",
-    "title": "US F-16 fighter jet pilot rescued after crashing near strait of Hormuz",
-    "description": "Via The Guardian. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjZOdXQwUmRYN21WZy10bG5rOFhhU3Y3aXZfX1FTUHRFcm83WUpVc1oxSzEwWmgyemxhVjFCZGtvUGw0WFd5ZGxvNjBfNjlMT0NuTzBJdjhJbXBjbzRUMmExNmE5QnVMSk11RklpSUx4WWs1ZzVBbkVmbnM4NjBPYUY3eUJoSjFQSlVjT09Ed1NoMUI3?oc=5",
-    "source": "The Guardian",
-    "fetchedAt": "2026-12-05T06:35:20.486Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-f16-goes-down-over-strait-2026-12-05",
-    "date": "2026-12-05",
-    "title": "F-16 goes down over Strait of Hormuz and drone boat helps rescue pilot, U.S. says",
-    "description": "Via PBS. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON25TNU9QRmJ3dVBKOGNHNWpILVhzdUNZMVdIVTVlYW4xYlExXzZhUG91SUU2cHN0UWFYRnVpR2tnRk5fLTdibTVTWTBhN3VJZVo2QlhKMk5UNXZ5UWRPd2NOdDVadjVCLW9aRW5Zb0ZRTDNiSWY1VjdNRVFOODBOMDJoM0ktYUZFajFxZTgzUDFsdVRtZDdMS0dBdWUwckh5ZXJDb0pLZTJtYUtQLTk5UTE0em_SAboBQVVfeXFMUG1fZTRvRU9xaGVpQjZ5QThwcDZES29PT0NNZHlvdkFLMmNSbzVieDQ3TW9zT29WWHhHWXFrVWltc2lHdVpPOUhrR01JVFQ4LXhyV1k0dFpnelYycW0tYURPdWdSLTRmRHRwcmhFVlB0X2JlMmZrR3J2ZG9fRktCZmVHc2NQcGZwaWFaQkwtUVdNZHN6VDI3a3dsT2JzS0ZQWnVuUTN4dGRTT2k4Uk94SWIzcy1RS3l4YnJ3?oc=5",
-    "source": "PBS",
-    "fetchedAt": "2026-12-05T06:35:20.486Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-palestinian-dies-of-medical-neglect-2026-12-04",
-    "date": "2026-12-04",
-    "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHFmeE85WXBhdEc4UTRCeC1jVGIxclNFWXM0eXdXLTBXSkp4YXFBd25WMDVlS3d3VjEwREgtWWlBU29TZlAwaERzcmJWX3RhRlVkSXgyNEY4cGU4N1BVRVNUZzdIR0x6amcwTHpRbDd1NXluTzlQVDVzOHdhUkhudER3M3pESWswQ2xPN2swMXBqZVNHaEJNNWlWSHhtSHk5N3c4RXNVZXVNWWI1SzhzdGRB0gG3AUFVX3lxTE5pRUtKUVY0LW1GbFZ0VXlnQl8tMmdUS0k5Vjg5ZVNuS05ud2FjSFhkZEVVU1Nhd0lZNU0yTlJSclM1dko2MXh0ZzRSUk45dEdwWGNEQWpBUTJUaUdqV0RiX1NaRG5ONmNRbUxXQTlUdlhBTms5ZFFyTENVMW1ELWF4Z0dTd1h0em5IUS15bklPRkJ1VHQ1cGMxQnlNU1dBTnRtVDNDNUNab3BSQVdneGl1LXNFQjFnTQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T06:35:20.486Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-fighter-jet-goes-down-2026-12-04",
-    "date": "2026-12-04",
-    "title": "U.S. fighter jet goes down near Strait of Hormuz; pilot reportedly rescued",
-    "description": "Via ABC News - Breaking News, Latest News and Videos. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qb1U1RFBkOHFhZ0F0akZTWnV4YTRBellkZnRPTzZvNGRLekN0V1ptckNHWTM4V3RFOHROa3haUmh0T3cyWEszenhnT24?oc=5",
-    "source": "ABC News - Breaking News, Latest News and Videos",
-    "fetchedAt": "2026-12-05T06:35:20.487Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=pKmf6ONRpgU",
-        "label": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "pKmf6ONRpgU",
-      "title": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-f16-goes-down-over-2026-12-04",
-    "date": "2026-12-04",
-    "title": "U.S. F-16 goes down over Strait of Hormuz with pilot rescued by drone boat",
-    "description": "Via NBC News. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYTNPMzRxUG5Xb2VTZEpCTHlWWG5KY0htWVdVR0RoczBXYWtBVkRmc1VmUDBhVEZyd2NFRTdpNUFmX3hWa0txZU00SjlQVkR5amxfeDI3T1ZCUlpJelg3bnFCemoxNXhZVjA0OTRMX2VqdWpQMnhTUGdLVTBhd3UyOVdMYUk4RURwcXdEbC1JME11a2p2Vy1mcW1RUWVMOEJIdVF4bkxCSEhrNU9PX0ROT3QxdklNOXc?oc=5",
-    "source": "NBC News",
-    "fetchedAt": "2026-12-05T06:35:20.487Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-f16-goes-down-over-strait-2026-12-04",
-    "date": "2026-12-04",
-    "title": "F-16 goes down over Strait of Hormuz, pilot rescued by U.S. drone boat",
-    "description": "Via NBC News. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkZ0WG50eHdlYkJtbE02WUllanpZaGg1VTgyTXJUeVRqMThGRDI1VDEyTlFYSldleUV1UnRKUWhxU2RqRVN6VHpLZVRNNnRaZzcteUNTSUt1YjU2QUF3dXB6blFUU1JVVEg4QUtzOEdheGJWeThtM290TXpaeE5UdmdUX0NaaXJOZkhZOW5ZajJIMDYzVlZXbEU3dU1YQXYx?oc=5",
-    "source": "NBC News",
-    "fetchedAt": "2026-12-05T06:35:20.487Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-f16-fighter-jet-goes-2026-12-04",
-    "date": "2026-12-04",
-    "title": "US F-16 fighter jet goes down near Strait of Hormuz: Report",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdy1YN0lvUlh6Ujlva0JxSVhOZ0pBazBpRnpYY3FhNW0yNm9LQmNjMUh4Y2VYMXI0WC0tZkVpaFRPOVBXUC1nenMxcmpZekF0LVRiQ051WmpNSDloNFZ4a1NHcXJKUjdXR0UyNjhMblVmLTFkdlpoemlqZmVCb29TbXhfczNWMWpzVnFOT0hYdi0yWXpBMUltSnVfWHM1N3Rnb1lVakJpZHJ4dw?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-05T06:35:20.488Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=pKmf6ONRpgU",
-        "label": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "pKmf6ONRpgU",
-      "title": "BREAKING: US jet goes down near Hormuz as Trump says pilot safe, cause unknown",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-pilot-rescued-after-f16-fighter-2026-12-04",
-    "date": "2026-12-04",
-    "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
-    "description": "Via CBS News. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5",
-    "source": "CBS News",
-    "fetchedAt": "2026-12-05T06:35:20.488Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=ogjYTOZuym4",
-        "label": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "ogjYTOZuym4",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-iran-says-war-with-us-2026-12-05",
     "date": "2026-12-05",
     "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
@@ -4450,6 +3819,512 @@
     "lat": 35.689,
     "lng": 51.389,
     "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-beirut-road-closures-widen-after-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Beirut road closures widen after largest day of Hezbollah protests",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRkxQTEk3R3h3Zl95VDYxNTF0SXJOVEVGUFRDMy0wNmZnRUM5RjZLVUxhV0phbzR5SXhMR2RidkJvN3QxNVg2bGc1RG40LXlPMzFCWXBrYVRCLXVZSHlldjJ1UFdiWFEtVnVWOHFFQmlncEhOZFJPdVRvQ1pISDdpMlp6dEJ3a2UzV1FlUzl0SGVPam13bnprM1puZW45VHI5UlZLbDFWT2VXQ083MGtN0gG0AUFVX3lxTFBTYVh5cmtnMUtQcldnRVoyemxKOHlIZGhjRFVBZEhSV1lMc2YyMmltM1cwSzM0c21YQUU5RkdrM0lUbmlMeEI1N3NOeThSYmEyN2Y2MjRlc0tsQXNwYUlEUkJUWlQ4YllYdGpISkhQTHRFWHFTS1FfbjVuZjBrVzJtanFEWU80TmtqeXdfY0MyZ1FkTUxIVmdEMkxqRm9aa2dYczVlRmcwTGVOVmxvM2dOenVSaQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-09T20:10:02.556Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-protests-in-lebanon-block-roads-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHVnTXlQY3RwWGU0eXNIdnpsaW50MG53X1JmeEpRT2lEc3RRSUZ3cmMtVTd2Y0dSV2wyeVFNVDVmNGdtLUJOTWJjYlBuU1Nadk5ZenZCby1xNVFxUU5ncTRGdGRmLTFlRHBNc1VKbThLY29lVy1Ec3d6ZUNjYjhDbFdPc2lVMVFzN2JEWm9SUzNTeTFu?oc=5",
+    "source": "The New York Times",
+    "fetchedAt": "2026-12-09T20:10:02.557Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-child-among-two-killed-in-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Child among two killed in Israeli drone attack on northern Gaza",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT0VtSExfenloOW5aLTd5akpMRVZYQU1QX29rUWpSdlJZTmptamZqckFZeVJjSEVESmxjQnpySDNVNVZiR1NtS0xCNi1uWUJiSmdsTW9WdEFmR2lqN3FQTkdmbEkzWUQzeXA0NmtjNWdJMlBSdHFfU2ZaNFFLRjF3a1NhT2o5Q3VmbW5UTTJ0RkxHY2s0UHJkekg4QnJ0bktXZjgtRzlFVmk5QTNseE5Va3czV0_SAboBQVVfeXFMUEpLdEQ0MC1NWTRqa3U0M3lyR3Z2TEdoekhnc2pmTGtnOVFWVXRWdlNScVEwdXRkYzBMWHFMUmpPQmdaMlFzRDhPUmhiRjJnTjN5azRzR1B2WUIzMll3MWJhS0ZodjE2TUx4djJzWlZtR01LQUlnX3EwUWRMQ0xhY1B3bmpqZDQxRVliNFlWUThza3BCaGxxeVJvSE8zcjZvMTJDX2plSmJOQ2U5ZkhqczhTNmxuWEZleU5R?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-09T20:10:02.557Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-protests-spread-across-lebanon-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Hezbollah protests spread across Lebanon, raising fears of civil unrest",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQLXloMWRiTXc4c041c1QwZlR4V0gxVjVCRUpBMlRLb01PdGY2VThoOVdNRnRDRjNqbkxjcS1IMU5HRkM4NVQwMDBFMlJNNkNyRlhucmRWQ2FhZTFsWUpIWmktUldQb0QtQnMxZEVWSFZoWjZ6Rl9aV0preUtTNjlmcW5pSjl5NnlSOHdWXzF5OVhSNjRzR3EtU2dvVy1YenNYNm5jYzI1eXBpR25JVzRiaHBrUXFRSHdOczJEamhHYUZVcExwZzhLLTVES1FfY3FmWUpEekVDa3JkVTlIQzNGa3dIUFYyMGswX09odjl4VDl4Z1g1Wjk1dUJNaFdFRDBjLXdic2pTUEVncGFUYmREcXdKR3NBOXBvdXBZ?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-12-09T20:10:02.558Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-says-2-oil-tankers-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran says 2 oil tankers catch fire after explosions east of Strait of Hormuz",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY1VUc1QzM2NzcE1EcGtiVVNBTWFQTWIzZVZGMG9hTzhEV29JQlpNNS04bzNFTTNrNUpVXzZ5Q2k1WEhXVUhpWkREMFprOWZ0ODZZNXJOaVUtamxIYko2enB5bXZrTlhMWTVNMHdiRVdWdVRzRXFtX0xMZXdNMzhZOWVmOUY2WURxQ1JCMnlfajZsT0ptMWs1WVlBWmFzSndFR1JvLS15YUhDTGgxa2NrRzJzR1JZT3hs?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-09T20:10:02.559Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-major-sunni-hezbollah-ally-says-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Major Sunni Hezbollah ally says Christians will pay as Lebanese riots intensify",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdTdnLUc4NUZzQUZQbzBmcVRwV1BCXzJVd0VRdXhjZldOclBVcE1DNHBlSWMwMWtNX19RdlUyRV9UaEJ5UEdULWFhR0JlTDkwa0k4aGhLOWdmN3d2?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-09T20:10:02.560Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-how-trumps-war-is-squeezing-2026-12-09",
+    "date": "2026-12-09",
+    "title": "How Trump’s War Is Squeezing Iran’s Economy",
+    "description": "Via Bloomberg. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNVpNWFlIZkFvODlUTnpyaEdIbFltS1l2ZlN4NXZhZjRHZjhONjJRVHlNTWwzbUZYUmVsWFFzWXhUbE9SYk5JemtKb2ZObE5neGJyN0tERW1ZeXd0QWE0R1RtYTE0OHZSOTg1M1pUQnhNMWZqZURqUzRhZ0o5akhGaVREQ1hpdmpfR0I5VjV2R0l4cmhoSHh1YzVqZzZ0T2lBUXRaVmdHa29Mb1VmSFJBQzlDZmdvRFhjclFuRGdHZm8?oc=5",
+    "source": "Bloomberg",
+    "fetchedAt": "2026-12-09T20:10:02.560Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanons-aoun-warns-hezbollah-protests-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Lebanon’s Aoun warns Hezbollah protests ‘threaten civil peace’",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUU1EVzJfZVQ0QmtMSEV2MHFXUjFYUGtlSE9kUTJWM1VxR3ktN3lOYmN1VEFsYWZRN0RXSGNqYklsTUU1Unh2X3RBaFRMUkxNYnF0c3EzaExIcnBMOHU1c0Vidm1QZkpyUUZJTXp1RkQ4Uk1tOUN6aFFfUUZrTWF4Wk1qOWpxMWpNdzdibG5HcmVzc3dKTGNCZFJhaGJvakVFTXdQWjRROEI?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-09T20:10:02.561Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Z7iOONr2nM8",
+        "label": "Rubio warns Ukraine war may continue as US pushes for negotiated peace"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Z7iOONr2nM8",
+      "title": "Rubio warns Ukraine war may continue as US pushes for negotiated peace",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-saudi-kingdom-tower-damaged-13-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Saudi Kingdom Tower damaged, 13 wounded in latest Houthi attack on a Riyadh landmark",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-09T20:10:02.561Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D8FhTbwAXH4",
+        "label": "Thirteen injured as landmark tower hit in Riyadh, Saudi officials say | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "D8FhTbwAXH4",
+      "title": "Thirteen injured as landmark tower hit in Riyadh, Saudi officials say | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 15.369,
+    "lng": 44.191,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-rebukes-canadas-governor-general-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Israel Rebukes Canada's Governor General Over Gaza War Crimes Allegations",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOSWlDUUNGa1FMZGZwdjFOSEtWUUU0N0RUcndFYjA0QTZVWVVZZWxJMGNuOGg4N2NmQkhfYXlSSzlyZTA3MzNuMm1KamVaUGdWc3NtTnQtM0F3Z3BFVFBxM1N0OGFVVWJDS215MDFZdHVpQThBQktfUWI3aF8ySWVFTk9yeEN4X1V3Y2hmRjBiWmtQN09QaWVhRXhKZjJudV94Und0dG1BMFRRTU5EaUlCRFhUUFZFdW13cnRWTWVsZVZmRlBBOTVxQV83aHFpSnNXRS1iMlJvVGlKYmg4V3QxamlwaUgtdGg5N0JwU3lYTUlLNEtLSTl5RXk5eDMwMTZFb2F1aVoweVZIYWh0bnFNNld2eW9ET0JOREN6NQ?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-12-09T20:10:02.562Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-congress-drops-usisrael-defense-intelsharing-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Congress drops US-Israel defense, intel-sharing measures from spending bill: What to know",
+    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNEMwekdJWTRxc1hJS0hCZ1dQMnBWaGVQNXpNanpaR0VGekE1cGgtODNsVDlfN0pqb1gwWEF4ZVBjbTJfNnptSmNlWjdfZ0pPWDZCTVJUbnl1NmFNNkFLcFF4TElNbEZuaXRsaFVVTUV0MkRfN19OTkppUWdqYWNJTUUwUUZKTEl0Rnh0VDJ3aGdXTFd1TUJuVW9zXy1NenR0WFc0WmdjaGtCZTlZNmFtS3QtOEFIaTBBa1Z4Q3htVlVRUQ?oc=5",
+    "source": "Al-Monitor",
+    "fetchedAt": "2026-12-09T20:10:02.562Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-irans-irgc-says-it-will-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran’s IRGC says it will retain control of the Strait of Hormuz",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3JvX3hWT08zcFdlbXFOXzA2UXN5a2hjZ252Ry1oLTdoSTVYanNNbzNRRlpIQnFlRzUxODZ6M3BfZEVHc1dSVXpra2tkOXdSd1E3UGs4clR3aDJ4TnpWWHhuYVNiWXRLT2pZblg5MFJTVzc4UXh2aFlWd1AyeFE2ZWs5QnBtSW93T05tdFhBanpQUWktb2dXTlBmS3hoOHhma19vN1I2d0xQc3FCQmc?oc=5",
+    "source": "Middle East Eye",
+    "fetchedAt": "2026-12-09T20:10:02.562Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-declares-strait-of-hormuz-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUG5KQ2pVUU80b29ITVM4MUlwbjE4d1FuZ3E2Q1lrY2Qxc1BndEFWdXBVc3JXX0NJaDgyUEpDUzhMb2RrU3g4ekwzQzc2NHJYYTBwMGFZdWZEU0l3c1BGblI2S2xqX2pyZlN5SktudXdPZE1BSWEySEcyQ2ZkZGNaNjJSbHZfTjVZMHBvQTQ3SzhzZHp6TElFMTRJbGMtRHQ3S2F6ZnhkYXFSM1kwWUg5T9IBtgFBVV95cUxOU2J4MkprdFhxV1h6OUVYQUVlMWo1b0ZQOGRGU243ZWxYYnMyWFh1RUlUOXltUXVmeWluay15OXdrcGY5SEgzbWNpUVpNVmJZdjQ2VXZOOUxKYWN6amJOMk1wUVZTQUxwR0xFVjJ1TUtrWGNtVFIxSGZDLVpjTmVhYVh0bnlKck9pWktkb185d3BwUGM1SFBsTVFKZXJhaFJldWRaeC1GX3k0WHJMVkF1WW16dndmdw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-09T20:10:02.563Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-v-the-lebanese-state-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Hezbollah v the Lebanese state: Key flashpoints since 2008",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZEI0bU05amhORlJ1N0pmelZwam8zQXJVNXRsdnU1Z3dVNnMySDNUdDFnaUk1aHUxUWJ2UTZXQkY1YUJwelBKcHJRdW5sNGI3djVBVDJZQVBoUzVRYmpSWTNjbEJUOWhlNGRqM015NkRoVGpDU0F4V0RJQ2VST2tvZVJvaGUzbFoxUEhueXdfSUZjZ3c5SHRJU0RLdzc0MDTSAaQBQVVfeXFMTndKblQ2czA3dkNFcWJBYnBPQkt2TGJEbVhjeUtReG8zU3hOQktSMzlpZFd2ZkpQeTgtT1ZQb2hyRm9rdTRYM0ZtckNwODUzem5oUWVtT3duOF9QSnp6cmFjLUFFeTM0NGNyY2owWVk3Ti04TW9mZXR6OUtpRjVmU19xSmVDSmNmVVpnNWJQcWFUUjVGUlZoMVRKWGU2WE1oOXlmNzk?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-09T20:10:02.563Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=i9IvUhJCE-g",
+        "label": "Far right take power in German state for first time since Nazi era | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "i9IvUhJCE-g",
+      "title": "Far right take power in German state for first time since Nazi era | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-war-politics-and-big-brother-2026-12-09",
+    "date": "2026-12-09",
+    "title": "War, Politics and Big Brother: What Israelis Googled in 2026",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcWtFUW1JYzFKRlBKODA3bUd5Uy1VbFlJSkxpZGN2bm5jMFdJZWd4d2VRWGJZd0dhQjRJQlhVc2ROVWRTQUlqcmlPRnVnWFRlYXQxem92aUJWQklmdmd6MzN5Y1c5X1Z0T0hRUm5yOFJyR28wUTlKOFZKQmpCcW9UYnFjSlhMUUpoeWNNcHA3TVlqZ0xEUWFyRzBYSElVdHYwNW52Z0dlT29xTEstZGdyc19xUVM2TzY3T1NLXzN2bUs2S3ZVWklSYkRWT2RpZGJhMUdOZXdfODY2TmJnRldSbGt5ekxrem9EWHNBcnRobk5sdEo4?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-12-09T20:10:02.564Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-in-public-shutdown-over-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran in public shutdown over flu outbreak and gas shortages",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45OHNhNl9mSHpPRjNuUWpMQk9Kc0l6S3VhQUtDWm5kT1F5cHJrWXVQWjJ4dXRDSWh5QXpyTXFzd1c1WkFCcGx6U0JsbnZQRUJQVF9xVnZaV1lTYjA?oc=5",
+    "source": "BBC",
+    "fetchedAt": "2026-12-09T20:10:02.564Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Q294dnZMrT4",
+        "label": "Why has Iran shut down the country for one day? | BBC Newscast"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Q294dnZMrT4",
+      "title": "Why has Iran shut down the country for one day? | BBC Newscast",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-says-strait-of-hormuz-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran says Strait of Hormuz will remain under its control forever",
+    "description": "Via Sky News. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd2I3QkJuejVJQldSOFFkT1JQS3p2WDNLRmRmZk5tbERjQVFlZWd6U0F3SmpyOWlJREVzM3RJMDZNMUZxOU4xcndUYWxDZDM3X18tTGhYZ3hQLVcxaUhXOGR3Smd4X1BMUXdvZ19PZFp2dTBTUE5xcFl1MzAwdVpFS3NJdGVhczIyaVdoM05RSEFYdHA4bE9BSUtsSFdaencwdFE?oc=5",
+    "source": "Sky News",
+    "fetchedAt": "2026-12-09T20:10:02.564Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-orders-oneday-shutdown-to-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran orders one-day shutdown to curb flu surge and fuel shortages",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdkgtOVN2ZTRHS21GZW9aNWw0TFhyTkFWMHd1TDAzYWNyWktpRUM3TE5kbnVBRlY4YURmN1NQN05feV9IT2lsTkY3UlV2WUNZXzZGN0YyVlE2RnF3SlJKVzZZNXpGRUlzdEJHVEJMWFpxZEJyYUpTejRGSEtmbXE5U0Fib1BfcmlpZ3JOSURuN0tLRExNZkw1QXJSa1pTNURYYm1oQmYySnkxX01SbVHSAbMBQVVfeXFMUDJSNzduNTVOWVlNdFJVb0ozWlI3a3NUc3RrY2ptMHd2ZkJYZXJseFB0R2o5MFdxblNkUmpvZ2txcTViSkNacm8yQW03OHc1QXRzZVkyUEtFVnp6VnJHRWphYW9YUnoweFVkamllN284U1dWeTNVUXBoN0ZXVHI0bmFITjFJVWNJMlNkZWNuRllCRVhnTm5mdUVGemF0TU1qdllzUUpiWlNBOUNrZFdSbmFDa3c?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-09T20:10:02.565Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-gaza-ceasefire-in-name-only-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Gaza ceasefire 'in name only' amid daily strikes, repeated displacement: UN rights chief",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSEtDSzdPd1BsTkJjZi15SnJmQjIwbFZjZ2NzLVpUajdMSzZlcWppS2RFTnEyX1ZDMTlNazBSeTNPREtWd2I4UE1lMXdIa0Z0bzEzZTV1TkFZMi1ZZmFYV3V6Z085cS1vVjU0V1Bmbk5JT3F0dFhrQlI2U1RVRzBVNFhnZWllU0dLRE1uVmd2d2F1aGZHQzdCMHV0UHVJanNoY3REVzJ6MTZkQzA3R2Q5cWJSa1RhMWx4bGZrbjZEUUZxaWFJajZiZA?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-09T20:10:02.565Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=LwTyX1RI9YQ",
+        "label": "UN rights chief renews call for tighter AI regulation"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "LwTyX1RI9YQ",
+      "title": "UN rights chief renews call for tighter AI regulation",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-orders-nationwide-shutdown-to-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran orders nationwide shutdown to save energy, curb flu cases as U.S. sanctions bite with war in stalemate",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU29ONnA5czhfVmNZamFxRmg2TDVPZXBiclNZNTZkUWhTOVN5TU42MnlpdHBQSlpvRk5PeXM1UUZJMjVwQV9fVVBoclRRREx3MHFVX2tYYlVhMUVXVHdvM2dzdFZEWUI2VnBlbDlCV1hxY3FrUGZhODdpV09KTklVSmNjSVk1RTU0cS1ia1VVcjkyZw?oc=5",
+    "source": "CBS News",
+    "fetchedAt": "2026-12-09T20:10:02.566Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-irans-supreme-leader-warns-of-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran’s supreme leader warns of US-Israeli attempts to sow discord among Iranians",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcl9SdWNpUGZEVTZPOGpWb2ZETEZJd01QVzVIaDY4aWp2bXpodGpRMS10Q1h1amxJOThMek9uTFM5cVNnYjEybm5VdWpkNTliSDRTcGN0dkMwd280cmhFc1ZkQ2lEUGNyM0UwT3hFS1Y0WG9mcHY2cjQyT2NuNy1mUDJ1VXdMZUZFX3B0MGJQaXF3SmZYMS1HYVVfUUpZaFl0V0VJRU5vZTY5V0IyREo1eFJIYU82UktyTXp1RUlMeGVuQmM?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-09T20:10:02.566Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-prohezbollah-protesters-riot-block-roads-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Pro-Hezbollah protesters riot, block roads, as clashes with troops escalate across Lebanon",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcWxsT19YZUdIVVNGbTBOUGFhUVhkcWpmSnk0bUZuOTJ4MFFmQk0xdldzQVk0NlZFTGVlaFU0Q1FGTmwxbHVCUlZhOHRKX0pxdTJpUVRSMGFLMVJ3TXA4TUxqSjJHV1VNeWN4c2RWZE5CU0JJMFRHcV8tdDNGR2JGLTRXUy1Zekk4ejRoVlF6X3hVQ3FyOS1OQjUzZnlTMjlRMDFva1BJMzdxUU9fUWdfU3NVbTZTOGZmOWVB0gHAAUFVX3lxTE5JanNDR0xtNExRcmxZRjZKY2VrSVRiZm43TWE0VFNINWVSSmxLT1VhZURLektoQ0NlejA4UmRTWjFGYXBnUmJGV1FOeWZORVBWLUZtdmpnU25EYWxJSmRYam1RT0t1elppbkZBV0o0UVpULVBCWUZYZjVVYmtsU0Zfc3U4N1UxMkxtTmZnQXlHZU80NHQ2SVdfdVdaSV9vWkFiSmlxUG9BMVFzNVdsZXJmYmJ0X0FNMl9kd2pfbWJwcg?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-09T20:10:02.566Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-new-us-sanctions-on-irans-2026-12-09",
+    "date": "2026-12-09",
+    "title": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3I5VGhDaUlpaWdyWGRDNloxSEJ4WkIyTGRqdXdwX3EyV3VqTHV5SXYzZElRc0FGS2IzMEdhcFAtWGctYXRGYjVqUW1xQ1lPcmJKLUFqREdWcUVPTUQyNUdJalJDZTEydGdnN21MdEZwZC12aDZ4azlneUI2LUdXOEl6SDh0d2dNYXUtWVhkR1FJWnl3RkNzMGN6clk2Rk5JdV9pTzZlYWd1TWRNUkZ30gG0AUFVX3lxTFAtNm1Dc2RMMU1jUy1SQnl6UEU4cVRNR0JhVW5XNGtyTEtmdHRxdUkyaGxJMDNhUngtNHhiZlVHSjA5VnFub3djVW96eTlNMzFNWVprSTNvTnlOcThQTF9zY0hmN09sUDVnalhPcmt6NUVtMlpVZ0o3RGlTSWlFWnF4VjRlN1RsVVJvYko1UVFKWFI2S1o0X0U5U2g3ZTc4MlRWRk8tYXMyeTgwR2ZUSS1OYnhMdA?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-09T20:10:02.567Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FEeT8tDgUIE",
+        "label": "US expands sanctions targeting Iranian oil | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "FEeT8tDgUIE",
+      "title": "US expands sanctions targeting Iranian oil | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-shuts-down-public-facilities-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Iran shuts down public facilities over fuel shortages, flu outbreak",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX29HTmZLY3FBYVY4eU5CLWlQdTROeEtmaUdaa2JrQm44YlBvUHVMZVBlY3plVXpuZGs3WmJaNDN0WXVlUE50Ry0wOGYzYXZxV204MDhkZHZ5aE1zcjBERXZraV9kSkV6VUdjNnVydHNSZm5GTURlVEZMSmNVNjZTYUNpY1dHaUhnc2FQcHZNWlZlSVU5REdaRzFaTW80cExV0gGgAUFVX3lxTFBkOThVZkVXYmF2Sm1GdnRwQ2M2eFY4VUpsb3dwWjZIaGlTZ093RjR0UjJPU3ZXUC1lVFU3Z1BTMEk0ZnF2RS1UdktDSnpacTdXWXM0RUl1Z19kVG9PN3h3b0VnSHdNYkdXanZrbmVqR3htbmZna010cm4xV1YzblRxUU8wOFRVelJnem1TZ2M3aDZFSkl6LXJhQXlobDI1R0s?oc=5",
+    "source": "DW.com",
+    "fetchedAt": "2026-12-09T20:10:02.567Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Q294dnZMrT4",
+        "label": "Why has Iran shut down the country for one day? | BBC Newscast"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Q294dnZMrT4",
+      "title": "Why has Iran shut down the country for one day? | BBC Newscast",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-houthi-projectile-hits-riyadh-skyscraper-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TckY3VTZqYjRrek8wV0ZpYUZnRFRqUWdIWTJOcWMwa3gzTl9fN25XdHFISHl6dE9FLUp2QmJaUENLMGYxTmY5SF9jRmpQQ2Nsbzl0ZExRb21oX0U?oc=5",
+    "source": "BBC",
+    "fetchedAt": "2026-12-09T20:10:02.567Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D8FhTbwAXH4",
+        "label": "Thirteen injured as landmark tower hit in Riyadh, Saudi officials say | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "D8FhTbwAXH4",
+      "title": "Thirteen injured as landmark tower hit in Riyadh, Saudi officials say | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 15.369,
+    "lng": 44.191,
+    "zoom": 7,
     "casualties": null,
     "status": "published"
   }
