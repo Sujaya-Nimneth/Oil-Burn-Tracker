@@ -1,584 +1,5 @@
 [
   {
-    "id": "auto-iran-says-war-with-us-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
-    "description": "Via PBS. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmJtZnlEY0ZVWFNFYjk5dmFIRW9MRDY0bXVhOHJacWpiMWhKVE94OEJoeThXZmtGLWp3NEgzZFdJSXV1U0JBczZONzJIekRMLTdMVVBWLWt0WDBWTW1NUzlxT3hQNjM0cU9oRTcwLW0tNndTanBTUkpUMWV5REdPYnktZFJPOUF2TEpPMk44MEJ2V1lzcTFsZUM5LWltME9TOGxBWnFCRkpnUzBSd1A5TmZlRTVsLVF20gG-AUFVX3lxTE0zbko0c3ZsWUxnWXlueXFVUWI1dThGakNEUjFVQnJaLXdZUnJBY2d4SFFjaWVpWjZkdXowWnJZbHo0aUdiNTlRZDFON29yTDFvbHpHZmNJRVppM0pXdTBVTXZjWE9NX2VSdEowT0JvY2pRUkMtaVBHRmJ3VS1OZ1ZzQU9FNmFMN2trMUlLNFZzb2lYaEctSnBMcFhzSGoyU3RlWHRmcGRuSlBNQ0lzOFVpN0tWSTRUTTU0a0hFUlE?oc=5",
-    "source": "PBS",
-    "fetchedAt": "2026-12-05T20:00:17.525Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=vyGwxqJcdPE",
-        "label": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "vyGwxqJcdPE",
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 25.285,
-    "lng": 51.531,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-says-war-with-us-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-    "description": "Via AP News. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
-    "source": "AP News",
-    "fetchedAt": "2026-12-05T20:00:17.526Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=vyGwxqJcdPE",
-        "label": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "vyGwxqJcdPE",
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 25.285,
-    "lng": 51.531,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-live-updates-vance-met-with-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Live Updates: Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-    "description": "Via CBS News. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhEcnA3cElRYlo1U01tVFc3UXV0MG5aQldKZlJocnNyaG9NUEp1NzBkc1Zzbk5hbTgySkpKQi1HVUxCa1I5aFVXLXNTdDk3di0xdUtZT0xMbGVoVzhoMGY3cVZ2ZnZqWUpZdU51Zlp4OVlFcmV5MWh6VUdPeEt1dzVSRVByTFhBWmdHZ1ZlaXEzUGxRS293TklPQ1psYVJZTDlBdHJMajNxZVpXMDBlcTBR?oc=5",
-    "source": "CBS News",
-    "fetchedAt": "2026-12-05T20:00:17.527Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 24.454,
-    "lng": 54.377,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-chief-vows-political-campaign-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMW5YSUozMk5hckIzc0pJN1F2MDl5YXp5MWw0X2tJMDhYQUV5dnFoeHNZS2FxVUh6Y3lKaHBQYzNMajE1clJDX2tuVFNMdjgwZDJNeGl2R2dWTFNRWEZpYTBYMnRYb0NrdGlmbTI1TkV0bXUyV0Q2bzhwRG1hdmFXX2J6WnYzNFlKWVA4SzN0MVA2V1A1RFVVckE2ZFNCQdIBowFBVV95cUxNMWtzVEZRVVp3eTRyeVZpazR1aXdqS1VjcnBjeXNEOWhPZmpkWm9KZnRuQnNkMWN3dWtlejRybUhLdVNRTXAxdElYeDlLSzBZSDROaS1MWUQwOC03M2p3U1VKajFEemVvMWpRZnFzSDVhTmxWX3I2NUZHWTN5ei16emdzZTFuU2sxU3lnWHk3ZXV4LUV6N3JVWnpYRHNVSmd0STg0?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T20:00:17.528Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-chief-says-protests-to-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Hezbollah chief says protests to continue ‘indefinitely,’ accuses Beirut of cowing to Israel and US",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFo2LUdRNW1zWHFTaHpkbkljQ2hoYzc4UDR0QWVyZUo3eWZJRGVkeXVza0E3VlZfRG9jVjQ1elk4Q2VDMzRhVWl3ckFMZUo2UGduZkRIMndJUkR4Mm54VUI4UGJlTmIwU3BJY2RjbkJjVlAyQUd2YzhIbWo2ZFJpV0FLVFFZOElDWVpTYVFNd19TZmNpMFRnMXJLdWQ4V1NIQURCY3VSMzVKZ0g2cXJSSklrZ0nSAboBQVVfeXFMTUV1RzBTcnNJbFNLRzhMeUJlMk15a3ExMTNoQWtNWVBwWVh0QUxUZTJOdEQxTHI2TURZNW13SzFSMmJvakRVdU5lUnM0RDdDOWZGRkl5TVJTbEVIR0YxSlBVOXZHNzNVaHlaWHJsLWhmdXhMTWRuNDZCYW5XMGw3YXJ3YWViLXpvSklzZ2cwWHc2ZGFlSVN3eUxxVng3Z04tbnZhczVnNk9Xa015ZFdSR2g5SC1FN0VlazVR?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-05T20:00:17.528Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Z1TP_FqgzIA",
-        "label": "Protests continue in Lebanon as Hezbollah says it will not disarm"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "Z1TP_FqgzIA",
-      "title": "Protests continue in Lebanon as Hezbollah says it will not disarm",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-araghchi-says-war-on-iran-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Araghchi Says War on Iran Has Sparked Internal Debate Over Nuclear Policy",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMnF4X0FFQnhmTE5YOTFtaWF4RUUyVURCVk9DS1dwWVByTTl2cWdZMEtZTUJ1bUc4LTAtbl82QlJsMmJYSks4ZGtZZkVZci1ZREpYYjQ1YUNST2ljMFJKMXNZUTlyakpWOElXUno0d2Z0MkY3WEI2UHBMRFlfUHJtNHMtTWI4bkJYU2NjRzJzeHR2ekZsVW5oMTVuTXBnb1JBbDlkc1dmdlNLWXVWNWRvZU4yYmctZFkxd2luSVdBNEltN0hLckNSZUk4SlU4Zk5wYkw3R2M4eWFoNFlINkpIdy1fTUcwcHB5cnNjYlVEQjR6N3E2MlRWMWlDcFl6VUxoZFlGRFd4RldSUWdCWFdRU2VweVJyQQ?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-05T20:00:17.529Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=vyGwxqJcdPE",
-        "label": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "vyGwxqJcdPE",
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-cant-hit-us-soil-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXQ3TjI2MHNScUVJcnA1QVg5ZU45VzlNcmxvSjJLT2JIcDBITG9MRlczLXhlQUdtYnNxZzBxa1Nta0FCM3ZXb0tFek5sSm5PRDVVY0FHbkhPbWRtN3BHRDNSYnY0V3ZfNWFTLVU1UGdvQzRLOXJ2TnpkVDZpbmZHSkw0XzFrZ2tKME1pT0Q3N29IbVZiX1lVcnlQWjFfQ1lHNlAwQ2FIMndTQm1RQUV2TnRtdnhSN0FnT1BHWNIBwgFBVV95cUxQUndTOFRTWVhjRDdGS01pTDU3ZmpWYVVOSmtsNTRDWUdBazRjNDY3cjI4QTJUeXBmbVBsLV9WZ2I2V0ZKMG55aDNWY3dILUhUdjNkLTUyMHV1Q0pqUFNWWmktbTQ0QUVHS2JOdUxac3JMWlBKT3l0UkZXZGxDZTZFQk5GOG12M29lUjNfb3p2ODlta2ZDYktVNFE0QzB4MWhGa2pURGduM1NqdGZ3UGdjWVN1bl9uXzV6WEJkaFE4Z3VaZw?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T20:00:17.529Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=vyGwxqJcdPE",
-        "label": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "vyGwxqJcdPE",
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 25.285,
-    "lng": 51.531,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-claims-us-military-jet-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran claims US military jet downed by friendly fire near Strait of Hormuz",
-    "description": "Via CNN. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1R1dU9pdTBIQ21HaUlFRmlSV082UC1SNGJQZncyTW8wRl9UQ2Y2aS1vYUZOb1FMUzR5MGlENGtVMW9YcFZyUUZhemw3TVR6MDlxVVlZcnQyWVl4SVlxeWdxdExQSEw2ZGZOOGVRd1V4RWVCS1ZtMVZHMzNmajVYdEtxTkw5RWlodEo1U0V2eWs1U3ctNUpiNERiWHRFQ1R4WDd1V0hsek5oTVB0ZC1kczNNbGtNYVU?oc=5",
-    "source": "CNN",
-    "fetchedAt": "2026-12-05T20:00:17.530Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-irans-araghchi-says-us-war-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0I5dlppM2F5dkxCSi1BWkc2eE1INzFPTVk0a1NsdWhUNnktQk42aEgxU05VSUk2ZlZaU2NmVHdyZUo0dFdTUkRBZ2w3SWQyZUdpRFdmMWluRWR6eVBnMGFvVkRfOWx3dHBFSjNYVmI1NTFzV0k4WFIxRWNXRTFQSXZTd1o0Q3o4dXFCTWVMU2dYSzRodDJnUmdFMHltRmhpUlVjODdRdExadTNpblQ3eNIBtgFBVV95cUxPdVpvSGRUVEI0YnRQbXdJOGFMNHcyNmJlMjQwbGphRkdlbzdjQkhlcnRIaTdwTkRxNTJ2U3JoR2hNVzkybTNyLS01VE5LQ1hXYmFuWlBKeDBGUmhnZmJ1Y2pGUE9LSXk1QUdGOFhma0Z3bUdDcXlkRmQxc21KYzhxMUdzbTBLVFJ5TVFoS1p3dlI0NUl3Zjd1MmpiSzFnNW10LS0wNWZ2ZXdER3R4T2Z2X1pDYUdFdw?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T20:00:17.531Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=acLCEOBGNmY",
-        "label": "Iran’s Foreign Minister Abbas Araghchi at Doha Forum: ‘The US has achieved none of its targets’"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "acLCEOBGNmY",
-      "title": "Iran’s Foreign Minister Abbas Araghchi at Doha Forum: ‘The US has achieved none of its targets’",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-chief-vows-to-confront-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Hezbollah chief vows to confront Lebanese government amid Beirut protests",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPMDFzQVNmZXBxbHdUWlpYdlNHYnNxX090Z3BGWE5TdFpjNUh2eFdsaTlwS21wWEwwYUlaSy1pYUpqTGNDdkJ0cGlkSkxtcHRYQ0M0aUxjUHR0RTh6ejNIU0ljZk9BM1Nqc3RKOXUwQ2FPTU80TmlUVGo3SWFmb3NMVVZVZjJpYlFlNk1nN1hzLVAwVEo3X09SVWlwS3puYlltRHJkTldaT1dndmNyaVVTWmJCYjcxZjVVR3EzcXVaUmhaTHpRMFlsUmlhdktUdVJPSndmUEVEaF9OQ18tY3dzbV85bTNaWjREWDVQekMtTjN6b21ZSjh5QjJQYXRGdnFTWVRoX2JYVGYtRmtwU28yVWhYdTVlZHN5eGNTRFU4OWJwQQ?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-05T20:00:17.531Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Z1TP_FqgzIA",
-        "label": "Protests continue in Lebanon as Hezbollah says it will not disarm"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "Z1TP_FqgzIA",
-      "title": "Protests continue in Lebanon as Hezbollah says it will not disarm",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-f16-aircraft-downed-near-2026-12-05",
-    "date": "2026-12-05",
-    "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2tjRVdTOE5hbjdhMU9zUk9Ca0RmS1VoZEFuOGZ4Wks1N2NBMnRodGd4Y2pqa1V1Z1E1ZWZrYXdwRDhydXl1NU1XZWhsWFpLWm9helFDMDFlWS14VlpsY3pmcDZBSE9fSmVxSGxjbWZyWWdZNXhQaUVPVHJlVG5sM056RXJUdFdxV00yMmFGUldnSmx5WHZzTEdPUUw4TXfSAaQBQVVfeXFMUEJRa0V2aWlDTVdxUGJWZ1pnLVJtWlJPdjc3cjZMbzA0SVFuZUVJc216ZjBlLVRqam81NndtRFptSTNYdlV2WEtoTXZSVEJ5SE5MQzM2d0Q2RnMtRkVwUE9DQjdOR2xjS1I4dExvczdKQno4NW5tN2UzSVdFcHdINHZ3X1JrMkpUNm9WNXFIcDVzUUJfTzdON3d1MEE3OWwwbWJSQXg?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T20:00:17.531Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-irans-military-blames-friendly-fire-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran's military blames friendly fire for US F-16 crash in the Strait of Hormuz",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1BwUWJBaHZUeHE3ajRTNWpmR2lWMjlJeXZLNGI1SHM5M19aeVZxQkxIU0t4Vkk0QWNvQ285MlhRNzBYRTl5Vjg1bnJfYkxYa0NHT1FxclFjSXV1a0V0eW5KckJMSFZRbkhZTHpmX1VkWXRNZDJlR2ZKYUU4S1FrWk5QcTlRS21uLVZnXzdMZ1k0TE9ZYUJxNVRIdHFBWVM1VmdMZXdwQlo3QQ?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-05T20:00:17.532Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=J8GLXItDfxo",
-        "label": "Un pilote américain de F-16 secouru après un crash près de l'Iran • FRANCE 24"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "J8GLXItDfxo",
-      "title": "Un pilote américain de F-16 secouru après un crash près de l'Iran • FRANCE 24",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-how-are-ships-getting-through-2026-12-05",
-    "date": "2026-12-05",
-    "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzRmTXFuTlVWVmh6aUxma2V5OFB3b2hadWIwUTh2ZjJTQVpHR2dxQkV6LXNBcktiRWlHLW1ZV1Npb2NKTTlndnI5Nm43VmhmcU1pUnVLcFVOWm51LWZTUlpneGhnSmhOZVdmUXNjM25jR19CV0x5TnkybUVfQlZQS0k4OEViMDdMNTBvc2djRFJoY0lwM2ZEMHlmS25YSy0ySnNGQUswT09hQdIBrwFBVV95cUxOMXczT3NlUFpjV3hVdzFwZ1NXalBabnJjejlueUhCUG85aEVPQ3FBMDgwMUszM0UybGYtRXZYeDRvM045N1RGVS10SGRrU1JjT2g3bUk2YTluNGxTb1VvcC1UbU1FZG5FeXA3WG5FUmFuS1VnYUdWb0JzdGRWejhmY25QY1NPdlBXN2tDbWp0WS1FTF93eFZIeU8xdnFWejBkZ2U0NWlkNnc3TmtnSXM4?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T20:00:17.532Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 15.369,
-    "lng": 44.191,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-chief-naim-qassem-calls-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Hezbollah chief Naim Qassem calls for continues protests against gov't",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42QkZJeVlGNzlHeXNPbmY1YTgzbkhnY1BncGJ2YkRSVFYyWl9BWmRpcE5OeTk3TmNpOUxwSk9iT3NIWGhVTWl1blFEeXEtdkZNQmtOeXo4b1F5YmZY?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-05T20:00:17.533Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Z1TP_FqgzIA",
-        "label": "Protests continue in Lebanon as Hezbollah says it will not disarm"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "Z1TP_FqgzIA",
-      "title": "Protests continue in Lebanon as Hezbollah says it will not disarm",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-idf-on-high-alert-for-2026-12-05",
-    "date": "2026-12-05",
-    "title": "IDF on high alert for Iranian attack amid missile threat",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1teXJVR05iN2phMFl4R0c4X1dFWkQ5c3R3RGhkWDBjRVc1aVNmN0JhLVJycnN2VHJiUTFUQ0NoMy1OZThkRWd5c3B5X2ZIN1B3aGNoMFduLWZacFpMTXJEdHNfUm9waV9tZkVQTEh3?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-05T20:00:17.533Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-pilot-rescued-after-us-fighter-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "description": "Via BBC. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZHBoUUF2Qlpzd2lBT0lKQXdzbW90UlBJTzlQclBDbUwwNVNFb2pGZk5MYWg0UWQ4TEV4bHZ4aWYxNEhqeG5RWmN3cXRpVUhTWklWRVlTVEZ3VWs?oc=5",
-    "source": "BBC",
-    "fetchedAt": "2026-12-05T20:00:17.533Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=CoAbbN0S2zI",
-        "label": "US pilot rescued, Gambia votes, heat storms create monster fires"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "CoAbbN0S2zI",
-      "title": "US pilot rescued, Gambia votes, heat storms create monster fires",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hormuz-disruption-has-cost-qatar-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "description": "Via CNBC. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMEJvN3FNQzZPWkp5QzkyOUtsa3pLbzlzdWpRbWR0YXRMY3VCWWZaX3V0VjVLV0JMN2g5Mjc1alJQSl80cGdydFp0OVhFMjlQWF80dGVNTHFiZDNhSVBZZDhKNm5USXZtUy1wcG11LTRlZS00dTJlTGJJZTJFUUtNQlNlSEo4eUNTVVE4WXl5LU1oSHBXWkw3TmxXLXY4ZXVtcUQw0gGoAUFVX3lxTE1xckEzZDhwZmZpX3NYM0NEbF9YWXQ5SFpiLTIzRlBsYjk2WGlRbDZZTFNENUtfYnA0WnZFUVRtcDZTbmFiR2pEaVp1d1NIMmp3Z3pDMFdKT0N4WkMyS0tPY200OGJQS2I1eGlRcnlrNnYtMHVoUU55WVZzaTFYTjZFVHpNdUZ5VTVxbnlCTVpfNzNaNUppYkJ5SDlsbm5YcWhic2FJXzA3MQ?oc=5",
-    "source": "CNBC",
-    "fetchedAt": "2026-12-05T20:00:17.534Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-may-reopen-strait-of-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-    "description": "Via The Guardian. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzBJWGhHenNITFF3cTRjbkRwRVNybm9KRFRwdWJXYVRfQWNtVlh3UlJMd21EOHZycjZqSHotVjdIV0xGcS1TSEd2Y01MdmJpQlQ5NXZtNzBrTFhJVVp2UGpLdGRqUTlNTllMOFlnUG1kSWlPYkllSVF4dkJ2dkF0cFFpeXZndmtLTXlzd0JfMXdjX3pxQnRNcXhEdF9GdTFWendpSy16cEZQTHhkVXRWdl9GV2FuUjZaNFBRVnNWQm9DMHl3?oc=5",
-    "source": "The Guardian",
-    "fetchedAt": "2026-12-05T20:00:17.534Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-whats-next-for-lebanon-could-2026-12-05",
-    "date": "2026-12-05",
-    "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdm1UQVJmRVBtSUJoYWtPYkVBZVVycnBudTRCTl82TkhGTG1xUkRnTlRpLUhDSnRoeE43bnpzS2pvQ0g5Q0tWUGFFN1J5ZkFJMUphTkhYME9rY2U2eXduMWt2RFhBTkREWjlQLV9nOWdXUHZfbGEyNW9QejNhRjZ6bjZONE5aMjZIcWhTZjZMMWYwWE5JSG8zY2UwVGRPczY2YlN6WFF4OETSAa4BQVVfeXFMTms4d1hIOFNYSXZ0eU5yV2pDUnBsZ2o2c29ZcHlTZU00ZkdONURNNzJpS25tTXpiUDNYeW50QkZ2LVpuVUdLYUtIdThZWVF6OW9ZUlJ5SWNwVTluZUdXdUZRQk5xeF82bV9YQndPeEQ5UjNVYUlUSlp0SkUwR1g4XzVPdllNbHNiWFBqdG1seUxmVFVxcHJ1cEFiVGpISUhaMnpzMDZiVmoyOXVvaUhB?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T20:00:17.535Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Z1TP_FqgzIA",
-        "label": "Protests continue in Lebanon as Hezbollah says it will not disarm"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "Z1TP_FqgzIA",
-      "title": "Protests continue in Lebanon as Hezbollah says it will not disarm",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-live-araghchi-says-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran war live: Araghchi says US achieved none of its goals in war with Iran",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLVQyazBMdUdqaWJJUHdCcEZpaVhVU2EwbTlBMnA5cmxuOEU3bktSTWQxdzdkcUU4RFZVRWk0aER1Yl8wWG1SMm1FRkRFaGFucG9qS2NvU1N5ZW44aW9tWE5yXzUwSjQ1VDBlVDk2QWtXUjJ6QVNBbVRKajdlU0xFLWVkZE81dFdGOUNacnRmQnRMYUhpaFcybEF1bVAyWGk0d0xlWk1FalFaandsdVBxX0w5S3NObHMwa2lxY9IBwgFBVV95cUxPRUtud3JzQ3loaXpSRGZqc1NrQkU4N2hwcUhqeC1MY3FGenR0X3pLTTFEaU1pbnFFeHRYa1Jid2hoa1djUFE5RTU1WnJRcHlhbWxaTVM3VTN2U3BPb0h0cnhISHVZbWRfNVZ6bjdSWThNanhDcDRnMk5xS2otdzNsOEx0bEp2OXJNd1VUazJ3c3ItNW1VSkpDWHd2ZUhLTWdPUkY2QkVNS1FremFlYXhkM2kyN1haWlNuTjI1ZXNyajhFQQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-05T20:00:17.535Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=acLCEOBGNmY",
-        "label": "Iran’s Foreign Minister Abbas Araghchi at Doha Forum: ‘The US has achieved none of its targets’"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "acLCEOBGNmY",
-      "title": "Iran’s Foreign Minister Abbas Araghchi at Doha Forum: ‘The US has achieved none of its targets’",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-supporters-block-beirut-roads-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Hezbollah supporters block Beirut roads and clash with Lebanese police over weapons case",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQckNicVFMUmx0Z3VIRFAydVF2bV9DMm9GS1F4ZjdpZ0YxUTlyS1ltZkg5S0lDUTYtQkd6OXFXS1dVOWt6dzdSN3lkbXpHdFM1cmt0bXFtelpCR1JzMEN4a0hmSzVaSzU2TFFSUzlfSk9FTjhLdDZSYy1MNkZtZkhJc3RKTDdoMXFkblI3Zi1iT1JRMTdlOGhDV1V3MnJmTzNzSm9URDNBVXNKVktfMDlFLXpYTlF0dWc?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-05T20:00:17.535Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=oj4X3rIfYqI",
-        "label": "Hezbollah supporters block roads in protest over disarmament"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "oj4X3rIfYqI",
-      "title": "Hezbollah supporters block roads in protest over disarmament",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-evades-hormuz-blockade-exporting-2026-12-05",
-    "date": "2026-12-05",
-    "title": "Iran evades Hormuz blockade exporting oil over land, sea, to UAE, Asia, Russia",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwSEtLV2FISGpQSVktMHRjb0NzMzQ0a3ZSM0Y5cWUzMnpqQlJYSUtBT091dnNwbEV6NFBRbWxEN1VCUGVrM2MwZWFxeDYzc3oxYVZZaENxMHBBNzF2dWhra3E0LTZVRzQzcFE?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-05T20:00:17.536Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-f16-jet-struck-by-2026-12-05",
-    "date": "2026-12-05",
-    "title": "US F-16 jet 'struck by a missile fired by another US jet,' Iran's top military command claims",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSnltX2I1YnY2djZzaHRFeHpQV0Z6QlZpN3ZDRTBXdHI0ei1nMElyT0R0eno5ZW1PWHlOUl9xSWU4Um15YVVQOUQwOEIzWU5hTFk4TUJiNXh2UjFvUTRTU2hLRjlPWHJxMDRhRU1yYzBnUUhNSmh5X2ROakZEVndIdi1iSDJsRjVkQXEwQ2FOdmNPbXgwV2xhMHk0YU55aEVocTFBOWhsYlY0enRIWVBhc01zbXQ5M3pMNzZMc2tveDQzQ3pSd1NTWlBHdw?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-05T20:00:17.536Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-fighter-jet-downed-over-2026-12-05",
-    "date": "2026-12-05",
-    "title": "US fighter jet downed over the Strait of Hormuz",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeldVWkZWa0N3b2JxdEtUSFAxQXp4WXVTYzdIZElwdXVmSGZFdHd1MXJBblRxUndnNHNjeUN2cEVkckVaN3FkdHJSZzhuRGZZQkd2VU1PY0g2NWRtZGpaYXNFRnFaMGs3cmF5S0htUmdya3pXTVJ3M1VwMUszNUp6YWVxUzB0cjZ0N05jdHh5UHkwb3owRjB5TEpB?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-05T20:00:17.536Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=YpyA_qWbZDA",
-        "label": "Nos journalistes racontent les printemps arabes - 20 ans de France 24 • FRANCE 24"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "YpyA_qWbZDA",
-      "title": "Nos journalistes racontent les printemps arabes - 20 ans de France 24 • FRANCE 24",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-f16-goes-down-near-2026-12-05",
-    "date": "2026-12-05",
-    "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
-    "description": "Via Axios. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WaFAzdFhZbElrSkhLSE9rck5FZnRmRE9XeURCVW5OWkhTWVVUd2FodFNfVzYzYTJBOTlDcDBEd1IzUk4weFlzYnJrdmI4YkNjbjMyQjBranF6a25fRmZ6ZlJyM2pLSWdYOUY4dw?oc=5",
-    "source": "Axios",
-    "fetchedAt": "2026-12-05T20:00:17.537Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=uIdD7TL9jmc",
-        "label": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "uIdD7TL9jmc",
-      "title": "Pilot of F-16 that went down is in 'great shape', Donald Trump says. #US #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-iran-war-live-saudi-iran-2026-12-06",
     "date": "2026-12-06",
     "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
@@ -4325,6 +3746,481 @@
     "lat": 15.369,
     "lng": 44.191,
     "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-usbacked-hezbollah-crackdown-makes-a-2026-12-10",
+    "date": "2026-12-10",
+    "title": "US-backed Hezbollah crackdown makes a showdown inevitable",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdFdpTGJYS0twcUZZRWlMUEM5WXE1VUlwSUV2U3p5bnVyOUh5Wm1WN09ROUpBRFhxeXpLa1RtbG9SejlzcngtQlVXcVdPSkp2azhWMHliaUMyR3A3Nmp2WFNXSG9ZeWZYX0pZUmR5dEV4bWEtRTdpQ3JmVTZYMDcwME9zTXFmakRGd2ExMQ?oc=5",
+    "source": "Middle East Eye",
+    "fetchedAt": "2026-12-10T13:32:37.259Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-netanyahu-out-eisenkot-in-what-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Netanyahu out, Eisenkot in: What changes for Iran?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUE0yLVhhY0JIU2RJalRGdXhDQ1dUZ25hdDM4LUxQcUJZaHBtaG9JTkpjQ2JMUzhvU0IxNjJVTFVYeEkzcS1WYzRlMnJJNDJzRktsWGFsRWNNRXFQcS1WSWJob21wTmhwSlVRZGhrTDFzbldWRms5NV9iSzdyRnhRVHBaZk5ORG5lU0poVHR4VlREaTjSAZgBQVVfeXFMTWN5NXg4cGNMQmJOZktaSU5pekZmdGg1YW1rcURhNkt0bF9raDVEUVJSRDVJUWRfS3Y4QUc0eHllTGwwT0NhZWp6dTZoZG1DUWNDTWUzWjB2V3F6bkduM1ViN0dXZzFmVkpoMHdNQ3Mzcm1waXVwbXRoZHBJYkYwOE5UbXowc29MMWdpdjN0a3Vvb1V1NVY2QnM?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-10T13:32:37.261Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=brk1CCHWlcM",
+        "label": "Israël : Netanyahu se mobilise contre le gouvernement Eisenkot • FRANCE 24"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "brk1CCHWlcM",
+      "title": "Israël : Netanyahu se mobilise contre le gouvernement Eisenkot • FRANCE 24",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-irans-army-says-us-strengthening-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Iran’s army says US strengthening its military presence in the region",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYi1mUnB2TTZyS3FiSUJPQUROTE16QWw0NWN2eWZUNG5yVzRRaXBhbnMxX2N1b2FyVFFnU3dZMWwwS00xTzJaT3hNSXhGMDB5TzJWSmNiekpDWE9HVGtKWTZwT3hFWGNuMm1OdG1jdWhOVmZ6T3VkSExjNFJFa1MzTUVYWi1xSXJEaDc0bmxaUVdWNVpXVVJPOHBjSEtkbFlnZjJBaVlocF9MNEdNLWhMclRLRWtBTGN0Q01JcQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-10T13:32:37.261Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-days-before-iran-war-centcom-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "humanitarian",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3BTUUtQcGxmVmFla1FrWk9IRUV6UU0wZUVqQWxKSFFmWWUtUlljcVk5Z3N0WW5OLXVrTXZTYTYteFFUWnBBdnJ0SkRCVG81ZU9iQXpDUExZMVJrS3FWTmRjcGZPMlhYRG1XXzUteXltT1BCRnBBOTlWa1B6Zk1ZYjdlUEs2eVVQYlhmSzZ0eGh6dXNvbTM5SHFvMzBIWnBrZDZRZGRfdkVRYWvSAbABQVVfeXFMTlNONHNBUWJyelFaSnpDd1lUR2xmaHc2X2JzamRQV3g1RzJINjVSNzdvNkFsSmRRWTRGQW4xMmVNaDFQSFg4VlppRTVpdzF0ZTFoS0kzZU5ESkVROUNtaDBnQVJvMERyYmhaN0h6cUdhY1d2dlVsZWV4NDBsMmFZOFVvSlRncnJEa1BpTi1BWE5aOXFLdW5xSmRwYW96UnpKb2xqTkoxZkhObnllcnZ6dDc?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-10T13:32:37.262Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-japan-deepens-middle-east-oil-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Japan deepens Middle East oil ties despite Iran war risks",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEtkbUlQa2NseEFUNnJxNGhfWHlSMjMyampIZFp3d054dWxyX09kd1UzUnRfWlQybzRtTHQxX21Vc3pydkJodUhXVUhMbk9UTWtnR045ZE1VTnlvRXp5cUZkWjRpQ2V2X2RLM0R5Z2tEZkxIWUxKZXJTOEl4ZUdmZ1JRNmV2dXJLT2JTVDllbk1MbVdheUFsLUhoNi12SWFtZ2lGZF9uMlUxdGMyelE?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-10T13:32:37.262Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-f16-loss-highlights-mounting-risks-2026-12-10",
+    "date": "2026-12-10",
+    "title": "F-16 loss highlights mounting risks in crowded skies over Strait of Hormuz, US officials say",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHA5bms3WTRPTkIwTlVncmRwN1h5UlFVc0gxbTZUSkp2QmVGV3FSNHNING0wS3ZkdnYwa2tfdHloY1pCU2pZeWhkVy1rclZRQ0d1Ump4STV5ZGZNZUo0Vm1PUWE1ZTYyU2tqOE5WaGlVajdqWmRwaFIydXN4YmVQa2xDdkxwNy0wMm1sVkN2dVdOdkl2?oc=5",
+    "source": "CNN",
+    "fetchedAt": "2026-12-10T13:32:37.263Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=e5QanwF4-fM",
+        "label": "Police say AI is hunting for evidence and protecting the vulnerable. What are the risks? | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "e5QanwF4-fM",
+      "title": "Police say AI is hunting for evidence and protecting the vulnerable. What are the risks? | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-lebanon-to-resume-talks-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Israel, Lebanon to resume talks on Hezbollah disarmament, IDF withdrawal",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hNjl0clZuZ243Zy1Ya0NnaV9IaFlzZTJjZnI2U0xRcG41TXAzcVVSdVUya080ODhDYzU4U2xGY1FFYzY2MUpCUElXbl82V3prdnNqbHJUcXd4dTlG?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-10T13:32:37.264Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-more-oil-tankers-appear-reluctant-2026-12-10",
+    "date": "2026-12-10",
+    "title": "More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz",
+    "description": "Via Bloomberg.com. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFo3U2ZxUkJxakIteUVXajZEalZCVTBtWEZwMUJqbFozbXphX2ppSmtQYmhHYWhXQWY5VDdDa2R4VGZWcVNXckVJYXV3eEl2U3hvRG5wZXdEV1JJWGF0TUoxMDZ1ZHZTZjB0ejR6Z2pPMERyTHp1bWpPOHA1RDdFUkp3OFlIUjIyLWMweFdPZk9LWkZwOF9aS0w0VUNXU2N6OHYyMXRaZ0h6UW9uVnB1UmJqZm5UQQ?oc=5",
+    "source": "Bloomberg.com",
+    "fetchedAt": "2026-12-10T13:32:37.264Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-the-challenges-awaiting-israels-eisenkot-2026-12-10",
+    "date": "2026-12-10",
+    "title": "The challenges awaiting Israel's Eisenkot if he ousts Netanyahu",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-10T13:32:37.265Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=brk1CCHWlcM",
+        "label": "Israël : Netanyahu se mobilise contre le gouvernement Eisenkot • FRANCE 24"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "brk1CCHWlcM",
+      "title": "Israël : Netanyahu se mobilise contre le gouvernement Eisenkot • FRANCE 24",
+      "confidence": "auto"
+    },
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-centcom-chief-warned-trumps-aides-2026-12-10",
+    "date": "2026-12-10",
+    "title": "CENTCOM chief warned Trump's aides Israeli-backed uprising in Iran unlikely to succeed - report",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "humanitarian",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zY2dwcjVHYWlUSlAzRGRfQjR0V0xWNzRZUkdfcnExdDJDTVp2TDlHNWxDV2NvcHBKenpPRkVpVHB1TVdycUw3OEFYQ29HVU1TcmFOUEQ1UjZvV0ZyaEw1dVpWaW40ZmlURWc?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-10T13:32:37.265Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lives-are-like-hell-gazas-2026-12-10",
+    "date": "2026-12-10",
+    "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX3RrUF9IYWkzalNCWjBYaEhaTGkxUkd6T0R5UHRzWDU4UUlvQm9JQ0dndEh2cWhZTWJocU02enF6UDV0UlF6Mk5ocEtDRHZOMWlhaENvdkdLSFR4eTIwMlV4VGpPVk1hMV9JT3h0aHp3LTVxUTNsczlwNzZZNjkzeVB5aU5BczBqVFJvOTVlVmZ4WHUtQ3VDXzR6Nl9xUEw4MUsyNEZsOGppRl9VU0xBelJR0gG3AUFVX3lxTE5zVmJKSFRLcWVYaEpGMHl6MFpMaW9pRVM1S1hnZzN4Qko4cTNkbEZGZkNBazR5bWs1VGdTTUlGbEgzVVRiRDJpQ0RrTmFpTXRRbHhpNjRhXzZJUlNNRWJ1QXZTN2VhcV8yOVZzUmRZZXhZeEhPOXZRSUZHQTFsUVpuSDdzWms2NnhzLUJzMUx6cTlBc3R0WFdCTDdYTG4tYmJmVTBEYWJMTVZ6VWhWVmZvMF9nU21MVQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-10T13:32:37.265Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-netanyahus-departure-offers-israel-chance-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Netanyahu's departure offers Israel chance to reset ties with Democrats",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41RGVzekxGUHRjNlUzRVA1cjVfbl94TGY2NlBaeXhpUU9JWG5wSjZTaGhyaFRROVBHaXk1alpoZmJkRG5jNHphcTlqZWZybmNlUGUzdV9tc3JEdEZaQlFreDgwNkU?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-10T13:32:37.266Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-is-lebanons-political-system-reaching-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Is Lebanon’s political system reaching breaking point?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1B3Q1ZPZlpJQW5jOFEzaU13U0dGdzZCOFlPTmpFOUE1ZGJQS0xBVHNROVUydTJVSUtLV0ZrX0FpY0pnX3RQRW1VeWc4RDZiZ0czcHVCNnpadm1icHROV1lBVmZnWU5tVmtRU1ctVVkyLVBtOHFaWXF5U2xlZVYyT1dEUmNNMElSX2dkMFBkRjBJeDd0TlJrM29HY2RxSFXSAaQBQVVfeXFMUEJrMnF4eDBCR01hTEdXeGpaTWE1S3NsTmpNNGFGSlZ6R290LUtJUnBaVWV6eC1VTVhGVEw3bDZ3ZGppM2xHRllJcVpRazM3U2VxODVvVEw2Nk1UMUoyZHczUUVreE9EWnBwWUI1VXdVV0VrbVgxendZOUU5M2NTZjkyOUotYklhTWZKeFZxc0Vza0JTSktDVUpKb1M3MW5JVEppNkI?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-10T13:32:37.266Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-why-the-power-struggle-between-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Why the power struggle between Lebanon's government and Hezbollah is intensifying",
+    "description": "Via The Washington Post. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQczVGZVBnMXo5M1FYdmJyS0NkZTlJdUxGWGZaaUE5Y1RjSm12V2t0VlZLbko3bjJuTkh4dUtENS1Nb0d0eVdZYVR4MW16M3dIYkFZLWk4ZE8tUUttbmxWRHFIeWhQRXJ4ZEQ3Y0pNckdQQktqd1pWbXVqbk94SkhMVUZOSFVHQklCczlzYTE1YnVkYjcwTUd4OENtYzFJRTd2RlNDVVlJZHV4cUd2aVBtald6ZVd0cDJ6STR6TThYZ0p3b1kwZi1iSHB3?oc=5",
+    "source": "The Washington Post",
+    "fetchedAt": "2026-12-10T13:32:37.266Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-half-country-iranazerbaijan-ties-sour-2026-12-10",
+    "date": "2026-12-10",
+    "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFlHcktwenZ3VjVidnY0TmJuc0FidW1jOWNrSm5RX0RMNVJlTzdpY2tCUmw5OGozaWY1dE0zVlVHbU1hb3dfdm5scDFYcUV0dTkyYXBkYXhMbzlHMF82MERTUEVmemZpUjBYRmlmZ2Vrai1TSjhWNFlUcnFBRHBHRFViOWtwcUwxSFl6NHc0ZThYcjJoLUloaWswOF9oMmp1VGhac1JaTWhkb25hUVM3NkdLUC1uQmfSAbwBQVVfeXFMUHpjV1czSkU4djFDRXIydGdydl9oMEZjS2w0WFhkVzZxTXN2em15OHZvdlkyR3Q5Sm02SFI2b1RTX2hObl81a2IwTzFlYUxzaWhmMmo0MXZRcS1zV0ZOdkNBV0pfV0U4MHFITmpuQVJOX0RqbGpSVTItQ0ZaYlQwdXpoWHI5WHIza2loUVhBUnpJWkVlNGxhSlBaZHZiRngtRWNrZWFPc1dKbDZqOVlVTDlKbXBuS3NIQTJUbFQ?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-10T13:32:37.267Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-the-uss-economic-war-is-2026-12-10",
+    "date": "2026-12-10",
+    "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNXzBFY2JXU2ZQYngtNW41ek9fZEgtZVM3VFdtNDIwaUxjMk1ENmVTWUloX0hURUN0SUhrYUlralhzYm9wVDhsOVJiMzNQaktTRFdOeWo0S2pFMzFNT3pES0RqMDVZT1hkV3hwWHplMFB6bkMtZ0ZpUlJkbmkyb2haM3dIcV9aMEl6VUhMT0lZaw?oc=5",
+    "source": "The New York Times",
+    "fetchedAt": "2026-12-10T13:32:37.267Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-cant-stop-the-oil-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want",
+    "description": "Via Bloomberg.com. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGNIRWQ1S1pLMGItSUdaVTZ2WnZER3lyR2h2TUdZLU0xcWNTMnF0ZVpiMmx0dGtkOTFUMUcyUWRENHg2MDVKTHV3enhQdmppM3I0YjBaODdBOXB2U1NCR2Q0NnpDTUlscjk3RGVRbUZwR2p6V2trU2EwQTRuZGktSHFsV29BNzc5X3lPVWRORnplN0NZN1FEZVJlNzJBR0hURTZ1Yy1XN05vbEVRZG1J?oc=5",
+    "source": "Bloomberg.com",
+    "fetchedAt": "2026-12-10T13:32:37.267Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZVnq-GsKSGA",
+        "label": "Vladimir Putin Q&A: Russians want to know when the Ukraine war will end"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ZVnq-GsKSGA",
+      "title": "Vladimir Putin Q&A: Russians want to know when the Ukraine war will end",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-idf-raids-home-of-slain-2026-12-10",
+    "date": "2026-12-10",
+    "title": "IDF raids home of slain Hezbollah Aziz Unit commander in southern Lebanon",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vTXBvcGFQVjZzc3ltSUFBOGpTLS15WkxueUU2VzIxUXdBeTVHQy1iTGxGeVAyQjBTRG9jYk55OFRTcXp5ZF9DX09ZSjR1LS15RUdwOE84dlZ1eHE0cHpoOWhaM2djR2JoX1NJT0VB?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-10T13:32:37.268Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-us-cannot-bring-troops-back-2026-12-10",
+    "date": "2026-12-10",
+    "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zYnM3WDBNei1QcUVhc3g1QUlPOVFZcmc1UGxEN0hadFVTQlFBbWUzSkdNanpHVHpkSWczZG95T1YtS1gwX3hmZTRHZlc4VFZfaHpxUU5Yc3d3SGxraFkzYU5fbU9IQ3BqMUtpV21n0gFzQVVfeXFMT05jTE9TT1JmcTc0SWxOWEI5X05EajNVRXNDTUlTWEM1cGRteGQ0VU5xRWZSSWdqOEc1YUVmMW1DQ2FDbU41S2tCTC1hU0x5REJweVVRS09HbGFFZHJpMmEwUE5UaTB5Yk1OWTdTU05ZMGtWMA?oc=5",
+    "source": "CNBC",
+    "fetchedAt": "2026-12-10T13:32:37.268Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-democrats-introduce-ndaa-amendment-to-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Democrats introduce NDAA amendment to restrict funding for Trump's military operations against Iran",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONzgwa1ZwT3dQZE1wLXd5NmQ2TGoyMmJwS0tDN053ZTdWUjRZQmRxN1lSQ3FNZnNsd2hCQWhWazF4ZkdVcWxSdzZFaG1fMnA0UGNlaGtVZDMwM3lfQ3FVdXR4QVM1OGxwcFY2RjlpRXRkNDZnQk44S053UlVHZGtNN2hPaEJMWGw1eFZ6TVhrWTFqSy1vYmNZQ19qdkxBNEVFLWlabHlPTmdSNkhFZ19Rdm1CZGRlWkhYWVNpamFUUTU5dTR2alRNaGQzUmliWnNxMmc?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-10T13:32:37.268Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-days-before-war-with-iran-2026-12-10",
+    "date": "2026-12-10",
+    "title": "Days before war with Iran, CENTCOM chief warned 'more rigorous planning' was required -- NYT",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUV0cHdCNC14ODlQeE5EUEZ5YUsycWViMU55SF9aNjEyTWR4Q1VhV2lHVTFnRy1FTGFlU2FzV1RYSTF4eVc0Mks5Wi1iaFJ2TGgycGFFTHNFaklocGNyeG5EcktRNFQyTVVuVUVGTFZnZ25xMWthNnhZUERwNWxqYTY0NkFScnVOZFU5TnNTWExPQXhnaFd3Q2JtUnFMZkJmZ0tOY3NsbVU4NWNLMkxzU3hoY2J0c2gwYjlldi1jc1F0aUVHWG81Z2YwU2w?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-10T13:32:37.269Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-us-democrats-vowed-to-end-2026-12-10",
+    "date": "2026-12-10",
+    "title": "US Democrats vowed to end the Iran war. Is now their time?",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1ZaakVnWGZ1TEdIbjZTaGx1d08yaUo3WDg2WUhhbThnUVNXNG9yOHRwLWx4RjFneHRIY0VMSHIzT1VmV3pEMmFtRXFPUnU3VHN3STFWWk11SlBQSGlrSkRqbGgzc25ybXNROFV0RkJpVGhJY3NCSldZM1lITEE5X0hod2lxZlZqUXRNellzWVdDX2l2TU9oOUZNc3NXM0s2NWUyRG91bFc?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-10T13:32:37.269Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZVnq-GsKSGA",
+        "label": "Vladimir Putin Q&A: Russians want to know when the Ukraine war will end"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ZVnq-GsKSGA",
+      "title": "Vladimir Putin Q&A: Russians want to know when the Ukraine war will end",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-top-commander-pushed-for-more-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Top Commander Pushed for More Planning in Secret Message Before War",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ibmg1YXpaS01aTFdCM21Dd1NUcjNhU0UyMkRaSnhidFk5WG1iWmlrWWFuU1dSSFE1eVZZUUp0YW9kMjUyc3ZudlBUbXloWkluay04aWFOZkNlZFJSZGJUSWxiY0E0d1R6QUQxa0VTOGNKLUU?oc=5",
+    "source": "The New York Times",
+    "fetchedAt": "2026-12-10T13:32:37.269Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 29.5,
+    "lng": 48.5,
+    "zoom": 5,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-congress-drops-plan-to-merge-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Congress drops plan to merge US and Israeli military elements, with caveats",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd2V3ZmdweFFKM3RMSWpubDFvOEZ2ZjBSRTVzSVNOdzJuUVpHZG5yWWVMSDZZazg4aVhQT0dJMHZGZXJwSzBxT0QxTWhIYkliWlZjc3FyWWF6ckVLZVplUnFlMEJtRElRcm1LWUd0V1IzVWdtS3JxTGhzc0ZaYWRCSU15TWhCd1Ewa0Q3N3hsM295dEFyVmJZZ25LYVI3cE9vRjlLRXItOA?oc=5",
+    "source": "Middle East Eye",
+    "fetchedAt": "2026-12-10T13:32:37.270Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-army-kills-4-palestinians-2026-12-09",
+    "date": "2026-12-09",
+    "title": "Israeli army kills 4 Palestinians, including child, in Gaza in new violations of ceasefire",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkowamdvS2xQbW83WEc1ZkYxRlI2SjBuLXFLMmxnaVpwM09HVGIxM2NDRUp1dmtaVm9td1hPN0hJaGpEOVFQM1dlb0RqVzJHMVZFcXZjcGw2NFBXQTM4cVdxamt3dXBqZS1vMnk1RmJGOFhVWDRzYlpSdFNHY3JieWhYenh0ek01c2lHRHM4LUxnY25iTmZJWVdkNkswOE0zWnZBR1I3cjhGazJ1aWhDY2p3cUhCMXJvamgxMlB3QkJlTjIxQ052endudGpCdw?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-10T13:32:37.270Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
     "casualties": null,
     "status": "published"
   }
