@@ -52,3 +52,7 @@ next-env.d.ts
 
 # Sentry Config File
 .env.sentry-build-plugin
+
+# Python cache
+__pycache__/
+*.py[cod]
