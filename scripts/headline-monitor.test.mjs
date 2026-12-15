@@ -171,16 +171,21 @@ describe('event ids and geocoding', () => {
 });
 
 describe('trusted source gate', () => {
-  it('accepts major outlets by source or fallback title', () => {
+  it('accepts only recognized canonical outlet names in source', () => {
     expect(isTrustedSource('Reuters', 'anything')).toBe(true);
     expect(isTrustedSource('The Guardian', 'oil update')).toBe(true);
     expect(isTrustedSource('WSJ', 'oil update')).toBe(true);
     expect(isTrustedSource('Haaretz', 'briefing')).toBe(true);
     expect(isTrustedSource('Anadolu Ajansı', 'dispatch')).toBe(true);
-    expect(isTrustedSource('', 'report says - BBC')).toBe(true);
   });
 
-  it('rejects unknown sources even if headline quotes a trusted outlet', () => {
+  it('rejects empty, lookalike, or headline-only outlet names', () => {
+    expect(isTrustedSource('', 'report says - BBC')).toBe(false);
+    expect(isTrustedSource('', 'Headlines via Reuters')).toBe(false);
+    expect(isTrustedSource('Not Reuters', 'oil update')).toBe(false);
+    expect(isTrustedSource('Space News', 'oil update')).toBe(false);
+    expect(isTrustedSource('Local Press', 'oil update')).toBe(false);
+    expect(isTrustedSource('Guardian', 'oil update')).toBe(false);
     expect(isTrustedSource('Random Blog', 'a story')).toBe(false);
     expect(isTrustedSource('The Sunday Guardian', 'report')).toBe(false);
     expect(isTrustedSource('Random Blog', 'Reuters reports oil spike')).toBe(
@@ -311,17 +316,39 @@ describe('YouTube corpus matching', () => {
     expect(fallback).not.toHaveBeenCalled();
   });
 
-  it('uses legacy YouTube search fallback only when the RSS corpus is empty', async () => {
-    const fallback = vi.fn(async () => [
+  it('requires distinct shared tokens and rejects repeated single-word matches', () => {
+    expect(
+      matchFromCorpus('Oil demand outlook shifts', [
+        { videoId: 'dup11111111', title: 'Oil oil oil surge' }
+      ])
+    ).toBeNull();
+  });
+
+  it('validates legacy YouTube search fallback hits against headline tokens and rejects weak matches', async () => {
+    const weakFallback = vi.fn(async () => [
       { videoId: 'zzz99999999', title: 'Fallback', url: 'https://youtu.be/zzz' }
     ]);
-    const match = await findVideoForHeadline(
+    const rejected = await findVideoForHeadline(
       'Missile strike hits Ras Tanura',
       [],
-      fallback
+      weakFallback
     );
-    expect(match?.videoId).toBe('zzz99999999');
-    expect(fallback).toHaveBeenCalledTimes(1);
+    expect(rejected).toBeNull();
+    expect(weakFallback).toHaveBeenCalledTimes(1);
+
+    const strongFallback = vi.fn(async () => [
+      {
+        videoId: 'good1111111',
+        title: 'Missile strike damages Ras Tanura refinery',
+        url: 'https://youtu.be/good1111111'
+      }
+    ]);
+    const accepted = await findVideoForHeadline(
+      'Missile strike hits Ras Tanura',
+      [],
+      strongFallback
+    );
+    expect(accepted?.videoId).toBe('good1111111');
   });
 });
 

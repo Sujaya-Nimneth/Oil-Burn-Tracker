@@ -57,8 +57,64 @@ const SHOULD_PUBLISH =
   PROMOTE_ONLY || ARGS.has('--publish') || !ARGS.has('--drafts-only');
 const PROMOTE_DRAFTS = PROMOTE_ONLY || ARGS.has('--promote-drafts');
 
-const TRUSTED_SOURCE_PATTERN =
-  /reuters|associated press|\bap\b|ap news|bbc|al jazeera|\bthe guardian\b|guardian\.co\.uk|cnn|france 24|bloomberg|cnbc|new york times|washington post|wall street journal|\bwsj\b|un news|pbs|npr|financial times|economist|times of israel|haaretz|jerusalem post|middle east eye|anadolu|le monde|al-monitor|al monitor|politico|foreign policy|axios|cbs news|abc news|nbc news|sky news|dw\.com|deutsche welle|euronews/i;
+const TRUSTED_OUTLETS = new Set([
+  'reuters',
+  'associated press',
+  'ap',
+  'ap news',
+  'bbc',
+  'bbc news',
+  'al jazeera',
+  'al jazeera english',
+  'the guardian',
+  'guardian.co.uk',
+  'theguardian.com',
+  'cnn',
+  'france 24',
+  'bloomberg',
+  'bloomberg news',
+  'cnbc',
+  'the new york times',
+  'new york times',
+  'the washington post',
+  'washington post',
+  'the wall street journal',
+  'wall street journal',
+  'wsj',
+  'un news',
+  'pbs',
+  'pbs news',
+  'pbs newshour',
+  'npr',
+  'financial times',
+  'the economist',
+  'economist',
+  'times of israel',
+  'the times of israel',
+  'haaretz',
+  'jerusalem post',
+  'the jerusalem post',
+  'middle east eye',
+  'anadolu',
+  'anadolu agency',
+  'anadolu ajansi',
+  'anadolu ajansı',
+  'le monde',
+  'al-monitor',
+  'al monitor',
+  'politico',
+  'foreign policy',
+  'axios',
+  'cbs news',
+  'abc news',
+  'nbc news',
+  'sky news',
+  'dw',
+  'dw news',
+  'dw.com',
+  'deutsche welle',
+  'euronews'
+]);
 
 // ── Search queries for Google News RSS ──
 const NEWS_QUERIES = [
@@ -557,11 +613,11 @@ function matchFromCorpus(headline, corpus) {
   let best = null;
   let bestHits = 0;
   for (const video of corpus) {
-    const titleTokens = tokenize(video.title);
+    const titleTokens = new Set(tokenize(video.title || ''));
     let hits = 0;
     for (const w of titleTokens) if (headlineTokens.has(w)) hits++;
-    // Require at least two significant shared tokens so unrelated
-    // same-topic videos don't attach to every headline
+    // Require at least two distinct significant shared tokens so repeated
+    // single words or unrelated same-topic videos don't attach
     if (hits >= 2 && hits > bestHits) {
       bestHits = hits;
       best = video;
@@ -643,7 +699,9 @@ async function findVideoForHeadline(
     .join(' ');
 
   const results = await fallbackSearch(searchQuery);
-  if (results.length > 0) return results[0];
+  if (results.length > 0) {
+    return matchFromCorpus(headline, results);
+  }
   return null;
 }
 
@@ -669,11 +727,14 @@ function cleanHeadlineTitle(title, source = '') {
   return cleaned.trim();
 }
 
-function isTrustedSource(source = '', title = '') {
-  const outlet = source.trim();
-  // When an explicit RSS <source> exists, judge only that outlet so aggregator
-  // titles mentioning "Reuters says..." cannot spoof trusted status.
-  return TRUSTED_SOURCE_PATTERN.test(outlet || title);
+function isTrustedSource(source = '') {
+  const outlet = String(source || '')
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .replace(/[.,;:]+$/, '');
+  if (!outlet) return false;
+  return TRUSTED_OUTLETS.has(outlet);
 }
 
 /**

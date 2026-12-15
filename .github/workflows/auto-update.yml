@@ -70,7 +70,8 @@ jobs:
             public/firms-latest.json \
             scripts/draft-events.json \
             scripts/seen-headlines.json \
-            scripts/youtube-latest.json
+            scripts/youtube-latest.json \
+            scripts/daily-market-inputs.json
           if git diff --cached --quiet; then
             echo "No data changes to commit."
             exit 0

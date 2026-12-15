@@ -171,59 +171,64 @@ function daysSince(from, to) {
   );
 }
 
-// Keep daily resolution for acute window (<= Apr 14) and recent 14 days,
-// and weekly checkpoints for intermediate months so JSON files stay compact.
-function shouldEmitCheckpoint(date, today) {
-  if (date <= '2026-04-14' || date === today) return true;
-  const daysToToday = daysSince(date, today);
-  if (daysToToday <= 14) return true;
+// Keep daily resolution for acute window (<= Apr 14) and from Nov 1 onward,
+// plus deterministic weekly checkpoints in between. Fixed schedule guarantees
+// earlier finalized dates are never retroactively dropped as `today` advances.
+function shouldEmitCheckpoint(date, _today) {
+  if (date <= '2026-04-14' || date >= '2026-11-01') return true;
   const daysFromBaseline = daysSince('2026-03-27', date);
   return daysFromBaseline % 7 === 0;
 }
 
 // ═══ CONSUMER IMPACT GENERATOR ═══
-// Mean-reverting random walk from last curated data point.
+// Causal state-space evolution using only inputs known on or before each date.
 
-const LIVE_BLEND_WINDOW_DAYS = 14;
-const PHASE3_STATIC_OIL = 88;
-const PHASE3_STATIC_NATGAS = 4.5;
+const MODEL_VERSION = 'obt-macro-v2';
 
 /**
- * Smoothly blend live commodity quotes across the trailing window ending on
- * `today` so Phase 3 transitions smoothly toward live prices instead of
- * creating a single-day sawtooth spike on `today`.
+ * Resolve commodity market inputs strictly causally for `date`:
+ * - Uses archived dated input `inputsByDate[date]` if present.
+ * - Uses live spot quote `livePrices` ONLY when `date === today`.
+ * - Never blends future/today quotes backward onto earlier historical dates.
  */
-function blendLivePrices(date, today, livePrices = {}) {
-  if (!livePrices || (!livePrices.brent && !livePrices.natGas)) return {};
-  if (date <= '2026-07-31') return {};
-  const daysToToday = daysSince(date, today);
-  if (daysToToday < 0 || daysToToday >= LIVE_BLEND_WINDOW_DAYS) return {};
+function resolveCausalMarketInput(
+  date,
+  { inputsByDate = {}, livePrices = {}, today = '' } = {}
+) {
+  const dated = inputsByDate && inputsByDate[date];
+  if (dated && (dated.brent || dated.natGas)) {
+    return {
+      ...(typeof dated.brent === 'number' && dated.brent > 0
+        ? { brent: Math.round(dated.brent * 100) / 100 }
+        : {}),
+      ...(typeof dated.natGas === 'number' && dated.natGas > 0
+        ? { natGas: Math.round(dated.natGas * 100) / 100 }
+        : {}),
+      isLiveSource: true
+    };
+  }
 
-  const weight = 1 - daysToToday / LIVE_BLEND_WINDOW_DAYS;
-  return {
-    ...(typeof livePrices.brent === 'number' && livePrices.brent > 0
-      ? {
-          brent:
-            Math.round(
-              (PHASE3_STATIC_OIL * (1 - weight) + livePrices.brent * weight) *
-                100
-            ) / 100
-        }
-      : {}),
-    ...(typeof livePrices.natGas === 'number' && livePrices.natGas > 0
-      ? {
-          natGas:
-            Math.round(
-              (PHASE3_STATIC_NATGAS * (1 - weight) +
-                livePrices.natGas * weight) *
-                100
-            ) / 100
-        }
-      : {})
-  };
+  if (date === today && livePrices && (livePrices.brent || livePrices.natGas)) {
+    return {
+      ...(typeof livePrices.brent === 'number' && livePrices.brent > 0
+        ? { brent: Math.round(livePrices.brent * 100) / 100 }
+        : {}),
+      ...(typeof livePrices.natGas === 'number' && livePrices.natGas > 0
+        ? { natGas: Math.round(livePrices.natGas * 100) / 100 }
+        : {}),
+      isLiveSource: true
+    };
+  }
+
+  return { isLiveSource: false };
 }
 
-function generateConsumerImpact(days, today, livePrices = {}) {
+function generateConsumerImpact(
+  days,
+  today,
+  livePrices = {},
+  marketInputs = null
+) {
   const b = CONSUMER_BASELINE;
   let oil = b.oilPriceBbl;
   let gas = b.gasPriceGallon;
@@ -232,22 +237,29 @@ function generateConsumerImpact(days, today, livePrices = {}) {
   let shipping = b.shippingSurchargePct;
   let delay = b.deliveryDelayDays;
 
+  const modelVersion = marketInputs?.modelVersion || MODEL_VERSION;
+  const inputsByDate = marketInputs?.inputsByDate || {};
+  const revisions = marketInputs?.revisions || {};
   const results = [];
 
   for (const date of days) {
-    const blendedLive = blendLivePrices(date, today, livePrices);
-    const hasBlendedLive = Boolean(blendedLive.brent || blendedLive.natGas);
-    const t = getPhaseTargets(date, blendedLive);
+    const causalInput = resolveCausalMarketInput(date, {
+      inputsByDate,
+      livePrices,
+      today
+    });
+    const hasLiveInput = Boolean(causalInput.brent || causalInput.natGas);
+    const t = getPhaseTargets(date, causalInput);
     const r1 = seededRandom(dateHash(date));
     const r2 = seededRandom(dateHash(date) + 1);
     const r3 = seededRandom(dateHash(date) + 2);
 
-    // Oil: mean-reverting with daily volatility ±$2.5 (faster pull when tracking live feed)
-    const oilPull = hasBlendedLive ? 0.25 : 0.12;
+    // Oil: mean-reverting with daily volatility ±$2.5 (faster pull when dated quote exists)
+    const oilPull = hasLiveInput ? 0.35 : 0.12;
     oil += (t.oilTarget - oil) * oilPull + (r1 - 0.5) * 5;
     oil = Math.max(75, Math.min(140, Math.round(oil)));
 
-    // Gas: tracks oil with 3-5 day lag
+    // Gas: tracks oil with lag
     const gasEquilibrium = oil * 0.028 + 1.08;
     gas += (gasEquilibrium - gas) * 0.15 + (r2 - 0.5) * 0.04;
     gas = Math.max(2.9, Math.min(6.0, Math.round(gas * 100) / 100));
@@ -257,7 +269,7 @@ function generateConsumerImpact(days, today, livePrices = {}) {
     grocery = Math.max(3, Math.min(10, Math.round(grocery * 10) / 10));
 
     // Natural gas: mean-reverting
-    const natGasPull = blendedLive.natGas ? 0.22 : 0.1;
+    const natGasPull = causalInput.natGas ? 0.3 : 0.1;
     natGas += (t.natGasTarget - natGas) * natGasPull + (r1 - 0.5) * 0.35;
     natGas = Math.max(2.8, Math.min(15, Math.round(natGas * 10) / 10));
 
@@ -278,6 +290,7 @@ function generateConsumerImpact(days, today, livePrices = {}) {
     const shippingImpact = Math.round(shipping * 0.15); // Delivery cost pass-through
     const totalExtra =
       gasExtra + groceryExtra + Math.max(0, utilityExtra) + shippingImpact;
+    const revisionEntry = revisions[date];
 
     results.push({
       date,
@@ -291,10 +304,11 @@ function generateConsumerImpact(days, today, livePrices = {}) {
       deliveryDelayDays: delay,
       totalMonthlyExtra: Math.max(0, totalExtra),
       headline: `Oil ~$${oil}/bbl, gas ~$${gas.toFixed(2)}/gal — ${t.phaseLabel}.`,
-      source:
-        date === today && livePrices.brent
-          ? 'Live market feed (Brent/Henry Hub) + OBT household impact model'
-          : '[OBT phase-calibrated trend model]'
+      source: causalInput.isLiveSource
+        ? 'Dated market quote (Brent/Henry Hub) + OBT household impact model'
+        : '[OBT phase-calibrated trend model]',
+      modelVersion,
+      ...(revisionEntry?.reason ? { revisionReason: revisionEntry.reason } : {})
     });
   }
 
@@ -411,6 +425,7 @@ async function main() {
     'src/features/timeline/data/auto-war-costs.json'
   );
   const statsPath = path.join(ROOT, 'public/auto-daily-stats.json');
+  const inputsPath = path.join(ROOT, 'scripts/daily-market-inputs.json');
 
   // Validate existing artifacts (never overwrite unreadable/directory paths)
   const existingConsumer = readJsonStrict(consumerPath, {
@@ -428,14 +443,51 @@ async function main() {
     defaultValue: [],
     assertShape: Array.isArray
   });
+  const marketInputs = readJsonStrict(inputsPath, {
+    allowMissing: true,
+    defaultValue: {
+      schemaVersion: 1,
+      modelVersion: MODEL_VERSION,
+      inputsByDate: {},
+      revisions: {}
+    },
+    assertShape: (d) =>
+      Boolean(
+        d &&
+        typeof d === 'object' &&
+        d.inputsByDate &&
+        typeof d.inputsByDate === 'object'
+      )
+  });
   const lastConsumerDate = existingConsumer.at(-1)?.date ?? 'none';
   console.log(`  Last recorded consumer checkpoint: ${lastConsumerDate}`);
 
   const livePrices = await fetchLiveCommodities();
+  let marketInputsUpdated = false;
+  if (
+    (livePrices.brent || livePrices.natGas) &&
+    !marketInputs.inputsByDate[today]
+  ) {
+    marketInputs.inputsByDate[today] = {
+      ...(typeof livePrices.brent === 'number' && livePrices.brent > 0
+        ? { brent: Math.round(livePrices.brent * 100) / 100 }
+        : {}),
+      ...(typeof livePrices.natGas === 'number' && livePrices.natGas > 0
+        ? { natGas: Math.round(livePrices.natGas * 100) / 100 }
+        : {}),
+      source: 'Yahoo Finance (BZ=F/NG=F)'
+    };
+    marketInputsUpdated = true;
+  }
 
   // Generate complete batch in memory before staging
   const consumerDays = generateDays(CONSUMER_BASELINE.lastDate, today);
-  const consumerData = generateConsumerImpact(consumerDays, today, livePrices);
+  const consumerData = generateConsumerImpact(
+    consumerDays,
+    today,
+    livePrices,
+    marketInputs
+  );
 
   const warDays = generateDays(WAR_COST_BASELINE.lastDate, today);
   const warData = generateWarCosts(warDays, today);
@@ -456,6 +508,9 @@ async function main() {
     staged.push(stageJson(consumerPath, consumerData));
     staged.push(stageJson(warPath, warData));
     staged.push(stageJson(statsPath, statsData));
+    if (marketInputsUpdated) {
+      staged.push(stageJson(inputsPath, marketInputs));
+    }
     commitStaged(staged);
   } catch (err) {
     cleanupStaged(staged);
@@ -480,7 +535,7 @@ async function main() {
   // Git commit + push (only if data changed)
   try {
     const status = execSync(
-      'git status --porcelain src/features/impact/data/auto-consumer-impact.json src/features/timeline/data/auto-war-costs.json public/auto-daily-stats.json',
+      'git status --porcelain src/features/impact/data/auto-consumer-impact.json src/features/timeline/data/auto-war-costs.json public/auto-daily-stats.json scripts/daily-market-inputs.json',
       {
         cwd: ROOT,
         encoding: 'utf-8'
@@ -493,7 +548,7 @@ async function main() {
     }
 
     execSync(
-      'git add src/features/impact/data/auto-consumer-impact.json src/features/timeline/data/auto-war-costs.json public/auto-daily-stats.json',
+      'git add src/features/impact/data/auto-consumer-impact.json src/features/timeline/data/auto-war-costs.json public/auto-daily-stats.json scripts/daily-market-inputs.json',
       { cwd: ROOT }
     );
 
@@ -520,10 +575,11 @@ if (require.main === module) {
 }
 
 module.exports = {
+  MODEL_VERSION,
   dateHash,
   seededRandom,
   getPhaseTargets,
-  blendLivePrices,
+  resolveCausalMarketInput,
   generateConsumerImpact,
   shouldEmitCheckpoint,
   daysSince,

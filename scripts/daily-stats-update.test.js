@@ -2,11 +2,13 @@ import { describe, it, expect } from 'vitest';
 import lib from './daily-stats-update.js';
 
 const {
+  MODEL_VERSION,
   dateHash,
   seededRandom,
   getPhaseTargets,
-  blendLivePrices,
+  resolveCausalMarketInput,
   generateConsumerImpact,
+  shouldEmitCheckpoint,
   daysSince,
   generateDays
 } = lib;
@@ -49,7 +51,7 @@ describe('phase-aware targets', () => {
   });
 });
 
-describe('date helpers', () => {
+describe('date helpers and fixed checkpoint cadence', () => {
   it('counts whole days between ISO dates', () => {
     expect(daysSince('2026-03-01', '2026-03-31')).toBe(30);
   });
@@ -58,47 +60,72 @@ describe('date helpers', () => {
     const days = generateDays('2026-03-27', '2026-03-30');
     expect(days).toEqual(['2026-03-28', '2026-03-29', '2026-03-30']);
   });
+
+  it('keeps finalized historical checkpoints invariant as today advances', () => {
+    expect(shouldEmitCheckpoint('2026-11-10', '2026-11-21')).toBe(true);
+    expect(shouldEmitCheckpoint('2026-11-10', '2026-12-30')).toBe(true);
+    expect(shouldEmitCheckpoint('2026-06-05', '2026-06-10')).toBe(true);
+    expect(shouldEmitCheckpoint('2026-06-05', '2026-12-30')).toBe(true);
+  });
 });
 
-describe('live commodity smoothing', () => {
-  it('returns empty overrides outside the trailing 14-day window or before phase 3', () => {
-    expect(
-      blendLivePrices('2026-10-01', '2026-11-21', { brent: 112, natGas: 6.2 })
-    ).toEqual({});
-    expect(
-      blendLivePrices('2026-07-31', '2026-08-05', { brent: 112, natGas: 6.2 })
-    ).toEqual({});
-  });
-
-  it('ramps smoothly from static baseline to live quote on today', () => {
+describe('causal market inputs and history invariance', () => {
+  it('applies today spot quotes strictly to today without mutating earlier dates', () => {
     const today = '2026-11-21';
-    const weekAgo = blendLivePrices('2026-11-14', today, {
-      brent: 116,
-      natGas: 6.5
-    });
-    const onToday = blendLivePrices(today, today, {
-      brent: 116,
-      natGas: 6.5
-    });
-    expect(weekAgo.brent).toBeCloseTo(102, 1); // midpoint between 88 and 116
-    expect(weekAgo.natGas).toBeCloseTo(5.5, 1); // midpoint between 4.5 and 6.5
-    expect(onToday.brent).toBe(116);
-    expect(onToday.natGas).toBe(6.5);
+    const yesterday = '2026-11-20';
+    expect(
+      resolveCausalMarketInput(yesterday, {
+        livePrices: { brent: 120, natGas: 6.5 },
+        today
+      })
+    ).toEqual({ isLiveSource: false });
+
+    expect(
+      resolveCausalMarketInput(today, {
+        livePrices: { brent: 120, natGas: 6.5 },
+        today
+      })
+    ).toEqual({ brent: 120, natGas: 6.5, isLiveSource: true });
   });
 
-  it('converges consumer impact oil price smoothly without a single-day cliff', () => {
+  it('produces identical prior history for Brent=80 vs Brent=120 on today and stamps modelVersion/revisions', () => {
     const today = '2026-11-21';
     const days = generateDays('2026-03-27', today);
-    const liveSeries = generateConsumerImpact(days, today, {
-      brent: 115,
-      natGas: 6.2
-    });
-    const last = liveSeries[liveSeries.length - 1];
-    const prev = liveSeries[liveSeries.length - 2];
-    expect(Math.abs(last.oilPriceBbl - prev.oilPriceBbl)).toBeLessThanOrEqual(
-      10
+    const marketInputs = {
+      schemaVersion: 1,
+      modelVersion: MODEL_VERSION,
+      inputsByDate: {
+        '2026-11-15': { brent: 92.5, natGas: 4.8 }
+      },
+      revisions: {
+        '2026-11-15': { reason: 'Corrected ICE Brent close' }
+      }
+    };
+
+    const runLow = generateConsumerImpact(
+      days,
+      today,
+      { brent: 80, natGas: 4.0 },
+      marketInputs
     );
-    expect(last.oilPriceBbl).toBeGreaterThan(100);
-    expect(last.source).toContain('Live market feed');
+    const runHigh = generateConsumerImpact(
+      days,
+      today,
+      { brent: 120, natGas: 8.0 },
+      marketInputs
+    );
+
+    const yLow = runLow.find((r) => r.date === '2026-11-20');
+    const yHigh = runHigh.find((r) => r.date === '2026-11-20');
+    expect(yLow).toEqual(yHigh);
+
+    const revEntry = runLow.find((r) => r.date === '2026-11-15');
+    expect(revEntry?.modelVersion).toBe(MODEL_VERSION);
+    expect(revEntry?.revisionReason).toBe('Corrected ICE Brent close');
+    expect(revEntry?.source).toContain('Dated market quote');
+
+    const tLow = runLow.find((r) => r.date === today);
+    const tHigh = runHigh.find((r) => r.date === today);
+    expect(tHigh?.oilPriceBbl).toBeGreaterThan(tLow?.oilPriceBbl);
   });
 });
