@@ -23,20 +23,26 @@ import { toast } from 'sonner';
 interface SubmitDialogProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  entryNumber?: number;
+  recordId?: string | null;
+  datasetVersion?: string | null;
+  defaultRegion?: string;
 }
 
 export default function SubmitDialog({
   open,
   onOpenChange,
-  entryNumber
+  recordId = null,
+  datasetVersion = null,
+  defaultRegion = ''
 }: SubmitDialogProps) {
   const [humanity, setHumanity] = useState('');
   const [relationship, setRelationship] = useState('');
   const [age, setAge] = useState('');
-  const [region, setRegion] = useState('');
+  const [regionOverride, setRegionOverride] = useState<string | null>(null);
   const [photoUrl, setPhotoUrl] = useState('');
   const [submitting, setSubmitting] = useState(false);
+
+  const region = regionOverride ?? defaultRegion;
 
   const trimmedHumanity = humanity.trim();
   const parsedAge = age.trim() === '' ? null : Number(age);
@@ -61,7 +67,8 @@ export default function SubmitDialog({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          entryNumber: entryNumber ?? null,
+          recordId: recordId ?? null,
+          datasetVersion: datasetVersion ?? null,
           humanity: trimmedHumanity,
           relationship,
           age: parsedAge,
@@ -80,7 +87,7 @@ export default function SubmitDialog({
       setHumanity('');
       setRelationship('');
       setAge('');
-      setRegion('');
+      setRegionOverride(null);
       setPhotoUrl('');
     } catch (err) {
       toast.error(
@@ -99,11 +106,14 @@ export default function SubmitDialog({
         <DialogHeader>
           <DialogTitle className='text-white'>
             Remember someone
-            {entryNumber ? ` (#${entryNumber.toLocaleString()})` : ''}
+            {recordId ? ` (${recordId})` : ''}
           </DialogTitle>
           <DialogDescription className='text-zinc-400'>
-            Tell us who they were. Submissions open a public review issue on
-            GitHub — please do not include private contact details.
+            {recordId
+              ? 'Link a documented memory to this registry record. '
+              : 'General memorial submission. '}
+            Submissions open a public review issue on GitHub — please do not
+            include private contact details.
           </DialogDescription>
         </DialogHeader>
 
@@ -182,7 +192,10 @@ export default function SubmitDialog({
               >
                 Region <span className='text-red-500'>*</span>
               </label>
-              <Select value={region} onValueChange={setRegion}>
+              <Select
+                value={region}
+                onValueChange={(value) => setRegionOverride(value)}
+              >
                 <SelectTrigger
                   id='memorial-region'
                   className='w-full border-zinc-700 bg-zinc-900 text-white'

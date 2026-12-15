@@ -9,9 +9,10 @@ import {
 } from './submit';
 
 describe('validateSubmission', () => {
-  it('accepts a valid submission without contactEmail', () => {
+  it('accepts a valid submission with recordId and datasetVersion', () => {
     const res = validateSubmission({
-      entryNumber: 42,
+      recordId: 'gaza:a1b2c3d4e5f6',
+      datasetVersion: 'v2-2026-12-15-deadbeef',
       humanity: '  A teacher who kept notebooks for every student  ',
       relationship: 'family',
       age: 34,
@@ -21,7 +22,9 @@ describe('validateSubmission', () => {
     expect(res).toEqual({
       ok: true,
       data: {
-        entryNumber: 42,
+        recordId: 'gaza:a1b2c3d4e5f6',
+        datasetVersion: 'v2-2026-12-15-deadbeef',
+        entryNumber: null,
         humanity: 'A teacher who kept notebooks for every student',
         relationship: 'family',
         age: 34,
@@ -29,6 +32,26 @@ describe('validateSubmission', () => {
         photoUrl: 'https://example.com/photo.jpg'
       }
     });
+  });
+
+  it('rejects malformed recordId or datasetVersion', () => {
+    expect(
+      validateSubmission({
+        recordId: 'gaza:not-hex!!',
+        humanity: 'A baker who opened before dawn every morning',
+        relationship: 'friend',
+        region: 'Gaza'
+      }).ok
+    ).toBe(false);
+
+    expect(
+      validateSubmission({
+        datasetVersion: 'bad version with spaces\n#injected',
+        humanity: 'A baker who opened before dawn every morning',
+        relationship: 'friend',
+        region: 'Gaza'
+      }).ok
+    ).toBe(false);
   });
 
   it('rejects whitespace-only humanity strings', () => {
@@ -88,9 +111,32 @@ describe('sanitizeMarkdown & buildIssuePayload', () => {
     expect(safe).toContain('(at)octocat');
   });
 
-  it('never embeds email addresses or contact fields in the GitHub issue', () => {
+  it('embeds recordId and datasetVersion in the issue payload when provided', () => {
     const payload = buildIssuePayload(
       {
+        recordId: 'gaza:0123456789ab',
+        datasetVersion: 'v2-2026-12-15-abcdef01',
+        entryNumber: null,
+        humanity: 'A nurse who worked double shifts at the clinic',
+        relationship: 'colleague',
+        age: 29,
+        region: 'Gaza',
+        photoUrl: null
+      },
+      '2026-11-21T00:00:00.000Z'
+    );
+    expect(payload.title).toContain('[gaza:0123456789ab]');
+    expect(payload.body).toContain('**Record ID:** `gaza:0123456789ab`');
+    expect(payload.body).toContain(
+      '**Dataset version:** `v2-2026-12-15-abcdef01`'
+    );
+  });
+
+  it('leaves legacy entryNumber-only submissions explicitly unassigned', () => {
+    const payload = buildIssuePayload(
+      {
+        recordId: null,
+        datasetVersion: null,
         entryNumber: 7,
         humanity: 'A nurse who worked double shifts at the clinic',
         relationship: 'colleague',
@@ -101,7 +147,10 @@ describe('sanitizeMarkdown & buildIssuePayload', () => {
       '2026-11-21T00:00:00.000Z'
     );
     expect(payload.body).not.toContain('Submitted by:');
-    expect(payload.title).toContain('#7');
+    expect(payload.title).toContain('(unassigned)');
+    expect(payload.body).toContain(
+      'Historical list position (legacy, unassigned): #7'
+    );
   });
 });
 
@@ -123,7 +172,7 @@ describe('corsHeaders & onRequestPost', () => {
     ).toBe('http://localhost:3000');
   });
 
-  it('ignores legacy contactEmail field and does not publish it to GitHub', async () => {
+  it('ignores legacy contactEmail field and sends exact record reference in mocked GitHub issue', async () => {
     const fetchMock = vi.spyOn(globalThis, 'fetch').mockResolvedValueOnce(
       new Response(
         JSON.stringify({
@@ -145,6 +194,8 @@ describe('corsHeaders & onRequestPost', () => {
             'CF-Connecting-IP': '198.51.100.10'
           },
           body: JSON.stringify({
+            recordId: 'gaza:fedcba987654',
+            datasetVersion: 'v2-2026-12-15-11223344',
             humanity: 'A doctor who stayed with his patients through the night',
             relationship: 'colleague',
             region: 'Gaza',
@@ -156,7 +207,12 @@ describe('corsHeaders & onRequestPost', () => {
     } as Parameters<typeof onRequestPost>[0]);
 
     expect(res.status).toBe(201);
-    const sentBody = String(fetchMock.mock.calls[0]?.[1]?.body ?? '');
-    expect(sentBody).not.toContain('private@example.com');
+    const sentBody = JSON.parse(
+      String(fetchMock.mock.calls[0]?.[1]?.body ?? '{}')
+    ) as { title?: string; body?: string };
+    expect(JSON.stringify(sentBody)).not.toContain('private@example.com');
+    expect(sentBody.title).toContain('[gaza:fedcba987654]');
+    expect(sentBody.body).toContain('`gaza:fedcba987654`');
+    expect(sentBody.body).toContain('`v2-2026-12-15-11223344`');
   });
 });

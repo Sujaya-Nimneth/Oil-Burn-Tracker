@@ -7,6 +7,8 @@ interface Env {
 }
 
 export interface SubmissionBody {
+  recordId?: string | null;
+  datasetVersion?: string | null;
   entryNumber?: number | null;
   humanity: string;
   relationship: string;
@@ -16,6 +18,8 @@ export interface SubmissionBody {
 }
 
 export interface ValidatedSubmission {
+  recordId: string | null;
+  datasetVersion: string | null;
   entryNumber: number | null;
   humanity: string;
   relationship: string;
@@ -23,6 +27,9 @@ export interface ValidatedSubmission {
   region: string;
   photoUrl: string | null;
 }
+
+const RECORD_ID_RE = /^[a-z_]+:[a-f0-9]{12}$/;
+const DATASET_VERSION_RE = /^[a-zA-Z0-9._-]{1,64}$/;
 
 const REPO = 'Sujaya-Nimneth/Oil-Burn-Tracker';
 const CANONICAL_ORIGIN = 'https://monitor-the-war.pages.dev';
@@ -143,6 +150,36 @@ export function validateSubmission(
     age = body.age;
   }
 
+  let recordId: string | null = null;
+  if (
+    body.recordId !== null &&
+    body.recordId !== undefined &&
+    body.recordId !== ''
+  ) {
+    if (
+      typeof body.recordId !== 'string' ||
+      !RECORD_ID_RE.test(body.recordId)
+    ) {
+      return { ok: false, error: 'Invalid record reference ID.' };
+    }
+    recordId = body.recordId;
+  }
+
+  let datasetVersion: string | null = null;
+  if (
+    body.datasetVersion !== null &&
+    body.datasetVersion !== undefined &&
+    body.datasetVersion !== ''
+  ) {
+    if (
+      typeof body.datasetVersion !== 'string' ||
+      !DATASET_VERSION_RE.test(body.datasetVersion)
+    ) {
+      return { ok: false, error: 'Invalid dataset version.' };
+    }
+    datasetVersion = body.datasetVersion;
+  }
+
   let entryNumber: number | null = null;
   if (body.entryNumber !== null && body.entryNumber !== undefined) {
     if (
@@ -179,6 +216,8 @@ export function validateSubmission(
   return {
     ok: true,
     data: {
+      recordId,
+      datasetVersion,
       entryNumber,
       humanity,
       relationship: body.relationship,
@@ -193,15 +232,33 @@ export function buildIssuePayload(
   data: ValidatedSubmission,
   timestampIso: string
 ) {
-  const entryLabel = data.entryNumber ? `#${data.entryNumber}` : '(unassigned)';
+  const refLabel = data.recordId ? `[${data.recordId}]` : '(unassigned)';
   const safeTitleFragment = data.humanity
     .replace(/[\r\n\t]+/g, ' ')
     .replace(/(^|[^\w])@([a-zA-Z0-9](?:[a-zA-Z0-9-]*))/g, '$1(at)$2')
     .slice(0, 60);
-  const title = `Memorial ${entryLabel}: ${safeTitleFragment}`;
+  const title = `Memorial ${refLabel}: ${safeTitleFragment}`;
+
+  const referenceLines: string[] = [];
+  if (data.recordId) {
+    referenceLines.push(`**Record ID:** \`${data.recordId}\``);
+    referenceLines.push(
+      `**Dataset version:** \`${data.datasetVersion ?? 'not provided'}\``
+    );
+    if (data.entryNumber) {
+      referenceLines.push(`*Historical list position: #${data.entryNumber}*`);
+    }
+  } else {
+    referenceLines.push('*Record reference: General / unassigned*');
+    if (data.entryNumber) {
+      referenceLines.push(
+        `*Historical list position (legacy, unassigned): #${data.entryNumber}*`
+      );
+    }
+  }
 
   const issueBody = [
-    `## Memorial Submission ${entryLabel}`,
+    `## Memorial Submission ${refLabel}`,
     '',
     `**Who they were:** ${sanitizeMarkdown(data.humanity)}`,
     `**Relationship:** ${data.relationship}`,
@@ -210,7 +267,7 @@ export function buildIssuePayload(
     `**Photo:** ${data.photoUrl ? `<${data.photoUrl}>` : 'None'}`,
     '',
     '---',
-    `*Entry number: ${data.entryNumber ?? 'Unassigned'}*`,
+    ...referenceLines,
     `*Submitted: ${timestampIso}*`,
     '',
     '> To approve: add the `approved` label. To reject: close the issue.',

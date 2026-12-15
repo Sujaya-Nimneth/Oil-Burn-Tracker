@@ -276,6 +276,8 @@ export default function WhatWeLostPage() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [savedOffset, setSavedOffset] = useState(0);
   const [submitOpen, setSubmitOpen] = useState(false);
+  const [submitRecordId, setSubmitRecordId] = useState<string | null>(null);
+  const [submitRegion, setSubmitRegion] = useState<string>('');
 
   useEffect(() => {
     if (!records) return;
@@ -283,7 +285,19 @@ export default function WhatWeLostPage() {
     setSavedOffset(resolveSavedMemorialIndex(records, saved, datasetVersion));
   }, [records, datasetVersion]);
 
-  const handleRememberRecord = useCallback(() => {
+  const handleRememberRecord = useCallback(
+    (record: IndividualMemorialRecord) => {
+      if (!record.id) return;
+      setSubmitRecordId(record.id);
+      setSubmitRegion(REGION_NAMES[record.region] || 'Gaza');
+      setSubmitOpen(true);
+    },
+    []
+  );
+
+  const openGeneralSubmission = useCallback(() => {
+    setSubmitRecordId(null);
+    setSubmitRegion('');
     setSubmitOpen(true);
   }, []);
 
@@ -409,7 +423,7 @@ export default function WhatWeLostPage() {
                 </div>
                 <button
                   type='button'
-                  onClick={() => setSubmitOpen(true)}
+                  onClick={openGeneralSubmission}
                   className='cursor-pointer rounded-md border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-200 transition-colors hover:bg-zinc-800'
                 >
                   Submit general memory
@@ -609,7 +623,7 @@ export default function WhatWeLostPage() {
       {/* Submit general memory FAB */}
       <button
         type='button'
-        onClick={() => setSubmitOpen(true)}
+        onClick={openGeneralSubmission}
         className='absolute right-4 bottom-4 z-20 flex cursor-pointer items-center gap-1.5 rounded-full border border-zinc-700 bg-zinc-900/90 px-4 py-2.5 shadow-lg backdrop-blur-sm transition-colors hover:bg-zinc-800'
         aria-label='Submit a memory'
       >
@@ -619,7 +633,13 @@ export default function WhatWeLostPage() {
         </span>
       </button>
 
-      <SubmitDialog open={submitOpen} onOpenChange={setSubmitOpen} />
+      <SubmitDialog
+        open={submitOpen}
+        onOpenChange={setSubmitOpen}
+        recordId={submitRecordId}
+        datasetVersion={datasetVersion}
+        defaultRegion={submitRegion}
+      />
     </div>
   );
 }
