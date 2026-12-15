@@ -23,6 +23,7 @@ import { useEventsStore } from '@/stores/events-store';
 import { useFireStore } from '@/stores/fire-store';
 import { sanitizeUrl } from '@/lib/format';
 import { IconHeart } from '@tabler/icons-react';
+import DatasetStatusBanner from '@/components/layout/dataset-status-banner';
 import SubmitDialog from '@/features/memorial/components/submit-dialog';
 
 const STORAGE_KEY = 'memorial-scroll-state-v2';
@@ -370,6 +371,7 @@ export default function WhatWeLostPage() {
 
         {/* ── Collection vs. Selected-Date Ledger summary ── */}
         <div className='mx-auto mt-6 max-w-4xl space-y-4 px-6 md:px-12'>
+          <DatasetStatusBanner />
           <div className='grid gap-3 md:grid-cols-2'>
             <div className='rounded-xl border border-zinc-800 bg-zinc-950 p-4'>
               <div className='text-xs font-semibold tracking-wider text-zinc-400 uppercase'>

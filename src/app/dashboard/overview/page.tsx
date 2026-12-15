@@ -9,6 +9,7 @@ import EventFeed from '@/features/timeline/components/event-feed';
 import HeroPills from '@/features/overview/components/hero-pills';
 import DeepDivePanel from '@/features/overview/components/deep-dive-panel';
 import MobileTabs from '@/features/overview/components/mobile-tabs';
+import DatasetStatusBanner from '@/components/layout/dataset-status-banner';
 import { useFireData } from '@/features/map/hooks/use-fire-data';
 import { useFireStore } from '@/stores/fire-store';
 import { useEventsStore } from '@/stores/events-store';
@@ -194,6 +195,11 @@ export default function OverviewPage() {
             </span>
           </button>
           <FloatingStats isMobile={isMobile} />
+          <div className='pointer-events-none absolute right-3 bottom-3 left-3 z-10 flex justify-center'>
+            <div className='pointer-events-auto max-w-xl'>
+              <DatasetStatusBanner compact />
+            </div>
+          </div>
           <MapControls onFlyTo={handleFlyTo} />
         </div>
         <div className='z-20 shrink-0'>
@@ -219,6 +225,8 @@ export default function OverviewPage() {
           Map
         </button>
       </div>
+
+      <DatasetStatusBanner compact />
 
       {/* Render only active viewport layout to avoid double-mounting event feed */}
       {isMobile ? (
