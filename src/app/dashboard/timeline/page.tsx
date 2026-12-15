@@ -3,6 +3,7 @@
 import dynamic from 'next/dynamic';
 import { useFireData } from '@/features/map/hooks/use-fire-data';
 import FireSourceStatus from '@/features/fires/components/fire-source-status';
+import HistoricalDateBanner from '@/components/layout/historical-date-banner';
 import PageContainer from '@/components/layout/page-container';
 import {
   Card,
@@ -37,6 +38,7 @@ export default function TimelinePage() {
             by facility type.
           </p>
         </div>
+        <HistoricalDateBanner />
         <FireSourceStatus />
         <Card>
           <CardHeader>

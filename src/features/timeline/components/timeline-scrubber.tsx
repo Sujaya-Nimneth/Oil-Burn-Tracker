@@ -2,36 +2,19 @@
 
 import { useCallback, useEffect, useMemo } from 'react';
 import { CATEGORY_COLORS, type ConflictEvent } from '../data/conflict-events';
-import { LATEST_CONSUMER_IMPACT_DATE } from '@/features/impact/data/consumer-impact';
+import {
+  dateFromTimelineIndex,
+  formatUtcTimelineDate,
+  getConflictDayNumber,
+  getTimelineIndex,
+  getYearMarkerPositions
+} from '@/lib/timeline-date';
 import { useFireStore } from '@/stores/fire-store';
 import { useEventsStore } from '@/stores/events-store';
 
-const START_DATE = '2023-10-07';
-const START_MS = new Date(START_DATE + 'T00:00:00Z').getTime();
-const DAY_MS = 86_400_000;
-
-function daysSinceStart(iso: string): number {
-  const ms = new Date(iso + 'T00:00:00Z').getTime();
-  if (!Number.isFinite(ms)) return 0;
-  return Math.round((ms - START_MS) / DAY_MS);
-}
-
-function dateFromIndex(index: number): string {
-  return new Date(START_MS + index * DAY_MS).toISOString().slice(0, 10);
-}
-
-function formatDate(iso: string): string {
-  const d = new Date(iso + 'T00:00:00');
-  if (Number.isNaN(d.getTime())) return iso;
-  return d.toLocaleDateString('en-US', {
-    month: 'short',
-    day: 'numeric',
-    year: 'numeric'
-  });
-}
-
 export default function TimelineScrubber() {
   const storedDate = useFireStore((s) => s.timelineDate);
+  const todayIso = useFireStore((s) => s.todayIso);
   const timelineHydrated = useFireStore((s) => s.timelineHydrated);
   const setTimelineDate = useFireStore((s) => s.setTimelineDate);
   const events = useEventsStore((s) => s.events);
@@ -42,22 +25,18 @@ export default function TimelineScrubber() {
   // Hydration-safe upper bound: deterministic before mount, then expands to
   // client today (or latest event date) once hydrated.
   const endDate = useMemo(() => {
-    let maxDate = LATEST_CONSUMER_IMPACT_DATE;
-    if (timelineHydrated) {
-      const todayIso = new Date().toISOString().slice(0, 10);
-      if (todayIso > maxDate) maxDate = todayIso;
-    }
+    let maxDate = todayIso;
     if (storedDate > maxDate) maxDate = storedDate;
     const lastEventDate = events[events.length - 1]?.date;
     if (lastEventDate && lastEventDate > maxDate) maxDate = lastEventDate;
     return maxDate;
-  }, [timelineHydrated, storedDate, events]);
+  }, [todayIso, storedDate, events]);
 
-  const totalDays = Math.max(1, daysSinceStart(endDate));
-  const rawIndex = daysSinceStart(storedDate);
+  const totalDays = Math.max(1, getTimelineIndex(endDate));
+  const rawIndex = getTimelineIndex(storedDate);
   const currentIndex = Math.min(totalDays, Math.max(0, rawIndex));
-  const currentDate = dateFromIndex(currentIndex);
-  const dayNumber = currentIndex;
+  const currentDate = dateFromTimelineIndex(currentIndex);
+  const dayNumber = getConflictDayNumber(currentDate);
 
   // Lookup: date → events on that date (for summary + tick marks)
   const { eventsByDate, eventDates } = useMemo(() => {
@@ -91,7 +70,7 @@ export default function TimelineScrubber() {
       // Vanilla store access — the handler must not capture a stale list
       const ev = useEventsStore.getState().events.find((c) => c.id === eventId);
       if (!ev) return;
-      const idx = daysSinceStart(ev.date);
+      const idx = getTimelineIndex(ev.date);
       if (idx >= 0) setTimelineDate(ev.date, 'map');
     };
     window.addEventListener('timeline-sync', handler);
@@ -103,7 +82,7 @@ export default function TimelineScrubber() {
       const idx = Number(e.target.value);
       if (Number.isFinite(idx)) {
         const clamped = Math.min(totalDays, Math.max(0, idx));
-        setTimelineDate(dateFromIndex(clamped), 'scrubber');
+        setTimelineDate(dateFromTimelineIndex(clamped), 'scrubber');
       }
     },
     [setTimelineDate, totalDays]
@@ -113,7 +92,7 @@ export default function TimelineScrubber() {
   const eventTicks = useMemo(() => {
     const ticks: { date: string; pct: number; color: string }[] = [];
     for (const date of eventDates) {
-      const idx = daysSinceStart(date);
+      const idx = getTimelineIndex(date);
       if (idx < 0 || idx > totalDays) continue;
       const pct = (idx / totalDays) * 100;
       const eventsOnDate = eventsByDate.get(date) || [];
@@ -126,22 +105,17 @@ export default function TimelineScrubber() {
     return ticks;
   }, [eventDates, eventsByDate, totalDays]);
 
-  // Dynamic proportional year markers (Oct 2023 .. endYear)
-  const yearMarkers = useMemo(() => {
-    const endYear = Number(endDate.slice(0, 4));
-    const labels: string[] = ['Oct 2023'];
-    for (let y = 2024; y <= endYear; y++) {
-      labels.push(String(y));
-    }
-    return labels;
-  }, [endDate]);
+  const yearMarkers = useMemo(() => getYearMarkerPositions(endDate), [endDate]);
 
   const eventSummary =
     todayEvents.length > 0 ? todayEvents.map((e) => e.title).join(' | ') : null;
-  const formattedDate = formatDate(currentDate);
+  const formattedDate = formatUtcTimelineDate(currentDate);
 
   return (
-    <div className='shrink-0 border-t border-gray-200 bg-white px-4 py-2 dark:border-zinc-700 dark:bg-zinc-900/95'>
+    <div
+      data-hydrated={timelineHydrated ? 'true' : 'false'}
+      className='shrink-0 border-t border-gray-200 bg-white px-4 py-2 dark:border-zinc-700 dark:bg-zinc-900/95'
+    >
       {/* Date + day counter */}
       <div className='mb-0.5 flex items-center justify-between'>
         <span className='text-sm font-black text-gray-900 dark:text-white'>
@@ -201,14 +175,21 @@ export default function TimelineScrubber() {
         </div>
       </div>
 
-      {/* Year labels */}
-      <div className='mt-0.5 flex justify-between'>
-        {yearMarkers.map((label) => (
+      {/* Proportional calendar year markers */}
+      <div className='relative mt-0.5 h-4 overflow-hidden'>
+        {yearMarkers.map((marker, idx) => (
           <span
-            key={label}
-            className='text-xs font-medium text-gray-400 dark:text-zinc-500'
+            key={marker.label}
+            style={
+              idx === 0
+                ? { left: '0%' }
+                : marker.pct >= 96
+                  ? { right: '0%' }
+                  : { left: `${marker.pct}%`, transform: 'translateX(-50%)' }
+            }
+            className='absolute top-0 text-xs font-medium whitespace-nowrap text-gray-400 dark:text-zinc-500'
           >
-            {label}
+            {marker.label}
           </span>
         ))}
       </div>

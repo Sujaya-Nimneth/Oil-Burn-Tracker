@@ -33,6 +33,10 @@ import {
   getCapacityCO2Estimates
 } from '@/features/emissions/utils/emissions-model';
 import { computePerilScore } from '@/lib/peril-score';
+import {
+  formatUtcTimelineDate,
+  getConflictDayNumber
+} from '@/lib/timeline-date';
 import { computeRecessionScore } from '../lib/recession-score';
 import { computeScenarioPredictions } from '../lib/predictions';
 import { IconClock } from '@tabler/icons-react';
@@ -116,12 +120,7 @@ export default function DeepDivePanel({
     );
     const oilDelta = impact.oilPriceBbl - BASELINE.oilPriceBbl;
     const perTaxpayer = Math.round((cost.totalBillions * 1e9) / 330_000_000);
-    const warStart = new Date('2023-10-07');
-    const current = new Date(timelineDate);
-    const warDays = Math.max(
-      1,
-      Math.round((current.getTime() - warStart.getTime()) / 86400000)
-    );
+    const warDays = getConflictDayNumber(timelineDate);
 
     const recession = computeRecessionScore({
       oilPriceBbl: impact.oilPriceBbl,
@@ -374,7 +373,7 @@ export default function DeepDivePanel({
 
   const dateFormatted = useMemo(
     () =>
-      new Date(timelineDate + 'T00:00:00').toLocaleDateString('en-US', {
+      formatUtcTimelineDate(timelineDate, {
         weekday: 'long',
         month: 'long',
         day: 'numeric',

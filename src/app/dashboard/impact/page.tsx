@@ -2,6 +2,7 @@
 
 import { useFireStore } from '@/stores/fire-store';
 import TimelineScrubber from '@/features/timeline/components/timeline-scrubber';
+import HistoricalDateBanner from '@/components/layout/historical-date-banner';
 import {
   getConsumerImpactUpTo,
   BASELINE
@@ -92,6 +93,8 @@ export default function ImpactPage() {
               {impact.modelVersion ? ` (${impact.modelVersion})` : ''}
             </p>
           </div>
+
+          <HistoricalDateBanner />
 
           {/* Impact Cards */}
           <div className='grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3'>

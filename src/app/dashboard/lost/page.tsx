@@ -19,11 +19,12 @@ import {
   type ParsedMemorialDataset
 } from '@/features/memorial/lib/memorial-data';
 import { getCasualtiesUpTo } from '@/features/timeline/data/conflict-events';
-import { useEventsStore } from '@/stores/events-store';
+import { useEventsStore, useTimelineData } from '@/stores/events-store';
 import { useFireStore } from '@/stores/fire-store';
 import { sanitizeUrl } from '@/lib/format';
 import { IconHeart } from '@tabler/icons-react';
 import DatasetStatusBanner from '@/components/layout/dataset-status-banner';
+import HistoricalDateBanner from '@/components/layout/historical-date-banner';
 import SubmitDialog from '@/features/memorial/components/submit-dialog';
 
 const STORAGE_KEY = 'memorial-scroll-state-v2';
@@ -230,6 +231,7 @@ function DataEntry({
 /* ── Page ── */
 export default function WhatWeLostPage() {
   'use no memo';
+  useTimelineData(['dailyStats', 'casualtyAnchors']);
   const timelineDate = useFireStore((s) => s.timelineDate);
   const eventsWithTelemetry = useEventsStore((s) => s.eventsWithTelemetry);
   const casualtyAnchors = useEventsStore((s) => s.casualtyAnchors);
@@ -371,6 +373,7 @@ export default function WhatWeLostPage() {
 
         {/* ── Collection vs. Selected-Date Ledger summary ── */}
         <div className='mx-auto mt-6 max-w-4xl space-y-4 px-6 md:px-12'>
+          <HistoricalDateBanner />
           <DatasetStatusBanner />
           <div className='grid gap-3 md:grid-cols-2'>
             <div className='rounded-xl border border-zinc-800 bg-zinc-950 p-4'>

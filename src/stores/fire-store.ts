@@ -96,6 +96,8 @@ interface FireStore {
   selectedFacility: CuratedFire | null;
   /** Deterministic on SSR/initial hydration; hydrated to sessionStorage or today on mount. */
   timelineDate: string;
+  /** Hydrated client UTC today string for consistent banner/scrubber bounds. */
+  todayIso: string;
   /** Tracks which UI initiated the last timelineDate update so feed & scrubber stay in sync without loops. */
   timelineDateSource: 'init' | 'scrubber' | 'feed' | 'map';
   timelineHydrated: boolean;
@@ -146,6 +148,7 @@ export const useFireStore = create<FireStore>((set, get) => ({
   // Deterministic value at bundle time prevents static-export hydration mismatches;
   // TimelineDataLoader hydrates to sessionStorage or client today on mount.
   timelineDate: LATEST_CONSUMER_IMPACT_DATE,
+  todayIso: LATEST_CONSUMER_IMPACT_DATE,
   timelineDateSource: 'init',
   timelineHydrated: false,
   isMuted: true,
@@ -199,6 +202,7 @@ export const useFireStore = create<FireStore>((set, get) => ({
     const resolved =
       isValidTimelineDate(stored) && stored <= todayIso ? stored : todayIso;
     set({
+      todayIso,
       timelineDate: resolved,
       timelineDateSource: 'init',
       timelineHydrated: true

@@ -12,7 +12,7 @@ import MobileTabs from '@/features/overview/components/mobile-tabs';
 import DatasetStatusBanner from '@/components/layout/dataset-status-banner';
 import { useFireData } from '@/features/map/hooks/use-fire-data';
 import { useFireStore } from '@/stores/fire-store';
-import { useEventsStore } from '@/stores/events-store';
+import { useEventsStore, useTimelineData } from '@/stores/events-store';
 import {
   getCasualtiesUpTo,
   getFacilityImpactStateUpTo
@@ -166,6 +166,12 @@ export default function OverviewPage() {
   const setMapCenter = useFireStore((s) => s.setMapCenter);
   const setMapZoom = useFireStore((s) => s.setMapZoom);
   const setPendingFlyTo = useFireStore((s) => s.setPendingFlyTo);
+  useTimelineData([
+    'autoEvents',
+    'dailyStats',
+    'casualtyAnchors',
+    'dailyCounts'
+  ]);
   useFireData();
 
   const handleFlyTo = useCallback(
