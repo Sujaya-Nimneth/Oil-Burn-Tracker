@@ -1,14 +1,18 @@
 'use client';
 
-import { useEffect, useSyncExternalStore } from 'react';
-import { IconX } from '@tabler/icons-react';
-
-const STORAGE_KEY = 'obt-agreement-v1';
-const AGREEMENT_EVENT = 'obt-agreement-change';
-
-// In-memory fallback so strict/private browsers that block localStorage.setItem
-// can still dismiss the notice for the session.
-let dismissedInMemory = false;
+import { useCallback, useSyncExternalStore } from 'react';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle
+} from '@/components/ui/dialog';
+import {
+  AGREEMENT_EVENT,
+  dismissAgreement,
+  readAgreementVisible
+} from './site-agreement-storage';
 
 function subscribe(onStoreChange: () => void): () => void {
   window.addEventListener('storage', onStoreChange);
@@ -20,12 +24,7 @@ function subscribe(onStoreChange: () => void): () => void {
 }
 
 function getSnapshot(): boolean {
-  if (dismissedInMemory) return false;
-  try {
-    return !localStorage.getItem(STORAGE_KEY);
-  } catch {
-    return false;
-  }
+  return readAgreementVisible();
 }
 
 function getServerSnapshot(): boolean {
@@ -39,53 +38,29 @@ export default function SiteAgreement() {
     getServerSnapshot
   );
 
-  const dismiss = () => {
-    dismissedInMemory = true;
-    try {
-      localStorage.setItem(STORAGE_KEY, '1');
-    } catch {}
-    window.dispatchEvent(new Event(AGREEMENT_EVENT));
-  };
+  const handleOpenChange = useCallback((open: boolean) => {
+    if (!open) {
+      dismissAgreement();
+    }
+  }, []);
 
-  useEffect(() => {
-    if (!visible) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') dismiss();
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [visible]);
-
-  if (!visible) return null;
+  const handleContinue = useCallback(() => {
+    dismissAgreement();
+  }, []);
 
   return (
-    <div
-      role='dialog'
-      aria-modal='true'
-      aria-labelledby='site-agreement-title'
-      className='fixed inset-0 z-[100] flex items-center justify-center bg-black/75 backdrop-blur-sm'
-    >
-      <div className='relative mx-4 max-w-lg rounded-xl border border-zinc-700 bg-zinc-950 p-6 shadow-2xl md:p-8'>
-        <button
-          type='button'
-          onClick={dismiss}
-          className='absolute top-4 right-4 cursor-pointer rounded-md p-1 text-zinc-400 transition-colors hover:bg-zinc-800 hover:text-white'
-          aria-label='Close content notice'
-        >
-          <IconX className='h-5 w-5' />
-        </button>
+    <Dialog open={visible} onOpenChange={handleOpenChange}>
+      <DialogContent className='border-zinc-700 bg-zinc-950 p-6 text-zinc-100 shadow-2xl sm:max-w-lg md:p-8'>
+        <DialogHeader className='text-left'>
+          <DialogTitle className='text-2xl font-black text-white'>
+            OilBurnTracker
+          </DialogTitle>
+          <DialogDescription className='text-sm text-zinc-400'>
+            Open source conflict impact analysis
+          </DialogDescription>
+        </DialogHeader>
 
-        <h2
-          id='site-agreement-title'
-          className='text-2xl font-black text-white'
-        >
-          OilBurnTracker
-        </h2>
-        <p className='mt-1 text-sm text-zinc-400'>
-          Open source conflict impact analysis
-        </p>
-
-        <div className='mt-5 space-y-3 text-sm leading-relaxed text-zinc-300'>
+        <div className='space-y-3 text-sm leading-relaxed text-zinc-300'>
           <p>
             This site tracks the real-world impact of ongoing conflicts using
             verified, open-source data. Every number comes from a documented
@@ -107,7 +82,7 @@ export default function SiteAgreement() {
           </p>
         </div>
 
-        <div className='mt-5 border-t border-zinc-800 pt-4'>
+        <div className='border-t border-zinc-800 pt-4'>
           <a
             href='https://github.com/Sujaya-Nimneth/Oil-Burn-Tracker'
             target='_blank'
@@ -138,18 +113,18 @@ export default function SiteAgreement() {
           </p>
           <p className='mt-1 text-xs text-zinc-400'>
             No accounts. No tracking. No cookies — preferences stay in local
-            storage.
+            storage (or this session if storage is blocked).
           </p>
         </div>
 
         <button
           type='button'
-          onClick={dismiss}
-          className='mt-5 w-full cursor-pointer rounded-lg bg-white px-4 py-2.5 text-sm font-bold text-black transition-colors hover:bg-zinc-200'
+          onClick={handleContinue}
+          className='mt-2 w-full cursor-pointer rounded-lg bg-white px-4 py-2.5 text-sm font-bold text-black transition-colors hover:bg-zinc-200'
         >
           I Understand — Continue
         </button>
-      </div>
-    </div>
+      </DialogContent>
+    </Dialog>
   );
 }
