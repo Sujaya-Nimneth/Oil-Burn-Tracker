@@ -1,22 +1,17 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
+import csvFixtures from '../../scripts/fixtures/firms-csv-fixtures.json';
 import {
   MIDDLE_EAST_BBOX,
   classifyIntensity,
   csvToGeoJSON,
+  parseFirmsCsv,
   isValidFirmsCsv,
   parseFirmsParams,
   redactSecret,
   onRequestGet
 } from './firms';
 
-// Mirrors the header NASA FIRMS returns for VIIRS area CSV downloads.
-const SAMPLE_CSV = [
-  'latitude,longitude,bright_ti4,scan,track,acq_date,acq_time,satellite,confidence,version,bright_ti5,frp,daynight',
-  '29.2360,50.3210,366.4,0.4,0.4,2026-03-13,1015,N,high,2.0NRT,370.2,245.8,D',
-  '27.5040,52.0080,371.0,0.5,0.5,2026-03-18,0950,N,nominal,2.0NRT,369.1,312.5,D',
-  'not,a,valid,row',
-  '25.9280,51.5320,349.8,0.3,0.3,2026-03-18,1005,N,l,2.0NRT,350.0,4.7,N'
-].join('\n');
+const SAMPLE_CSV = csvFixtures.validMixed.csv;
 
 describe('classifyIntensity', () => {
   it('buckets FRP into the four intensity bands', () => {
@@ -27,16 +22,18 @@ describe('classifyIntensity', () => {
   });
 });
 
-describe('csvToGeoJSON', () => {
-  const geojson = csvToGeoJSON(SAMPLE_CSV) as {
-    features: Array<{
-      geometry: { coordinates: number[] };
-      properties: Record<string, unknown>;
-    }>;
-  };
+describe('parseFirmsCsv & csvToGeoJSON', () => {
+  const geojson = csvToGeoJSON(SAMPLE_CSV);
 
   it('skips malformed rows and parses valid ones', () => {
-    expect(geojson.features).toHaveLength(3);
+    const parsed = parseFirmsCsv(SAMPLE_CSV);
+    expect(parsed.ok).toBe(true);
+    if (parsed.ok) {
+      expect(parsed.geojson.features).toHaveLength(
+        csvFixtures.validMixed.expectedCount
+      );
+      expect(parsed.skippedRows).toBe(csvFixtures.validMixed.expectedSkipped);
+    }
   });
 
   it('maps [lng, lat] coordinates', () => {
@@ -54,11 +51,21 @@ describe('csvToGeoJSON', () => {
     expect(props.confidence).toBe('high');
   });
 
-  it('returns an empty collection for header-only input', () => {
-    expect(csvToGeoJSON('latitude,longitude,frp')).toEqual({
-      type: 'FeatureCollection',
-      features: []
-    });
+  it('accepts header-only CSV as a valid empty collection', () => {
+    const parsed = parseFirmsCsv(csvFixtures.validHeaderOnly.csv);
+    expect(parsed.ok).toBe(true);
+    if (parsed.ok) {
+      expect(parsed.geojson).toEqual({
+        type: 'FeatureCollection',
+        features: []
+      });
+      expect(parsed.skippedRows).toBe(0);
+    }
+  });
+
+  it('distinguishes a header-only CSV from a CSV whose data rows all failed parsing', () => {
+    const parsed = parseFirmsCsv(csvFixtures.allRowsMalformed.csv);
+    expect(parsed.ok).toBe(false);
   });
 });
 
@@ -132,8 +139,9 @@ describe('MIDDLE_EAST_BBOX & parseFirmsParams', () => {
 describe('isValidFirmsCsv & redactSecret', () => {
   it('validates FIRMS CSV headers and rejects API error text', () => {
     expect(isValidFirmsCsv(SAMPLE_CSV)).toBe(true);
-    expect(isValidFirmsCsv('')).toBe(false);
-    expect(isValidFirmsCsv('Invalid MAP_KEY')).toBe(false);
+    expect(isValidFirmsCsv(csvFixtures.validHeaderOnly.csv)).toBe(true);
+    expect(isValidFirmsCsv(csvFixtures.emptyBody.csv)).toBe(false);
+    expect(isValidFirmsCsv(csvFixtures.invalidApiError.csv)).toBe(false);
   });
 
   it('redacts secrets from log messages', () => {
@@ -159,7 +167,70 @@ describe('onRequestGet', () => {
     expect(res.status).toBe(400);
   });
 
-  it('never leaks FIRMS_MAP_KEY in error responses', async () => {
+  it('returns 503 when FIRMS_MAP_KEY is not configured', async () => {
+    const res = await onRequestGet({
+      request: new Request('https://example.com/api/firms?days=2'),
+      env: { FIRMS_MAP_KEY: '' }
+    } as Parameters<typeof onRequestGet>[0]);
+    const body = (await res.json()) as {
+      features: unknown[];
+      metadata?: { status?: string; error?: string; count?: number };
+    };
+    expect(res.status).toBe(503);
+    expect(res.headers.get('Cache-Control')).toBe('no-store');
+    expect(body.features).toEqual([]);
+    expect(body.metadata?.status).toBe('unavailable');
+    expect(body.metadata?.error).toBe('FIRMS_MAP_KEY not configured');
+  });
+
+  it('returns 200 with empty features and ok status for a genuine header-only FIRMS CSV', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValueOnce(
+      new Response(csvFixtures.validHeaderOnly.csv, { status: 200 })
+    );
+
+    const res = await onRequestGet({
+      request: new Request('https://example.com/api/firms?days=2'),
+      env: { FIRMS_MAP_KEY: 'test-key' }
+    } as Parameters<typeof onRequestGet>[0]);
+    const body = (await res.json()) as {
+      features: unknown[];
+      metadata?: {
+        status?: string;
+        count?: number;
+        error?: string;
+        observationDays?: number;
+      };
+    };
+    expect(res.status).toBe(200);
+    expect(body.features).toEqual([]);
+    expect(body.metadata?.status).toBe('ok');
+    expect(body.metadata?.count).toBe(0);
+    expect(body.metadata?.observationDays).toBe(2);
+    expect(body.metadata?.error).toBeUndefined();
+  });
+
+  it('returns 502 when CSV rows are all malformed', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    vi.spyOn(globalThis, 'fetch').mockResolvedValueOnce(
+      new Response(csvFixtures.allRowsMalformed.csv, { status: 200 })
+    );
+
+    const res = await onRequestGet({
+      request: new Request('https://example.com/api/firms?days=2'),
+      env: { FIRMS_MAP_KEY: 'test-key' }
+    } as Parameters<typeof onRequestGet>[0]);
+    const body = (await res.json()) as {
+      metadata?: { status?: string; error?: string };
+    };
+    expect(res.status).toBe(502);
+    expect(res.headers.get('Cache-Control')).toBe('no-store');
+    expect(body.metadata?.status).toBe('error');
+    expect(body.metadata?.error).toBe(
+      'Failed to fetch live FIRMS satellite data'
+    );
+  });
+
+  it('never leaks FIRMS_MAP_KEY and returns 502 on upstream fetch errors', async () => {
     vi.spyOn(console, 'error').mockImplementation(() => {});
     vi.spyOn(globalThis, 'fetch').mockRejectedValueOnce(
       new Error('network error for https://firms/TOP_SECRET_KEY/VIIRS')
@@ -170,9 +241,12 @@ describe('onRequestGet', () => {
       env: { FIRMS_MAP_KEY: 'TOP_SECRET_KEY' }
     } as Parameters<typeof onRequestGet>[0]);
 
-    const body = (await res.json()) as { metadata?: { error?: string } };
-    expect(res.status).toBe(200);
+    const body = (await res.json()) as {
+      metadata?: { status?: string; error?: string };
+    };
+    expect(res.status).toBe(502);
     expect(JSON.stringify(body)).not.toContain('TOP_SECRET_KEY');
+    expect(body.metadata?.status).toBe('error');
     expect(body.metadata?.error).toBe(
       'Failed to fetch live FIRMS satellite data'
     );
