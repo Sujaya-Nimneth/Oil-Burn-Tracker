@@ -21,6 +21,7 @@ import { IconFlame, IconReceipt, IconSkull } from '@tabler/icons-react';
 
 export default function HeroPills() {
   const fireData = useFireStore((s) => s.fireData);
+  const fireDataStatus = useFireStore((s) => s.fireDataStatus);
   const timelineDate = useFireStore((s) => s.timelineDate);
   const events = useEventsStore((s) => s.events);
   const eventsWithTelemetry = useEventsStore((s) => s.eventsWithTelemetry);
@@ -46,7 +47,7 @@ export default function HeroPills() {
     }).reduce((sum, estimate) => sum + estimate.co2, 0);
   }, [facilityStats, events, timelineDate]);
 
-  const totalCO2 = satelliteCO2 + capacityCO2;
+  const displayCO2 = satelliteCO2 > 0 ? satelliteCO2 : capacityCO2;
   const casualties = useMemo(
     () => getCasualtiesUpTo(eventsWithTelemetry, casualtyAnchors, timelineDate),
     [eventsWithTelemetry, casualtyAnchors, timelineDate]
@@ -55,18 +56,32 @@ export default function HeroPills() {
     () => getConsumerImpactUpTo(timelineDate),
     [timelineDate]
   );
-
   const co2Label =
-    capacityCO2 > 0 && satelliteCO2 === 0 ? 't/day CO₂ (est.)' : 't/day CO₂';
+    satelliteCO2 > 0
+      ? capacityCO2 > 0
+        ? `t/day CO₂ (${fireDataStatus === 'live' ? 'live' : 'snapshot'} + est.)`
+        : `t/day CO₂ (${fireDataStatus === 'live' ? 'live' : 'snapshot'})`
+      : capacityCO2 > 0
+        ? 't/day CO₂ (capacity est.)'
+        : 't/day CO₂';
+
+  const co2Tooltip =
+    satelliteCO2 > 0 && capacityCO2 > 0
+      ? `${formatCO2(satelliteCO2)} t/day observed via satellite + ${formatCO2(capacityCO2)} t/day modeled capacity estimate`
+      : satelliteCO2 > 0
+        ? `${formatCO2(satelliteCO2)} t/day observed via NASA FIRMS satellite FRP`
+        : capacityCO2 > 0
+          ? `${formatCO2(capacityCO2)} t/day modeled capacity estimate (no matched satellite fires)`
+          : 'No satellite fire detections in current window';
 
   return (
     <div className='flex min-w-0 flex-1 items-center gap-3 md:gap-4'>
       {/* CO2 */}
-      <div className='flex min-w-0 items-center gap-1.5'>
+      <div className='flex min-w-0 items-center gap-1.5' title={co2Tooltip}>
         <IconFlame className='h-5 w-5 shrink-0 text-orange-600' />
         <div className='min-w-0'>
           <div className='text-base leading-none font-black text-orange-700 tabular-nums md:text-lg dark:text-orange-500'>
-            {totalCO2 > 0 ? formatCO2(totalCO2) : '—'}
+            {displayCO2 > 0 ? formatCO2(displayCO2) : '0'}
           </div>
           <div className='mt-0.5 hidden text-[10px] leading-none text-gray-500 md:block'>
             {co2Label}

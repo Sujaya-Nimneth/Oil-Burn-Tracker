@@ -7,6 +7,8 @@ import {
   type FacilityEmissionParams
 } from '@/features/emissions/utils/emissions-model';
 import { IconCloud, IconFlame, IconWorld } from '@tabler/icons-react';
+import FireSourceStatus from '@/features/fires/components/fire-source-status';
+import type { FireDataStatus } from '@/stores/fire-store';
 import { Row, SectionTitle, SourcesDropdown } from './primitives';
 
 export interface CO2ByTypeItem {
@@ -33,6 +35,7 @@ export interface EmissionsSectionProps {
   facilityFireCount: number;
   totalDetections: number;
   curatedBurningCount: number;
+  fireDataStatus?: FireDataStatus;
   onMapMode?: () => void;
 }
 
@@ -48,8 +51,11 @@ export function EmissionsSection({
   facilityFireCount,
   totalDetections,
   curatedBurningCount,
+  fireDataStatus = 'idle',
   onMapMode
 }: EmissionsSectionProps) {
+  const isFeedUnavailable =
+    fireDataStatus === 'unavailable' || fireDataStatus === 'error';
   return (
     <div className='border-b border-gray-200 px-4 pt-4 pb-3 dark:border-zinc-700'>
       <SectionTitle
@@ -58,31 +64,49 @@ export function EmissionsSection({
       />
 
       {/* Headline CO2 number with calculation tooltip */}
-      {totalCO2 > 0 ? (
+      <div className='mb-3'>
+        <FireSourceStatus compact />
+      </div>
+
+      {satelliteCO2 > 0 ? (
         <div>
           <div
             className='cursor-help text-3xl leading-none font-black text-orange-700 tabular-nums dark:text-orange-400'
             title={calcTooltip}
           >
-            {formatCO2(totalCO2)}{' '}
+            {formatCO2(satelliteCO2)}{' '}
             <span className='text-lg font-bold'>tons/day CO₂</span>
           </div>
-          {satelliteCO2 > 0 && capacityCO2 > 0 && (
-            <div className='mt-1 text-sm text-gray-500 dark:text-zinc-400'>
-              {formatCO2(satelliteCO2)} t/day satellite +{' '}
-              {formatCO2(capacityCO2)} t/day estimated from facility capacity
-            </div>
-          )}
-          {satelliteCO2 === 0 && capacityCO2 > 0 && (
-            <div className='mt-1 text-sm text-gray-500 dark:text-zinc-400'>
-              Estimated from facility capacity (no live satellite data)
-            </div>
-          )}
+          <div className='mt-1 text-xs font-medium text-gray-500 dark:text-zinc-400'>
+            Observed via NASA FIRMS satellite FRP
+            {capacityCO2 > 0
+              ? ` · Plus ${formatCO2(capacityCO2)} t/day modeled capacity estimate (below)`
+              : ''}
+          </div>
+        </div>
+      ) : capacityCO2 > 0 ? (
+        <div>
+          <div
+            className='cursor-help text-3xl leading-none font-black text-amber-700 tabular-nums dark:text-amber-400'
+            title={calcTooltip}
+          >
+            {formatCO2(capacityCO2)}{' '}
+            <span className='text-lg font-bold'>tons/day CO₂ (est.)</span>
+          </div>
+          <div className='mt-1 text-sm text-gray-500 dark:text-zinc-400'>
+            {isFeedUnavailable
+              ? 'Capacity-based model estimate (satellite feed unavailable)'
+              : 'Capacity-based model estimate (0 matched satellite detections in window)'}
+          </div>
         </div>
       ) : (
         <div>
           <div className='text-lg font-black text-gray-400'>
-            {loading ? '...' : 'Awaiting satellite data'}
+            {loading
+              ? '...'
+              : isFeedUnavailable
+                ? 'Satellite feed unavailable'
+                : '0 matched fire detections'}
           </div>
           {curatedBurningCount > 0 && (
             <div className='mt-1 text-sm text-gray-500 dark:text-zinc-400'>
@@ -211,8 +235,10 @@ export function EmissionsSection({
             {curatedBurningCount > 0 &&
               ` ${curatedBurningCount} facilities confirmed burning per news reports.`}
           </>
+        ) : isFeedUnavailable ? (
+          'Satellite fire feed is currently unavailable.'
         ) : (
-          'Awaiting satellite data...'
+          '0 thermal detections reported in the current observation window.'
         )}
       </div>
 

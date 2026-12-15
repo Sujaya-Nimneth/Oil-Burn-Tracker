@@ -2,6 +2,7 @@
 
 import dynamic from 'next/dynamic';
 import { useFireData } from '@/features/map/hooks/use-fire-data';
+import FireSourceStatus from '@/features/fires/components/fire-source-status';
 import PageContainer from '@/components/layout/page-container';
 import {
   Card,
@@ -36,6 +37,7 @@ export default function TimelinePage() {
             by facility type.
           </p>
         </div>
+        <FireSourceStatus />
         <Card>
           <CardHeader>
             <CardTitle>CO₂ Emissions Over Time</CardTitle>

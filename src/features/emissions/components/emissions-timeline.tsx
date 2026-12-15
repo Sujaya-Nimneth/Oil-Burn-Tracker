@@ -26,6 +26,7 @@ const FACILITY_COLORS: Record<string, string> = {
 
 export default function EmissionsTimeline() {
   const fireData = useFireStore((s) => s.fireData);
+  const fireDataStatus = useFireStore((s) => s.fireDataStatus);
   const loading = useFireStore((s) => s.loading);
 
   const { data, allTypes } = useMemo(() => {
@@ -67,7 +68,9 @@ export default function EmissionsTimeline() {
         <p>
           {loading
             ? 'Loading live satellite fire data...'
-            : 'No live satellite thermal detections available right now.'}
+            : fireDataStatus === 'unavailable' || fireDataStatus === 'error'
+              ? 'Satellite fire feed is currently unavailable.'
+              : '0 satellite thermal detections reported in the current observation window.'}
         </p>
       </div>
     );

@@ -63,6 +63,7 @@ export default function DeepDivePanel({
   onMapMode
 }: { onMapMode?: () => void } = {}) {
   const fireData = useFireStore((s) => s.fireData);
+  const fireDataStatus = useFireStore((s) => s.fireDataStatus);
   const loading = useFireStore((s) => s.loading);
   const timelineDate = useFireStore((s) => s.timelineDate);
   const storeEvents = useEventsStore((s) => s.events);
@@ -419,6 +420,7 @@ export default function DeepDivePanel({
         facilityFireCount={facilityFireCount}
         totalDetections={totalDetections}
         curatedBurningCount={curatedBurningCount}
+        fireDataStatus={fireDataStatus}
         onMapMode={onMapMode}
       />
 

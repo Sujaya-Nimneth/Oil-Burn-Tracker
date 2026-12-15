@@ -2,6 +2,7 @@
 
 import { useMemo } from 'react';
 import { useFireData } from '@/features/map/hooks/use-fire-data';
+import FireSourceStatus from '@/features/fires/components/fire-source-status';
 import {
   curatedFires,
   FACILITY_STATUS_ORDER,
@@ -87,6 +88,7 @@ export default function FiresPage() {
             fire detection status.
           </p>
         </div>
+        <FireSourceStatus />
         <div className='grid gap-3 sm:grid-cols-2 lg:grid-cols-3'>
           {facilityData.map((f) => {
             const config = FACILITY_STATUS_CONFIG[f.liveStatus];
