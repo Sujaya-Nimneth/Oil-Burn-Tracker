@@ -52,7 +52,8 @@ export default function AboutPage() {
             </p>
             <p>
               <strong>Base Map:</strong> MapLibre GL with Esri World Imagery
-              satellite tiles, AWS 3D terrain DEM, and CARTO street labels.
+              satellite tiles, AWS 3D terrain DEM, Esri World Boundaries &amp;
+              Places labels, and OpenFreeMap glyphs.
             </p>
             <p>
               <strong>Facility Database:</strong> Curated list of major Middle

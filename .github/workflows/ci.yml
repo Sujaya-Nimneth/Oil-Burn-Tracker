@@ -46,3 +46,6 @@ jobs:
 
       - name: Run Next.js static export build
         run: npm run build
+
+      - name: Verify exported MapLibre worker parity
+        run: npm run verify:worker

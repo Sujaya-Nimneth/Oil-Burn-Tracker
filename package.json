@@ -24,8 +24,9 @@
     "update:stats": "node scripts/daily-stats-update.js --no-git",
     "update:firms": "node scripts/fetch-firms-snapshot.js",
     "update:all": "npm run update:headlines && npm run update:stats && npm run update:firms",
-    "pages:build": "next build",
-    "pages:deploy": "npx wrangler pages deploy out"
+    "pages:build": "npm run build",
+    "pages:deploy": "npx wrangler pages deploy out",
+    "verify:worker": "node scripts/verify-maplibre-worker.js"
   },
   "lint-staged": {
     "*.{ts,tsx,js,mjs,css,md}": "prettier --write"
