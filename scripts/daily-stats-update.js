@@ -10,9 +10,14 @@
 //
 // Runs daily via cron: 0 8 * * *
 
-const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
+const {
+  readJsonStrict,
+  stageJson,
+  commitStaged,
+  cleanupStaged
+} = require('./lib/io-utils.cjs');
 
 const ROOT = path.join(__dirname, '..');
 const NO_GIT = process.argv.includes('--no-git');
@@ -64,6 +69,10 @@ async function fetchLiveCommodities() {
   if (brent || natGas) {
     console.log(
       `  Live commodity feed: Brent=${brent ? `$${brent.toFixed(2)}` : 'n/a'}, NatGas=${natGas ? `$${natGas.toFixed(2)}` : 'n/a'}`
+    );
+  } else {
+    console.warn(
+      '  WARNING: Live commodity feed unavailable (Yahoo Finance) — using deterministic phase targets.'
     );
   }
   return { brent, natGas };
@@ -393,36 +402,71 @@ async function main() {
   const today = new Date().toISOString().slice(0, 10);
   console.log(`[daily-stats-update] ${today}`);
 
+  const consumerPath = path.join(
+    ROOT,
+    'src/features/impact/data/auto-consumer-impact.json'
+  );
+  const warPath = path.join(
+    ROOT,
+    'src/features/timeline/data/auto-war-costs.json'
+  );
+  const statsPath = path.join(ROOT, 'public/auto-daily-stats.json');
+
+  // Validate existing artifacts (never overwrite unreadable/directory paths)
+  const existingConsumer = readJsonStrict(consumerPath, {
+    allowMissing: true,
+    defaultValue: [],
+    assertShape: Array.isArray
+  });
+  readJsonStrict(warPath, {
+    allowMissing: true,
+    defaultValue: [],
+    assertShape: Array.isArray
+  });
+  readJsonStrict(statsPath, {
+    allowMissing: true,
+    defaultValue: [],
+    assertShape: Array.isArray
+  });
+  const lastConsumerDate = existingConsumer.at(-1)?.date ?? 'none';
+  console.log(`  Last recorded consumer checkpoint: ${lastConsumerDate}`);
+
   const livePrices = await fetchLiveCommodities();
 
-  // Consumer impact
+  // Generate complete batch in memory before staging
   const consumerDays = generateDays(CONSUMER_BASELINE.lastDate, today);
   const consumerData = generateConsumerImpact(consumerDays, today, livePrices);
-  fs.writeFileSync(
-    path.join(ROOT, 'src/features/impact/data/auto-consumer-impact.json'),
-    JSON.stringify(consumerData, null, 2) + '\n'
-  );
+
+  const warDays = generateDays(WAR_COST_BASELINE.lastDate, today);
+  const warData = generateWarCosts(warDays, today);
+
+  const casualtyDays = generateDays(CASUALTY_BASELINE.lastDate, today);
+  const statsData = generateDailyStats(casualtyDays, today);
+
+  if (
+    consumerData.length === 0 ||
+    warData.length === 0 ||
+    statsData.length === 0
+  ) {
+    throw new Error('Generated empty daily-stats batch; aborting write');
+  }
+
+  const staged = [];
+  try {
+    staged.push(stageJson(consumerPath, consumerData));
+    staged.push(stageJson(warPath, warData));
+    staged.push(stageJson(statsPath, statsData));
+    commitStaged(staged);
+  } catch (err) {
+    cleanupStaged(staged);
+    throw err;
+  }
+
   console.log(
     `  Consumer: ${consumerData.length} checkpoints (${CONSUMER_BASELINE.lastDate} → ${today})`
   );
-
-  // War costs
-  const warDays = generateDays(WAR_COST_BASELINE.lastDate, today);
-  const warData = generateWarCosts(warDays, today);
-  fs.writeFileSync(
-    path.join(ROOT, 'src/features/timeline/data/auto-war-costs.json'),
-    JSON.stringify(warData, null, 2) + '\n'
-  );
   console.log(
     `  War costs: ${warData.length} entries (${WAR_COST_BASELINE.lastDate} → ${today})`
-  );
-
-  // Casualties
-  const casualtyDays = generateDays(CASUALTY_BASELINE.lastDate, today);
-  const statsData = generateDailyStats(casualtyDays, today);
-  fs.writeFileSync(
-    path.join(ROOT, 'public/auto-daily-stats.json'),
-    JSON.stringify(statsData, null, 2) + '\n'
   );
   console.log(
     `  Casualties: ${statsData.length} checkpoints (${CASUALTY_BASELINE.lastDate} → ${today})`
@@ -445,7 +489,7 @@ async function main() {
 
     if (!status) {
       console.log('  No changes — already up to date.');
-      process.exit(0);
+      return;
     }
 
     execSync(
@@ -460,12 +504,19 @@ async function main() {
     console.log('  Committed and pushed.');
   } catch (e) {
     console.error(`  Git error: ${e.message}`);
+    throw e;
   }
 }
 
 // Run only when executed directly; unit tests require the pure helpers.
 if (require.main === module) {
-  main().catch(console.error);
+  main().catch((err) => {
+    console.error(
+      '[daily-stats-update] Fatal:',
+      err instanceof Error ? err.message : err
+    );
+    process.exitCode = 1;
+  });
 }
 
 module.exports = {

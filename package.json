@@ -15,6 +15,7 @@
     "lint": "eslint .",
     "test": "vitest run",
     "test:python": "python3 -m unittest discover -s scripts -p 'test_*.py'",
+    "validate:data": "node scripts/validate-datasets.js",
     "typecheck": "tsc --noEmit && tsc -p functions/tsconfig.json --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
