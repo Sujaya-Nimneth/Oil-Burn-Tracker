@@ -9,8 +9,8 @@ import {
 } from '@/features/impact/data/consumer-impact';
 import {
   getCasualtiesUpTo,
+  getFacilityImpactStateUpTo,
   getNuclearStatusUpTo,
-  getVisibleFacilityIds,
   getEventsUpTo,
   getRecentEventStats
 } from '@/features/timeline/data/conflict-events';
@@ -92,8 +92,12 @@ export default function DeepDivePanel({
     );
     const nuclear = getNuclearStatusUpTo(timelineDate);
     const cost = getWarCostUpTo(timelineDate);
-    const facilityIds = getVisibleFacilityIds(storeEvents, timelineDate);
-    const supply = getSupplyDisruptionUpTo(facilityIds, timelineDate);
+    const facilityImpact = getFacilityImpactStateUpTo(
+      storeEvents,
+      timelineDate
+    );
+    const facilityIds = new Set(facilityImpact.confirmedOutages.keys());
+    const supply = getSupplyDisruptionUpTo(facilityImpact, timelineDate);
     const events = getEventsUpTo(storeEvents, timelineDate);
     const stats = getRecentEventStats(storeEvents, timelineDate);
     const peril = computePerilScore(
@@ -174,7 +178,7 @@ export default function DeepDivePanel({
       );
 
     const countryDamage = getInfrastructureDamageByCountry(
-      facilityIds,
+      facilityImpact,
       timelineDate,
       events
     );
@@ -425,6 +429,7 @@ export default function DeepDivePanel({
         threatenedFacilityList={threatenedFacilityList}
         timelineDate={timelineDate}
         facilityStats={facilityStats}
+        supply={supply}
       />
 
       <CasualtiesSection

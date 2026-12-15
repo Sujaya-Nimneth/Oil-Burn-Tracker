@@ -15,7 +15,7 @@ import { useFireStore } from '@/stores/fire-store';
 import { useEventsStore } from '@/stores/events-store';
 import {
   getCasualtiesUpTo,
-  getVisibleFacilityIds
+  getFacilityImpactStateUpTo
 } from '@/features/timeline/data/conflict-events';
 import { getSupplyDisruptionUpTo } from '@/features/fires/data/curated-fires';
 import { getWarCostUpTo } from '@/features/timeline/data/war-costs';
@@ -60,8 +60,8 @@ function FloatingStats({ isMobile }: { isMobile: boolean }) {
   const setCollapsed = (next: boolean) => setUserCollapsed(next);
 
   const summary = useMemo(() => {
-    const visibleFacilityIds = getVisibleFacilityIds(events, timelineDate);
-    const supply = getSupplyDisruptionUpTo(visibleFacilityIds, timelineDate);
+    const facilityImpact = getFacilityImpactStateUpTo(events, timelineDate);
+    const supply = getSupplyDisruptionUpTo(facilityImpact, timelineDate);
     const casualties = getCasualtiesUpTo(
       eventsWithTelemetry,
       casualtyAnchors,

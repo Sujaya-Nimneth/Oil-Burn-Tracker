@@ -718,19 +718,64 @@ export interface ChokepointDetail {
   blockedBPD: number;
 }
 
+export interface FacilityImpactEntryLike {
+  status: string;
+  offlineSharePct: number | null;
+}
+
+export interface FacilityImpactLike {
+  confirmedOutages: ReadonlyMap<string, FacilityImpactEntryLike>;
+  mentionedIds?: ReadonlySet<string>;
+}
+
+export interface UnknownLossFacility {
+  id: string;
+  name: string;
+  facilityType: FacilityType;
+}
+
+const OIL_LIQUIDS_TYPES = new Set<FacilityType>([
+  'refinery',
+  'oil_field',
+  'port'
+]);
+
+function normalizeImpactInput(impactOrIds: Set<string> | FacilityImpactLike): {
+  confirmedOutages: ReadonlyMap<string, FacilityImpactEntryLike>;
+  mentionedIds: ReadonlySet<string>;
+} {
+  if (impactOrIds instanceof Set) {
+    const map = new Map<string, FacilityImpactEntryLike>();
+    for (const id of impactOrIds) {
+      map.set(id, { status: 'confirmed_outage', offlineSharePct: 100 });
+    }
+    return { confirmedOutages: map, mentionedIds: new Set() };
+  }
+  return {
+    confirmedOutages: impactOrIds.confirmedOutages,
+    mentionedIds: impactOrIds.mentionedIds ?? new Set()
+  };
+}
+
 export function getSupplyDisruptionUpTo(
-  hitFacilityIds: Set<string>,
+  impactOrIds: Set<string> | FacilityImpactLike,
   timelineDate?: string
 ) {
+  const { confirmedOutages, mentionedIds } = normalizeImpactInput(impactOrIds);
   let productionBPDOffline = 0;
+  let gasOfflineBCFD = 0;
+  let lngOfflineMTPA = 0;
+  let storageAffectedMBBL = 0;
   let transitBPDAtRisk = 0;
   let transitBPDBlocked = 0;
   let facilitiesHit = 0;
   let chokepointsHit = 0;
   const chokepoints: ChokepointDetail[] = [];
+  const unknownLossFacilities: UnknownLossFacility[] = [];
 
   for (const facility of curatedFires) {
-    if (!hitFacilityIds.has(facility.id)) continue;
+    const entry = confirmedOutages.get(facility.id);
+    if (!entry) continue;
 
     if (CHOKEPOINT_IDS.has(facility.id)) {
       const blockedPct = timelineDate
@@ -747,9 +792,41 @@ export function getSupplyDisruptionUpTo(
         blockedPct,
         blockedBPD
       });
-    } else {
-      productionBPDOffline += facility.capacityBPD;
-      facilitiesHit++;
+      continue;
+    }
+
+    facilitiesHit++;
+    if (entry.offlineSharePct === null) {
+      unknownLossFacilities.push({
+        id: facility.id,
+        name: facility.name,
+        facilityType: facility.facilityType
+      });
+      continue;
+    }
+
+    const factor = Math.max(0, Math.min(100, entry.offlineSharePct)) / 100;
+    if (
+      OIL_LIQUIDS_TYPES.has(facility.facilityType) &&
+      facility.capacityBPD > 0
+    ) {
+      productionBPDOffline += Math.round(facility.capacityBPD * factor);
+    } else if (
+      facility.facilityType === 'gas_field' &&
+      facility.gasCapacityBCFD
+    ) {
+      gasOfflineBCFD += facility.gasCapacityBCFD * factor;
+    } else if (facility.facilityType === 'lng_terminal' && facility.lngMTPA) {
+      lngOfflineMTPA += facility.lngMTPA * factor;
+    } else if (facility.facilityType === 'storage' && facility.storageMBBL) {
+      storageAffectedMBBL += facility.storageMBBL * factor;
+    }
+  }
+
+  let potentiallyAffectedCount = 0;
+  for (const id of mentionedIds) {
+    if (!confirmedOutages.has(id)) {
+      potentiallyAffectedCount++;
     }
   }
 
@@ -757,7 +834,7 @@ export function getSupplyDisruptionUpTo(
   const transitPct = (transitBPDAtRisk / GLOBAL_OIL_BPD) * 100;
   const transitBlockedPct = (transitBPDBlocked / GLOBAL_OIL_BPD) * 100;
 
-  // Disruption level based on combined production + transit blocked
+  // Disruption level based on combined oil production + transit blocked
   const combinedPct = productionPct + transitBlockedPct;
   let level: 'normal' | 'mild' | 'severe' | 'crisis' | 'catastrophe' = 'normal';
   if (combinedPct >= CATASTROPHE_THRESHOLDS.catastrophe.pctGlobal)
@@ -771,6 +848,12 @@ export function getSupplyDisruptionUpTo(
   return {
     productionBPDOffline,
     productionPct,
+    gasOfflineBCFD: Math.round(gasOfflineBCFD * 100) / 100,
+    lngOfflineMTPA: Math.round(lngOfflineMTPA * 100) / 100,
+    storageAffectedMBBL: Math.round(storageAffectedMBBL * 100) / 100,
+    unknownLossFacilities,
+    unknownLossCount: unknownLossFacilities.length,
+    potentiallyAffectedCount,
     transitBPDAtRisk,
     transitBPDBlocked,
     transitPct,
@@ -915,10 +998,11 @@ export function getEffectiveFacilityStatus(
 }
 
 export function getInfrastructureDamageByCountry(
-  hitFacilityIds: Set<string>,
+  impactOrIds: Set<string> | FacilityImpactLike,
   timelineDate: string,
   events: EventForCountry[]
 ): CountryDamageEntry[] {
+  const { confirmedOutages } = normalizeImpactInput(impactOrIds);
   // Group facilities by country (exclude International Waters)
   const countryFacilities: Record<string, CuratedFire[]> = {};
   for (const f of curatedFires) {
@@ -961,12 +1045,17 @@ export function getInfrastructureDamageByCountry(
   // Build entries for oil countries
   const entries: CountryDamageEntry[] = [];
   for (const [country, facilities] of Object.entries(countryFacilities)) {
-    const hit = facilities.filter((f) => hitFacilityIds.has(f.id));
-    const capacityOfflineBPD = hit.reduce((s, f) => s + f.capacityBPD, 0);
-    const pctGlobalOffline = hit.reduce(
-      (s, f) => s + f.percentGlobalCapacity,
-      0
-    );
+    const hit = facilities.filter((f) => confirmedOutages.has(f.id));
+    let capacityOfflineBPD = 0;
+    for (const f of hit) {
+      if (!OIL_LIQUIDS_TYPES.has(f.facilityType) || f.capacityBPD <= 0)
+        continue;
+      const entry = confirmedOutages.get(f.id);
+      if (!entry || entry.offlineSharePct === null) continue;
+      const factor = Math.max(0, Math.min(100, entry.offlineSharePct)) / 100;
+      capacityOfflineBPD += Math.round(f.capacityBPD * factor);
+    }
+    const pctGlobalOffline = (capacityOfflineBPD / GLOBAL_OIL_BPD) * 100;
     let worstStatus: FacilityStatus = 'operational';
     let overallThreat: ThreatLevel = 'low';
     for (const f of facilities) {

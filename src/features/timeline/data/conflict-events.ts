@@ -47,7 +47,7 @@ export interface ConflictEvent {
     | 'partial_recovery'
     | 'restored'
     | 'mention';
-  offlineSharePct?: number;
+  offlineSharePct?: number | null;
   coveredRegions?: CasualtyTheater[];
   lat?: number;
   lng?: number;
@@ -1095,6 +1095,7 @@ export const conflictEvents: ConflictEvent[] = [
       source: 'Houthi figures / CENTCOM (through Jan 2025)'
     },
     facilityId: 'bab-el-mandeb',
+    facilityEventType: 'confirmed_outage',
     lat: 12.58,
     lng: 43.33,
     zoom: 7,
@@ -2527,6 +2528,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'IRGC seizes Marshall Islands-flagged tanker in Strait of Hormuz. A second seized in December near Qeshm Island. Senior IRGC official declares Hormuz "closed" and threatens to set any passing vessel ablaze. 21% of world oil transit at risk. Insurance rates double. The Hormuz card is played.',
     facilityId: 'strait-of-hormuz',
+    facilityEventType: 'confirmed_outage',
     lat: 26.57,
     lng: 56.25,
     zoom: 8,
@@ -2718,6 +2720,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "12 Iranian Shahed-136 drones evade Saudi air defenses. 3 strike the 33-million-barrel tank farm, igniting a crude storage tank that burns for 36 hours. Satellite imagery (Planet Labs) shows a smoke plume 40 km long drifting over the Persian Gulf. Ras Tanura — Saudi's largest refinery at 550K BPD — shuts down entirely. 6 million barrels/day of export capacity from the adjacent terminal disrupted. Aramco declares force majeure on Asian contracts. Brent crude jumps $12/barrel in 4 hours.",
     facilityId: 'ras-tanura',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 26.6427,
     lng: 50.1546,
     zoom: 12,
@@ -2771,6 +2775,8 @@ export const conflictEvents: ConflictEvent[] = [
       "Ballistic missile and drone combination strike on BAPCO Sitra refinery, Bahrain's sole refining facility (267K BPD). Direct hit on the catalytic cracking unit causes a massive hydrocarbon fire visible from Manama, 15 km away. 2 workers killed, 32 injured. BAPCO declares force majeure. Bahrain drops to ZERO domestic refining capacity. US 5th Fleet base scrambles fuel from reserve stocks. Bahrain requests emergency fuel shipments from UAE. NASA FIRMS detects FRP exceeding 300 MW — one of the highest readings in the Gulf conflict.",
     casualties: { killed: 2, injured: 32, source: 'Bahrain News Agency' },
     facilityId: 'bapco-sitra',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 26.15,
     lng: 50.6167,
     zoom: 13,
@@ -2822,6 +2828,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'USS Eisenhower carrier strike group launches 90+ Tomahawk cruise missiles and 40 air sorties at Kharg Island, Iran\'s critical oil export hub handling 90% of crude exports (1.5M BPD). Loading platforms, pipelines, storage tanks, and radar installations destroyed. FIRMS satellites detect 12 distinct fire signatures across the island over 48 hours. Oil slick spreads 8 km into the Persian Gulf. Iran\'s oil revenue — its economic lifeline — effectively cut off. Environmental disaster: estimated 200,000 tons CO₂ in first 3 days of fires. Trump posts bombing footage, says US "totally obliterated every military target."',
     facilityId: 'kharg-island',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 29.2333,
     lng: 50.3167,
     zoom: 12,
@@ -2904,6 +2912,8 @@ export const conflictEvents: ConflictEvent[] = [
       "Coordinated IRGC strike wave hits 3 UAE targets simultaneously. Shah Gas Field (giant sour gas processing facility) engulfed in flames after cruise missile hits the sulfur recovery unit — NASA FIRMS shows 450+ MW fire radiative power. Fujairah oil storage terminal: 2 tanks burning, fire crews from 4 emirates respond. Dubai airport fuel depot: jet fuel tank struck, DXB diverts all flights for 18 hours. 8 killed (6 civilian workers, 2 security). 157 injured. UAE — previously trying to stay neutral — activates defense pact with US. Oil prices jump as Iran warns Strait of Hormuz 'cannot be the same.'",
     casualties: { killed: 8, injured: 157, source: 'UAE authorities / HRW' },
     facilityId: 'shah-gas-field',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 23.4,
     lng: 53.7,
     zoom: 8,
@@ -2961,6 +2971,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Israel strikes South Pars gas field complex with precision munitions. 4 of 7 gas treatment plants destroyed. The facility — world\'s largest natural gas field producing 14 BCF/day (shared with Qatar\'s North Field) — goes completely offline. Iran loses 60%+ of domestic gas supply. 30 million Iranians face heating/cooking gas shortages. Massive fires detected by VIIRS satellite: combined FRP exceeds 800 MW across the complex. Smoke visible from space. Environmental monitors estimate 50,000 tons CO₂/day from the fires. European gas prices spike 40% on disruption fears. Analysts warn this attack crosses a "red line" — targeting upstream energy assets shared with a neutral state.',
     facilityId: 'south-pars',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 27.4833,
     lng: 52.6,
     zoom: 11,
@@ -3031,6 +3043,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Hours after South Pars, Iran fires 5 Fateh-110 ballistic missiles at Ras Laffan Industrial City in Qatar — the world\'s largest LNG export facility handling 20% of global supply (77 MTPA). THAAD intercepts 4, but 1 strikes a loading berth. Resulting fire damages 2 LNG trains and a condensate processing unit. Qatar declares force majeure on 15% of LNG contracts. Asian spot LNG prices double overnight. Japan and South Korea scramble for alternative supply. Fire burns for 20+ hours; FIRMS detects 350 MW FRP. Estimated 8,000 tons CO₂ from the fire. Qatar condemns "blatant Iranian attack" and expels Iranian attaches.',
     facilityId: 'ras-laffan',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 25.9,
     lng: 51.5333,
     zoom: 12,
@@ -3147,6 +3161,8 @@ export const conflictEvents: ConflictEvent[] = [
       'Despite 48-hour warning, Iran launches 8 cruise missiles at Mina al-Ahmadi, Kuwait\'s largest refinery (466K BPD). Patriot batteries intercept 5, but 3 hit the crude distillation unit and a naphtha storage tank. Massive fire erupts — FIRMS satellite shows 500+ MW FRP, visible on NASA Worldview. Kuwait — which stayed neutral in every conflict since 1991 — now pulled into war. Refinery produces 35% of Kuwait\'s domestic fuel. Black smoke column rises 3 km high. Fire crews from Kuwait, Saudi Arabia, and US military battle the blaze. Estimated 15,000+ tons CO₂/day from fires across all Gulf facilities now burning. Globe and Mail: "Iran intensifies attacks on Gulf neighbours, spiking global oil prices."',
     casualties: { killed: 3, injured: 47, source: 'Kuwait News Agency' },
     facilityId: 'mina-al-ahmadi',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 29.0667,
     lng: 48.1667,
     zoom: 12,
@@ -3227,6 +3243,8 @@ export const conflictEvents: ConflictEvent[] = [
       'Iran launches 6 missile salvos at northern Israel. Shrapnel and a direct hit strike the Bazan oil refinery complex in Haifa Bay — Israel\'s largest, producing half of domestic fuel. 15 firefighting teams deployed. Plumes of black smoke rise over the city. Additional damage discovered overnight. Energy Minister says power briefly disrupted. Plant sits adjacent to ammonia storage tanks — chemical disaster narrowly avoided. Refinery says full restoration will take "a few days." Iran says strikes are retaliation for South Pars attack.',
     casualties: { killed: 0, injured: 4, source: 'Israel MDA / Haaretz' },
     facilityId: 'haifa-refinery',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 32.8,
     lng: 35.0167,
     zoom: 12,
@@ -3270,6 +3288,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "QatarEnergy CEO Saad al-Kaabi confirms the full scope of damage from Iranian strikes on Ras Laffan: LNG trains S4 and S6 destroyed, Pearl GTL facility offline. 12.8 million tonnes/year of LNG capacity wiped out — 17% of Qatar's exports. Repairs estimated at 3-5 years, $26 billion in destroyed infrastructure. Annual revenue loss ~$20 billion. Global helium output cut by 14%. European gas prices doubled since war began. World's most important LNG hub crippled. Qatar declares force majeure on affected contracts. Asian buyers scramble for alternative supply.",
     facilityId: 'ras-laffan',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 17,
     lat: 25.9,
     lng: 51.5333,
     zoom: 12,
@@ -3314,6 +3334,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "Iranian drone strikes the SAMREF refinery at Yanbu on Saudi Arabia's Red Sea coast. A ballistic missile targeting the adjacent port was intercepted by Patriot batteries. Saudi forces intercept 12+ additional drones within two hours. Yanbu is strategically critical — it processes crude arriving via the 1,200km East-West pipeline from Abqaiq, bypassing the Strait of Hormuz entirely. With Hormuz effectively closed, the Red Sea route via Yanbu was the last major alternative for Saudi oil exports. Damage assessment ongoing.",
     facilityId: 'samref-yanbu',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 24.05,
     lng: 38.0667,
     zoom: 10,
@@ -3347,6 +3369,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "Iranian missiles target UAE's Habshan gas facility and Bab oil field. Patriot and THAAD systems intercept most incoming missiles, but falling debris forces precautionary shutdown of both facilities. Habshan/Bab complex processes 1.45 BCF/day of sour gas — about 17% of UAE supply. Al Hosn sour gas plant (world's largest) adjacent to impact zones. UAE evacuates non-essential workers. Concurrent IRGC strike reported on al-Dhafra air base hosting US forces. UAE now the 4th Gulf state pulled into Iran's retaliation campaign.",
     facilityId: 'al-hosn-gas',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 23.85,
     lng: 53.1,
     zoom: 10,
@@ -3383,6 +3407,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Two waves of Iranian drones attack Mina al-Ahmadi refinery for the second consecutive day, this time on Eid al-Fitr morning. Fires erupt across multiple units. Kuwait Petroleum Corporation shuts down additional refinery sections. The 730K BPD facility — one of the Middle East\'s largest — now operating at severely reduced capacity. Kuwait, which has stayed neutral in every regional conflict since 1991, is now fully drawn into the war. France24: "Kuwait refinery hit as Iran marks New Year under shadow of war."',
     facilityId: 'mina-al-ahmadi',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 29.0667,
     lng: 48.1667,
     zoom: 12,
@@ -3426,6 +3452,7 @@ export const conflictEvents: ConflictEvent[] = [
     lng: 56.25,
     zoom: 9,
     facilityId: 'strait-of-hormuz',
+    facilityEventType: 'confirmed_outage',
     sourceUrl:
       'https://www.aljazeera.com/news/2026/3/20/iran-developing-a-vetting-system-for-strait-of-hormuz-transit-report',
     mediaUrls: [
@@ -4549,6 +4576,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Following weeks of severe tanker disruptions and minesweeping operations in the Strait of Hormuz, a US-led multinational maritime coalition establishes scheduled armed convoy transits for VLCC crude carriers and LNG vessels. Daily transit volumes recover from crisis lows of ~6M BPD toward ~13M BPD, though war-risk insurance premiums remain 4x pre-war levels.',
     facilityId: 'strait-of-hormuz',
+    facilityEventType: 'partial_recovery',
     lat: 26.566,
     lng: 56.25,
     zoom: 8,
@@ -4563,6 +4591,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Saudi Aramco engineering teams complete emergency bypass and stabilization work at the 550,000 BPD Ras Tanura complex following the March strikes. Secondary distillation units resume partial operation while East-West Pipeline flows to Yanbu on the Red Sea are maximized to bypass Persian Gulf chokepoint risk.',
     facilityId: 'ras-tanura',
+    facilityEventType: 'partial_recovery',
+    offlineSharePct: 50,
     lat: 26.643,
     lng: 50.158,
     zoom: 11,
@@ -4590,6 +4620,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'After extinguishing residual fires and isolating damaged liquefaction trains at Ras Laffan Industrial City, QatarEnergy resumes partial LNG export shipments under coalition air and naval escort. European and Asian spot LNG prices ease from March peaks but remain structurally elevated ahead of winter storage refills.',
     facilityId: 'ras-laffan',
+    facilityEventType: 'partial_recovery',
+    offlineSharePct: 17,
     lat: 25.926,
     lng: 51.535,
     zoom: 11,
@@ -4604,6 +4636,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "UNCTAD reports that over 65% of container ship tonnage and oil product tankers between Asia and Europe continue diverting around Africa's Cape of Good Hope due to persistent Houthi drone and missile threats near Bab el-Mandeb, adding 10–14 days to global supply chains and keeping freight surcharges elevated.",
     facilityId: 'bab-el-mandeb',
+    facilityEventType: 'mention',
     lat: 12.583,
     lng: 43.333,
     zoom: 7,
@@ -4618,6 +4651,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'VIIRS satellite thermal anomaly data indicates major secondary storage fires at Kharg Island and South Pars treatment phases have largely been capped, transitioning to intermittent emergency flaring as Iranian engineers attempt makeshift manifold repairs to restore domestic gas and export loading capacity.',
     facilityId: 'kharg-island',
+    facilityEventType: 'mention',
     lat: 29.233,
     lng: 50.324,
     zoom: 9,
@@ -4645,6 +4679,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "The International Energy Agency's October report highlights that while strategic reserve releases and non-OPEC supply growth buffered the initial March shock, roughly 3.5M BPD of Persian Gulf refining and export capacity remains degraded or offline, keeping Brent crude near $88–$92/bbl heading into Q4.",
     facilityId: 'strait-of-hormuz',
+    facilityEventType: 'mention',
     lat: 26.2,
     lng: 52.5,
     zoom: 6,
@@ -4721,17 +4756,98 @@ export function getCasualtiesUpTo(
   );
 }
 
+export interface FacilityImpactEntry {
+  status: 'confirmed_outage' | 'partial_recovery';
+  offlineSharePct: number | null;
+}
+
+export interface FacilityImpactState {
+  confirmedOutages: Map<string, FacilityImpactEntry>;
+  mentionedIds: Set<string>;
+}
+
+/**
+ * Derive confirmed facility outages vs unconfirmed mentions up to `date`.
+ * - Automated headlines (`auto-*`) default to `'mention'` unless explicitly typed.
+ * - `'mention'` or `'partial_recovery'` without an earlier confirmed outage never
+ *   adds a confirmed outage or capacity loss.
+ */
+export function getFacilityImpactStateUpTo(
+  events: readonly ConflictEvent[],
+  date: string
+): FacilityImpactState {
+  const confirmedOutages = new Map<string, FacilityImpactEntry>();
+  const mentionedIds = new Set<string>();
+
+  const relevant = events
+    .filter((e) => e.date <= date && Boolean(e.facilityId))
+    .sort((a, b) => a.date.localeCompare(b.date));
+
+  for (const event of relevant) {
+    const id = event.facilityId;
+    if (!id) continue;
+
+    const eventType =
+      event.facilityEventType ??
+      (event.id.startsWith('auto-') ? 'mention' : 'confirmed_outage');
+
+    if (eventType === 'mention') {
+      if (!confirmedOutages.has(id)) {
+        mentionedIds.add(id);
+      }
+      continue;
+    }
+
+    if (eventType === 'partial_recovery') {
+      const prev = confirmedOutages.get(id);
+      if (!prev) {
+        mentionedIds.add(id);
+        continue;
+      }
+      const nextShare =
+        event.offlineSharePct !== undefined
+          ? event.offlineSharePct
+          : prev.offlineSharePct;
+      if (nextShare === 0) {
+        confirmedOutages.delete(id);
+      } else {
+        confirmedOutages.set(id, {
+          status: 'partial_recovery',
+          offlineSharePct: nextShare
+        });
+      }
+      continue;
+    }
+
+    if (eventType === 'restored') {
+      confirmedOutages.delete(id);
+      mentionedIds.delete(id);
+      continue;
+    }
+
+    // 'confirmed_outage' or 'partial_outage'
+    mentionedIds.delete(id);
+    const prev = confirmedOutages.get(id);
+    const share =
+      event.offlineSharePct !== undefined
+        ? event.offlineSharePct
+        : (prev?.offlineSharePct ?? 100);
+    confirmedOutages.set(id, {
+      status: 'confirmed_outage',
+      offlineSharePct: share
+    });
+  }
+
+  return { confirmedOutages, mentionedIds };
+}
+
 export function getVisibleFacilityIds(
   events: ConflictEvent[],
   date: string
 ): Set<string> {
-  const ids = new Set<string>();
-  for (const event of events) {
-    if (event.date <= date && event.facilityId) {
-      ids.add(event.facilityId);
-    }
-  }
-  return ids;
+  return new Set(
+    getFacilityImpactStateUpTo(events, date).confirmedOutages.keys()
+  );
 }
 
 export function getTimelineDates(events: ConflictEvent[]): string[] {

@@ -5,7 +5,6 @@ import {
   curatedFires,
   getEffectiveFacilityStatus,
   getSupplyDisruptionUpTo,
-  isChokepoint,
   type CountryDamageEntry,
   type CuratedFire,
   type DamageClassification,
@@ -79,23 +78,18 @@ export function FacilitiesDamageSection({
   hitFacilityList,
   threatenedFacilityList,
   timelineDate,
-  facilityStats
+  facilityStats,
+  supply
 }: {
   hitFacilityList: CuratedFire[];
   threatenedFacilityList: CuratedFire[];
   timelineDate: string;
   facilityStats: Map<string, FacilityFireStats>;
+  supply: SupplyDisruption;
 }) {
   if (hitFacilityList.length === 0 && timelineDate < '2024-01-12') {
     return null;
   }
-
-  const productionHit = hitFacilityList.filter((f) => !isChokepoint(f.id));
-  const productionBPD = productionHit.reduce((s, f) => s + f.capacityBPD, 0);
-  const productionPct = productionHit.reduce(
-    (s, f) => s + f.percentGlobalCapacity,
-    0
-  );
 
   return (
     <div className='border-b border-gray-200 px-4 pt-4 pb-3 dark:border-zinc-700'>
@@ -104,28 +98,57 @@ export function FacilitiesDamageSection({
         title='Facilities Damage Report'
       />
       <div className='mb-3 text-base text-gray-500'>
-        <strong className='text-red-600'>{hitFacilityList.length}</strong> hit ·{' '}
+        <strong className='text-red-600'>{supply.facilitiesHit}</strong>{' '}
+        confirmed hit
+        {supply.chokepointsHit > 0
+          ? ` (+${supply.chokepointsHit} chokepoint${supply.chokepointsHit > 1 ? 's' : ''})`
+          : ''}{' '}
+        ·{' '}
         <strong className='text-yellow-600'>
-          {threatenedFacilityList.length}
+          {supply.potentiallyAffectedCount}
         </strong>{' '}
-        threatened · {curatedFires.length} total tracked
+        mentioned/unconfirmed · {curatedFires.length} tracked
       </div>
 
-      {/* Total production capacity damaged/offline (excludes transit chokepoints) */}
+      {/* Confirmed oil liquids production/export capacity offline (reconciled with Supply Disruption) */}
       <StatCard>
         <div className='mb-1.5 flex items-center justify-between'>
           <span className='text-base font-bold text-gray-800 dark:text-zinc-200'>
-            Total production damaged/offline
+            Oil liquids capacity offline
           </span>
           <span className='text-xl font-black text-red-600 tabular-nums'>
-            {(productionBPD / 1_000_000).toFixed(1)}M BPD
+            {(supply.productionBPDOffline / 1_000_000).toFixed(1)}M BPD
           </span>
         </div>
-        <Bar pct={Math.min(100, productionPct * 4)} color='bg-red-500' />
+        <Bar pct={Math.min(100, supply.productionPct * 4)} color='bg-red-500' />
         <div className='mt-1 text-sm text-gray-500'>
-          {productionPct.toFixed(1)}% of global production affected (excl.
-          transit chokepoints)
+          {supply.productionPct.toFixed(1)}% of global 100M BPD oil baseline
+          (excl. gas/LNG & transit)
         </div>
+        {(supply.gasOfflineBCFD > 0 ||
+          supply.lngOfflineMTPA > 0 ||
+          supply.unknownLossCount > 0) && (
+          <div className='mt-2 space-y-0.5 border-t border-gray-200/70 pt-1.5 text-xs text-gray-500 dark:border-zinc-700/70 dark:text-zinc-400'>
+            {supply.gasOfflineBCFD > 0 && (
+              <div>
+                Gas fields offline: {supply.gasOfflineBCFD.toFixed(2)} BCF/day
+              </div>
+            )}
+            {supply.lngOfflineMTPA > 0 && (
+              <div>
+                LNG liquefaction offline: {supply.lngOfflineMTPA.toFixed(1)}{' '}
+                MTPA
+              </div>
+            )}
+            {supply.unknownLossCount > 0 && (
+              <div>
+                {supply.unknownLossCount} damaged oil facilit
+                {supply.unknownLossCount > 1 ? 'ies' : 'y'} with unquantified
+                outage share
+              </div>
+            )}
+          </div>
+        )}
       </StatCard>
 
       {hitFacilityList.length > 0 && (
@@ -202,21 +225,49 @@ export function SupplyDisruptionSection({
 
       <div className='space-y-1'>
         <Row
-          label='Production offline'
+          label='Oil liquids offline'
           value={`${supply.productionPct.toFixed(1)}%`}
           valueColor='text-blue-700 dark:text-blue-400'
-          tip="How much of the world's 100M barrels/day is offline"
+          tip="Confirmed share of the world's 100M barrels/day crude & refined liquids offline (excludes gas/LNG and unquantified damage)"
         />
         <Row
-          label='Barrels/day offline'
+          label='Oil barrels/day offline'
           value={`${(supply.productionBPDOffline / 1_000_000).toFixed(1)}M BPD`}
-          tip='Millions of barrels per day no longer being produced'
+          tip='Confirmed barrels per day of crude/refining capacity offline'
         />
+        {supply.gasOfflineBCFD > 0 && (
+          <Row
+            label='Natural gas offline'
+            value={`${supply.gasOfflineBCFD.toFixed(2)} BCF/d`}
+            tip='Confirmed gas field capacity offline (separate from oil liquids)'
+          />
+        )}
+        {supply.lngOfflineMTPA > 0 && (
+          <Row
+            label='LNG liquefaction offline'
+            value={`${supply.lngOfflineMTPA.toFixed(1)} MTPA`}
+            tip='Confirmed LNG export capacity offline (million tonnes/year)'
+          />
+        )}
         <Row
-          label='Facilities hit'
+          label='Confirmed facilities hit'
           value={String(supply.facilitiesHit)}
-          tip='Number of oil/gas facilities damaged or destroyed'
+          tip='Facilities with confirmed strikes or shutdowns (excludes headline-only mentions)'
         />
+        {supply.unknownLossCount > 0 && (
+          <Row
+            label='Unquantified damage'
+            value={`${supply.unknownLossCount} site${supply.unknownLossCount > 1 ? 's' : ''}`}
+            tip={supply.unknownLossFacilities.map((f) => f.name).join(', ')}
+          />
+        )}
+        {supply.potentiallyAffectedCount > 0 && (
+          <Row
+            label='Potentially affected'
+            value={`${supply.potentiallyAffectedCount} mentioned`}
+            tip='Sites mentioned in headlines without confirmed operational outage'
+          />
+        )}
       </div>
       <div className='mt-1.5'>
         <Bar

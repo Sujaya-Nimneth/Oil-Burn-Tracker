@@ -15,7 +15,7 @@ import { useFireStore } from '@/stores/fire-store';
 import { useEventsStore } from '@/stores/events-store';
 import {
   getCasualtiesUpTo,
-  getVisibleFacilityIds,
+  getFacilityImpactStateUpTo,
   CATEGORY_COLORS,
   CATEGORY_LABELS,
   type ConflictEvent,
@@ -102,8 +102,8 @@ function getImpactAt(
     casualtyAnchors,
     date
   );
-  const facilityIds = getVisibleFacilityIds(events, date);
-  const supply = getSupplyDisruptionUpTo(facilityIds, date);
+  const facilityImpact = getFacilityImpactStateUpTo(events, date);
+  const supply = getSupplyDisruptionUpTo(facilityImpact, date);
   const impact = getConsumerImpactUpTo(date);
   return { casualties, supply, impact };
 }

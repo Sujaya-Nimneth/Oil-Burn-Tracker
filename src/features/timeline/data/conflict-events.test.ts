@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   buildUniqueAllEvents,
   getEventsUpTo,
+  getFacilityImpactStateUpTo,
   getVisibleFacilityIds
 } from './conflict-events';
 import type { ConflictEvent } from './conflict-events';
@@ -60,5 +61,45 @@ describe('timeline helpers over explicit arrays', () => {
       new Set(['ras-tanura'])
     );
     expect(getVisibleFacilityIds(events, '2026-03-10').size).toBe(2);
+  });
+
+  it('ignores auto-headline mentions and standalone partial repairs when determining confirmed outages', () => {
+    const timeline = [
+      ev('auto-hormuz-mention', '2026-03-01', 'News discusses Ras Tanura', {
+        facilityId: 'ras-tanura'
+      }),
+      ev('repair-without-hit', '2026-05-04', 'BAPCO completes maintenance', {
+        facilityId: 'bapco-sitra',
+        facilityEventType: 'partial_recovery',
+        offlineSharePct: 50
+      }),
+      ev('kharg-hit', '2026-03-13', 'Kharg Island hit', {
+        facilityId: 'kharg-island',
+        facilityEventType: 'confirmed_outage',
+        offlineSharePct: 100
+      }),
+      ev('ras-hit', '2026-05-10', 'Ras Tanura strike', {
+        facilityId: 'ras-tanura',
+        facilityEventType: 'confirmed_outage',
+        offlineSharePct: 100
+      }),
+      ev('ras-repair', '2026-05-20', 'Ras Tanura half restored', {
+        facilityId: 'ras-tanura',
+        facilityEventType: 'partial_recovery',
+        offlineSharePct: 50
+      })
+    ];
+
+    const early = getFacilityImpactStateUpTo(timeline, '2026-05-05');
+    expect(early.confirmedOutages.has('ras-tanura')).toBe(false);
+    expect(early.confirmedOutages.has('bapco-sitra')).toBe(false);
+    expect(early.confirmedOutages.has('kharg-island')).toBe(true);
+    expect(early.mentionedIds.has('ras-tanura')).toBe(true);
+
+    const late = getFacilityImpactStateUpTo(timeline, '2026-05-25');
+    expect(late.confirmedOutages.get('ras-tanura')).toEqual({
+      status: 'partial_recovery',
+      offlineSharePct: 50
+    });
   });
 });

@@ -121,4 +121,28 @@ describe('status ordering, chokepoints, and BPD formatting', () => {
     expect(formatBPD(5_000_000)).toBe('5.0M BPD');
     expect(formatBPD(0)).toBe('');
   });
+
+  it('reconciles oil liquids, LNG MTPA, gas BCFD, partial recovery, and unknown loss separately', () => {
+    const confirmedOutages = new Map([
+      ['ras-tanura', { status: 'partial_recovery', offlineSharePct: 50 }], // 550k * 50% = 275k BPD
+      ['ras-laffan', { status: 'confirmed_outage', offlineSharePct: 17 }], // 77 MTPA * 17% = 13.09 MTPA (NOT counted in oil BPD)
+      ['south-pars', { status: 'confirmed_outage', offlineSharePct: 100 }], // 14 BCF/d gas
+      ['haifa-refinery', { status: 'confirmed_outage', offlineSharePct: null }] // unknown loss share
+    ]);
+    const mentionedIds = new Set(['abqaiq']);
+
+    const disruption = getSupplyDisruptionUpTo(
+      { confirmedOutages, mentionedIds },
+      '2026-05-10'
+    );
+
+    expect(disruption.productionBPDOffline).toBe(275_000);
+    expect(disruption.productionPct).toBeCloseTo(0.275, 4);
+    expect(disruption.lngOfflineMTPA).toBeCloseTo(13.09, 2);
+    expect(disruption.gasOfflineBCFD).toBe(14);
+    expect(disruption.unknownLossCount).toBe(1);
+    expect(disruption.unknownLossFacilities[0]?.id).toBe('haifa-refinery');
+    expect(disruption.potentiallyAffectedCount).toBe(1);
+    expect(disruption.facilitiesHit).toBe(4);
+  });
 });
