@@ -34,6 +34,16 @@ const HOT_WINDOW_DAYS = 120;
 const BATCH_LIMIT = 25;
 const MAX_HEADLINE_AGE_DAYS = 30;
 const MAX_SEEN_HEADLINES = 5000;
+const FETCH_DELAY_OVERRIDE_MS =
+  process.env.OBT_FETCH_DELAY_MS !== undefined &&
+  Number.isFinite(Number(process.env.OBT_FETCH_DELAY_MS))
+    ? Math.max(0, Number(process.env.OBT_FETCH_DELAY_MS))
+    : null;
+
+function politeDelay(defaultMs) {
+  const ms = FETCH_DELAY_OVERRIDE_MS ?? defaultMs;
+  return ms > 0 ? new Promise((r) => setTimeout(r, ms)) : Promise.resolve();
+}
 
 const ARGS = new Set(process.argv.slice(2));
 const PROMOTE_ONLY = ARGS.has('--promote-only');
@@ -510,7 +520,7 @@ async function fetchChannelCorpus() {
       failedFeeds++;
       console.warn(`  YouTube feed unavailable for ${channelId}: ${e.message}`);
     }
-    await new Promise((r) => setTimeout(r, 400));
+    await politeDelay(400);
   }
   if (failedFeeds === YT_CHANNELS.length) {
     console.warn(
@@ -910,7 +920,7 @@ async function main() {
         rssErrors.push(`${query}: ${result.error}`);
       }
       // Small delay to be respectful
-      await new Promise((r) => setTimeout(r, 300));
+      await politeDelay(300);
     }
 
     if (rssOkCount === 0) {
@@ -986,7 +996,7 @@ async function main() {
 
     // Rate limit YouTube requests only when using the legacy HTML search fallback
     if (YT_CORPUS.length === 0) {
-      await new Promise((r) => setTimeout(r, 800));
+      await politeDelay(800);
     }
   }
 

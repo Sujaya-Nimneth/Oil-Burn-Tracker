@@ -48,8 +48,8 @@ jobs:
           FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
         run: node scripts/fetch-firms-snapshot.js
 
-      - name: Validate TypeScript types & tests before committing
-        run: npm run typecheck && npm run test
+      - name: Validate datasets, types & tests before committing
+        run: npm run validate:data && npm run typecheck && npm run test
 
       # Data ships as a pull request from an unprotected branch, so the
       # require-PR ruleset on main is satisfied by design (requires repo setting:
