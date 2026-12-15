@@ -72,10 +72,35 @@ export function CasualtiesSection({
             ? ` · ${(casualties.totalDisplaced / 1_000_000).toFixed(1)}M displaced`
             : ''}
         </div>
-        <div className='mt-1 text-xs text-gray-400/80 tabular-nums dark:text-zinc-600'>
+        <div className='mt-1 text-xs text-gray-500 tabular-nums dark:text-zinc-400'>
           {casualties.documentedKilled.toLocaleString()} documented ·{' '}
           {casualties.estimatedKilled.toLocaleString()} estimated (OBT model)
         </div>
+        {(casualties.overlappingEstimatedKilled > 0 ||
+          casualties.undatedRegistryRecords > 0 ||
+          casualties.flaggedRevisions.length > 0) && (
+          <div className='mt-1 space-y-0.5 text-[11px] text-gray-500 tabular-nums dark:text-zinc-500'>
+            {casualties.overlappingEstimatedKilled > 0 && (
+              <div>
+                Excludes{' '}
+                {casualties.overlappingEstimatedKilled.toLocaleString()} model
+                estimates overlapping covered registry dates
+              </div>
+            )}
+            {casualties.undatedRegistryRecords > 0 && (
+              <div>
+                +{casualties.undatedRegistryRecords.toLocaleString()} undated
+                MoH registry records held outside dated cutoff
+              </div>
+            )}
+            {casualties.flaggedRevisions.length > 0 && (
+              <div className='text-amber-600 dark:text-amber-400'>
+                {casualties.flaggedRevisions.length} downward registry revision
+                {casualties.flaggedRevisions.length > 1 ? 's' : ''} flagged
+              </div>
+            )}
+          </div>
+        )}
       </Link>
 
       {/* Role-based loss grid — no sides, just people */}

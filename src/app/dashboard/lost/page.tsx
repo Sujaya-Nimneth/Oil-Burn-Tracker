@@ -404,6 +404,34 @@ export default function WhatWeLostPage() {
                 {casualties.estimatedKilled.toLocaleString()} estimated (OBT
                 model)
               </p>
+              {(casualties.overlappingEstimatedKilled > 0 ||
+                casualties.undatedRegistryRecords > 0 ||
+                casualties.flaggedRevisions.length > 0) && (
+                <div className='mt-1.5 space-y-0.5 text-[11px] text-zinc-500 tabular-nums'>
+                  {casualties.overlappingEstimatedKilled > 0 && (
+                    <p>
+                      Excludes{' '}
+                      {casualties.overlappingEstimatedKilled.toLocaleString()}{' '}
+                      model estimates overlapping covered registry dates.
+                    </p>
+                  )}
+                  {casualties.undatedRegistryRecords > 0 && (
+                    <p>
+                      +{casualties.undatedRegistryRecords.toLocaleString()}{' '}
+                      undated Gaza MoH records excluded from dated ledger
+                      cutoff.
+                    </p>
+                  )}
+                  {casualties.flaggedRevisions.length > 0 && (
+                    <p className='text-amber-400'>
+                      {casualties.flaggedRevisions.length} downward registry
+                      revision
+                      {casualties.flaggedRevisions.length > 1 ? 's' : ''}{' '}
+                      flagged.
+                    </p>
+                  )}
+                </div>
+              )}
             </div>
           </div>
 

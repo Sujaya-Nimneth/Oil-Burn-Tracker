@@ -158,19 +158,21 @@ function isRegistryTheater(
  */
 export function isTelemetryOverlapExcluded(
   event: LedgerEventLike,
-  anchors: CasualtyAnchors | null
+  anchors: CasualtyAnchors | null,
+  timelineDate?: string
 ): boolean {
   if (!anchors?.regions) return false;
   const covered =
     event.coveredRegions ??
     (event.region ? [event.region] : DEFAULT_MULTI_THEATER_REGIONS);
+  const cutoffDate = timelineDate ?? event.date;
 
   for (const theater of covered) {
     if (!isRegistryTheater(theater)) continue;
     const anchor = anchors.regions[theater];
     if (!anchor) continue;
-    const maxCoverageDate = anchor.asOf;
-    if (maxCoverageDate && event.date <= maxCoverageDate) {
+    const activeObs = selectEligibleObservation(anchor, cutoffDate);
+    if (activeObs && event.date <= activeObs.date) {
       return true;
     }
   }
@@ -228,12 +230,13 @@ function reconcileTheatersWithAnchors(
   for (const key of REGISTRY_THEATERS) {
     const anchor = anchors.regions[key];
     if (!anchor) continue;
-    if (typeof anchor.undatedCount === 'number' && anchor.undatedCount > 0) {
-      undatedRegistryRecords += anchor.undatedCount;
-    }
 
     const obs = selectEligibleObservation(anchor, date);
     if (!obs) continue;
+
+    if (typeof anchor.undatedCount === 'number' && anchor.undatedCount > 0) {
+      undatedRegistryRecords += anchor.undatedCount;
+    }
 
     const theater = byTheater[key];
     if (obs.killed > theater.killed) {
@@ -284,7 +287,7 @@ export function computeCasualtyLedger(
     const isTelemetry = event.id.startsWith('auto-daily-');
 
     if (isTelemetry) {
-      if (isTelemetryOverlapExcluded(event, anchors)) {
+      if (isTelemetryOverlapExcluded(event, anchors, date)) {
         overlappingEstimatedKilled += k;
         continue;
       }

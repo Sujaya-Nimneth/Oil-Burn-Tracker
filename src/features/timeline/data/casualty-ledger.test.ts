@@ -238,4 +238,51 @@ describe('casualty ledger', () => {
     expect(r.byParty['Israeli / US Coalition — Iran']?.killed).toBe(40);
     expect(r.byParty['Unattributed / Multi-Party']?.killed).toBe(125);
   });
+
+  it('preserves historical estimated and total counts when a later registry observation is added', () => {
+    const aprEvent = ev('auto-daily-2026-04-10', '2026-04-10', {
+      lat: 31.0,
+      lng: 46.0,
+      casualties: { killed: 55 }
+    });
+    const base = getCasualtiesUpTo([aprEvent], ANCHORS, '2026-04-15');
+    const extendedAnchors: CasualtyAnchors = {
+      ...ANCHORS,
+      regions: {
+        ...ANCHORS.regions,
+        gaza: {
+          ...ANCHORS.regions.gaza!,
+          killed: 65000,
+          asOf: '2026-06-01',
+          observations: [
+            ...(ANCHORS.regions.gaza?.observations ?? []),
+            { date: '2026-06-01', killed: 65000, sourceType: 'moh_list' }
+          ]
+        }
+      }
+    };
+    const afterApr = getCasualtiesUpTo(
+      [aprEvent],
+      extendedAnchors,
+      '2026-04-15'
+    );
+    expect(afterApr.estimatedKilled).toBe(base.estimatedKilled);
+    expect(afterApr.totalKilled).toBe(base.totalKilled);
+
+    // At 2026-06-02 the new observation covers 2026-04-10, so overlap is excluded
+    const afterJun = getCasualtiesUpTo(
+      [aprEvent],
+      extendedAnchors,
+      '2026-06-02'
+    );
+    expect(afterJun.overlappingEstimatedKilled).toBe(55);
+    expect(afterJun.estimatedKilled).toBe(0);
+  });
+
+  it('only reports undated Gaza registry records once the Gaza registry begins', () => {
+    const preGaza = getCasualtiesUpTo(events, ANCHORS, '2023-10-23');
+    expect(preGaza.undatedRegistryRecords).toBe(0);
+    const onGaza = getCasualtiesUpTo(events, ANCHORS, '2023-10-24');
+    expect(onGaza.undatedRegistryRecords).toBe(12507);
+  });
 });
