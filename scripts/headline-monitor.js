@@ -25,6 +25,12 @@ const SEEN_FILE = join(DATA_DIR, 'seen-headlines.json');
 const DRAFTS_FILE = join(DATA_DIR, 'draft-events.json');
 const AUTO_EVENTS_FILE = join(DATA_DIR, '..', 'public', 'auto-events.json');
 const ARCHIVE_FILE = join(DATA_DIR, '..', 'public', 'auto-events-archive.json');
+const DAILY_COUNTS_FILE = join(
+  DATA_DIR,
+  '..',
+  'public',
+  'auto-events-daily-counts.json'
+);
 
 // auto-events.json (fetched by every visitor) keeps only the most recent
 // HOT_WINDOW_DAYS of events; older entries move to auto-events-archive.json,
@@ -767,6 +773,62 @@ function capAndArchive(events, existingArchive = loadArchiveEvents()) {
   return { hot, archive, archived: agedOut.length };
 }
 
+const SEVERE_EVENT_CATEGORIES = new Set([
+  'escalation',
+  'retaliation',
+  'military_strike'
+]);
+
+function buildDailyEventCounts(
+  hotEvents,
+  archiveEvents = [],
+  generatedAt = new Date().toISOString()
+) {
+  const seenIds = new Set();
+  const seenKeys = new Set();
+  const byDate = {};
+
+  for (const event of [...archiveEvents, ...hotEvents]) {
+    if (
+      !event ||
+      typeof event.id !== 'string' ||
+      typeof event.date !== 'string'
+    ) {
+      continue;
+    }
+    if (event.id.startsWith('auto-daily-')) continue;
+    const dedupKey = `${event.date}|${String(event.title || '')
+      .trim()
+      .toLowerCase()}`;
+    if (seenIds.has(event.id) || seenKeys.has(dedupKey)) continue;
+    seenIds.add(event.id);
+    seenKeys.add(dedupKey);
+
+    let bucket = byDate[event.date];
+    if (!bucket) {
+      bucket = { total: 0, severe: 0, byCategory: {} };
+      byDate[event.date] = bucket;
+    }
+    bucket.total += 1;
+    if (SEVERE_EVENT_CATEGORIES.has(event.category)) {
+      bucket.severe += 1;
+    }
+    const cat = event.category || 'unknown';
+    bucket.byCategory[cat] = (bucket.byCategory[cat] || 0) + 1;
+  }
+
+  const countsByDate = {};
+  for (const date of Object.keys(byDate).sort()) {
+    countsByDate[date] = byDate[date];
+  }
+
+  return {
+    schemaVersion: 1,
+    generatedAt,
+    countsByDate
+  };
+}
+
 function validatePublishedBatch(hot, archive) {
   const hotIds = new Set();
   for (const ev of hot) {
@@ -1031,6 +1093,12 @@ async function main() {
       }
       if (publishedCount > 0 || archived > 0) {
         staged.push(stageJson(AUTO_EVENTS_FILE, hot));
+        staged.push(
+          stageJson(
+            DAILY_COUNTS_FILE,
+            buildDailyEventCounts(hot, capRes.archive)
+          )
+        );
       }
     }
 
@@ -1124,5 +1192,6 @@ export {
   selectHeadlinesBatch,
   tokenize,
   matchFromCorpus,
-  findVideoForHeadline
+  findVideoForHeadline,
+  buildDailyEventCounts
 };

@@ -12,6 +12,7 @@ import {
   type RegistryAnchor,
   type RegistryObservation
 } from '@/features/timeline/lib/casualty-ledger';
+import type { DailyEventCountsIndex } from '@/stores/events-store';
 
 export type {
   CasualtyTheater,
@@ -4952,22 +4953,68 @@ export function getNuclearStatusUpTo(date: string): NuclearStatus | null {
   return latest;
 }
 
-export function getRecentEventStats(events: ConflictEvent[], date: string) {
-  const eventsUpTo = getEventsUpTo(events, date);
-  const dateMs = new Date(date + 'T23:59:59').getTime();
+export function getRecentEventStats(
+  events: readonly ConflictEvent[],
+  date: string,
+  dailyCounts: DailyEventCountsIndex | null = null
+) {
+  const targetMs = new Date(`${date}T00:00:00Z`).getTime();
   const severeCategories = new Set([
     'escalation',
     'retaliation',
     'military_strike'
   ]);
+  const dayMs = 86_400_000;
 
+  if (dailyCounts?.countsByDate) {
+    // Combine always-loaded curated events with the full deduplicated automated
+    // daily count index so counts and rolling windows stay identical before and
+    // after lazy-loading the event archive.
+    let totalEvents = 0;
+    let last7 = 0;
+    let severeLast30 = 0;
+
+    for (const e of events) {
+      if (e.date > date || e.id.startsWith('auto-')) continue;
+      totalEvents++;
+      const evMs = new Date(`${e.date}T00:00:00Z`).getTime();
+      if (!Number.isFinite(evMs) || !Number.isFinite(targetMs)) continue;
+      const diffDays = (targetMs - evMs) / dayMs;
+      if (diffDays >= 0 && diffDays <= 7) last7++;
+      if (diffDays >= 0 && diffDays <= 30 && severeCategories.has(e.category)) {
+        severeLast30++;
+      }
+    }
+
+    for (const [isoDate, entry] of Object.entries(dailyCounts.countsByDate)) {
+      if (isoDate > date) continue;
+      totalEvents += entry.total;
+      const entryMs = new Date(`${isoDate}T00:00:00Z`).getTime();
+      if (!Number.isFinite(entryMs) || !Number.isFinite(targetMs)) continue;
+      const diffDays = (targetMs - entryMs) / dayMs;
+      if (diffDays >= 0 && diffDays <= 7) last7 += entry.total;
+      if (diffDays >= 0 && diffDays <= 30) severeLast30 += entry.severe;
+    }
+
+    return {
+      eventsLast7: last7,
+      severeEventsLast30: severeLast30,
+      totalEvents
+    };
+  }
+
+  const eventsUpTo = getEventsUpTo(events as ConflictEvent[], date);
   let last7 = 0;
   let severeLast30 = 0;
 
   for (const e of eventsUpTo) {
-    const diff = (dateMs - new Date(e.date + 'T00:00:00').getTime()) / 86400000;
-    if (diff <= 7) last7++;
-    if (diff <= 30 && severeCategories.has(e.category)) severeLast30++;
+    const evMs = new Date(`${e.date}T00:00:00Z`).getTime();
+    if (!Number.isFinite(evMs) || !Number.isFinite(targetMs)) continue;
+    const diffDays = (targetMs - evMs) / dayMs;
+    if (diffDays >= 0 && diffDays <= 7) last7++;
+    if (diffDays >= 0 && diffDays <= 30 && severeCategories.has(e.category)) {
+      severeLast30++;
+    }
   }
 
   return {

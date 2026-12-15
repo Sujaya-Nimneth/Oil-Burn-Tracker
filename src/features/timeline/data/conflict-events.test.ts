@@ -1,10 +1,14 @@
 import { describe, it, expect } from 'vitest';
 import {
   buildUniqueAllEvents,
+  conflictEvents,
   getEventsUpTo,
   getFacilityImpactStateUpTo,
+  getRecentEventStats,
   getVisibleFacilityIds
 } from './conflict-events';
+import type { DailyEventCountsIndex } from '@/stores/events-store';
+import { buildDailyEventCounts } from '../../../../scripts/headline-monitor.js';
 import type { ConflictEvent } from './conflict-events';
 
 function ev(
@@ -101,5 +105,50 @@ describe('timeline helpers over explicit arrays', () => {
       status: 'partial_recovery',
       offlineSharePct: 50
     });
+  });
+
+  it('keeps event counts and rolling windows identical before and after archive merge using dailyCounts index', () => {
+    const hotAuto = [
+      ev('auto-hot-1', '2026-11-18', 'Recent hot strike', {
+        category: 'military_strike'
+      }),
+      ev('auto-hot-2', '2026-11-21', 'Recent diplomatic', {
+        category: 'diplomatic'
+      })
+    ];
+    const archivedAuto = [
+      ev('auto-arch-1', '2026-11-01', 'Archived severe', {
+        category: 'retaliation'
+      }),
+      ev('auto-arch-2', '2026-06-10', 'Old archived', {
+        category: 'escalation'
+      })
+    ];
+
+    const dailyCounts = buildDailyEventCounts(
+      hotAuto,
+      archivedAuto
+    ) as unknown as DailyEventCountsIndex;
+    const beforeArchive = buildUniqueAllEvents([...conflictEvents, ...hotAuto]);
+    const afterArchive = buildUniqueAllEvents([
+      ...conflictEvents,
+      ...archivedAuto,
+      ...hotAuto
+    ]);
+
+    const statsBefore = getRecentEventStats(
+      beforeArchive,
+      '2026-11-21',
+      dailyCounts
+    );
+    const statsAfter = getRecentEventStats(
+      afterArchive,
+      '2026-11-21',
+      dailyCounts
+    );
+    const fullScan = getRecentEventStats(afterArchive, '2026-11-21', null);
+
+    expect(statsBefore).toEqual(statsAfter);
+    expect(statsBefore).toEqual(fullScan);
   });
 });

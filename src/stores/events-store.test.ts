@@ -44,6 +44,15 @@ describe('events-store', () => {
             { status: 200 }
           );
         }
+        if (url.includes('auto-events-daily-counts.json')) {
+          return new Response(
+            JSON.stringify({
+              schemaVersion: 1,
+              countsByDate: { '2026-11-10': { total: 1, severe: 1 } }
+            }),
+            { status: 200 }
+          );
+        }
         return new Response(
           JSON.stringify({
             regions: { gaza: { killed: 70000, asOf: '2025-06-15' } }
@@ -56,15 +65,17 @@ describe('events-store', () => {
 
     const state = useEventsStore.getState();
     expect(state.status).toBe('ready');
-    expect(fetchMock).toHaveBeenCalledTimes(3);
+    expect(fetchMock).toHaveBeenCalledTimes(4);
     expect(state.events.some((e) => e.id === 'auto-1')).toBe(true);
     expect(
       state.eventsWithTelemetry.some((e) => e.id === 'auto-daily-2026-11-10')
     ).toBe(true);
     expect(state.casualtyAnchors?.regions.gaza?.killed).toBe(70000);
+    expect(state.dailyCounts?.countsByDate['2026-11-10']?.total).toBe(1);
     expect(state.datasets.autoEvents.status).toBe('ready');
     expect(state.datasets.dailyStats.status).toBe('ready');
     expect(state.datasets.casualtyAnchors.status).toBe('ready');
+    expect(state.datasets.dailyCounts.status).toBe('ready');
   });
 
   it('marks store partial on single dataset 503 failure and recovers cleanly via retryFailedDatasets()', async () => {
@@ -94,6 +105,12 @@ describe('events-store', () => {
             { status: 200 }
           );
         }
+        if (url.includes('auto-events-daily-counts.json')) {
+          return new Response(
+            JSON.stringify({ schemaVersion: 1, countsByDate: {} }),
+            { status: 200 }
+          );
+        }
         return new Response(
           JSON.stringify({
             regions: { gaza: { killed: 60328, asOf: '2025-06-15' } }
@@ -117,7 +134,7 @@ describe('events-store', () => {
     await useEventsStore.getState().retryFailedDatasets();
 
     state = useEventsStore.getState();
-    expect(fetchMock).toHaveBeenCalledTimes(4);
+    expect(fetchMock).toHaveBeenCalledTimes(5);
     expect(state.status).toBe('ready');
     expect(state.error).toBeNull();
     expect(state.datasets.dailyStats.status).toBe('ready');
@@ -146,6 +163,12 @@ describe('events-store', () => {
         return new Response(JSON.stringify([{ bad: true }, { alsoBad: 1 }]), {
           status: 200
         });
+      }
+      if (url.includes('auto-events-daily-counts.json')) {
+        return new Response(
+          JSON.stringify({ schemaVersion: 1, countsByDate: {} }),
+          { status: 200 }
+        );
       }
       // Malformed anchors object (missing regions)
       return new Response(JSON.stringify({ wrong: true }), { status: 200 });
@@ -177,6 +200,12 @@ describe('events-store', () => {
       }
       if (url.includes('auto-daily-stats.json')) {
         return new Response('[]', { status: 200 });
+      }
+      if (url.includes('auto-events-daily-counts.json')) {
+        return new Response(
+          JSON.stringify({ schemaVersion: 1, countsByDate: {} }),
+          { status: 200 }
+        );
       }
       return new Response(
         JSON.stringify({

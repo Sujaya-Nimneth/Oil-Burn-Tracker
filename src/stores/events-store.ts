@@ -53,7 +53,8 @@ const DATASET_LABELS: Record<DatasetKey, string> = {
 export const DEFAULT_CORE_DATASETS: readonly CoreDatasetKey[] = [
   'autoEvents',
   'dailyStats',
-  'casualtyAnchors'
+  'casualtyAnchors',
+  'dailyCounts'
 ];
 
 function createEmptyDatasetState(): DatasetLoadState {

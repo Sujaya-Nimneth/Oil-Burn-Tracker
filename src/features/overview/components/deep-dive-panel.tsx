@@ -72,6 +72,7 @@ export default function DeepDivePanel({
   const storeEvents = useEventsStore((s) => s.events);
   const eventsWithTelemetry = useEventsStore((s) => s.eventsWithTelemetry);
   const casualtyAnchors = useEventsStore((s) => s.casualtyAnchors);
+  const dailyCounts = useEventsStore((s) => s.dailyCounts);
 
   const fireSummary = useMemo(
     () => selectFacilityFireSummary(fireData.features, timelineDate),
@@ -99,7 +100,7 @@ export default function DeepDivePanel({
     const facilityIds = new Set(facilityImpact.confirmedOutages.keys());
     const supply = getSupplyDisruptionUpTo(facilityImpact, timelineDate);
     const events = getEventsUpTo(storeEvents, timelineDate);
-    const stats = getRecentEventStats(storeEvents, timelineDate);
+    const stats = getRecentEventStats(storeEvents, timelineDate, dailyCounts);
     const peril = computePerilScore(
       nuclear,
       supply.productionPct,
@@ -254,6 +255,7 @@ export default function DeepDivePanel({
     storeEvents,
     eventsWithTelemetry,
     casualtyAnchors,
+    dailyCounts,
     facilityStats
   ]);
 
