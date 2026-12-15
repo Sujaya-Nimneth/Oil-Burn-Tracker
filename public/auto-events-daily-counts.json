@@ -1,0 +1,1494 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T12:39:16.167Z",
+  "countsByDate": {
+    "2025-10-01": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "retaliation": 1,
+        "escalation": 1
+      }
+    },
+    "2025-10-07": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2
+      }
+    },
+    "2025-10-08": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2
+      }
+    },
+    "2025-10-09": {
+      "total": 3,
+      "severe": 1,
+      "byCategory": {
+        "diplomatic": 2,
+        "escalation": 1
+      }
+    },
+    "2025-10-11": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2025-10-12": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2025-10-13": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2025-10-14": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2
+      }
+    },
+    "2025-10-19": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2025-10-20": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2025-11-04": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2025-11-05": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2025-11-11": {
+      "total": 2,
+      "severe": 1,
+      "byCategory": {
+        "diplomatic": 1,
+        "escalation": 1
+      }
+    },
+    "2025-11-17": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2
+      }
+    },
+    "2025-11-20": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2025-11-29": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 1,
+        "military_strike": 1
+      }
+    },
+    "2025-12-02": {
+      "total": 2,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1,
+        "diplomatic": 1
+      }
+    },
+    "2025-12-19": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2025-12-31": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-01-01": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-01-03": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2026-01-14": {
+      "total": 2,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1,
+        "diplomatic": 1
+      }
+    },
+    "2026-01-25": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-01-26": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-02-02": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-02-04": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-02-10": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-02-12": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-02-15": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2026-02-18": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-02-19": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-02-20": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2026-02-23": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 1,
+        "military_strike": 1
+      }
+    },
+    "2026-02-27": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 1,
+        "military_strike": 1
+      }
+    },
+    "2026-03-01": {
+      "total": 4,
+      "severe": 3,
+      "byCategory": {
+        "diplomatic": 1,
+        "military_strike": 2,
+        "escalation": 1
+      }
+    },
+    "2026-03-02": {
+      "total": 3,
+      "severe": 1,
+      "byCategory": {
+        "diplomatic": 1,
+        "facility_damage": 1,
+        "escalation": 1
+      }
+    },
+    "2026-03-03": {
+      "total": 3,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 3
+      }
+    },
+    "2026-03-05": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "facility_damage": 1
+      }
+    },
+    "2026-03-06": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-03-09": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2
+      }
+    },
+    "2026-03-10": {
+      "total": 3,
+      "severe": 3,
+      "byCategory": {
+        "escalation": 3
+      }
+    },
+    "2026-03-11": {
+      "total": 5,
+      "severe": 2,
+      "byCategory": {
+        "facility_damage": 2,
+        "escalation": 2,
+        "chokepoint": 1
+      }
+    },
+    "2026-03-12": {
+      "total": 2,
+      "severe": 1,
+      "byCategory": {
+        "facility_damage": 1,
+        "escalation": 1
+      }
+    },
+    "2026-03-13": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-03-14": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2
+      }
+    },
+    "2026-03-15": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "military_strike": 1
+      }
+    },
+    "2026-03-18": {
+      "total": 2,
+      "severe": 1,
+      "byCategory": {
+        "chokepoint": 1,
+        "escalation": 1
+      }
+    },
+    "2026-03-19": {
+      "total": 8,
+      "severe": 7,
+      "byCategory": {
+        "escalation": 3,
+        "facility_damage": 1,
+        "military_strike": 4
+      }
+    },
+    "2026-03-20": {
+      "total": 8,
+      "severe": 6,
+      "byCategory": {
+        "military_strike": 2,
+        "diplomatic": 1,
+        "escalation": 4,
+        "chokepoint": 1
+      }
+    },
+    "2026-03-21": {
+      "total": 20,
+      "severe": 13,
+      "byCategory": {
+        "facility_damage": 6,
+        "military_strike": 4,
+        "escalation": 8,
+        "retaliation": 1,
+        "diplomatic": 1
+      }
+    },
+    "2026-03-22": {
+      "total": 27,
+      "severe": 20,
+      "byCategory": {
+        "diplomatic": 4,
+        "military_strike": 8,
+        "escalation": 11,
+        "chokepoint": 1,
+        "retaliation": 1,
+        "facility_damage": 2
+      }
+    },
+    "2026-03-23": {
+      "total": 90,
+      "severe": 60,
+      "byCategory": {
+        "military_strike": 23,
+        "chokepoint": 9,
+        "diplomatic": 14,
+        "facility_damage": 7,
+        "escalation": 36,
+        "retaliation": 1
+      }
+    },
+    "2026-03-24": {
+      "total": 124,
+      "severe": 75,
+      "byCategory": {
+        "diplomatic": 32,
+        "escalation": 50,
+        "military_strike": 23,
+        "facility_damage": 12,
+        "chokepoint": 5,
+        "retaliation": 2
+      }
+    },
+    "2026-03-25": {
+      "total": 112,
+      "severe": 63,
+      "byCategory": {
+        "diplomatic": 40,
+        "escalation": 50,
+        "facility_damage": 7,
+        "military_strike": 11,
+        "chokepoint": 2,
+        "retaliation": 2
+      }
+    },
+    "2026-03-26": {
+      "total": 100,
+      "severe": 64,
+      "byCategory": {
+        "diplomatic": 16,
+        "military_strike": 20,
+        "escalation": 44,
+        "chokepoint": 15,
+        "facility_damage": 5
+      }
+    },
+    "2026-03-27": {
+      "total": 81,
+      "severe": 53,
+      "byCategory": {
+        "escalation": 31,
+        "military_strike": 21,
+        "chokepoint": 7,
+        "facility_damage": 9,
+        "diplomatic": 12,
+        "retaliation": 1
+      }
+    },
+    "2026-03-28": {
+      "total": 78,
+      "severe": 31,
+      "byCategory": {
+        "escalation": 13,
+        "chokepoint": 29,
+        "military_strike": 18,
+        "diplomatic": 16,
+        "facility_damage": 2
+      }
+    },
+    "2026-03-29": {
+      "total": 64,
+      "severe": 31,
+      "byCategory": {
+        "chokepoint": 11,
+        "escalation": 22,
+        "military_strike": 6,
+        "diplomatic": 19,
+        "retaliation": 3,
+        "facility_damage": 3
+      }
+    },
+    "2026-03-30": {
+      "total": 86,
+      "severe": 45,
+      "byCategory": {
+        "facility_damage": 23,
+        "chokepoint": 3,
+        "escalation": 36,
+        "diplomatic": 15,
+        "military_strike": 8,
+        "retaliation": 1
+      }
+    },
+    "2026-03-31": {
+      "total": 106,
+      "severe": 59,
+      "byCategory": {
+        "escalation": 44,
+        "facility_damage": 22,
+        "military_strike": 15,
+        "diplomatic": 17,
+        "chokepoint": 8
+      }
+    },
+    "2026-04-01": {
+      "total": 74,
+      "severe": 53,
+      "byCategory": {
+        "escalation": 40,
+        "facility_damage": 6,
+        "military_strike": 13,
+        "diplomatic": 11,
+        "chokepoint": 4
+      }
+    },
+    "2026-04-02": {
+      "total": 72,
+      "severe": 54,
+      "byCategory": {
+        "diplomatic": 6,
+        "escalation": 41,
+        "military_strike": 13,
+        "facility_damage": 7,
+        "chokepoint": 5
+      }
+    },
+    "2026-04-03": {
+      "total": 81,
+      "severe": 53,
+      "byCategory": {
+        "chokepoint": 3,
+        "military_strike": 14,
+        "facility_damage": 8,
+        "escalation": 38,
+        "diplomatic": 17,
+        "retaliation": 1
+      }
+    },
+    "2026-04-04": {
+      "total": 30,
+      "severe": 15,
+      "byCategory": {
+        "military_strike": 3,
+        "escalation": 12,
+        "diplomatic": 9,
+        "chokepoint": 2,
+        "facility_damage": 4
+      }
+    },
+    "2026-04-21": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-06-08": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "military_strike": 1
+      }
+    },
+    "2026-06-13": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "military_strike": 1
+      }
+    },
+    "2026-08-09": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-08-22": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-08-28": {
+      "total": 5,
+      "severe": 4,
+      "byCategory": {
+        "escalation": 4,
+        "chokepoint": 1
+      }
+    },
+    "2026-08-30": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "facility_damage": 1
+      }
+    },
+    "2026-08-31": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-09-01": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "military_strike": 1
+      }
+    },
+    "2026-09-02": {
+      "total": 3,
+      "severe": 3,
+      "byCategory": {
+        "escalation": 3
+      }
+    },
+    "2026-09-03": {
+      "total": 3,
+      "severe": 3,
+      "byCategory": {
+        "escalation": 3
+      }
+    },
+    "2026-09-04": {
+      "total": 3,
+      "severe": 3,
+      "byCategory": {
+        "military_strike": 2,
+        "escalation": 1
+      }
+    },
+    "2026-09-05": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 1
+      }
+    },
+    "2026-09-06": {
+      "total": 2,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 2
+      }
+    },
+    "2026-09-07": {
+      "total": 3,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2,
+        "chokepoint": 1
+      }
+    },
+    "2026-09-08": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-09-09": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2026-09-10": {
+      "total": 4,
+      "severe": 3,
+      "byCategory": {
+        "escalation": 3,
+        "chokepoint": 1
+      }
+    },
+    "2026-09-13": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 1
+      }
+    },
+    "2026-09-15": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-09-16": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2
+      }
+    },
+    "2026-09-19": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "diplomatic": 1
+      }
+    },
+    "2026-09-20": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-09-21": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 1
+      }
+    },
+    "2026-09-22": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-09-23": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-09-24": {
+      "total": 3,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2,
+        "diplomatic": 1
+      }
+    },
+    "2026-09-25": {
+      "total": 3,
+      "severe": 2,
+      "byCategory": {
+        "escalation": 2,
+        "diplomatic": 1
+      }
+    },
+    "2026-09-26": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 1
+      }
+    },
+    "2026-09-27": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 1
+      }
+    },
+    "2026-09-28": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-09-29": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-09-30": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-10-01": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-10-02": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "military_strike": 1
+      }
+    },
+    "2026-10-05": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1
+      }
+    },
+    "2026-10-07": {
+      "total": 4,
+      "severe": 4,
+      "byCategory": {
+        "escalation": 3,
+        "military_strike": 1
+      }
+    },
+    "2026-10-09": {
+      "total": 1,
+      "severe": 1,
+      "byCategory": {
+        "military_strike": 1
+      }
+    },
+    "2026-10-10": {
+      "total": 2,
+      "severe": 2,
+      "byCategory": {
+        "military_strike": 1,
+        "escalation": 1
+      }
+    },
+    "2026-10-11": {
+      "total": 3,
+      "severe": 1,
+      "byCategory": {
+        "escalation": 1,
+        "chokepoint": 2
+      }
+    },
+    "2026-10-12": {
+      "total": 2,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 2
+      }
+    },
+    "2026-10-13": {
+      "total": 3,
+      "severe": 1,
+      "byCategory": {
+        "military_strike": 1,
+        "chokepoint": 2
+      }
+    },
+    "2026-10-14": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 1
+      }
+    },
+    "2026-10-15": {
+      "total": 4,
+      "severe": 3,
+      "byCategory": {
+        "military_strike": 1,
+        "chokepoint": 1,
+        "escalation": 2
+      }
+    },
+    "2026-10-16": {
+      "total": 4,
+      "severe": 2,
+      "byCategory": {
+        "chokepoint": 2,
+        "escalation": 1,
+        "military_strike": 1
+      }
+    },
+    "2026-10-17": {
+      "total": 4,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 4
+      }
+    },
+    "2026-10-18": {
+      "total": 23,
+      "severe": 13,
+      "byCategory": {
+        "diplomatic": 2,
+        "military_strike": 2,
+        "escalation": 11,
+        "chokepoint": 8
+      }
+    },
+    "2026-10-19": {
+      "total": 15,
+      "severe": 13,
+      "byCategory": {
+        "chokepoint": 1,
+        "escalation": 11,
+        "diplomatic": 1,
+        "military_strike": 2
+      }
+    },
+    "2026-10-20": {
+      "total": 14,
+      "severe": 10,
+      "byCategory": {
+        "diplomatic": 4,
+        "escalation": 8,
+        "military_strike": 2
+      }
+    },
+    "2026-10-21": {
+      "total": 15,
+      "severe": 13,
+      "byCategory": {
+        "diplomatic": 2,
+        "military_strike": 6,
+        "escalation": 7
+      }
+    },
+    "2026-10-22": {
+      "total": 28,
+      "severe": 21,
+      "byCategory": {
+        "chokepoint": 5,
+        "diplomatic": 2,
+        "military_strike": 11,
+        "escalation": 10
+      }
+    },
+    "2026-10-23": {
+      "total": 24,
+      "severe": 24,
+      "byCategory": {
+        "military_strike": 9,
+        "escalation": 15
+      }
+    },
+    "2026-10-24": {
+      "total": 9,
+      "severe": 6,
+      "byCategory": {
+        "escalation": 2,
+        "military_strike": 4,
+        "chokepoint": 3
+      }
+    },
+    "2026-10-25": {
+      "total": 26,
+      "severe": 24,
+      "byCategory": {
+        "military_strike": 8,
+        "escalation": 16,
+        "diplomatic": 1,
+        "humanitarian": 1
+      }
+    },
+    "2026-10-26": {
+      "total": 26,
+      "severe": 20,
+      "byCategory": {
+        "military_strike": 4,
+        "escalation": 16,
+        "diplomatic": 5,
+        "chokepoint": 1
+      }
+    },
+    "2026-10-27": {
+      "total": 22,
+      "severe": 11,
+      "byCategory": {
+        "diplomatic": 6,
+        "escalation": 9,
+        "military_strike": 2,
+        "chokepoint": 5
+      }
+    },
+    "2026-10-28": {
+      "total": 20,
+      "severe": 17,
+      "byCategory": {
+        "escalation": 17,
+        "humanitarian": 2,
+        "chokepoint": 1
+      }
+    },
+    "2026-10-29": {
+      "total": 14,
+      "severe": 8,
+      "byCategory": {
+        "escalation": 7,
+        "chokepoint": 5,
+        "facility_damage": 1,
+        "military_strike": 1
+      }
+    },
+    "2026-10-30": {
+      "total": 15,
+      "severe": 9,
+      "byCategory": {
+        "chokepoint": 3,
+        "diplomatic": 3,
+        "military_strike": 1,
+        "escalation": 8
+      }
+    },
+    "2026-10-31": {
+      "total": 21,
+      "severe": 15,
+      "byCategory": {
+        "chokepoint": 1,
+        "diplomatic": 5,
+        "retaliation": 2,
+        "escalation": 7,
+        "military_strike": 6
+      }
+    },
+    "2026-11-01": {
+      "total": 19,
+      "severe": 15,
+      "byCategory": {
+        "chokepoint": 3,
+        "escalation": 10,
+        "military_strike": 3,
+        "diplomatic": 1,
+        "retaliation": 2
+      }
+    },
+    "2026-11-02": {
+      "total": 26,
+      "severe": 18,
+      "byCategory": {
+        "escalation": 12,
+        "chokepoint": 3,
+        "military_strike": 4,
+        "retaliation": 2,
+        "diplomatic": 5
+      }
+    },
+    "2026-11-03": {
+      "total": 27,
+      "severe": 17,
+      "byCategory": {
+        "military_strike": 5,
+        "escalation": 11,
+        "chokepoint": 5,
+        "diplomatic": 3,
+        "humanitarian": 2,
+        "retaliation": 1
+      }
+    },
+    "2026-11-04": {
+      "total": 19,
+      "severe": 18,
+      "byCategory": {
+        "military_strike": 3,
+        "retaliation": 1,
+        "escalation": 14,
+        "diplomatic": 1
+      }
+    },
+    "2026-11-05": {
+      "total": 27,
+      "severe": 22,
+      "byCategory": {
+        "escalation": 18,
+        "chokepoint": 3,
+        "military_strike": 4,
+        "diplomatic": 2
+      }
+    },
+    "2026-11-06": {
+      "total": 21,
+      "severe": 15,
+      "byCategory": {
+        "escalation": 13,
+        "diplomatic": 3,
+        "chokepoint": 3,
+        "military_strike": 2
+      }
+    },
+    "2026-11-07": {
+      "total": 22,
+      "severe": 17,
+      "byCategory": {
+        "diplomatic": 1,
+        "military_strike": 5,
+        "escalation": 12,
+        "chokepoint": 4
+      }
+    },
+    "2026-11-08": {
+      "total": 19,
+      "severe": 13,
+      "byCategory": {
+        "escalation": 11,
+        "diplomatic": 4,
+        "chokepoint": 2,
+        "military_strike": 2
+      }
+    },
+    "2026-11-09": {
+      "total": 25,
+      "severe": 21,
+      "byCategory": {
+        "escalation": 19,
+        "military_strike": 2,
+        "diplomatic": 3,
+        "humanitarian": 1
+      }
+    },
+    "2026-11-10": {
+      "total": 22,
+      "severe": 17,
+      "byCategory": {
+        "escalation": 15,
+        "diplomatic": 5,
+        "military_strike": 2
+      }
+    },
+    "2026-11-11": {
+      "total": 31,
+      "severe": 28,
+      "byCategory": {
+        "escalation": 26,
+        "chokepoint": 2,
+        "military_strike": 1,
+        "retaliation": 1,
+        "diplomatic": 1
+      }
+    },
+    "2026-11-12": {
+      "total": 22,
+      "severe": 17,
+      "byCategory": {
+        "retaliation": 2,
+        "military_strike": 4,
+        "escalation": 11,
+        "diplomatic": 2,
+        "chokepoint": 3
+      }
+    },
+    "2026-11-13": {
+      "total": 30,
+      "severe": 26,
+      "byCategory": {
+        "military_strike": 4,
+        "escalation": 22,
+        "chokepoint": 2,
+        "diplomatic": 2
+      }
+    },
+    "2026-11-14": {
+      "total": 17,
+      "severe": 10,
+      "byCategory": {
+        "chokepoint": 5,
+        "escalation": 5,
+        "military_strike": 4,
+        "retaliation": 1,
+        "diplomatic": 2
+      }
+    },
+    "2026-11-15": {
+      "total": 49,
+      "severe": 35,
+      "byCategory": {
+        "military_strike": 17,
+        "diplomatic": 7,
+        "retaliation": 1,
+        "escalation": 17,
+        "humanitarian": 1,
+        "chokepoint": 6
+      }
+    },
+    "2026-11-16": {
+      "total": 44,
+      "severe": 27,
+      "byCategory": {
+        "military_strike": 6,
+        "chokepoint": 13,
+        "escalation": 21,
+        "diplomatic": 4
+      }
+    },
+    "2026-11-17": {
+      "total": 52,
+      "severe": 27,
+      "byCategory": {
+        "chokepoint": 16,
+        "diplomatic": 6,
+        "military_strike": 19,
+        "escalation": 7,
+        "facility_damage": 3,
+        "retaliation": 1
+      }
+    },
+    "2026-11-18": {
+      "total": 64,
+      "severe": 35,
+      "byCategory": {
+        "chokepoint": 9,
+        "escalation": 26,
+        "humanitarian": 3,
+        "diplomatic": 16,
+        "military_strike": 9,
+        "facility_damage": 1
+      }
+    },
+    "2026-11-19": {
+      "total": 79,
+      "severe": 52,
+      "byCategory": {
+        "escalation": 37,
+        "military_strike": 14,
+        "chokepoint": 15,
+        "diplomatic": 6,
+        "facility_damage": 1,
+        "humanitarian": 5,
+        "retaliation": 1
+      }
+    },
+    "2026-11-20": {
+      "total": 53,
+      "severe": 43,
+      "byCategory": {
+        "escalation": 30,
+        "military_strike": 13,
+        "chokepoint": 6,
+        "diplomatic": 4
+      }
+    },
+    "2026-11-21": {
+      "total": 51,
+      "severe": 19,
+      "byCategory": {
+        "chokepoint": 26,
+        "diplomatic": 6,
+        "escalation": 13,
+        "military_strike": 6
+      }
+    },
+    "2026-11-22": {
+      "total": 41,
+      "severe": 19,
+      "byCategory": {
+        "chokepoint": 18,
+        "diplomatic": 4,
+        "military_strike": 12,
+        "escalation": 7
+      }
+    },
+    "2026-11-23": {
+      "total": 40,
+      "severe": 21,
+      "byCategory": {
+        "chokepoint": 16,
+        "military_strike": 8,
+        "diplomatic": 3,
+        "escalation": 13
+      }
+    },
+    "2026-11-24": {
+      "total": 54,
+      "severe": 25,
+      "byCategory": {
+        "escalation": 21,
+        "diplomatic": 5,
+        "chokepoint": 24,
+        "military_strike": 4
+      }
+    },
+    "2026-11-25": {
+      "total": 50,
+      "severe": 30,
+      "byCategory": {
+        "escalation": 23,
+        "diplomatic": 2,
+        "military_strike": 6,
+        "chokepoint": 15,
+        "facility_damage": 3,
+        "retaliation": 1
+      }
+    },
+    "2026-11-26": {
+      "total": 36,
+      "severe": 23,
+      "byCategory": {
+        "military_strike": 11,
+        "escalation": 11,
+        "humanitarian": 1,
+        "chokepoint": 3,
+        "diplomatic": 8,
+        "retaliation": 1,
+        "facility_damage": 1
+      }
+    },
+    "2026-11-27": {
+      "total": 43,
+      "severe": 27,
+      "byCategory": {
+        "military_strike": 6,
+        "escalation": 21,
+        "diplomatic": 6,
+        "chokepoint": 10
+      }
+    },
+    "2026-11-28": {
+      "total": 34,
+      "severe": 23,
+      "byCategory": {
+        "military_strike": 12,
+        "chokepoint": 10,
+        "escalation": 11,
+        "diplomatic": 1
+      }
+    },
+    "2026-11-29": {
+      "total": 36,
+      "severe": 23,
+      "byCategory": {
+        "military_strike": 8,
+        "escalation": 15,
+        "chokepoint": 12,
+        "diplomatic": 1
+      }
+    },
+    "2026-11-30": {
+      "total": 35,
+      "severe": 22,
+      "byCategory": {
+        "chokepoint": 6,
+        "escalation": 15,
+        "diplomatic": 6,
+        "military_strike": 7,
+        "humanitarian": 1
+      }
+    },
+    "2026-12-01": {
+      "total": 23,
+      "severe": 16,
+      "byCategory": {
+        "chokepoint": 5,
+        "escalation": 15,
+        "diplomatic": 2,
+        "military_strike": 1
+      }
+    },
+    "2026-12-02": {
+      "total": 24,
+      "severe": 9,
+      "byCategory": {
+        "escalation": 6,
+        "diplomatic": 1,
+        "chokepoint": 11,
+        "military_strike": 3,
+        "facility_damage": 2,
+        "humanitarian": 1
+      }
+    },
+    "2026-12-03": {
+      "total": 24,
+      "severe": 15,
+      "byCategory": {
+        "chokepoint": 4,
+        "escalation": 15,
+        "humanitarian": 3,
+        "diplomatic": 2
+      }
+    },
+    "2026-12-04": {
+      "total": 36,
+      "severe": 13,
+      "byCategory": {
+        "chokepoint": 17,
+        "escalation": 8,
+        "diplomatic": 5,
+        "military_strike": 5,
+        "humanitarian": 1
+      }
+    },
+    "2026-12-05": {
+      "total": 68,
+      "severe": 34,
+      "byCategory": {
+        "chokepoint": 33,
+        "escalation": 28,
+        "military_strike": 6,
+        "diplomatic": 1
+      }
+    },
+    "2026-12-06": {
+      "total": 38,
+      "severe": 22,
+      "byCategory": {
+        "escalation": 16,
+        "chokepoint": 11,
+        "diplomatic": 5,
+        "military_strike": 5,
+        "retaliation": 1
+      }
+    },
+    "2026-12-07": {
+      "total": 43,
+      "severe": 27,
+      "byCategory": {
+        "escalation": 24,
+        "chokepoint": 11,
+        "military_strike": 3,
+        "humanitarian": 1,
+        "diplomatic": 4
+      }
+    },
+    "2026-12-08": {
+      "total": 41,
+      "severe": 29,
+      "byCategory": {
+        "diplomatic": 5,
+        "escalation": 26,
+        "military_strike": 3,
+        "chokepoint": 5,
+        "facility_damage": 2
+      }
+    },
+    "2026-12-09": {
+      "total": 31,
+      "severe": 19,
+      "byCategory": {
+        "chokepoint": 8,
+        "facility_damage": 1,
+        "escalation": 18,
+        "military_strike": 1,
+        "diplomatic": 3
+      }
+    },
+    "2026-12-10": {
+      "total": 46,
+      "severe": 35,
+      "byCategory": {
+        "escalation": 33,
+        "humanitarian": 2,
+        "chokepoint": 5,
+        "diplomatic": 4,
+        "military_strike": 2
+      }
+    },
+    "2026-12-11": {
+      "total": 41,
+      "severe": 31,
+      "byCategory": {
+        "escalation": 28,
+        "chokepoint": 8,
+        "military_strike": 3,
+        "diplomatic": 2
+      }
+    },
+    "2026-12-12": {
+      "total": 28,
+      "severe": 19,
+      "byCategory": {
+        "chokepoint": 4,
+        "escalation": 12,
+        "diplomatic": 5,
+        "military_strike": 6,
+        "retaliation": 1
+      }
+    },
+    "2026-12-13": {
+      "total": 24,
+      "severe": 11,
+      "byCategory": {
+        "chokepoint": 10,
+        "escalation": 7,
+        "military_strike": 4,
+        "diplomatic": 3
+      }
+    },
+    "2026-12-14": {
+      "total": 15,
+      "severe": 10,
+      "byCategory": {
+        "chokepoint": 5,
+        "military_strike": 5,
+        "escalation": 5
+      }
+    },
+    "2026-12-15": {
+      "total": 17,
+      "severe": 10,
+      "byCategory": {
+        "escalation": 6,
+        "facility_damage": 3,
+        "chokepoint": 3,
+        "diplomatic": 1,
+        "military_strike": 4
+      }
+    }
+  }
+}

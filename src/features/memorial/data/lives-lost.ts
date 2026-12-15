@@ -1303,3 +1303,7 @@ export const livesLost: LifeLost[] = [
     source: 'US State Department'
   }
 ];
+
+export const sourcedLivesLost: LifeLost[] = livesLost.filter((entry) =>
+  Boolean(entry.source && entry.source.trim())
+);

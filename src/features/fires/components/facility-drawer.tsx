@@ -5,10 +5,10 @@ import { formatBPD, sanitizeUrl } from '@/lib/format';
 import { useFireStore } from '@/stores/fire-store';
 import {
   getEffectiveFacilityStatus,
-  getFacilityFireStatsMap,
   type FacilityStatus,
   type ThreatLevel
 } from '@/features/fires/data/curated-fires';
+import { selectFacilityFireSummary } from '@/features/emissions/lib/emissions-selector';
 import {
   Drawer,
   DrawerContent,
@@ -95,7 +95,7 @@ export default function FacilityDrawer() {
   const timelineDate = useFireStore((s) => s.timelineDate);
 
   const facilityStats = useMemo(
-    () => getFacilityFireStatsMap(fireData.features, timelineDate),
+    () => selectFacilityFireSummary(fireData.features, timelineDate).byFacility,
     [fireData.features, timelineDate]
   );
 

@@ -2,6 +2,7 @@
 
 import { useFireStore } from '@/stores/fire-store';
 import TimelineScrubber from '@/features/timeline/components/timeline-scrubber';
+import HistoricalDateBanner from '@/components/layout/historical-date-banner';
 import {
   getConsumerImpactUpTo,
   BASELINE
@@ -80,10 +81,20 @@ export default function ImpactPage() {
               How This Affects You
             </h1>
             <p className='text-muted-foreground text-sm'>
-              Real-time consumer impact as the conflict escalates. Scrub the
-              timeline to watch costs change.
+              Household energy and cost-of-living snapshot as the conflict
+              escalates. Scrub the timeline to compare dates.
+            </p>
+            <p className='text-muted-foreground mt-1 text-xs'>
+              Effective snapshot: <strong>{impact.date}</strong>
+              {impact.date < timelineDate
+                ? ` (latest available snapshot carried forward for ${timelineDate})`
+                : ''}{' '}
+              · Source: {impact.source || 'Curated / OBT economic model'}
+              {impact.modelVersion ? ` (${impact.modelVersion})` : ''}
             </p>
           </div>
+
+          <HistoricalDateBanner />
 
           {/* Impact Cards */}
           <div className='grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3'>

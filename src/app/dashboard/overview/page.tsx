@@ -9,12 +9,13 @@ import EventFeed from '@/features/timeline/components/event-feed';
 import HeroPills from '@/features/overview/components/hero-pills';
 import DeepDivePanel from '@/features/overview/components/deep-dive-panel';
 import MobileTabs from '@/features/overview/components/mobile-tabs';
+import DatasetStatusBanner from '@/components/layout/dataset-status-banner';
 import { useFireData } from '@/features/map/hooks/use-fire-data';
 import { useFireStore } from '@/stores/fire-store';
-import { useEventsStore } from '@/stores/events-store';
+import { useEventsStore, useTimelineData } from '@/stores/events-store';
 import {
   getCasualtiesUpTo,
-  getVisibleFacilityIds
+  getFacilityImpactStateUpTo
 } from '@/features/timeline/data/conflict-events';
 import { getSupplyDisruptionUpTo } from '@/features/fires/data/curated-fires';
 import { getWarCostUpTo } from '@/features/timeline/data/war-costs';
@@ -59,8 +60,8 @@ function FloatingStats({ isMobile }: { isMobile: boolean }) {
   const setCollapsed = (next: boolean) => setUserCollapsed(next);
 
   const summary = useMemo(() => {
-    const visibleFacilityIds = getVisibleFacilityIds(events, timelineDate);
-    const supply = getSupplyDisruptionUpTo(visibleFacilityIds, timelineDate);
+    const facilityImpact = getFacilityImpactStateUpTo(events, timelineDate);
+    const supply = getSupplyDisruptionUpTo(facilityImpact, timelineDate);
     const casualties = getCasualtiesUpTo(
       eventsWithTelemetry,
       casualtyAnchors,
@@ -165,6 +166,12 @@ export default function OverviewPage() {
   const setMapCenter = useFireStore((s) => s.setMapCenter);
   const setMapZoom = useFireStore((s) => s.setMapZoom);
   const setPendingFlyTo = useFireStore((s) => s.setPendingFlyTo);
+  useTimelineData([
+    'autoEvents',
+    'dailyStats',
+    'casualtyAnchors',
+    'dailyCounts'
+  ]);
   useFireData();
 
   const handleFlyTo = useCallback(
@@ -194,6 +201,11 @@ export default function OverviewPage() {
             </span>
           </button>
           <FloatingStats isMobile={isMobile} />
+          <div className='pointer-events-none absolute right-3 bottom-3 left-3 z-10 flex justify-center'>
+            <div className='pointer-events-auto max-w-xl'>
+              <DatasetStatusBanner compact />
+            </div>
+          </div>
           <MapControls onFlyTo={handleFlyTo} />
         </div>
         <div className='z-20 shrink-0'>
@@ -219,6 +231,8 @@ export default function OverviewPage() {
           Map
         </button>
       </div>
+
+      <DatasetStatusBanner compact />
 
       {/* Render only active viewport layout to avoid double-mounting event feed */}
       {isMobile ? (

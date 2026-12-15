@@ -7,9 +7,17 @@
  * Usage: node scripts/headline-monitor.js
  */
 
-import { readFileSync, writeFileSync, existsSync } from 'fs';
+import { createRequire } from 'module';
 import { join, dirname } from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
+
+const require = createRequire(import.meta.url);
+const {
+  readJsonStrict,
+  stageJson,
+  commitStaged,
+  cleanupStaged
+} = require('./lib/io-utils.cjs');
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = __dirname;
@@ -17,6 +25,12 @@ const SEEN_FILE = join(DATA_DIR, 'seen-headlines.json');
 const DRAFTS_FILE = join(DATA_DIR, 'draft-events.json');
 const AUTO_EVENTS_FILE = join(DATA_DIR, '..', 'public', 'auto-events.json');
 const ARCHIVE_FILE = join(DATA_DIR, '..', 'public', 'auto-events-archive.json');
+const DAILY_COUNTS_FILE = join(
+  DATA_DIR,
+  '..',
+  'public',
+  'auto-events-daily-counts.json'
+);
 
 // auto-events.json (fetched by every visitor) keeps only the most recent
 // HOT_WINDOW_DAYS of events; older entries move to auto-events-archive.json,
@@ -26,6 +40,16 @@ const HOT_WINDOW_DAYS = 120;
 const BATCH_LIMIT = 25;
 const MAX_HEADLINE_AGE_DAYS = 30;
 const MAX_SEEN_HEADLINES = 5000;
+const FETCH_DELAY_OVERRIDE_MS =
+  process.env.OBT_FETCH_DELAY_MS !== undefined &&
+  Number.isFinite(Number(process.env.OBT_FETCH_DELAY_MS))
+    ? Math.max(0, Number(process.env.OBT_FETCH_DELAY_MS))
+    : null;
+
+function politeDelay(defaultMs) {
+  const ms = FETCH_DELAY_OVERRIDE_MS ?? defaultMs;
+  return ms > 0 ? new Promise((r) => setTimeout(r, ms)) : Promise.resolve();
+}
 
 const ARGS = new Set(process.argv.slice(2));
 const PROMOTE_ONLY = ARGS.has('--promote-only');
@@ -33,8 +57,64 @@ const SHOULD_PUBLISH =
   PROMOTE_ONLY || ARGS.has('--publish') || !ARGS.has('--drafts-only');
 const PROMOTE_DRAFTS = PROMOTE_ONLY || ARGS.has('--promote-drafts');
 
-const TRUSTED_SOURCE_PATTERN =
-  /reuters|associated press|\bap\b|ap news|bbc|al jazeera|\bthe guardian\b|guardian\.co\.uk|cnn|france 24|bloomberg|cnbc|new york times|washington post|wall street journal|\bwsj\b|un news|pbs|npr|financial times|economist|times of israel|haaretz|jerusalem post|middle east eye|anadolu|le monde|al-monitor|al monitor|politico|foreign policy|axios|cbs news|abc news|nbc news|sky news|dw\.com|deutsche welle|euronews/i;
+const TRUSTED_OUTLETS = new Set([
+  'reuters',
+  'associated press',
+  'ap',
+  'ap news',
+  'bbc',
+  'bbc news',
+  'al jazeera',
+  'al jazeera english',
+  'the guardian',
+  'guardian.co.uk',
+  'theguardian.com',
+  'cnn',
+  'france 24',
+  'bloomberg',
+  'bloomberg news',
+  'cnbc',
+  'the new york times',
+  'new york times',
+  'the washington post',
+  'washington post',
+  'the wall street journal',
+  'wall street journal',
+  'wsj',
+  'un news',
+  'pbs',
+  'pbs news',
+  'pbs newshour',
+  'npr',
+  'financial times',
+  'the economist',
+  'economist',
+  'times of israel',
+  'the times of israel',
+  'haaretz',
+  'jerusalem post',
+  'the jerusalem post',
+  'middle east eye',
+  'anadolu',
+  'anadolu agency',
+  'anadolu ajansi',
+  'anadolu ajansı',
+  'le monde',
+  'al-monitor',
+  'al monitor',
+  'politico',
+  'foreign policy',
+  'axios',
+  'cbs news',
+  'abc news',
+  'nbc news',
+  'sky news',
+  'dw',
+  'dw news',
+  'dw.com',
+  'deutsche welle',
+  'euronews'
+]);
 
 // ── Search queries for Google News RSS ──
 const NEWS_QUERIES = [
@@ -337,32 +417,21 @@ function geocodeHeadline(title, description = '') {
 
 // ── Load/save seen headlines ──
 function loadSeen() {
-  if (!existsSync(SEEN_FILE)) return new Set();
-  try {
-    return new Set(JSON.parse(readFileSync(SEEN_FILE, 'utf-8')));
-  } catch {
-    return new Set();
-  }
-}
-
-function saveSeen(seen) {
-  // Keep recent entries to prevent unbounded growth across scheduled runs
-  const arr = [...seen].slice(-MAX_SEEN_HEADLINES);
-  writeFileSync(SEEN_FILE, JSON.stringify(arr, null, 2));
+  const parsed = readJsonStrict(SEEN_FILE, {
+    allowMissing: true,
+    defaultValue: [],
+    assertShape: (d) =>
+      Array.isArray(d) && d.every((entry) => typeof entry === 'string')
+  });
+  return new Set(parsed);
 }
 
 function loadDrafts() {
-  if (!existsSync(DRAFTS_FILE)) return [];
-  try {
-    return JSON.parse(readFileSync(DRAFTS_FILE, 'utf-8'));
-  } catch {
-    return [];
-  }
-}
-
-function saveDrafts(drafts) {
-  // Keep last 200 drafts
-  writeFileSync(DRAFTS_FILE, JSON.stringify(drafts.slice(-200), null, 2));
+  return readJsonStrict(DRAFTS_FILE, {
+    allowMissing: true,
+    defaultValue: [],
+    assertShape: Array.isArray
+  });
 }
 
 // ── Fetch Google News RSS ──
@@ -373,12 +442,18 @@ async function fetchGoogleNewsRSS(query) {
       headers: { 'User-Agent': 'OilBurnTracker-Monitor/1.0' },
       signal: AbortSignal.timeout(15000)
     });
-    if (!res.ok) return [];
+    if (!res.ok) {
+      return { ok: false, items: [], error: `HTTP ${res.status}` };
+    }
     const xml = await res.text();
-    return parseRSSItems(xml);
+    return { ok: true, items: parseRSSItems(xml), error: null };
   } catch (e) {
     console.error(`  RSS fetch failed for "${query}": ${e.message}`);
-    return [];
+    return {
+      ok: false,
+      items: [],
+      error: e instanceof Error ? e.message : String(e)
+    };
   }
 }
 
@@ -507,7 +582,7 @@ async function fetchChannelCorpus() {
       failedFeeds++;
       console.warn(`  YouTube feed unavailable for ${channelId}: ${e.message}`);
     }
-    await new Promise((r) => setTimeout(r, 400));
+    await politeDelay(400);
   }
   if (failedFeeds === YT_CHANNELS.length) {
     console.warn(
@@ -538,11 +613,11 @@ function matchFromCorpus(headline, corpus) {
   let best = null;
   let bestHits = 0;
   for (const video of corpus) {
-    const titleTokens = tokenize(video.title);
+    const titleTokens = new Set(tokenize(video.title || ''));
     let hits = 0;
     for (const w of titleTokens) if (headlineTokens.has(w)) hits++;
-    // Require at least two significant shared tokens so unrelated
-    // same-topic videos don't attach to every headline
+    // Require at least two distinct significant shared tokens so repeated
+    // single words or unrelated same-topic videos don't attach
     if (hits >= 2 && hits > bestHits) {
       bestHits = hits;
       best = video;
@@ -624,7 +699,9 @@ async function findVideoForHeadline(
     .join(' ');
 
   const results = await fallbackSearch(searchQuery);
-  if (results.length > 0) return results[0];
+  if (results.length > 0) {
+    return matchFromCorpus(headline, results);
+  }
   return null;
 }
 
@@ -650,11 +727,14 @@ function cleanHeadlineTitle(title, source = '') {
   return cleaned.trim();
 }
 
-function isTrustedSource(source = '', title = '') {
-  const outlet = source.trim();
-  // When an explicit RSS <source> exists, judge only that outlet so aggregator
-  // titles mentioning "Reuters says..." cannot spoof trusted status.
-  return TRUSTED_SOURCE_PATTERN.test(outlet || title);
+function isTrustedSource(source = '') {
+  const outlet = String(source || '')
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .replace(/[.,;:]+$/, '');
+  if (!outlet) return false;
+  return TRUSTED_OUTLETS.has(outlet);
 }
 
 /**
@@ -715,40 +795,34 @@ function selectHeadlinesBatch(
 }
 
 function loadAutoEvents() {
-  if (!existsSync(AUTO_EVENTS_FILE)) return [];
-  try {
-    return JSON.parse(readFileSync(AUTO_EVENTS_FILE, 'utf-8'));
-  } catch {
-    return [];
-  }
+  return readJsonStrict(AUTO_EVENTS_FILE, {
+    allowMissing: true,
+    defaultValue: [],
+    assertShape: Array.isArray
+  });
 }
 
 function loadArchiveEvents() {
-  if (!existsSync(ARCHIVE_FILE)) return [];
-  try {
-    return JSON.parse(readFileSync(ARCHIVE_FILE, 'utf-8'));
-  } catch {
-    return [];
-  }
+  return readJsonStrict(ARCHIVE_FILE, {
+    allowMissing: true,
+    defaultValue: [],
+    assertShape: Array.isArray
+  });
 }
 
-function saveAutoEvents(events) {
-  writeFileSync(AUTO_EVENTS_FILE, JSON.stringify(events, null, 2) + '\n');
-}
-
-// Split events into a bounded hot window and a cumulative archive.
-// The hot file is what every site visitor fetches on load; entries older
-// than HOT_WINDOW_DAYS move to the archive (fetched by the client only
-// when the timeline is scrubbed back that far).
-function capAndArchive(events) {
+// Split events into a bounded hot window and a cumulative archive without
+// performing unvalidated partial writes.
+function capAndArchive(events, existingArchive = loadArchiveEvents()) {
   const cutoff = new Date(Date.now() - HOT_WINDOW_DAYS * 86400000)
     .toISOString()
     .slice(0, 10);
   const hot = events.filter((e) => e.date >= cutoff);
   const agedOut = events.filter((e) => e.date < cutoff);
-  if (agedOut.length === 0) return { hot, archived: 0 };
+  if (agedOut.length === 0) {
+    return { hot, archive: existingArchive, archived: 0 };
+  }
 
-  const archive = loadArchiveEvents();
+  const archive = [...existingArchive];
   const ids = new Set(archive.map((e) => e.id));
   for (const e of agedOut) {
     if (!ids.has(e.id)) {
@@ -757,8 +831,89 @@ function capAndArchive(events) {
     }
   }
   archive.sort((a, b) => a.date.localeCompare(b.date));
-  writeFileSync(ARCHIVE_FILE, JSON.stringify(archive, null, 2) + '\n');
-  return { hot, archived: agedOut.length };
+  return { hot, archive, archived: agedOut.length };
+}
+
+const SEVERE_EVENT_CATEGORIES = new Set([
+  'escalation',
+  'retaliation',
+  'military_strike'
+]);
+
+function buildDailyEventCounts(
+  hotEvents,
+  archiveEvents = [],
+  generatedAt = new Date().toISOString()
+) {
+  const seenIds = new Set();
+  const seenKeys = new Set();
+  const byDate = {};
+
+  for (const event of [...archiveEvents, ...hotEvents]) {
+    if (
+      !event ||
+      typeof event.id !== 'string' ||
+      typeof event.date !== 'string'
+    ) {
+      continue;
+    }
+    if (event.id.startsWith('auto-daily-')) continue;
+    const dedupKey = `${event.date}|${String(event.title || '')
+      .trim()
+      .toLowerCase()}`;
+    if (seenIds.has(event.id) || seenKeys.has(dedupKey)) continue;
+    seenIds.add(event.id);
+    seenKeys.add(dedupKey);
+
+    let bucket = byDate[event.date];
+    if (!bucket) {
+      bucket = { total: 0, severe: 0, byCategory: {} };
+      byDate[event.date] = bucket;
+    }
+    bucket.total += 1;
+    if (SEVERE_EVENT_CATEGORIES.has(event.category)) {
+      bucket.severe += 1;
+    }
+    const cat = event.category || 'unknown';
+    bucket.byCategory[cat] = (bucket.byCategory[cat] || 0) + 1;
+  }
+
+  const countsByDate = {};
+  for (const date of Object.keys(byDate).sort()) {
+    countsByDate[date] = byDate[date];
+  }
+
+  return {
+    schemaVersion: 1,
+    generatedAt,
+    countsByDate
+  };
+}
+
+function validatePublishedBatch(hot, archive) {
+  const hotIds = new Set();
+  for (const ev of hot) {
+    if (!ev || typeof ev.id !== 'string' || !ev.id) {
+      throw new Error('Staged auto-events entry missing id');
+    }
+    if (hotIds.has(ev.id)) {
+      throw new Error(`Duplicate id in staged auto-events: ${ev.id}`);
+    }
+    hotIds.add(ev.id);
+  }
+  const archiveIds = new Set();
+  for (const ev of archive) {
+    if (!ev || typeof ev.id !== 'string' || !ev.id) {
+      throw new Error('Staged archive entry missing id');
+    }
+    if (archiveIds.has(ev.id)) {
+      throw new Error(`Duplicate id in staged archive: ${ev.id}`);
+    }
+    if (hotIds.has(ev.id)) {
+      throw new Error(`Staged hot/archive id overlap: ${ev.id}`);
+    }
+    archiveIds.add(ev.id);
+  }
 }
 
 function toPublishedEvent(draft) {
@@ -840,14 +995,26 @@ async function main() {
   const seen = loadSeen();
   const drafts = loadDrafts();
   const autoEvents = loadAutoEvents();
+  const archivedEvents = SHOULD_PUBLISH ? loadArchiveEvents() : [];
+
+  const lastEventDate = autoEvents.at(-1)?.date ?? 'none';
+  const lastDraftFetch = drafts.at(-1)?.fetchedAt ?? 'none';
+  console.log(
+    `  Last recorded updates — published event: ${lastEventDate}, draft fetch: ${lastDraftFetch}`
+  );
+
   const newHeadlines = [];
   const candidatesToPublish = [];
+  let promotedDraftsCount = 0;
 
   // Optional: promote existing trusted drafts from draft-events.json
   if (PROMOTE_DRAFTS) {
     for (const d of drafts) {
-      if (isTrustedSource(d.source, d.title)) {
+      if (d.status !== 'published' && isTrustedSource(d.source, d.title)) {
         d.status = 'published';
+        promotedDraftsCount++;
+      }
+      if (isTrustedSource(d.source, d.title)) {
         candidatesToPublish.push(toPublishedEvent(d));
       }
     }
@@ -855,25 +1022,43 @@ async function main() {
 
   let selected = [];
   if (!PROMOTE_ONLY) {
-    // 0. Build the YouTube corpus once (channel uploads RSS)
+    // 0. Build the YouTube corpus once (channel uploads RSS — optional enrichment)
     console.log('  Building YouTube video corpus from channel feeds...');
     YT_CORPUS = await fetchChannelCorpus();
     console.log(
       `  Corpus: ${YT_CORPUS.length} recent videos across ${YT_CHANNELS.length} channels`
     );
 
-    // 1. Fetch news from all queries
+    // 1. Fetch news from all queries (at least one RSS query must succeed)
     console.log('  Fetching news RSS feeds...');
     const allItems = [];
+    let rssOkCount = 0;
+    const rssErrors = [];
     for (const query of NEWS_QUERIES) {
-      const items = await fetchGoogleNewsRSS(query);
-      allItems.push(...items);
+      const result = await fetchGoogleNewsRSS(query);
+      if (result.ok) {
+        rssOkCount++;
+        allItems.push(...result.items);
+      } else {
+        rssErrors.push(`${query}: ${result.error}`);
+      }
       // Small delay to be respectful
-      await new Promise((r) => setTimeout(r, 300));
+      await politeDelay(300);
+    }
+
+    if (rssOkCount === 0) {
+      throw new Error(
+        `All ${NEWS_QUERIES.length} news RSS queries failed (${rssErrors[0] || 'unknown'}); preserving existing datasets`
+      );
+    }
+    if (rssErrors.length > 0) {
+      console.warn(
+        `  WARNING: ${rssErrors.length}/${NEWS_QUERIES.length} optional RSS queries failed; proceeding with ${rssOkCount} feeds`
+      );
     }
 
     console.log(
-      `  Found ${allItems.length} total items across ${NEWS_QUERIES.length} queries`
+      `  Found ${allItems.length} total items across ${rssOkCount}/${NEWS_QUERIES.length} feeds`
     );
 
     // 2. Deduplicate, drop stale items, and prioritize trusted + newest headlines
@@ -886,9 +1071,10 @@ async function main() {
   }
 
   // 3. For each selected headline, find a YouTube video, geocode, and create event
+  const pendingSeenKeys = [];
   let videosMatched = 0;
   for (const item of selected) {
-    seen.add(item.title.toLowerCase().trim());
+    pendingSeenKeys.push(item.title.toLowerCase().trim());
     console.log(`  Processing: ${item.title.slice(0, 60)}...`);
 
     const video = await findVideoForHeadline(item.title);
@@ -933,7 +1119,7 @@ async function main() {
 
     // Rate limit YouTube requests only when using the legacy HTML search fallback
     if (YT_CORPUS.length === 0) {
-      await new Promise((r) => setTimeout(r, 800));
+      await politeDelay(800);
     }
   }
 
@@ -945,44 +1131,80 @@ async function main() {
     );
   }
 
-  // 4. Save state & publish to auto-events.json
-  saveSeen(seen);
-  saveDrafts(drafts);
+  // 4. Stage all updated artifacts, validate batch consistency, commit atomically,
+  // and only advance seen-headlines.json once publication succeeds.
+  const staged = [];
+  try {
+    let publishedCount = 0;
+    let archived = 0;
+    let hot = autoEvents;
 
-  if (SHOULD_PUBLISH) {
-    const archivedEvents = loadArchiveEvents();
-    const publishedCount =
-      candidatesToPublish.length > 0
-        ? mergeIntoAutoEvents(autoEvents, candidatesToPublish, archivedEvents)
-        : 0;
-    const { hot, archived } = capAndArchive(autoEvents);
-    if (publishedCount > 0 || archived > 0) {
-      saveAutoEvents(hot);
+    if (SHOULD_PUBLISH) {
+      publishedCount =
+        candidatesToPublish.length > 0
+          ? mergeIntoAutoEvents(autoEvents, candidatesToPublish, archivedEvents)
+          : 0;
+      const capRes = capAndArchive(autoEvents, archivedEvents);
+      hot = capRes.hot;
+      archived = capRes.archived;
+      validatePublishedBatch(hot, capRes.archive);
+
       if (archived > 0) {
-        console.log(
-          `  Archived ${archived} event(s) older than ${HOT_WINDOW_DAYS} days to auto-events-archive.json (${hot.length} hot remaining)`
-        );
+        staged.push(stageJson(ARCHIVE_FILE, capRes.archive));
       }
-      if (publishedCount > 0) {
-        console.log(
-          `  Published ${publishedCount} verified event(s); auto-events.json now holds ${hot.length} event(s)`
+      if (publishedCount > 0 || archived > 0) {
+        staged.push(stageJson(AUTO_EVENTS_FILE, hot));
+        staged.push(
+          stageJson(
+            DAILY_COUNTS_FILE,
+            buildDailyEventCounts(hot, capRes.archive)
+          )
         );
       }
     }
+
+    if (selected.length > 0 || promotedDraftsCount > 0) {
+      staged.push(stageJson(DRAFTS_FILE, drafts.slice(-200)));
+    }
+
+    if (selected.length > 0 && YT_CORPUS.length > 0) {
+      const ytFile = join(DATA_DIR, 'youtube-latest.json');
+      const stamped = YT_CORPUS.slice(0, 30).map((v) => ({
+        ...v,
+        fetchedAt: new Date().toISOString()
+      }));
+      staged.push(stageJson(ytFile, stamped));
+      console.log(`  Staged ${stamped.length} recent YouTube videos`);
+    }
+
+    if (pendingSeenKeys.length > 0) {
+      const nextSeen = new Set(seen);
+      for (const k of pendingSeenKeys) nextSeen.add(k);
+      staged.push(
+        stageJson(SEEN_FILE, [...nextSeen].slice(-MAX_SEEN_HEADLINES))
+      );
+    }
+
+    if (staged.length > 0) {
+      commitStaged(staged);
+    }
+
+    if (archived > 0) {
+      console.log(
+        `  Archived ${archived} event(s) older than ${HOT_WINDOW_DAYS} days to auto-events-archive.json (${hot.length} hot remaining)`
+      );
+    }
+    if (publishedCount > 0) {
+      console.log(
+        `  Published ${publishedCount} verified event(s); auto-events.json now holds ${hot.length} event(s)`
+      );
+    }
+  } catch (err) {
+    cleanupStaged(staged);
+    throw err;
   }
 
-  // 5. Persist the corpus as the latest-videos state file
-  if (selected.length > 0 && YT_CORPUS.length > 0) {
-    const ytFile = join(DATA_DIR, 'youtube-latest.json');
-    const stamped = YT_CORPUS.slice(0, 30).map((v) => ({
-      ...v,
-      fetchedAt: new Date().toISOString()
-    }));
-    writeFileSync(ytFile, JSON.stringify(stamped, null, 2));
-    console.log(`  Saved ${stamped.length} recent YouTube videos`);
-  }
-
-  // 6. Log summary
+  // 5. Log summary
   if (newHeadlines.length > 0) {
     console.log(`\n  NEW HEADLINES:`);
     newHeadlines.forEach((h, i) => {
@@ -1003,7 +1225,13 @@ async function main() {
 const isDirectRun =
   process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
 if (isDirectRun) {
-  main().catch(console.error);
+  main().catch((err) => {
+    console.error(
+      '[headline-monitor] Fatal:',
+      err instanceof Error ? err.message : err
+    );
+    process.exitCode = 1;
+  });
 }
 
 // ── Exports for unit tests (scripts/headline-monitor.test.mjs) ──
@@ -1025,5 +1253,6 @@ export {
   selectHeadlinesBatch,
   tokenize,
   matchFromCorpus,
-  findVideoForHeadline
+  findVideoForHeadline,
+  buildDailyEventCounts
 };

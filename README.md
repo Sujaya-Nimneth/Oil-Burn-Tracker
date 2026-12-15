@@ -96,24 +96,34 @@ FIRMS_MAP_KEY=your_key_here
 
 That's it — the map uses free open-source tiles, no other API keys needed.
 
+**Static UI development** (serves bundled pages and static JSON snapshots, without `/api/*` Pages Functions):
+
 ```bash
 npm run dev
 ```
 
 Open http://localhost:3000
 
+**Full local development with Cloudflare Pages Functions** (`/api/firms` and `/api/memorial/submit`):
+
+```bash
+npm run build
+# Put FIRMS_MAP_KEY (and optional GITHUB_TOKEN) in .dev.vars
+npx wrangler pages dev out
+```
+
 ## Tech Stack
 
-| Layer     | Technology                                       | Cost      |
-| --------- | ------------------------------------------------ | --------- |
-| Framework | Next.js 16 + React 19 + TypeScript               | Free      |
-| Map       | MapLibre GL JS (open-source 3D WebGL map engine) | Free      |
-| Tiles     | ESRI satellite + AWS terrain DEM + CARTO labels  | Free      |
-| Fire Data | NASA FIRMS VIIRS satellite detections            | Free      |
-| Charts    | Recharts                                         | Free      |
-| State     | Zustand                                          | Free      |
-| Styling   | Tailwind CSS 4 + shadcn/ui                       | Free      |
-| Hosting   | Cloudflare Pages (static export)                 | Free tier |
+| Layer     | Technology                                                             | Cost      |
+| --------- | ---------------------------------------------------------------------- | --------- |
+| Framework | Next.js 16 + React 19 + TypeScript                                     | Free      |
+| Map       | MapLibre GL JS (open-source 3D WebGL map engine)                       | Free      |
+| Tiles     | ESRI satellite + AWS terrain DEM + Esri World Boundaries / OpenFreeMap | Free      |
+| Fire Data | NASA FIRMS VIIRS satellite detections                                  | Free      |
+| Charts    | Recharts                                                               | Free      |
+| State     | Zustand                                                                | Free      |
+| Styling   | Tailwind CSS 4 + shadcn/ui                                             | Free      |
+| Hosting   | Cloudflare Pages (static export)                                       | Free tier |
 
 **Total cost to run: $0**
 
@@ -136,14 +146,15 @@ Next.js
 
 ## Data Sources
 
-| Source             | What                                            | Frequency      | License                 |
-| ------------------ | ----------------------------------------------- | -------------- | ----------------------- |
-| NASA FIRMS         | VIIRS satellite fire detections                 | ~3 hours       | Public domain (US Gov)  |
-| ESRI World Imagery | Satellite basemap tiles                         | Continuous     | Free for non-commercial |
-| AWS Terrain Tiles  | Elevation/DEM for 3D terrain                    | Continuous     | Public domain           |
-| CARTO              | Map label tiles                                 | Continuous     | BSD                     |
-| Curated Database   | Facility data, attack dates, strategic analysis | Manual updates | MIT (this repo)         |
-| News Sources       | Attack confirmations, damage reports            | As reported    | Linked, not reproduced  |
+| Source                         | What                                            | Frequency      | License                 |
+| ------------------------------ | ----------------------------------------------- | -------------- | ----------------------- |
+| NASA FIRMS                     | VIIRS satellite fire detections                 | ~3 hours       | Public domain (US Gov)  |
+| ESRI World Imagery             | Satellite basemap tiles                         | Continuous     | Free for non-commercial |
+| AWS Terrain Tiles              | Elevation/DEM for 3D terrain                    | Continuous     | Public domain           |
+| Esri World Boundaries & Places | Map place & boundary labels                     | Continuous     | Esri Attribution        |
+| OpenFreeMap                    | Map glyph fonts                                 | Continuous     | Open source             |
+| Curated Database               | Facility data, attack dates, strategic analysis | Manual updates | MIT (this repo)         |
+| News Sources                   | Attack confirmations, damage reports            | As reported    | Linked, not reproduced  |
 
 ## Legal & Disclaimers
 
@@ -237,4 +248,4 @@ npx serve out    # or any static file server
 
 Created and maintained by **[Sujaya Nimneth](https://github.com/Sujaya-Nimneth/Oil-Burn-Tracker)**.
 
-Built with data from NASA FIRMS, ESRI, AWS Open Data, and CARTO. News sourced from Bloomberg, Reuters, Al Jazeera, Washington Post, CNBC, Axios, Euronews, Business Today, and Middle East Eye.
+Built with data from NASA FIRMS, ESRI, AWS Open Data, and OpenFreeMap. News sourced from Bloomberg, Reuters, Al Jazeera, Washington Post, CNBC, Axios, Euronews, Business Today, and Middle East Eye.

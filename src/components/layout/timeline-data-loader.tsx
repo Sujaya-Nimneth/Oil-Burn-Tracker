@@ -1,16 +1,14 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useTimelineData } from '@/stores/events-store';
 import { useFireStore } from '@/stores/fire-store';
 
 /**
- * Mounts the runtime timeline-data fetch and client timeline-date hydration
- * once for every dashboard page. Renders nothing — the hydrated stores drive
- * the timeline UI without SSR hydration mismatches.
+ * Hydrates the selected timeline date and UTC "today" bound once per session
+ * on mount without eagerly fetching timeline JSON datasets on routes that do
+ * not need them (such as About, Fires, Impact, or Emissions Timeline).
  */
 export default function TimelineDataLoader() {
-  useTimelineData();
   const hydrateTimelineDate = useFireStore((s) => s.hydrateTimelineDate);
 
   useEffect(() => {

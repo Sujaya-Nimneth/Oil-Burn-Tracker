@@ -52,7 +52,8 @@ export default function AboutPage() {
             </p>
             <p>
               <strong>Base Map:</strong> MapLibre GL with Esri World Imagery
-              satellite tiles, AWS 3D terrain DEM, and CARTO street labels.
+              satellite tiles, AWS 3D terrain DEM, Esri World Boundaries &amp;
+              Places labels, and OpenFreeMap glyphs.
             </p>
             <p>
               <strong>Facility Database:</strong> Curated list of major Middle
@@ -90,6 +91,12 @@ export default function AboutPage() {
               <li>
                 Facility matching uses proximity only — may produce false
                 positives
+              </li>
+              <li>
+                Memorial records distinguish individual Gaza Ministry of Health
+                registry rows (showing only recorded age, sex, and MoH list
+                update dates) from regional aggregate tolls (West Bank, Lebanon,
+                Israel) and timeline conflict-model estimates
               </li>
             </ul>
           </CardContent>

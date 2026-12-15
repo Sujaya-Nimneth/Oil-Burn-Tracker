@@ -1,9 +1,14 @@
 import { describe, it, expect } from 'vitest';
 import {
   buildUniqueAllEvents,
+  conflictEvents,
   getEventsUpTo,
+  getFacilityImpactStateUpTo,
+  getRecentEventStats,
   getVisibleFacilityIds
 } from './conflict-events';
+import type { DailyEventCountsIndex } from '@/stores/events-store';
+import { buildDailyEventCounts } from '../../../../scripts/headline-monitor.js';
 import type { ConflictEvent } from './conflict-events';
 
 function ev(
@@ -60,5 +65,90 @@ describe('timeline helpers over explicit arrays', () => {
       new Set(['ras-tanura'])
     );
     expect(getVisibleFacilityIds(events, '2026-03-10').size).toBe(2);
+  });
+
+  it('ignores auto-headline mentions and standalone partial repairs when determining confirmed outages', () => {
+    const timeline = [
+      ev('auto-hormuz-mention', '2026-03-01', 'News discusses Ras Tanura', {
+        facilityId: 'ras-tanura'
+      }),
+      ev('repair-without-hit', '2026-05-04', 'BAPCO completes maintenance', {
+        facilityId: 'bapco-sitra',
+        facilityEventType: 'partial_recovery',
+        offlineSharePct: 50
+      }),
+      ev('kharg-hit', '2026-03-13', 'Kharg Island hit', {
+        facilityId: 'kharg-island',
+        facilityEventType: 'confirmed_outage',
+        offlineSharePct: 100
+      }),
+      ev('ras-hit', '2026-05-10', 'Ras Tanura strike', {
+        facilityId: 'ras-tanura',
+        facilityEventType: 'confirmed_outage',
+        offlineSharePct: 100
+      }),
+      ev('ras-repair', '2026-05-20', 'Ras Tanura half restored', {
+        facilityId: 'ras-tanura',
+        facilityEventType: 'partial_recovery',
+        offlineSharePct: 50
+      })
+    ];
+
+    const early = getFacilityImpactStateUpTo(timeline, '2026-05-05');
+    expect(early.confirmedOutages.has('ras-tanura')).toBe(false);
+    expect(early.confirmedOutages.has('bapco-sitra')).toBe(false);
+    expect(early.confirmedOutages.has('kharg-island')).toBe(true);
+    expect(early.mentionedIds.has('ras-tanura')).toBe(true);
+
+    const late = getFacilityImpactStateUpTo(timeline, '2026-05-25');
+    expect(late.confirmedOutages.get('ras-tanura')).toEqual({
+      status: 'partial_recovery',
+      offlineSharePct: 50
+    });
+  });
+
+  it('keeps event counts and rolling windows identical before and after archive merge using dailyCounts index', () => {
+    const hotAuto = [
+      ev('auto-hot-1', '2026-11-18', 'Recent hot strike', {
+        category: 'military_strike'
+      }),
+      ev('auto-hot-2', '2026-11-21', 'Recent diplomatic', {
+        category: 'diplomatic'
+      })
+    ];
+    const archivedAuto = [
+      ev('auto-arch-1', '2026-11-01', 'Archived severe', {
+        category: 'retaliation'
+      }),
+      ev('auto-arch-2', '2026-06-10', 'Old archived', {
+        category: 'escalation'
+      })
+    ];
+
+    const dailyCounts = buildDailyEventCounts(
+      hotAuto,
+      archivedAuto
+    ) as unknown as DailyEventCountsIndex;
+    const beforeArchive = buildUniqueAllEvents([...conflictEvents, ...hotAuto]);
+    const afterArchive = buildUniqueAllEvents([
+      ...conflictEvents,
+      ...archivedAuto,
+      ...hotAuto
+    ]);
+
+    const statsBefore = getRecentEventStats(
+      beforeArchive,
+      '2026-11-21',
+      dailyCounts
+    );
+    const statsAfter = getRecentEventStats(
+      afterArchive,
+      '2026-11-21',
+      dailyCounts
+    );
+    const fullScan = getRecentEventStats(afterArchive, '2026-11-21', null);
+
+    expect(statsBefore).toEqual(statsAfter);
+    expect(statsBefore).toEqual(fullScan);
   });
 });

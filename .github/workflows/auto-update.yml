@@ -48,8 +48,8 @@ jobs:
           FIRMS_MAP_KEY: ${{ secrets.FIRMS_MAP_KEY }}
         run: node scripts/fetch-firms-snapshot.js
 
-      - name: Validate TypeScript types & tests before committing
-        run: npm run typecheck && npm run test
+      - name: Validate datasets, types & tests before committing
+        run: npm run validate:data && npm run typecheck && npm run test
 
       # Data ships as a pull request from an unprotected branch, so the
       # require-PR ruleset on main is satisfied by design (requires repo setting:
@@ -63,13 +63,15 @@ jobs:
           git add \
             public/auto-events.json \
             public/auto-events-archive.json \
+            public/auto-events-daily-counts.json \
             src/features/impact/data/auto-consumer-impact.json \
             src/features/timeline/data/auto-war-costs.json \
             public/auto-daily-stats.json \
             public/firms-latest.json \
             scripts/draft-events.json \
             scripts/seen-headlines.json \
-            scripts/youtube-latest.json
+            scripts/youtube-latest.json \
+            scripts/daily-market-inputs.json
           if git diff --cached --quiet; then
             echo "No data changes to commit."
             exit 0

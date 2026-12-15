@@ -22,10 +22,10 @@ import { useFireStore, type FireGeoJSON } from '@/stores/fire-store';
 import {
   curatedFires,
   getEffectiveFacilityStatus,
-  getFacilityFireStatsMap,
   type FacilityFireStats,
   type FacilityStatus
 } from '@/features/fires/data/curated-fires';
+import { selectFacilityFireSummary } from '@/features/emissions/lib/emissions-selector';
 import {
   getEventsUpTo,
   CATEGORY_COLORS,
@@ -272,16 +272,19 @@ export default function FireMap() {
   const isMutedRef = useRef(isMuted);
   const events = useEventsStore((s) => s.events);
 
-  const facilityStats = useMemo(
-    () => getFacilityFireStatsMap(fireData.features, timelineDate),
+  const fireSummary = useMemo(
+    () => selectFacilityFireSummary(fireData.features, timelineDate),
     [fireData.features, timelineDate]
   );
+  const facilityStats = fireSummary.byFacility;
+  const matchedFires = fireSummary.matchedFeatures;
 
   // The 'load' handler runs once with a first-render closure; without a ref it
   // would seed the fires source with stale (empty) data when the fetch
   // resolves before the map finishes loading. The refs are written in an
   // effect (not during render) so the map callbacks always read fresh values.
   const fireDataRef = useRef(fireData);
+  const matchedFiresRef = useRef(matchedFires);
   const eventsRef = useRef(events);
   const layersRef = useRef(layers);
   const timelineDateRef = useRef(timelineDate);
@@ -289,13 +292,22 @@ export default function FireMap() {
   useEffect(() => {
     isMutedRef.current = isMuted;
     fireDataRef.current = fireData;
+    matchedFiresRef.current = matchedFires;
     eventsRef.current = events;
     layersRef.current = layers;
     timelineDateRef.current = timelineDate;
     facilityStatsRef.current = facilityStats;
     // Fires layer or active fire count changed → start/stop pulse animation
     animSyncRef.current?.();
-  }, [isMuted, fireData, events, layers, timelineDate, facilityStats]);
+  }, [
+    isMuted,
+    fireData,
+    matchedFires,
+    events,
+    layers,
+    timelineDate,
+    facilityStats
+  ]);
 
   const initMap = useCallback(() => {
     if (!mapContainer.current || map.current) return;
@@ -326,13 +338,10 @@ export default function FireMap() {
       const m = map.current;
       mapLoadedRef.current = true;
 
-      // ── FIRMS fire data source (only fires near oil facilities active at timelineDate) ──
+      // ── FIRMS fire data source (strictly valid detections within timelineDate window) ──
       const facilityFires: FireGeoJSON = {
         type: 'FeatureCollection',
-        features: fireDataRef.current.features.filter((f) => {
-          const id = f.properties.matchedFacility?.id;
-          return Boolean(id && facilityStatsRef.current.has(id));
-        })
+        features: matchedFiresRef.current
       };
       m.addSource('fires', {
         type: 'geojson',
@@ -1084,21 +1093,18 @@ export default function FireMap() {
     };
   }, [initMap]);
 
-  // Update fire data on map (only facility-matched fires active at timelineDate)
+  // Update fire data on map (strictly qualifying facility-matched detections)
   useEffect(() => {
     if (!map.current) return;
     const source = map.current.getSource('fires') as GeoJSONSource | undefined;
     if (source) {
       const facilityFires: FireGeoJSON = {
         type: 'FeatureCollection',
-        features: fireData.features.filter((f) => {
-          const id = f.properties.matchedFacility?.id;
-          return Boolean(id && facilityStats.has(id));
-        })
+        features: matchedFires
       };
       source.setData(facilityFires);
     }
-  }, [fireData, facilityStats]);
+  }, [matchedFires]);
 
   // Update facility status/colors when timeline date or live satellite FRP changes
   useEffect(() => {

@@ -72,13 +72,38 @@ export function CasualtiesSection({
             ? ` · ${(casualties.totalDisplaced / 1_000_000).toFixed(1)}M displaced`
             : ''}
         </div>
-        <div className='mt-1 text-xs text-gray-400/80 tabular-nums dark:text-zinc-600'>
+        <div className='mt-1 text-xs text-gray-500 tabular-nums dark:text-zinc-400'>
           {casualties.documentedKilled.toLocaleString()} documented ·{' '}
           {casualties.estimatedKilled.toLocaleString()} estimated (OBT model)
         </div>
+        {(casualties.overlappingEstimatedKilled > 0 ||
+          casualties.undatedRegistryRecords > 0 ||
+          casualties.flaggedRevisions.length > 0) && (
+          <div className='mt-1 space-y-0.5 text-[11px] text-gray-500 tabular-nums dark:text-zinc-500'>
+            {casualties.overlappingEstimatedKilled > 0 && (
+              <div>
+                Excludes{' '}
+                {casualties.overlappingEstimatedKilled.toLocaleString()} model
+                estimates overlapping covered registry dates
+              </div>
+            )}
+            {casualties.undatedRegistryRecords > 0 && (
+              <div>
+                +{casualties.undatedRegistryRecords.toLocaleString()} undated
+                MoH registry records held outside dated cutoff
+              </div>
+            )}
+            {casualties.flaggedRevisions.length > 0 && (
+              <div className='text-amber-600 dark:text-amber-400'>
+                {casualties.flaggedRevisions.length} downward registry revision
+                {casualties.flaggedRevisions.length > 1 ? 's' : ''} flagged
+              </div>
+            )}
+          </div>
+        )}
       </Link>
 
-      {/* Role-based loss grid — no sides, just people */}
+      {/* Role-based loss grid — proportionally scaled estimates, not direct registries */}
       <div className='mt-4 grid grid-cols-2 gap-2'>
         {roleCounts.map((role) => {
           const Icon =
@@ -97,7 +122,7 @@ export function CasualtiesSection({
             <div
               key={role.label}
               className='flex items-center gap-2.5 rounded-lg bg-gray-100 px-3 py-2 dark:bg-zinc-900'
-              title={`Source: ${role.source}`}
+              title={`Proportional estimate (${role.source})`}
             >
               <Icon className='h-4 w-4 shrink-0 text-gray-400 dark:text-zinc-500' />
               <div className='min-w-0'>
@@ -111,6 +136,10 @@ export function CasualtiesSection({
             </div>
           );
         })}
+      </div>
+      <div className='mt-1.5 text-[11px] text-gray-500 dark:text-zinc-500'>
+        Role breakdown shows proportional estimates scaled to timeline deaths —
+        not separate verified headcounts.
       </div>
 
       <Link
@@ -278,6 +307,19 @@ export function HouseholdCostSection({
 
       <InfoBox>{impact.headline}</InfoBox>
 
+      <div className='mt-2 rounded-lg border border-gray-200 bg-gray-50 px-3 py-2 text-xs text-gray-600 dark:border-zinc-800 dark:bg-zinc-900/50 dark:text-zinc-400'>
+        <div>
+          Snapshot date: <strong>{impact.date}</strong> · Source:{' '}
+          {impact.source || '[OBT phase-calibrated trend model]'}
+          {impact.modelVersion ? ` (${impact.modelVersion})` : ''}
+        </div>
+        {impact.revisionReason && (
+          <div className='mt-0.5 text-amber-600 dark:text-amber-400'>
+            Revision note: {impact.revisionReason}
+          </div>
+        )}
+      </div>
+
       <div className='mt-2 space-y-1 px-1 text-xs text-gray-400 dark:text-zinc-600'>
         <div className='font-bold text-gray-500 dark:text-zinc-500'>
           Sources &amp; methodology
@@ -379,8 +421,12 @@ export function WarCostSection({
       <div className='text-4xl leading-none font-black text-gray-900 tabular-nums dark:text-white'>
         {formatBillions(cost.totalBillions)}
       </div>
-      <div className='mt-1 mb-3 text-base font-bold text-gray-600'>
+      <div className='mt-1 text-base font-bold text-gray-600'>
         total economic cost
+      </div>
+      <div className='mb-3 text-xs text-gray-500 tabular-nums dark:text-zinc-400'>
+        {formatBillions(cost.sourcedBillions)} cited reports ·{' '}
+        {formatBillions(cost.modeledBillions)} modeled estimate
       </div>
 
       <div className='space-y-1'>

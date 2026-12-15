@@ -56,6 +56,20 @@ interface LayerToggles {
   facilities: boolean;
 }
 
+export type FireDataSource = 'live' | 'snapshot' | 'unavailable';
+export type FireDataStatus =
+  'idle' | 'loading' | 'live' | 'snapshot' | 'stale' | 'unavailable' | 'error';
+
+export interface FireFetchMetaUpdate {
+  status: FireDataStatus;
+  source?: FireDataSource | null;
+  sourceLabel?: string | null;
+  observationDays?: number | null;
+  lastUpdated?: Date | null;
+  lastSuccessfulAt?: Date | null;
+  error?: string | null;
+}
+
 const TIMELINE_DATE_STORAGE_KEY = 'obt-timeline-date';
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -66,7 +80,11 @@ function isValidTimelineDate(value: string | null): value is string {
 
 interface FireStore {
   fireData: FireGeoJSON;
-  fireDataSource: 'live' | 'snapshot' | null;
+  fireDataSource: FireDataSource | null;
+  fireDataStatus: FireDataStatus;
+  fireSourceLabel: string | null;
+  fireObservationDays: number | null;
+  fireLastSuccessfulAt: Date | null;
   loading: boolean;
   error: string | null;
   lastUpdated: Date | null;
@@ -78,13 +96,16 @@ interface FireStore {
   selectedFacility: CuratedFire | null;
   /** Deterministic on SSR/initial hydration; hydrated to sessionStorage or today on mount. */
   timelineDate: string;
+  /** Hydrated client UTC today string for consistent banner/scrubber bounds. */
+  todayIso: string;
   /** Tracks which UI initiated the last timelineDate update so feed & scrubber stay in sync without loops. */
   timelineDateSource: 'init' | 'scrubber' | 'feed' | 'map';
   timelineHydrated: boolean;
   isMuted: boolean;
   mapMode: boolean;
 
-  setFireData: (data: FireGeoJSON, source?: 'live' | 'snapshot') => void;
+  setFireData: (data: FireGeoJSON, source?: FireDataSource) => void;
+  setFireFetchMeta: (meta: FireFetchMetaUpdate) => void;
   setLoading: (loading: boolean) => void;
   setError: (error: string | null) => void;
   setLastUpdated: (date: Date) => void;
@@ -103,6 +124,10 @@ interface FireStore {
 export const useFireStore = create<FireStore>((set, get) => ({
   fireData: { type: 'FeatureCollection', features: [] },
   fireDataSource: null,
+  fireDataStatus: 'idle',
+  fireSourceLabel: null,
+  fireObservationDays: null,
+  fireLastSuccessfulAt: null,
   loading: false,
   error: null,
   lastUpdated: null,
@@ -123,6 +148,7 @@ export const useFireStore = create<FireStore>((set, get) => ({
   // Deterministic value at bundle time prevents static-export hydration mismatches;
   // TimelineDataLoader hydrates to sessionStorage or client today on mount.
   timelineDate: LATEST_CONSUMER_IMPACT_DATE,
+  todayIso: LATEST_CONSUMER_IMPACT_DATE,
   timelineDateSource: 'init',
   timelineHydrated: false,
   isMuted: true,
@@ -132,6 +158,27 @@ export const useFireStore = create<FireStore>((set, get) => ({
     set((state) => ({
       fireData: data,
       fireDataSource: source ?? state.fireDataSource
+    })),
+  setFireFetchMeta: (meta) =>
+    set((state) => ({
+      fireDataStatus: meta.status,
+      fireDataSource:
+        meta.source !== undefined ? meta.source : state.fireDataSource,
+      fireSourceLabel:
+        meta.sourceLabel !== undefined
+          ? meta.sourceLabel
+          : state.fireSourceLabel,
+      fireObservationDays:
+        meta.observationDays !== undefined
+          ? meta.observationDays
+          : state.fireObservationDays,
+      lastUpdated:
+        meta.lastUpdated !== undefined ? meta.lastUpdated : state.lastUpdated,
+      fireLastSuccessfulAt:
+        meta.lastSuccessfulAt !== undefined
+          ? meta.lastSuccessfulAt
+          : state.fireLastSuccessfulAt,
+      error: meta.error !== undefined ? meta.error : state.error
     })),
   setLoading: (loading) => set({ loading }),
   setError: (error) => set({ error }),
@@ -155,6 +202,7 @@ export const useFireStore = create<FireStore>((set, get) => ({
     const resolved =
       isValidTimelineDate(stored) && stored <= todayIso ? stored : todayIso;
     set({
+      todayIso,
       timelineDate: resolved,
       timelineDateSource: 'init',
       timelineHydrated: true

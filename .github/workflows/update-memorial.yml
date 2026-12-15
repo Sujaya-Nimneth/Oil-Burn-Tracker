@@ -33,8 +33,14 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Run memorial builder unit tests
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+
       - name: Rebuild memorial dataset from upstream humanitarian registries
         run: python3 scripts/build-memorial-data.py
+
+      - name: Validate memorial & casualty anchor datasets
+        run: node scripts/validate-datasets.js --memorial-only
 
       # Data ships as a pull request from an unprotected branch, so the
       # require-PR ruleset on main is satisfied by design (requires repo setting:

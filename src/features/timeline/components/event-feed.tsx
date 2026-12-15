@@ -15,7 +15,7 @@ import { useFireStore } from '@/stores/fire-store';
 import { useEventsStore } from '@/stores/events-store';
 import {
   getCasualtiesUpTo,
-  getVisibleFacilityIds,
+  getFacilityImpactStateUpTo,
   CATEGORY_COLORS,
   CATEGORY_LABELS,
   type ConflictEvent,
@@ -102,8 +102,8 @@ function getImpactAt(
     casualtyAnchors,
     date
   );
-  const facilityIds = getVisibleFacilityIds(events, date);
-  const supply = getSupplyDisruptionUpTo(facilityIds, date);
+  const facilityImpact = getFacilityImpactStateUpTo(events, date);
+  const supply = getSupplyDisruptionUpTo(facilityImpact, date);
   const impact = getConsumerImpactUpTo(date);
   return { casualties, supply, impact };
 }
@@ -127,6 +127,7 @@ export default function EventFeed({
   const casualtyAnchors = useEventsStore((s) => s.casualtyAnchors);
   const archiveLoaded = useEventsStore((s) => s.archiveLoaded);
   const archiveLoading = useEventsStore((s) => s.archiveLoading);
+  const archiveError = useEventsStore((s) => s.archiveError);
   const loadArchive = useEventsStore((s) => s.loadArchive);
 
   const [selectedCategory, setSelectedCategory] = useState<
@@ -138,6 +139,8 @@ export default function EventFeed({
 
   const scrollRef = useRef<HTMLDivElement>(null);
   const programmaticScrollRef = useRef(false);
+  const topVisibleEventIdRef = useRef<string | null>(null);
+  const wasArchiveLoadedRef = useRef(archiveLoaded);
   const programmaticTimerRef = useRef<ReturnType<typeof setTimeout> | null>(
     null
   );
@@ -146,6 +149,18 @@ export default function EventFeed({
   useEffect(() => {
     setNowMs(Date.now());
   }, []);
+
+  // Automatically pull in the archive when searching across cold state
+  useEffect(() => {
+    if (
+      deferredQuery.trim().length > 0 &&
+      !archiveLoaded &&
+      !archiveLoading &&
+      !archiveError
+    ) {
+      void loadArchive();
+    }
+  }, [deferredQuery, archiveLoaded, archiveLoading, archiveError, loadArchive]);
 
   // Keep all loaded events in reverse-chronological order — never truncate by
   // timelineDate so scrolling down smoothly updates the date without removing
@@ -199,6 +214,28 @@ export default function EventFeed({
     },
     overscan: 6
   });
+
+  // Keep the topmost visible card anchored across archive merge expansions
+  useEffect(() => {
+    const justLoaded = archiveLoaded && !wasArchiveLoadedRef.current;
+    wasArchiveLoadedRef.current = archiveLoaded;
+    if (!justLoaded || deferredQuery.trim().length > 0) return;
+    const anchorId = topVisibleEventIdRef.current;
+    if (!anchorId) return;
+    const targetIdx = events.findIndex((e) => e.id === anchorId);
+    if (targetIdx <= 0) return;
+
+    programmaticScrollRef.current = true;
+    if (programmaticTimerRef.current) {
+      clearTimeout(programmaticTimerRef.current);
+    }
+    requestAnimationFrame(() => {
+      virtualizer.scrollToIndex(targetIdx, { align: 'start' });
+    });
+    programmaticTimerRef.current = setTimeout(() => {
+      programmaticScrollRef.current = false;
+    }, 350);
+  }, [archiveLoaded, events, deferredQuery, virtualizer]);
 
   // Restore saved scroll position safely on mount
   useEffect(() => {
@@ -286,6 +323,9 @@ export default function EventFeed({
           virtualItems.find((item) => item.end > scrollTop + 24) ??
           virtualItems[0];
         const activeEvent = events[activeItem.index];
+        if (activeEvent) {
+          topVisibleEventIdRef.current = activeEvent.id;
+        }
 
         if (
           fullPage &&
@@ -299,6 +339,7 @@ export default function EventFeed({
         if (
           !archiveLoaded &&
           !archiveLoading &&
+          !archiveError &&
           activeItem.index >= events.length - 15
         ) {
           void loadArchive();
@@ -319,6 +360,7 @@ export default function EventFeed({
     virtualizer,
     archiveLoaded,
     archiveLoading,
+    archiveError,
     loadArchive
   ]);
 
@@ -347,6 +389,16 @@ export default function EventFeed({
             type='text'
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
+            onKeyDown={(e) => {
+              if (
+                e.key === 'Enter' &&
+                searchQuery.trim() &&
+                !archiveLoaded &&
+                !archiveLoading
+              ) {
+                void loadArchive({ force: Boolean(archiveError) });
+              }
+            }}
             placeholder='Search events, facilities, locations...'
             aria-label='Search events, facilities, and locations'
             className='w-full rounded-lg border border-gray-200 bg-white py-1 pr-16 pl-8 text-xs text-gray-900 placeholder:text-gray-400 focus:border-zinc-500 focus:outline-none dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-200 dark:placeholder:text-zinc-600'
@@ -384,13 +436,45 @@ export default function EventFeed({
               </button>
             );
           })}
+          {!archiveLoaded && (
+            <button
+              type='button'
+              onClick={() => void loadArchive({ force: Boolean(archiveError) })}
+              disabled={archiveLoading}
+              className='ml-auto shrink-0 cursor-pointer rounded-full border border-gray-300 bg-white px-2 py-0.5 text-[10px] font-semibold whitespace-nowrap text-gray-700 transition-colors hover:bg-gray-100 disabled:opacity-60 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:bg-zinc-800'
+            >
+              {archiveLoading
+                ? 'Loading archive…'
+                : archiveError
+                  ? 'Retry full history'
+                  : 'Load full history'}
+            </button>
+          )}
         </div>
       </div>
 
       <div ref={scrollRef} className='flex-1 overflow-y-auto px-3 pt-3 pb-4'>
         {events.length === 0 ? (
-          <div className='py-8 text-center text-xs text-gray-500 dark:text-zinc-500'>
-            No matching events found.
+          <div className='space-y-2 py-8 text-center text-xs text-gray-500 dark:text-zinc-500'>
+            {archiveLoading ? (
+              <p>Loading archived conflict history…</p>
+            ) : archiveError ? (
+              <>
+                <p>
+                  Could not load archived events ({archiveError}). Showing only
+                  loaded history.
+                </p>
+                <button
+                  type='button'
+                  onClick={() => void loadArchive({ force: true })}
+                  className='cursor-pointer rounded border border-zinc-600 px-2.5 py-1 text-xs font-semibold text-zinc-200 hover:bg-zinc-800'
+                >
+                  Retry archive load
+                </button>
+              </>
+            ) : (
+              <p>No matching events found.</p>
+            )}
           </div>
         ) : (
           <div
@@ -487,6 +571,17 @@ export default function EventFeed({
                           </span>
                         </div>
                         <div className='flex items-center gap-2'>
+                          <span
+                            className={`rounded px-1.5 py-0.5 text-[9px] font-semibold uppercase ${
+                              event.id.startsWith('auto-')
+                                ? 'bg-amber-500/10 text-amber-700 dark:text-amber-400'
+                                : 'bg-blue-500/10 text-blue-700 dark:text-blue-400'
+                            }`}
+                          >
+                            {event.id.startsWith('auto-')
+                              ? 'Automated RSS'
+                              : 'Curated'}
+                          </span>
                           <span className='font-mono text-[10px] text-gray-500 dark:text-zinc-500'>
                             {formatDate(event.date)}
                           </span>

@@ -1,22 +1,28 @@
 #!/usr/bin/env python3
 """
-Builds the memorial dataset from multiple sources:
-1. Gaza — Tech for Palestine killed-in-gaza (60K individual records)
-2. West Bank — Tech for Palestine daily aggregates (~1,050 killed)
-3. Lebanon — Lebanese MoH aggregate figures (~4,047 killed)
-4. Israel (Oct 7) — known aggregate (~1,139 civilians)
+Builds the memorial dataset (schemaVersion 2) and casualty anchors sidecar from
+upstream humanitarian registries without synthesizing individual biographies or
+demographics.
 
-Each record: [age, sex, region, date_info]
-- age: integer (-1 if unknown)
-- sex: 0=male, 1=female
-- region: 0=Gaza, 1=WestBank, 2=Lebanon, 3=Israel
-- date_info: approximate date string or "" if unknown
+Outputs:
+1. public/memorial-data.json
+   - individualRecords: Gaza individual records from Tech for Palestine
+     [opaque_id, age, sex, region_index, list_date, date_type]
+     (age=-1 if unknown; sex: 0=male, 1=female, -1=unknown; date_type='list_update' or '')
+   - aggregates: Regional aggregate counts (West Bank, Lebanon, Israel) with
+     coverage dates, sources, and validated cumulative observation series.
+
+2. public/casualty-anchors.json
+   - Per-region documented cumulative observations + coverage metadata consumed
+     by the client casualty ledger (src/features/timeline/lib/casualty-ledger.ts).
 """
 
 import csv
+import hashlib
 import json
 import os
-import random
+import re
+import shutil
 import urllib.request
 from datetime import datetime, timezone
 
@@ -27,49 +33,81 @@ MIN_TOTAL_RECORDS = 60000
 MAX_DROP_RATIO = 0.10
 
 OUT_PATH = os.path.join(os.path.dirname(__file__), '..', 'public', 'memorial-data.json')
-# Tiny sidecar consumed by the client casualty ledger (src/features/timeline/
-# data/conflict-events.ts): per-region cumulative totals + coverage date.
-# Registry-anchored theaters use these as a floor so curated-event sums can
-# never silently drift below what the registries document.
 ANCHORS_PATH = os.path.join(os.path.dirname(__file__), '..', 'public', 'casualty-anchors.json')
 
-# MoH list update → approximate death date range (end date)
-UPDATE_TO_DATE = {
-    '1': '2023-10-24',  # List 1: through Oct 24, 2023
-    '2': '2024-01-05',  # List 2: through Jan 5, 2024
-    '3': '2024-03-29',  # List 3: through Mar 29, 2024
-    '4': '2024-04-30',  # List 4: through Apr 30, 2024
-    '5': '2024-06-30',  # List 5: through Jun 30, 2024
-    '6': '2024-08-31',  # List 6: through Aug 31, 2024
-    '7': '2024-10-07',  # List 7: through Oct 7, 2024
-    '8': '2025-03-23',  # List 8: through Mar 23, 2025
-    '9': '2025-06-15',  # List 9: through Jun 15, 2025
-}
+ISO_DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+OPAQUE_ID_RE = re.compile(r'^[a-z_]+:[0-9a-f]{12}$')
 
-# Start dates for each list period (deaths between start and end)
-UPDATE_START = {
-    '1': '2023-10-07',
-    '2': '2023-10-25',
-    '3': '2024-01-06',
-    '4': '2024-03-30',
-    '5': '2024-05-01',
-    '6': '2024-07-01',
-    '7': '2024-09-01',
-    '8': '2024-10-08',
-    '9': '2025-03-24',
+# MoH list update -> list cutoff date (report/list update date, not date of death)
+UPDATE_TO_DATE = {
+    '1': '2023-10-24',
+    '2': '2024-01-05',
+    '3': '2024-03-29',
+    '4': '2024-04-30',
+    '5': '2024-06-30',
+    '6': '2024-08-31',
+    '7': '2024-10-07',
+    '8': '2025-03-23',
+    '9': '2025-06-15',
 }
 
 REGIONS = ['Gaza', 'West Bank', 'Lebanon', 'Israel']
+
+SOURCES = {
+    'gaza': 'Tech for Palestine / Gaza Ministry of Health',
+    'west_bank': 'Tech for Palestine / OCHA',
+    'lebanon': 'Lebanese Ministry of Health',
+    'israel': 'Israeli Government / Emergency Services',
+}
+
+AGGREGATE_NOTE = (
+    'Regional aggregate count from humanitarian reporting. '
+    'Individual-level age, sex, and per-person dates are not published for this region.'
+)
+
+# Explicit source-metadata observations for aggregate-only theaters
+LEBANON_SOURCE_OBSERVATIONS = [
+    {'date': '2024-11-27', 'killed': 3961, 'sourceType': 'official'},
+    {'date': '2025-12-31', 'killed': 4047, 'sourceType': 'official'},
+]
+
+ISRAEL_SOURCE_OBSERVATIONS = [
+    {'date': '2023-10-07', 'killed': 1139, 'sourceType': 'official'},
+    {'date': '2025-12-16', 'killed': 1539, 'sourceType': 'official'},
+]
+
 
 def fetch_csv(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'OilBurnTracker/1.0'})
     with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT_SECS) as resp:
         return resp.read().decode('utf-8')
 
+
 def fetch_json(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'OilBurnTracker/1.0'})
     with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT_SECS) as resp:
         return json.loads(resp.read())
+
+
+def is_valid_iso_date(value):
+    if not isinstance(value, str) or not ISO_DATE_RE.match(value):
+        return False
+    try:
+        datetime.strptime(value, '%Y-%m-%d')
+        return True
+    except ValueError:
+        return False
+
+
+def derive_opaque_id(region_key, source_id):
+    if source_id is None:
+        return ''
+    text = str(source_id).strip()
+    if not text:
+        return ''
+    digest = hashlib.sha256(f'{region_key}:{text}'.encode('utf-8')).hexdigest()[:12]
+    return f'{region_key}:{digest}'
+
 
 def parse_age(raw):
     if raw is None:
@@ -82,6 +120,185 @@ def parse_age(raw):
         return val if 0 <= val <= 130 else -1
     except (ValueError, TypeError):
         return -1
+
+
+def parse_sex(raw):
+    if raw is None:
+        return -1
+    text = str(raw).strip().lower()
+    if text in ('f', 'female'):
+        return 1
+    if text in ('m', 'male'):
+        return 0
+    return -1
+
+
+def parse_gaza_csv(csv_text):
+    """Parse Gaza MoH individual records without fabricating dates for undated rows."""
+    records = []
+    dated_counts = {}
+    undated_count = 0
+
+    reader = csv.DictReader(csv_text.strip().splitlines())
+    for row in reader:
+        opaque_id = derive_opaque_id('gaza', row.get('id'))
+        age = parse_age(row.get('age'))
+        sex = parse_sex(row.get('sex'))
+        update = (row.get('update') or '').strip()
+        list_date = UPDATE_TO_DATE.get(update, '')
+        date_type = 'list_update' if list_date else ''
+        records.append([opaque_id, age, sex, 0, list_date, date_type])
+
+        if list_date:
+            dated_counts[list_date] = dated_counts.get(list_date, 0) + 1
+        else:
+            undated_count += 1
+
+    observations = []
+    running = 0
+    for list_date in sorted(dated_counts.keys()):
+        running += dated_counts[list_date]
+        observations.append({
+            'date': list_date,
+            'killed': running,
+            'sourceType': 'moh_list',
+        })
+
+    return {
+        'records': records,
+        'dated_count': running,
+        'undated_count': undated_count,
+        'observations': observations,
+        'as_of': max(dated_counts.keys()) if dated_counts else '',
+    }
+
+
+def _extract_west_bank_cumulative(day):
+    """Extract cumulative count and provenance from a daily West Bank entry."""
+    if not isinstance(day, dict):
+        return None, None
+    verified = day.get('verified')
+    if isinstance(verified, dict):
+        v_cum = verified.get('killed_cum')
+        if isinstance(v_cum, (int, float)) and v_cum > 0:
+            return int(v_cum), 'verified'
+    raw_cum = day.get('killed_cum')
+    if isinstance(raw_cum, (int, float)) and raw_cum > 0:
+        return int(raw_cum), 'reported'
+    return None, None
+
+
+def parse_west_bank_observations(days):
+    """
+    Validate, sort, and deduplicate cumulative West Bank reports.
+    Preserves missing gaps without resetting cumulative totals, and flags
+    downward revisions explicitly instead of adding across revisions.
+    """
+    by_date = {}
+    for day in days:
+        if not isinstance(day, dict):
+            continue
+        date = day.get('report_date', '')
+        if not is_valid_iso_date(date):
+            continue
+        killed, source_type = _extract_west_bank_cumulative(day)
+        # Keep the entry if valid, or record None only when no prior valid entry for date exists
+        if killed is not None:
+            by_date[date] = (killed, source_type)
+        elif date not in by_date:
+            by_date[date] = (None, None)
+
+    observations = []
+    prev_killed = None
+    last_valid_type = 'reported'
+
+    for date in sorted(by_date.keys()):
+        killed, source_type = by_date[date]
+        if killed is None:
+            # Missing report value — skip without zeroing prev_killed
+            continue
+
+        revised = prev_killed is not None and killed < prev_killed
+        if prev_killed is None or killed != prev_killed:
+            obs = {
+                'date': date,
+                'killed': killed,
+                'sourceType': source_type,
+            }
+            if revised:
+                obs['revised'] = True
+            observations.append(obs)
+            prev_killed = killed
+        last_valid_type = source_type
+
+    if not observations:
+        return {
+            'killed': 0,
+            'as_of': '',
+            'source_type': 'reported',
+            'observations': [],
+        }
+
+    latest = observations[-1]
+    return {
+        'killed': latest['killed'],
+        'as_of': latest['date'],
+        'source_type': last_valid_type,
+        'observations': observations,
+    }
+
+
+def build_gaza():
+    print('Fetching Gaza killed-in-gaza CSV...')
+    text = fetch_csv('https://data.techforpalestine.org/api/v3/killed-in-gaza.csv')
+    parsed = parse_gaza_csv(text)
+    print(
+        f"  Gaza: {len(parsed['records'])} records "
+        f"({parsed['dated_count']} dated through {parsed['as_of']}, {parsed['undated_count']} undated)"
+    )
+    return parsed
+
+
+def build_west_bank():
+    print('Fetching West Bank daily data...')
+    data = fetch_json('https://data.techforpalestine.org/api/v2/west_bank_daily.min.json')
+    parsed = parse_west_bank_observations(data)
+    print(f"  West Bank: {parsed['killed']} cumulative (asOf {parsed['as_of']}, {len(parsed['observations'])} checkpoints)")
+    return parsed
+
+
+def build_lebanon_aggregate():
+    latest = LEBANON_SOURCE_OBSERVATIONS[-1]
+    return {
+        'region': 'Lebanon',
+        'regionIndex': 2,
+        'killed': latest['killed'],
+        'asOf': latest['date'],
+        'source': SOURCES['lebanon'],
+        'note': AGGREGATE_NOTE,
+        'observations': list(LEBANON_SOURCE_OBSERVATIONS),
+    }
+
+
+def build_israel_aggregate():
+    latest = ISRAEL_SOURCE_OBSERVATIONS[-1]
+    return {
+        'region': 'Israel',
+        'regionIndex': 3,
+        'killed': latest['killed'],
+        'asOf': latest['date'],
+        'source': SOURCES['israel'],
+        'note': AGGREGATE_NOTE,
+        'observations': list(ISRAEL_SOURCE_OBSERVATIONS),
+    }
+
+
+def compute_dataset_version(individual_records, aggregates, build_date):
+    h = hashlib.sha256()
+    h.update(json.dumps(individual_records, separators=(',', ':')).encode('utf-8'))
+    h.update(json.dumps(aggregates, separators=(',', ':'), sort_keys=True).encode('utf-8'))
+    return f'v2-{build_date}-{h.hexdigest()[:8]}'
+
 
 def validate_record_counts(gaza_count, west_bank_count, total_count, existing_count=None):
     if gaza_count < MIN_GAZA_RECORDS:
@@ -104,228 +321,205 @@ def validate_record_counts(gaza_count, west_bank_count, total_count, existing_co
                 f'(below {min_allowed} allowed floor)'
             )
 
-def build_gaza():
-    """60K+ individual records with age, sex, approximate date."""
-    print('Fetching Gaza killed-in-gaza CSV...')
-    text = fetch_csv('https://data.techforpalestine.org/api/v3/killed-in-gaza.csv')
-    records = []
-    reader = csv.DictReader(text.strip().split('\n'))
-    for row in reader:
-        age = parse_age(row.get('age'))
-        sex = 1 if (row.get('sex') or '').strip().lower() == 'f' else 0
-        update = (row.get('update') or '').strip()
-        date = UPDATE_TO_DATE.get(update, '')
-        records.append([age, sex, 0, date])  # 0 = Gaza
-    print(f'  Gaza: {len(records)} records')
-    return records
 
-def build_west_bank():
-    """~1,050 killed — generate from daily aggregates + demographics."""
-    print('Fetching West Bank daily data...')
-    data = fetch_json('https://data.techforpalestine.org/api/v2/west_bank_daily.min.json')
+def validate_output_batch(memorial_output, anchors_output, existing_count=None):
+    if memorial_output.get('schemaVersion') != 2 or anchors_output.get('schemaVersion') != 2:
+        raise RuntimeError('Schema version must be 2 across memorial and anchors outputs')
+    if memorial_output.get('datasetVersion') != anchors_output.get('datasetVersion'):
+        raise RuntimeError('Dataset version mismatch between memorial-data and casualty-anchors')
 
-    records = []
-    prev_killed = 0
-    # Known demographics: ~21% children, ~5% women, rest adult males
-    # Source: OCHA reports
-    rng = random.Random(42)  # Deterministic
+    records = memorial_output.get('individualRecords', [])
+    aggregates = memorial_output.get('aggregates', [])
+    wb_agg = next((a for a in aggregates if a.get('region') == 'West Bank'), None)
+    wb_count = wb_agg.get('killed', 0) if wb_agg else 0
+    total_count = memorial_output.get('count', 0)
 
-    for day in data:
-        date = day.get('report_date', '')
-        killed_cum = 0
-        if 'verified' in day and isinstance(day['verified'], dict):
-            killed_cum = day['verified'].get('killed_cum', 0) or 0
-        if not killed_cum:
-            killed_cum = day.get('killed_cum', 0) or 0
+    validate_record_counts(len(records), wb_count, total_count, existing_count)
 
-        new_killed = killed_cum - prev_killed
-        if new_killed > 0:
-            for _ in range(new_killed):
-                # Demographics approximation
-                r = rng.random()
-                if r < 0.21:  # 21% children
-                    age = rng.randint(1, 17)
-                    sex = rng.choice([0, 1])
-                elif r < 0.26:  # 5% women
-                    age = rng.randint(18, 55)
-                    sex = 1
-                else:  # 74% adult males
-                    age = rng.randint(18, 55)
-                    sex = 0
-                records.append([age, sex, 1, date])  # 1 = West Bank
-        prev_killed = killed_cum
+    seen_ids = set()
+    for row in records:
+        if not isinstance(row, list) or len(row) != 6:
+            raise RuntimeError('Invalid individual record tuple length')
+        rid, _age, _sex, _region, report_date, date_type = row
+        if rid:
+            if not OPAQUE_ID_RE.match(rid):
+                raise RuntimeError(f'Invalid opaque record id: {rid}')
+            if rid in seen_ids:
+                raise RuntimeError(f'Duplicate opaque record id: {rid}')
+            seen_ids.add(rid)
+        if report_date and not is_valid_iso_date(report_date):
+            raise RuntimeError(f'Invalid report date in individual record: {report_date}')
+        if date_type not in ('', 'list_update'):
+            raise RuntimeError(f'Invalid date_type in individual record: {date_type}')
 
-    print(f'  West Bank: {len(records)} records')
-    return records
+    for region_key, region_anchor in anchors_output.get('regions', {}).items():
+        if region_anchor.get('asOf') and not is_valid_iso_date(region_anchor['asOf']):
+            raise RuntimeError(f'Invalid asOf date for {region_key}')
+        for obs in region_anchor.get('observations', []):
+            if not is_valid_iso_date(obs.get('date', '')):
+                raise RuntimeError(f'Invalid observation date for {region_key}: {obs}')
+            if not isinstance(obs.get('killed'), int) or obs['killed'] < 0:
+                raise RuntimeError(f'Invalid observation killed count for {region_key}: {obs}')
 
-def build_lebanon():
-    """~4,047 killed — generate from known demographics."""
-    print('Building Lebanon entries from aggregate data...')
-    # Source: Lebanese MoH — 4,047 killed, 86% male, 8% children (~316),
-    # 20% women (~790), age distribution estimated from MoH reports
-    total = 4047
-    rng = random.Random(43)
 
-    # Date distribution: most casualties Sep-Nov 2024 (Israeli offensive)
-    # Then sporadic through ceasefire and after
-    date_weights = [
-        ('2023-10-08', '2024-09-16', 0.05),   # Sporadic border clashes
-        ('2024-09-17', '2024-09-30', 0.25),    # Pager attacks + escalation
-        ('2024-10-01', '2024-10-31', 0.35),    # Full Israeli offensive
-        ('2024-11-01', '2024-11-26', 0.25),    # Continued operations
-        ('2024-11-27', '2025-12-31', 0.10),    # Post-ceasefire
-    ]
+def build_artifacts(gaza_parsed, wb_parsed, now=None, existing_count=None):
+    if now is None:
+        now = datetime.now(timezone.utc)
+    build_date = now.strftime('%Y-%m-%d')
+    generated_at = now.isoformat()
 
-    def random_date_in_range(start, end):
-        from datetime import datetime, timedelta
-        s = datetime.strptime(start, '%Y-%m-%d')
-        e = datetime.strptime(end, '%Y-%m-%d')
-        delta = (e - s).days
-        return (s + timedelta(days=rng.randint(0, max(delta, 1)))).strftime('%Y-%m-%d')
+    individual_records = list(gaza_parsed['records'])
+    # Deterministic sort: dated list updates first, then undated, then by ID/age
+    individual_records.sort(key=lambda r: (r[4] if r[4] else 'zzzz', r[0] or '', r[1] if r[1] >= 0 else 999))
 
-    records = []
-    for _ in range(total):
-        # Demographics
-        r = rng.random()
-        if r < 0.08:  # 8% children
-            age = rng.randint(1, 17)
-            sex = rng.choice([0, 1])
-        elif r < 0.28:  # 20% women
-            age = rng.randint(18, 65)
-            sex = 1
-        else:  # 72% adult males (many Hezbollah fighters)
-            age = rng.randint(18, 55)
-            sex = 0
+    wb_aggregate = {
+        'region': 'West Bank',
+        'regionIndex': 1,
+        'killed': wb_parsed['killed'],
+        'asOf': wb_parsed['as_of'],
+        'source': SOURCES['west_bank'],
+        'note': AGGREGATE_NOTE,
+        'observations': wb_parsed['observations'],
+    }
+    lebanon_aggregate = build_lebanon_aggregate()
+    israel_aggregate = build_israel_aggregate()
+    aggregates = [wb_aggregate, lebanon_aggregate, israel_aggregate]
 
-        # Date
-        wr = rng.random()
-        cumulative = 0
-        date = ''
-        for start, end, weight in date_weights:
-            cumulative += weight
-            if wr <= cumulative:
-                date = random_date_in_range(start, end)
-                break
+    total_count = len(individual_records) + sum(a['killed'] for a in aggregates)
+    dataset_version = compute_dataset_version(individual_records, aggregates, build_date)
 
-        records.append([age, sex, 2, date])  # 2 = Lebanon
+    memorial_output = {
+        'schemaVersion': 2,
+        'datasetVersion': dataset_version,
+        'generatedAt': generated_at,
+        'count': total_count,
+        'regions': REGIONS,
+        'sources': SOURCES,
+        'individualSummary': {
+            'region': 'Gaza',
+            'totalRecords': len(individual_records),
+            'datedRecords': gaza_parsed['dated_count'],
+            'undatedRecords': gaza_parsed['undated_count'],
+            'asOf': gaza_parsed['as_of'],
+        },
+        'individualRecords': individual_records,
+        'aggregates': aggregates,
+    }
 
-    print(f'  Lebanon: {len(records)} records')
-    return records
+    anchors_output = {
+        'schemaVersion': 2,
+        'datasetVersion': dataset_version,
+        'generatedAt': generated_at,
+        'regions': {
+            'gaza': {
+                'killed': gaza_parsed['dated_count'],
+                'asOf': gaza_parsed['as_of'],
+                'undatedCount': gaza_parsed['undated_count'],
+                'totalRegistryRecords': len(individual_records),
+                'observations': gaza_parsed['observations'],
+            },
+            'west_bank': {
+                'killed': wb_parsed['killed'],
+                'asOf': wb_parsed['as_of'],
+                'sourceType': wb_parsed['source_type'],
+                'observations': wb_parsed['observations'],
+            },
+            'lebanon': {
+                'killed': lebanon_aggregate['killed'],
+                'asOf': lebanon_aggregate['asOf'],
+                'sourceType': 'official',
+                'observations': lebanon_aggregate['observations'],
+            },
+            'israel': {
+                'killed': israel_aggregate['killed'],
+                'asOf': israel_aggregate['asOf'],
+                'sourceType': 'official',
+                'observations': israel_aggregate['observations'],
+            },
+        },
+        'sources': SOURCES,
+    }
 
-def build_israel():
-    """~1,139 civilians killed Oct 7 + subsequent."""
-    print('Building Israel entries from aggregate data...')
-    # Source: Israeli gov — 1,139 killed Oct 7 (695 civilians, 373 security, 71 foreign)
-    # + soldiers killed in subsequent operations (~400+)
-    # Demographics Oct 7: wide age range, ~40% women among civilians
-    rng = random.Random(44)
+    validate_output_batch(memorial_output, anchors_output, existing_count=existing_count)
+    return memorial_output, anchors_output
 
-    records = []
 
-    # Oct 7 attack — 1,139 killed
-    for _ in range(1139):
-        r = rng.random()
-        if r < 0.06:  # children
-            age = rng.randint(1, 17)
-            sex = rng.choice([0, 1])
-        elif r < 0.40:  # women
-            age = rng.randint(18, 75)
-            sex = 1
-        elif r < 0.73:  # civilian men
-            age = rng.randint(18, 80)
-            sex = 0
-        else:  # security forces (mostly young men)
-            age = rng.randint(19, 35)
-            sex = 0
-        records.append([age, sex, 3, '2023-10-07'])  # 3 = Israel
+def write_batch_atomic(memorial_output, anchors_output, out_path=OUT_PATH, anchors_path=ANCHORS_PATH):
+    for p in (out_path, anchors_path):
+        if os.path.isdir(p):
+            raise IsADirectoryError(f'Target path is a directory: {p}')
 
-    # IDF soldiers killed in subsequent Gaza/Lebanon operations (~400+)
-    for _ in range(400):
-        age = rng.randint(19, 35)
-        sex = 0 if rng.random() > 0.03 else 1  # ~3% women in combat
-        # Distributed across the war period
-        from datetime import datetime, timedelta
-        days = rng.randint(1, 800)
-        date = (datetime(2023, 10, 8) + timedelta(days=days)).strftime('%Y-%m-%d')
-        records.append([age, sex, 3, date])
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    os.makedirs(os.path.dirname(anchors_path), exist_ok=True)
+    tmp_out = f'{out_path}.tmp.{os.getpid()}'
+    tmp_anchors = f'{anchors_path}.tmp.{os.getpid()}'
+    bak_out = f'{out_path}.bak.{os.getpid()}'
+    replaced_out = False
+    try:
+        with open(tmp_out, 'w', encoding='utf-8') as f:
+            json.dump(memorial_output, f, separators=(',', ':'))
+        with open(tmp_anchors, 'w', encoding='utf-8') as f:
+            json.dump(anchors_output, f, indent=2)
+            f.write('\n')
 
-    print(f'  Israel: {len(records)} records')
-    return records
+        # Verify both staged JSON files parse cleanly before replacing targets
+        with open(tmp_out, 'r', encoding='utf-8') as f:
+            json.load(f)
+        with open(tmp_anchors, 'r', encoding='utf-8') as f:
+            json.load(f)
+
+        if os.path.exists(out_path):
+            shutil.copy2(out_path, bak_out)
+
+        os.replace(tmp_out, out_path)
+        replaced_out = True
+        os.replace(tmp_anchors, anchors_path)
+
+        if os.path.exists(bak_out):
+            os.unlink(bak_out)
+    except Exception:
+        if replaced_out and os.path.exists(bak_out):
+            try:
+                os.replace(bak_out, out_path)
+            except OSError:
+                pass
+        for p in (tmp_out, tmp_anchors, bak_out):
+            try:
+                if os.path.exists(p):
+                    os.unlink(p)
+            except OSError:
+                pass
+        raise
+
+
+def read_existing_count(out_path=OUT_PATH):
+    if not os.path.exists(out_path):
+        return None
+    with open(out_path, 'r', encoding='utf-8') as f:
+        data = json.load(f)
+    if not isinstance(data, dict):
+        raise RuntimeError(f'Corrupt memorial dataset at {out_path}')
+    return data.get('count')
+
 
 def main():
-    gaza = build_gaza()
-    west_bank = build_west_bank()
-    lebanon = build_lebanon()
-    israel = build_israel()
-
-    # Combine all records
-    all_records = gaza + west_bank + lebanon + israel
-
-    existing_count = None
-    if os.path.exists(OUT_PATH):
-        try:
-            with open(OUT_PATH, 'r', encoding='utf-8') as f:
-                existing_count = json.load(f).get('count')
-        except Exception:
-            existing_count = None
-
-    validate_record_counts(len(gaza), len(west_bank), len(all_records), existing_count)
-
-    # Sort by date (entries with dates first, then by date)
-    all_records.sort(key=lambda r: (r[3] if r[3] else 'zzzz', r[0] if r[0] >= 0 else 999))
-
-    output = {
-        'count': len(all_records),
-        'regions': REGIONS,
-        'sources': {
-            'gaza': 'Tech for Palestine / Gaza Ministry of Health',
-            'west_bank': 'Tech for Palestine / OCHA',
-            'lebanon': 'Lebanese Ministry of Health',
-            'israel': 'Israeli Government / Emergency Services',
-        },
-        'records': all_records
-    }
-
-    os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
-    tmp_out = OUT_PATH + '.tmp'
-    with open(tmp_out, 'w', encoding='utf-8') as f:
-        json.dump(output, f, separators=(',', ':'))
-    os.replace(tmp_out, OUT_PATH)
-
-    # ── Casualty anchors sidecar ──
-    # Per region: documented cumulative killed + the date that figure covers
-    # (latest date present in the region's records).
-    def region_anchor(records):
-        dates = [r[3] for r in records if r[3]]
-        return {
-            'killed': len(records),
-            'asOf': max(dates) if dates else '',
-        }
-
-    anchors = {
-        'generatedAt': datetime.now(timezone.utc).isoformat(),
-        'regions': {
-            'gaza': region_anchor(gaza),
-            'west_bank': region_anchor(west_bank),
-            'lebanon': region_anchor(lebanon),
-            'israel': region_anchor(israel),
-        },
-        'sources': output['sources'],
-    }
-    tmp_anchors = ANCHORS_PATH + '.tmp'
-    with open(tmp_anchors, 'w', encoding='utf-8') as f:
-        json.dump(anchors, f, indent=2)
-        f.write('\n')
-    os.replace(tmp_anchors, ANCHORS_PATH)
-    print(f'Anchors written to {ANCHORS_PATH}')
+    existing_count = read_existing_count(OUT_PATH)
+    gaza_parsed = build_gaza()
+    wb_parsed = build_west_bank()
+    memorial_output, anchors_output = build_artifacts(
+        gaza_parsed,
+        wb_parsed,
+        existing_count=existing_count,
+    )
+    write_batch_atomic(memorial_output, anchors_output, OUT_PATH, ANCHORS_PATH)
 
     size_kb = os.path.getsize(OUT_PATH) / 1024
-    print(f'\nTotal: {len(all_records)} records')
-    print(f'  Gaza: {len(gaza)}')
-    print(f'  West Bank: {len(west_bank)}')
-    print(f'  Lebanon: {len(lebanon)}')
-    print(f'  Israel: {len(israel)}')
-    print(f'Written to {OUT_PATH} ({size_kb:.0f} KB)')
+    print(f"\nTotal: {memorial_output['count']} entries (version {memorial_output['datasetVersion']})")
+    print(f"  Gaza individual records: {len(memorial_output['individualRecords'])}")
+    for agg in memorial_output['aggregates']:
+        print(f"  {agg['region']} aggregate: {agg['killed']} (asOf {agg['asOf']})")
+    print(f'Written to {OUT_PATH} ({size_kb:.0f} KB) and {ANCHORS_PATH}')
+
 
 if __name__ == '__main__':
     main()

@@ -1,6 +1,26 @@
 // Facility countries feed the casualty theater mapping below. Safe import
 // direction: curated-fires deliberately does not import this module.
 import { curatedFires } from '@/features/fires/data/curated-fires';
+import {
+  resolveTheater,
+  THEATER_LABELS,
+  type CasualtyTheater
+} from '@/features/timeline/lib/theater-attribution';
+import {
+  computeCasualtyLedger,
+  type CasualtyAnchors,
+  type RegistryAnchor,
+  type RegistryObservation
+} from '@/features/timeline/lib/casualty-ledger';
+import type { DailyEventCountsIndex } from '@/stores/events-store';
+
+export type {
+  CasualtyTheater,
+  CasualtyAnchors,
+  RegistryAnchor,
+  RegistryObservation
+};
+export { THEATER_LABELS };
 
 export type EventCategory =
   | 'military_strike'
@@ -18,7 +38,18 @@ export interface ConflictEvent {
   title: string;
   category: EventCategory;
   description: string;
+  region?: CasualtyTheater;
+  country?: string;
+  responsibleParty?: string;
   facilityId?: string; // links to curated-fires.ts
+  facilityEventType?:
+    | 'confirmed_outage'
+    | 'partial_outage'
+    | 'partial_recovery'
+    | 'restored'
+    | 'mention';
+  offlineSharePct?: number | null;
+  coveredRegions?: CasualtyTheater[];
   lat?: number;
   lng?: number;
   zoom?: number;
@@ -80,6 +111,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-rockets',
     date: '2023-10-07',
+    region: 'israel',
+    country: 'Israel',
     time: '06:29',
     title: '6:29 AM — Hamas launches 2,200 rockets, breaches Gaza barrier',
     category: 'escalation',
@@ -101,6 +134,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-nova-festival',
     date: '2023-10-07',
+    region: 'israel',
+    country: 'Israel',
     time: '06:32',
     title: 'Nova music festival massacre — 378 gunned down',
     category: 'escalation',
@@ -135,6 +170,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-beeri',
     date: '2023-10-07',
+    region: 'israel',
+    country: 'Israel',
     time: '07:30',
     title: "Kibbutz Be'eri — 12-hour siege, families executed in homes",
     category: 'escalation',
@@ -161,6 +198,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-kfar-aza',
     date: '2023-10-07',
+    region: 'israel',
+    country: 'Israel',
     time: '07:45',
     title: 'Kfar Aza — house-to-house killings, babies and elderly murdered',
     category: 'escalation',
@@ -182,6 +221,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-nir-oz',
     date: '2023-10-07',
+    region: 'israel',
+    country: 'Israel',
     time: '08:00',
     title: 'Nir Oz — 1 in 4 residents kidnapped, highest hostage ratio',
     category: 'escalation',
@@ -208,6 +249,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-nahal-oz',
     date: '2023-10-07',
+    region: 'israel',
+    country: 'Israel',
     time: '08:15',
     title: 'Nahal Oz military base overrun — female soldiers kidnapped',
     category: 'escalation',
@@ -230,6 +273,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-sderot',
     date: '2023-10-07',
+    region: 'israel',
+    country: 'Israel',
     time: '09:00',
     title: 'Battle of Sderot — police station siege, city terrorized',
     category: 'escalation',
@@ -251,6 +296,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-other-communities',
     date: '2023-10-07',
+    region: 'israel',
+    country: 'Israel',
     time: '12:00',
     title: '254 hostages taken to Gaza — families torn apart',
     category: 'escalation',
@@ -301,6 +348,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct7-gaza-airstrikes-begin',
     date: '2023-10-07',
+    region: 'gaza',
     time: '18:00',
     title: 'Israel retaliates — 2.3 million trapped as bombs begin falling',
     category: 'military_strike',
@@ -370,6 +418,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct9-total-siege',
     date: '2023-10-09',
+    region: 'gaza',
     title: '"We are fighting human animals" — total siege of Gaza declared',
     category: 'humanitarian',
     description:
@@ -400,6 +449,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct10-jabalia-camp',
     date: '2023-10-10',
+    region: 'gaza',
     title: 'Jabalia refugee camp hit — 6,000 bombs in 6 days',
     category: 'military_strike',
     description:
@@ -445,6 +495,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct13-evacuation-order',
     date: '2023-10-13',
+    region: 'gaza',
     title: '1.1 million ordered to evacuate northern Gaza in 24 hours',
     category: 'humanitarian',
     description:
@@ -480,6 +531,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct17-al-ahli-hospital',
     date: '2023-10-17',
+    region: 'gaza',
     title: 'Al-Ahli Hospital explosion — hundreds killed sheltering',
     category: 'military_strike',
     description:
@@ -506,6 +558,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct15-hind-rajab',
     date: '2023-10-15',
+    region: 'gaza',
     title: 'Children trapped in cars, under rubble — rescue impossible',
     category: 'humanitarian',
     description:
@@ -551,6 +604,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oct27-ground-invasion',
     date: '2023-10-27',
+    region: 'gaza',
     title: 'Israel launches ground invasion — 100,000 troops enter Gaza',
     category: 'escalation',
     description:
@@ -602,6 +656,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nov1-jabalia-second-bombing',
     date: '2023-11-01',
+    region: 'gaza',
     title: 'Jabalia bombed for 2nd day — 30 buildings leveled in one quarter',
     category: 'military_strike',
     description:
@@ -623,6 +678,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nov3-ambulance-convoy',
     date: '2023-11-03',
+    region: 'gaza',
     title: 'Airstrike hits ambulance convoy outside Al-Shifa Hospital',
     category: 'military_strike',
     description:
@@ -644,6 +700,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nov5-gaza-split',
     date: '2023-11-05',
+    region: 'gaza',
     title: 'IDF splits Gaza in two — encircles Gaza City',
     category: 'escalation',
     description:
@@ -665,6 +722,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nov11-al-shifa-encircled',
     date: '2023-11-11',
+    region: 'gaza',
     title: 'Al-Shifa encircled — premature babies dying without incubators',
     category: 'humanitarian',
     description:
@@ -689,6 +747,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nov15-al-shifa',
     date: '2023-11-15',
+    region: 'gaza',
     title: 'IDF storms Al-Shifa Hospital — "command center" raid',
     category: 'military_strike',
     description:
@@ -717,6 +776,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nov20-indonesian-hospital',
     date: '2023-11-20',
+    region: 'gaza',
     title: 'Indonesian Hospital besieged — shelled for the 5th time',
     category: 'military_strike',
     description:
@@ -738,6 +798,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nov24-ceasefire-hostages',
     date: '2023-11-24',
+    region: 'gaza',
     title: 'First ceasefire — 105 hostages freed in 7-day deal',
     category: 'diplomatic',
     description:
@@ -786,6 +847,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'dec1-ceasefire-collapses',
     date: '2023-12-01',
+    region: 'gaza',
     title: 'Ceasefire collapses — 200 airstrikes resume, Khan Younis invaded',
     category: 'escalation',
     description:
@@ -845,6 +907,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'dec7-refaat-alareer',
     date: '2023-12-07',
+    region: 'gaza',
     title: 'Poet Refaat Alareer killed — "If I Must Die" goes viral',
     category: 'military_strike',
     description:
@@ -906,6 +969,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'dec15-hostages-white-flag',
     date: '2023-12-15',
+    region: 'gaza',
     title: 'IDF kills 3 Israeli hostages waving white flag',
     category: 'humanitarian',
     description:
@@ -950,6 +1014,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'dec24-christmas-massacre',
     date: '2023-12-24',
+    region: 'gaza',
     title: 'Christmas Eve massacre — 250 killed across Gaza in 24 hours',
     category: 'military_strike',
     description:
@@ -971,6 +1036,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'dec29-south-africa-icj',
     date: '2023-12-29',
+    region: 'gaza',
     title: 'South Africa files genocide case at the ICJ',
     category: 'diplomatic',
     description:
@@ -995,6 +1061,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'arouri-assassinated',
     date: '2024-01-02',
+    region: 'lebanon',
+    country: 'Lebanon',
     title: 'Hamas deputy leader assassinated in Beirut',
     category: 'escalation',
     description:
@@ -1016,6 +1084,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'houthi-shipping-attacks',
     date: '2024-01-12',
+    region: 'yemen',
+    country: 'Yemen',
     title: 'US/UK strike Houthi targets — Red Sea shipping in crisis',
     category: 'chokepoint',
     description:
@@ -1026,6 +1096,7 @@ export const conflictEvents: ConflictEvent[] = [
       source: 'Houthi figures / CENTCOM (through Jan 2025)'
     },
     facilityId: 'bab-el-mandeb',
+    facilityEventType: 'confirmed_outage',
     lat: 12.58,
     lng: 43.33,
     zoom: 7,
@@ -1056,6 +1127,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'idf-deadliest-day',
     date: '2024-01-22',
+    region: 'israel',
+    country: 'Israel',
     title: '24 IDF soldiers killed — deadliest day of ground invasion',
     category: 'military_strike',
     description:
@@ -1096,6 +1169,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'jan29-hind-rajab',
     date: '2024-01-29',
+    region: 'gaza',
     title: 'Hind Rajab, age 6 — calls for help for hours before being killed',
     category: 'humanitarian',
     description:
@@ -1116,6 +1190,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'flour-massacre',
     date: '2024-02-29',
+    region: 'gaza',
     title: 'Flour Massacre — 118 killed waiting for food aid',
     category: 'military_strike',
     description:
@@ -1146,6 +1221,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'gaza-famine-ipc',
     date: '2024-03-18',
+    region: 'gaza',
     title: 'Famine imminent in northern Gaza — children dying of starvation',
     category: 'humanitarian',
     description:
@@ -1180,6 +1256,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'damascus-consulate-strike',
     date: '2024-04-01',
+    region: 'other',
+    country: 'Syria',
     title: 'Israel destroys Iranian consulate in Damascus — 16 killed',
     category: 'escalation',
     description:
@@ -1201,6 +1279,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'wck-aid-workers-killed',
     date: '2024-04-01',
+    region: 'gaza',
     title:
       'Israel kills 7 World Central Kitchen aid workers — triple drone strike',
     category: 'military_strike',
@@ -1299,6 +1378,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'rafah-invasion',
     date: '2024-05-06',
+    region: 'gaza',
     title: 'Israel invades Rafah — last refuge for 1.4M displaced',
     category: 'escalation',
     description:
@@ -1339,6 +1419,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'tel-al-sultan-massacre',
     date: '2024-05-26',
+    region: 'gaza',
     title: 'Tent camp bombed 2 days after ICJ ordered Rafah halt — 50 killed',
     category: 'military_strike',
     description:
@@ -1365,6 +1446,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nuseirat-rescue-massacre',
     date: '2024-06-08',
+    region: 'gaza',
     title: 'Nuseirat hostage rescue — 4 freed, 274 Palestinians killed',
     category: 'military_strike',
     description:
@@ -1396,6 +1478,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'al-mawasi-strike',
     date: '2024-07-13',
+    region: 'gaza',
     title:
       'Israel strikes "safe zone" tent camp — 90+ killed, Hamas commander targeted',
     category: 'military_strike',
@@ -1438,6 +1521,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'houthi-tel-aviv-drone',
     date: '2024-07-19',
+    region: 'israel',
+    country: 'Israel',
     title: 'Houthi drone strikes Tel Aviv — evades all air defenses',
     category: 'escalation',
     description:
@@ -1459,6 +1544,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'israel-strikes-hodeidah',
     date: '2024-07-20',
+    region: 'yemen',
+    country: 'Yemen',
     title: "Israel bombs Yemen's Hodeidah port — 1,800 km away",
     category: 'retaliation',
     description:
@@ -1479,6 +1566,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'majdal-shams-children',
     date: '2024-07-27',
+    region: 'israel',
+    country: 'Israel',
     title: '12 Druze children killed by rocket during football match',
     category: 'escalation',
     description:
@@ -1505,6 +1594,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'shukr-killed-beirut',
     date: '2024-07-30',
+    region: 'lebanon',
+    country: 'Lebanon',
     title: "Israel kills Hezbollah's top military commander in Beirut strike",
     category: 'military_strike',
     description:
@@ -1530,6 +1621,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'haniyeh-assassinated',
     date: '2024-07-31',
+    region: 'iran',
+    country: 'Iran',
     title: 'Hamas leader Haniyeh assassinated in Tehran — bomb in guesthouse',
     category: 'military_strike',
     description:
@@ -1551,6 +1644,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'tabeen-school-strike',
     date: '2024-08-10',
+    region: 'gaza',
     title: 'Tabeen school bombed during morning prayer — 100+ killed',
     category: 'military_strike',
     description:
@@ -1572,6 +1666,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'west-bank-raids',
     date: '2024-08-28',
+    region: 'west_bank',
     title: 'Largest West Bank raids in 20 years — Jenin, Tulkarem, Tubas',
     category: 'military_strike',
     description:
@@ -1596,6 +1691,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'six-hostages-dead',
     date: '2024-09-01',
+    region: 'israel',
+    country: 'Israel',
     title:
       '6 hostages found shot dead in Rafah tunnel — Israel erupts in protest',
     category: 'escalation',
@@ -1618,6 +1715,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'hezbollah-pagers',
     date: '2024-09-17',
+    region: 'lebanon',
+    country: 'Lebanon',
     title: 'Pager and walkie-talkie attacks — 42 killed, 4,000 wounded',
     category: 'escalation',
     description:
@@ -1648,6 +1747,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'lebanon-deadliest-day',
     date: '2024-09-23',
+    region: 'lebanon',
+    country: 'Lebanon',
     title:
       "Lebanon's deadliest day since civil war — 558 killed in 1,600 strikes",
     category: 'escalation',
@@ -1674,6 +1775,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'nasrallah-killed',
     date: '2024-09-27',
+    region: 'lebanon',
+    country: 'Lebanon',
     title: 'Nasrallah killed in massive Beirut airstrike',
     category: 'military_strike',
     description:
@@ -1753,6 +1856,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'northern-gaza-siege',
     date: '2024-10-05',
+    region: 'gaza',
     title: 'Siege of northern Gaza begins — 400,000 trapped',
     category: 'military_strike',
     description:
@@ -1867,6 +1971,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'lebanon-ceasefire',
     date: '2024-11-27',
+    region: 'lebanon',
+    country: 'Lebanon',
     title: 'Israel-Hezbollah ceasefire — 14 months of war end',
     category: 'diplomatic',
     description:
@@ -1940,6 +2046,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'gaza-end-2024',
     date: '2024-12-31',
+    region: 'gaza',
     title: 'Gaza 2024: 45,000+ killed, 80% of buildings damaged',
     category: 'humanitarian',
     description:
@@ -2030,6 +2137,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'jan21-operation-iron-wall',
     date: '2025-01-21',
+    region: 'west_bank',
     title: 'Operation Iron Wall — largest West Bank incursion in 20 years',
     category: 'military_strike',
     description:
@@ -2096,6 +2204,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'mar15-operation-rough-rider',
     date: '2025-03-15',
+    region: 'yemen',
+    country: 'Yemen',
     title: 'US bombs Yemen — Operation Rough Rider against Houthis',
     category: 'military_strike',
     description:
@@ -2117,6 +2227,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'mar18-ceasefire-broken',
     date: '2025-03-18',
+    region: 'gaza',
     title: 'Israel breaks ceasefire — "resumed combat in full force"',
     category: 'escalation',
     description:
@@ -2161,6 +2272,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'jun13-operation-rising-lion',
     date: '2025-06-13',
+    region: 'iran',
+    country: 'Iran',
     title: 'Operation Rising Lion — Israel strikes Iran with 200+ jets',
     category: 'military_strike',
     description:
@@ -2186,6 +2299,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'jun13-true-promise-iii',
     date: '2025-06-13',
+    region: 'israel',
+    country: 'Israel',
     title: 'Iran retaliates — 550 missiles, Bat Yam apartment hit',
     category: 'retaliation',
     description:
@@ -2252,6 +2367,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'aug10-al-jazeera-journalists',
     date: '2025-08-10',
+    region: 'gaza',
     title: "Israel kills Al Jazeera's Anas al-Sharif — deadliest press attack",
     category: 'military_strike',
     description:
@@ -2273,6 +2389,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'gaza-famine',
     date: '2025-08-22',
+    region: 'gaza',
     title: 'Famine confirmed in Gaza — children starving to death',
     category: 'humanitarian',
     description:
@@ -2298,6 +2415,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'sep9-qatar-strike',
     date: '2025-09-09',
+    region: 'gulf',
+    country: 'Qatar',
     title: 'Israel airstrikes Qatar — first ever attack on Gulf state',
     category: 'escalation',
     description:
@@ -2319,6 +2438,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'sep15-gaza-city-offensive',
     date: '2025-09-15',
+    region: 'gaza',
     title: 'Full-scale Gaza City ground offensive — 60K reservists called up',
     category: 'military_strike',
     description:
@@ -2369,6 +2489,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'gaza-ceasefire',
     date: '2025-10-10',
+    region: 'gaza',
     title:
       'Gaza peace deal signed — 20 hostages freed, 2,000 prisoners released',
     category: 'diplomatic',
@@ -2408,6 +2529,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'IRGC seizes Marshall Islands-flagged tanker in Strait of Hormuz. A second seized in December near Qeshm Island. Senior IRGC official declares Hormuz "closed" and threatens to set any passing vessel ablaze. 21% of world oil transit at risk. Insurance rates double. The Hormuz card is played.',
     facilityId: 'strait-of-hormuz',
+    facilityEventType: 'confirmed_outage',
     lat: 26.57,
     lng: 56.25,
     zoom: 8,
@@ -2448,6 +2570,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'iran-massacre-jan8',
     date: '2026-01-08',
+    region: 'iran',
+    country: 'Iran',
     title:
       'Iran massacres thousands of protesters — deadliest crackdown since 1979',
     category: 'humanitarian',
@@ -2507,6 +2631,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'iran-protests-suppressed',
     date: '2026-01-12',
+    region: 'iran',
+    country: 'Iran',
     title:
       'Protests crushed — international community learns the scale of horror',
     category: 'humanitarian',
@@ -2537,6 +2663,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'us-israel-strikes-iran-nuclear',
     date: '2026-02-28',
+    region: 'iran',
+    country: 'Iran',
     title: 'US/Israel bomb Iran — nuclear sites destroyed, Khamenei killed',
     category: 'military_strike',
     description:
@@ -2593,6 +2721,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "12 Iranian Shahed-136 drones evade Saudi air defenses. 3 strike the 33-million-barrel tank farm, igniting a crude storage tank that burns for 36 hours. Satellite imagery (Planet Labs) shows a smoke plume 40 km long drifting over the Persian Gulf. Ras Tanura — Saudi's largest refinery at 550K BPD — shuts down entirely. 6 million barrels/day of export capacity from the adjacent terminal disrupted. Aramco declares force majeure on Asian contracts. Brent crude jumps $12/barrel in 4 hours.",
     facilityId: 'ras-tanura',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 26.6427,
     lng: 50.1546,
     zoom: 12,
@@ -2637,6 +2767,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'bapco-strike',
     date: '2026-03-09',
+    region: 'gulf',
+    country: 'Bahrain',
     time: '02:15',
     title: "Iran sets Bahrain's ONLY refinery ablaze — force majeure declared",
     category: 'facility_damage',
@@ -2644,6 +2776,8 @@ export const conflictEvents: ConflictEvent[] = [
       "Ballistic missile and drone combination strike on BAPCO Sitra refinery, Bahrain's sole refining facility (267K BPD). Direct hit on the catalytic cracking unit causes a massive hydrocarbon fire visible from Manama, 15 km away. 2 workers killed, 32 injured. BAPCO declares force majeure. Bahrain drops to ZERO domestic refining capacity. US 5th Fleet base scrambles fuel from reserve stocks. Bahrain requests emergency fuel shipments from UAE. NASA FIRMS detects FRP exceeding 300 MW — one of the highest readings in the Gulf conflict.",
     casualties: { killed: 2, injured: 32, source: 'Bahrain News Agency' },
     facilityId: 'bapco-sitra',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 26.15,
     lng: 50.6167,
     zoom: 13,
@@ -2695,6 +2829,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'USS Eisenhower carrier strike group launches 90+ Tomahawk cruise missiles and 40 air sorties at Kharg Island, Iran\'s critical oil export hub handling 90% of crude exports (1.5M BPD). Loading platforms, pipelines, storage tanks, and radar installations destroyed. FIRMS satellites detect 12 distinct fire signatures across the island over 48 hours. Oil slick spreads 8 km into the Persian Gulf. Iran\'s oil revenue — its economic lifeline — effectively cut off. Environmental disaster: estimated 200,000 tons CO₂ in first 3 days of fires. Trump posts bombing footage, says US "totally obliterated every military target."',
     facilityId: 'kharg-island',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 29.2333,
     lng: 50.3167,
     zoom: 12,
@@ -2768,6 +2904,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'shah-fujairah-strikes',
     date: '2026-03-16',
+    region: 'gulf',
+    country: 'UAE',
     time: '01:45',
     title: 'Iran hits UAE — Shah Gas, Fujairah, Dubai airport fuel tanks',
     category: 'facility_damage',
@@ -2775,6 +2913,8 @@ export const conflictEvents: ConflictEvent[] = [
       "Coordinated IRGC strike wave hits 3 UAE targets simultaneously. Shah Gas Field (giant sour gas processing facility) engulfed in flames after cruise missile hits the sulfur recovery unit — NASA FIRMS shows 450+ MW fire radiative power. Fujairah oil storage terminal: 2 tanks burning, fire crews from 4 emirates respond. Dubai airport fuel depot: jet fuel tank struck, DXB diverts all flights for 18 hours. 8 killed (6 civilian workers, 2 security). 157 injured. UAE — previously trying to stay neutral — activates defense pact with US. Oil prices jump as Iran warns Strait of Hormuz 'cannot be the same.'",
     casualties: { killed: 8, injured: 157, source: 'UAE authorities / HRW' },
     facilityId: 'shah-gas-field',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 23.4,
     lng: 53.7,
     zoom: 8,
@@ -2832,6 +2972,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Israel strikes South Pars gas field complex with precision munitions. 4 of 7 gas treatment plants destroyed. The facility — world\'s largest natural gas field producing 14 BCF/day (shared with Qatar\'s North Field) — goes completely offline. Iran loses 60%+ of domestic gas supply. 30 million Iranians face heating/cooking gas shortages. Massive fires detected by VIIRS satellite: combined FRP exceeds 800 MW across the complex. Smoke visible from space. Environmental monitors estimate 50,000 tons CO₂/day from the fires. European gas prices spike 40% on disruption fears. Analysts warn this attack crosses a "red line" — targeting upstream energy assets shared with a neutral state.',
     facilityId: 'south-pars',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 27.4833,
     lng: 52.6,
     zoom: 11,
@@ -2902,6 +3044,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Hours after South Pars, Iran fires 5 Fateh-110 ballistic missiles at Ras Laffan Industrial City in Qatar — the world\'s largest LNG export facility handling 20% of global supply (77 MTPA). THAAD intercepts 4, but 1 strikes a loading berth. Resulting fire damages 2 LNG trains and a condensate processing unit. Qatar declares force majeure on 15% of LNG contracts. Asian spot LNG prices double overnight. Japan and South Korea scramble for alternative supply. Fire burns for 20+ hours; FIRMS detects 350 MW FRP. Estimated 8,000 tons CO₂ from the fire. Qatar condemns "blatant Iranian attack" and expels Iranian attaches.',
     facilityId: 'ras-laffan',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 25.9,
     lng: 51.5333,
     zoom: 12,
@@ -3009,6 +3153,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'mina-al-ahmadi-strike',
     date: '2026-03-19',
+    region: 'gulf',
+    country: 'Kuwait',
     time: '05:20',
     title: "Iran strikes Kuwait's Mina al-Ahmadi — war engulfs the Gulf",
     category: 'facility_damage',
@@ -3016,6 +3162,8 @@ export const conflictEvents: ConflictEvent[] = [
       'Despite 48-hour warning, Iran launches 8 cruise missiles at Mina al-Ahmadi, Kuwait\'s largest refinery (466K BPD). Patriot batteries intercept 5, but 3 hit the crude distillation unit and a naphtha storage tank. Massive fire erupts — FIRMS satellite shows 500+ MW FRP, visible on NASA Worldview. Kuwait — which stayed neutral in every conflict since 1991 — now pulled into war. Refinery produces 35% of Kuwait\'s domestic fuel. Black smoke column rises 3 km high. Fire crews from Kuwait, Saudi Arabia, and US military battle the blaze. Estimated 15,000+ tons CO₂/day from fires across all Gulf facilities now burning. Globe and Mail: "Iran intensifies attacks on Gulf neighbours, spiking global oil prices."',
     casualties: { killed: 3, injured: 47, source: 'Kuwait News Agency' },
     facilityId: 'mina-al-ahmadi',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 29.0667,
     lng: 48.1667,
     zoom: 12,
@@ -3086,6 +3234,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'haifa-refinery-strike',
     date: '2026-03-19',
+    region: 'israel',
+    country: 'Israel',
     time: '14:30',
     title:
       "Iranian missiles hit Israel's Bazan refinery in Haifa — fires erupt",
@@ -3094,6 +3244,8 @@ export const conflictEvents: ConflictEvent[] = [
       'Iran launches 6 missile salvos at northern Israel. Shrapnel and a direct hit strike the Bazan oil refinery complex in Haifa Bay — Israel\'s largest, producing half of domestic fuel. 15 firefighting teams deployed. Plumes of black smoke rise over the city. Additional damage discovered overnight. Energy Minister says power briefly disrupted. Plant sits adjacent to ammonia storage tanks — chemical disaster narrowly avoided. Refinery says full restoration will take "a few days." Iran says strikes are retaliation for South Pars attack.',
     casualties: { killed: 0, injured: 4, source: 'Israel MDA / Haaretz' },
     facilityId: 'haifa-refinery',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 32.8,
     lng: 35.0167,
     zoom: 12,
@@ -3137,6 +3289,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "QatarEnergy CEO Saad al-Kaabi confirms the full scope of damage from Iranian strikes on Ras Laffan: LNG trains S4 and S6 destroyed, Pearl GTL facility offline. 12.8 million tonnes/year of LNG capacity wiped out — 17% of Qatar's exports. Repairs estimated at 3-5 years, $26 billion in destroyed infrastructure. Annual revenue loss ~$20 billion. Global helium output cut by 14%. European gas prices doubled since war began. World's most important LNG hub crippled. Qatar declares force majeure on affected contracts. Asian buyers scramble for alternative supply.",
     facilityId: 'ras-laffan',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 17,
     lat: 25.9,
     lng: 51.5333,
     zoom: 12,
@@ -3181,6 +3335,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "Iranian drone strikes the SAMREF refinery at Yanbu on Saudi Arabia's Red Sea coast. A ballistic missile targeting the adjacent port was intercepted by Patriot batteries. Saudi forces intercept 12+ additional drones within two hours. Yanbu is strategically critical — it processes crude arriving via the 1,200km East-West pipeline from Abqaiq, bypassing the Strait of Hormuz entirely. With Hormuz effectively closed, the Red Sea route via Yanbu was the last major alternative for Saudi oil exports. Damage assessment ongoing.",
     facilityId: 'samref-yanbu',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 24.05,
     lng: 38.0667,
     zoom: 10,
@@ -3214,6 +3370,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "Iranian missiles target UAE's Habshan gas facility and Bab oil field. Patriot and THAAD systems intercept most incoming missiles, but falling debris forces precautionary shutdown of both facilities. Habshan/Bab complex processes 1.45 BCF/day of sour gas — about 17% of UAE supply. Al Hosn sour gas plant (world's largest) adjacent to impact zones. UAE evacuates non-essential workers. Concurrent IRGC strike reported on al-Dhafra air base hosting US forces. UAE now the 4th Gulf state pulled into Iran's retaliation campaign.",
     facilityId: 'al-hosn-gas',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: 100,
     lat: 23.85,
     lng: 53.1,
     zoom: 10,
@@ -3250,6 +3408,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Two waves of Iranian drones attack Mina al-Ahmadi refinery for the second consecutive day, this time on Eid al-Fitr morning. Fires erupt across multiple units. Kuwait Petroleum Corporation shuts down additional refinery sections. The 730K BPD facility — one of the Middle East\'s largest — now operating at severely reduced capacity. Kuwait, which has stayed neutral in every regional conflict since 1991, is now fully drawn into the war. France24: "Kuwait refinery hit as Iran marks New Year under shadow of war."',
     facilityId: 'mina-al-ahmadi',
+    facilityEventType: 'confirmed_outage',
+    offlineSharePct: null,
     lat: 29.0667,
     lng: 48.1667,
     zoom: 12,
@@ -3293,6 +3453,7 @@ export const conflictEvents: ConflictEvent[] = [
     lng: 56.25,
     zoom: 9,
     facilityId: 'strait-of-hormuz',
+    facilityEventType: 'confirmed_outage',
     sourceUrl:
       'https://www.aljazeera.com/news/2026/3/20/iran-developing-a-vetting-system-for-strait-of-hormuz-transit-report',
     mediaUrls: [
@@ -3321,6 +3482,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'tehran-nowruz-strikes',
     date: '2026-03-20',
+    region: 'iran',
+    country: 'Iran',
     time: '02:30',
     title: 'Israel bombs Tehran on Nowruz — Persian New Year under fire',
     category: 'escalation',
@@ -3368,6 +3531,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'irgc-spokesman-killed',
     date: '2026-03-20',
+    region: 'iran',
+    country: 'Iran',
     time: '05:00',
     title: 'IRGC spokesman Gen. Naini killed — 4th senior leader this week',
     category: 'military_strike',
@@ -3537,6 +3702,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'natanz-nuclear-strike',
     date: '2026-03-21',
+    region: 'iran',
+    country: 'Iran',
     time: '03:00',
     title:
       'US-Israel strikes Natanz nuclear site — IAEA warns of nuclear accident risk',
@@ -3627,6 +3794,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'iran-70th-wave',
     date: '2026-03-21',
+    region: 'gulf',
     time: '08:00',
     title: "Iran's 70th wave — 55+ targets hit across 5 US bases",
     category: 'retaliation',
@@ -3796,6 +3964,7 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'oil-110-war-week-4',
     date: '2026-03-21',
+    region: 'gulf',
     time: '16:00',
     title:
       'War enters week 4 — oil at $110, Hormuz traffic down 70%, 200+ US wounded',
@@ -3865,6 +4034,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'kuwait-refinery-strike',
     date: '2026-03-19',
+    region: 'gulf',
+    country: 'Kuwait',
     time: '22:00',
     title:
       "Iran drones hit Kuwait's Mina al-Ahmadi refinery — 730K BPD facility ablaze",
@@ -3888,6 +4059,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'ras-laffan-destroyed',
     date: '2026-03-20',
+    region: 'gulf',
+    country: 'Qatar',
     time: '04:00',
     title:
       'Qatar\'s Ras Laffan LNG terminal "severely damaged" — 17% of global LNG gone',
@@ -3911,6 +4084,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'abu-dhabi-gas-strike',
     date: '2026-03-20',
+    region: 'gulf',
+    country: 'UAE',
     time: '08:00',
     title: 'Iran targets Abu Dhabi gas operations — UAE drawn into conflict',
     category: 'retaliation',
@@ -3981,6 +4156,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'arad-dimona-strike',
     date: '2026-03-21',
+    region: 'israel',
+    country: 'Israel',
     time: '05:00',
     title: "Iran strikes Arad near Israel's Dimona nuclear site — 90+ wounded",
     category: 'retaliation',
@@ -4035,6 +4212,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'tehran-nowruz-strikes',
     date: '2026-03-21',
+    region: 'iran',
+    country: 'Iran',
     time: '03:00',
     title:
       'Israel bombs Tehran during Nowruz — strikes as Iranians celebrate new year',
@@ -4321,6 +4500,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'irgc-eye-for-eye-threat',
     date: '2026-03-27',
+    region: 'israel',
+    country: 'Israel',
     time: '12:00',
     title:
       'IRGC: "The equation will no longer be an eye for an eye" — threatens Gulf industrial targets',
@@ -4348,6 +4529,8 @@ export const conflictEvents: ConflictEvent[] = [
   {
     id: 'iran-civilian-damage-82k',
     date: '2026-03-27',
+    region: 'iran',
+    country: 'Iran',
     time: '14:00',
     title:
       'UN: 82,000 civilian buildings damaged across Iran — 180,000 people affected',
@@ -4394,6 +4577,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Following weeks of severe tanker disruptions and minesweeping operations in the Strait of Hormuz, a US-led multinational maritime coalition establishes scheduled armed convoy transits for VLCC crude carriers and LNG vessels. Daily transit volumes recover from crisis lows of ~6M BPD toward ~13M BPD, though war-risk insurance premiums remain 4x pre-war levels.',
     facilityId: 'strait-of-hormuz',
+    facilityEventType: 'partial_recovery',
     lat: 26.566,
     lng: 56.25,
     zoom: 8,
@@ -4408,6 +4592,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'Saudi Aramco engineering teams complete emergency bypass and stabilization work at the 550,000 BPD Ras Tanura complex following the March strikes. Secondary distillation units resume partial operation while East-West Pipeline flows to Yanbu on the Red Sea are maximized to bypass Persian Gulf chokepoint risk.',
     facilityId: 'ras-tanura',
+    facilityEventType: 'partial_recovery',
+    offlineSharePct: 50,
     lat: 26.643,
     lng: 50.158,
     zoom: 11,
@@ -4435,6 +4621,8 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'After extinguishing residual fires and isolating damaged liquefaction trains at Ras Laffan Industrial City, QatarEnergy resumes partial LNG export shipments under coalition air and naval escort. European and Asian spot LNG prices ease from March peaks but remain structurally elevated ahead of winter storage refills.',
     facilityId: 'ras-laffan',
+    facilityEventType: 'partial_recovery',
+    offlineSharePct: 17,
     lat: 25.926,
     lng: 51.535,
     zoom: 11,
@@ -4449,6 +4637,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "UNCTAD reports that over 65% of container ship tonnage and oil product tankers between Asia and Europe continue diverting around Africa's Cape of Good Hope due to persistent Houthi drone and missile threats near Bab el-Mandeb, adding 10–14 days to global supply chains and keeping freight surcharges elevated.",
     facilityId: 'bab-el-mandeb',
+    facilityEventType: 'mention',
     lat: 12.583,
     lng: 43.333,
     zoom: 7,
@@ -4463,6 +4652,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       'VIIRS satellite thermal anomaly data indicates major secondary storage fires at Kharg Island and South Pars treatment phases have largely been capped, transitioning to intermittent emergency flaring as Iranian engineers attempt makeshift manifold repairs to restore domestic gas and export loading capacity.',
     facilityId: 'kharg-island',
+    facilityEventType: 'mention',
     lat: 29.233,
     lng: 50.324,
     zoom: 9,
@@ -4490,6 +4680,7 @@ export const conflictEvents: ConflictEvent[] = [
     description:
       "The International Energy Agency's October report highlights that while strategic reserve releases and non-OPEC supply growth buffered the initial March shock, roughly 3.5M BPD of Persian Gulf refining and export capacity remains degraded or offline, keeping Brent crude near $88–$92/bbl heading into Q4.",
     facilityId: 'strait-of-hormuz',
+    facilityEventType: 'mention',
     lat: 26.2,
     lng: 52.5,
     zoom: 6,
@@ -4547,269 +4738,117 @@ export function getEventsUpTo(
 // a floor for registry theaters, the phase model only fills gaps and is
 // always reported as estimated.
 
-export type CasualtyTheater =
-  | 'gaza'
-  | 'west_bank'
-  | 'lebanon'
-  | 'israel'
-  | 'iran'
-  | 'yemen'
-  | 'gulf'
-  | 'other';
-
-export interface RegistryAnchor {
-  killed: number;
-  asOf: string;
-}
-
-export interface CasualtyAnchors {
-  generatedAt?: string;
-  regions: Partial<
-    Record<'gaza' | 'west_bank' | 'lebanon' | 'israel', RegistryAnchor>
-  >;
-  sources?: Record<string, string>;
-}
-
-export const THEATER_LABELS: Record<CasualtyTheater, string> = {
-  gaza: 'Gaza',
-  west_bank: 'West Bank (incl. Jerusalem)',
-  lebanon: 'Lebanon',
-  israel: 'Israel',
-  iran: 'Iran',
-  yemen: 'Yemen',
-  gulf: 'Gulf States',
-  other: 'Other / Unattributed'
-};
-
-const COUNTRY_THEATER: Record<string, CasualtyTheater> = {
-  Iran: 'iran',
-  Israel: 'israel',
-  Iraq: 'gulf',
-  Yemen: 'yemen',
-  Lebanon: 'lebanon',
-  'Saudi Arabia': 'gulf',
-  UAE: 'gulf',
-  Qatar: 'gulf',
-  Kuwait: 'gulf',
-  Bahrain: 'gulf',
-  'International Waters': 'gulf'
-};
-
 const FACILITY_COUNTRY = new Map(curatedFires.map((f) => [f.id, f.country]));
 
-/**
- * Attribute an event to a casualty theater. Facilities win (their country
- * is curated); otherwise coordinate boxes in priority order. Jerusalem
- * events fall under West Bank by the box rule — documented in the policy.
- */
 export function theaterOf(event: ConflictEvent): CasualtyTheater {
-  if (event.facilityId) {
-    const country = FACILITY_COUNTRY.get(event.facilityId);
-    if (country && COUNTRY_THEATER[country]) return COUNTRY_THEATER[country];
-  }
-  const lat = event.lat;
-  const lng = event.lng;
-  if (lat == null || lng == null) return 'other';
-  if (lat >= 31.15 && lat <= 31.7 && lng >= 33.9 && lng < 34.75) return 'gaza';
-  // Coastal Israel strip (Tel Aviv / central Israel default geocode) —
-  // west of the Green Line, before the West Bank box
-  if (lat >= 31.0 && lat < 32.5 && lng >= 34.2 && lng < 34.86) return 'israel';
-  if (lat >= 31.7 && lat < 33.0 && lng >= 34.86 && lng < 35.7)
-    return 'west_bank';
-  if (lat >= 33.05 && lat < 34.9 && lng >= 34.8 && lng < 36.9) return 'lebanon';
-  if (lat >= 10 && lat < 20 && lng >= 42 && lng < 46.5) return 'yemen';
-  if (lng >= 44 && lng < 65 && lat >= 25 && lat < 40) {
-    return lat >= 29.6 ? 'iran' : 'gulf';
-  }
-  return 'other';
+  return resolveTheater(event, FACILITY_COUNTRY);
 }
-
-// Oct 7 Hamas attack event IDs (attacks ON Israel, not Israeli response)
-const HAMAS_ATTACK_IDS = new Set([
-  'oct7-rockets',
-  'oct7-nova-festival',
-  'oct7-beeri',
-  'oct7-kfar-aza',
-  'oct7-nir-oz',
-  'oct7-nahal-oz',
-  'oct7-sderot',
-  'oct7-other-communities'
-]);
-
-// Jan 2026 Iran regime massacre — Iranian government killing its own people
-const IRAN_REGIME_IDS = new Set([
-  'iran-massacre-jan8',
-  'iran-protests-erupt',
-  'iran-internet-blackout',
-  'iran-protests-suppressed'
-]);
 
 export function getCasualtiesUpTo(
   eventsWithTelemetry: ConflictEvent[],
   anchors: CasualtyAnchors | null,
   date: string
 ) {
-  const events = eventsWithTelemetry.filter((e) => e.date <= date);
-  let totalKilled = 0;
-  let totalInjured = 0;
-  let totalDisplaced = 0;
-  let totalKilledAdjusted = 0;
-  let totalChildren = 0;
-  let estimatedKilled = 0;
-  const byParty: Record<
-    string,
-    { killed: number; injured: number; displaced: number }
-  > = {};
-  const byTheater: Record<
-    CasualtyTheater,
-    { killed: number; injured: number; displaced: number; documented: boolean }
-  > = {
-    gaza: { killed: 0, injured: 0, displaced: 0, documented: true },
-    west_bank: { killed: 0, injured: 0, displaced: 0, documented: true },
-    lebanon: { killed: 0, injured: 0, displaced: 0, documented: true },
-    israel: { killed: 0, injured: 0, displaced: 0, documented: true },
-    iran: { killed: 0, injured: 0, displaced: 0, documented: true },
-    yemen: { killed: 0, injured: 0, displaced: 0, documented: true },
-    gulf: { killed: 0, injured: 0, displaced: 0, documented: true },
-    other: { killed: 0, injured: 0, displaced: 0, documented: true }
-  };
-  const anchoredTheaters = new Set<CasualtyTheater>();
+  return computeCasualtyLedger(
+    eventsWithTelemetry,
+    anchors,
+    date,
+    FACILITY_COUNTRY
+  );
+}
 
-  for (const event of events) {
-    if (!event.casualties) continue;
-    const k = event.casualties.killed || 0;
-    const inj = event.casualties.injured || 0;
-    const disp = event.casualties.displaced || 0;
-    const adj = event.casualties.killedAdjusted || 0;
-    const children = event.casualties.children || 0;
-    const isTelemetry = event.id.startsWith('auto-daily-');
+export interface FacilityImpactEntry {
+  status: 'confirmed_outage' | 'partial_recovery';
+  offlineSharePct: number | null;
+}
 
-    // Ledger split: model telemetry counts as estimated, everything else
-    // (curated, sourced events) as documented
-    if (isTelemetry) {
-      estimatedKilled += k;
-    } else {
-      const theater = theaterOf(event);
-      byTheater[theater].killed += k;
-      byTheater[theater].injured += inj;
-      byTheater[theater].displaced += disp;
-    }
+export interface FacilityImpactState {
+  confirmedOutages: Map<string, FacilityImpactEntry>;
+  mentionedIds: Set<string>;
+}
 
-    totalKilled += k;
-    totalInjured += inj;
-    totalDisplaced += disp;
-    totalChildren += children;
-    totalKilledAdjusted += adj > 0 ? adj : k;
+/**
+ * Derive confirmed facility outages vs unconfirmed mentions up to `date`.
+ * - Automated headlines (`auto-*`) default to `'mention'` unless explicitly typed.
+ * - `'mention'` or `'partial_recovery'` without an earlier confirmed outage never
+ *   adds a confirmed outage or capacity loss.
+ */
+export function getFacilityImpactStateUpTo(
+  events: readonly ConflictEvent[],
+  date: string
+): FacilityImpactState {
+  const confirmedOutages = new Map<string, FacilityImpactEntry>();
+  const mentionedIds = new Set<string>();
 
-    // Attribute casualties to responsible military force
-    let party = 'Other Forces';
+  const relevant = events
+    .filter((e) => e.date <= date && Boolean(e.facilityId))
+    .sort((a, b) => a.date.localeCompare(b.date));
 
-    if (isTelemetry) {
-      party = 'Estimated (Multi-Theater Model)';
-    } else if (HAMAS_ATTACK_IDS.has(event.id)) {
-      party = 'Hamas — Oct 7 Attack';
-    } else if (IRAN_REGIME_IDS.has(event.id)) {
-      party = 'Iranian Regime — Protest Massacre';
-    } else if (event.lat && event.lng) {
-      // Lebanon first — Beirut is at lng ~35.5 which overlaps Israel's range
-      if (
-        event.lat >= 33.05 &&
-        event.lat < 34.8 &&
-        event.lng > 34.8 &&
-        event.lng < 36.8
-      )
-        party = 'Israeli Military — Lebanon';
-      else if (
-        event.lat >= 29 &&
-        event.lat < 33.35 &&
-        event.lng > 34 &&
-        event.lng < 36
-      )
-        party = 'Israeli Military — Gaza & West Bank';
-      else if (
-        event.lat > 32 &&
-        event.lat < 38 &&
-        event.lng >= 36 &&
-        event.lng < 42.5
-      )
-        party = 'Israeli Military — Syria';
-      else if (
-        event.lat > 25 &&
-        event.lat < 37 &&
-        event.lng > 44 &&
-        event.lng < 65
-      )
-        party = 'Israeli / US Coalition — Iran';
-      else if (
-        event.lat > 24 &&
-        event.lat < 30 &&
-        event.lng > 46 &&
-        event.lng < 57
-      )
-        party = 'Iranian Military — Gulf States';
-      else if (
-        event.lat > 10 &&
-        event.lat < 20 &&
-        event.lng > 42 &&
-        event.lng < 46
-      )
-        party = 'US / UK Coalition — Yemen';
-    }
+  for (const event of relevant) {
+    const id = event.facilityId;
+    if (!id) continue;
 
-    if (!byParty[party])
-      byParty[party] = { killed: 0, injured: 0, displaced: 0 };
-    byParty[party].killed += k;
-    byParty[party].injured += inj;
-    byParty[party].displaced += disp;
-  }
+    const eventType =
+      event.facilityEventType ??
+      (event.id.startsWith('auto-') ? 'mention' : 'confirmed_outage');
 
-  // Registry floors: for registry-covered theaters, the documented count
-  // can never fall below the registry figure once the timeline passes the
-  // registry's coverage date. Totals only ever reconcile upward.
-  if (anchors?.regions) {
-    for (const key of ['gaza', 'west_bank', 'lebanon', 'israel'] as const) {
-      const anchor = anchors.regions[key];
-      if (!anchor || !anchor.asOf || date < anchor.asOf) continue;
-      const theater = byTheater[key];
-      if (anchor.killed > theater.killed) {
-        totalKilled += anchor.killed - theater.killed;
-        theater.killed = anchor.killed;
+    if (eventType === 'mention') {
+      if (!confirmedOutages.has(id)) {
+        mentionedIds.add(id);
       }
-      anchoredTheaters.add(key);
+      continue;
     }
+
+    if (eventType === 'partial_recovery') {
+      const prev = confirmedOutages.get(id);
+      if (!prev) {
+        mentionedIds.add(id);
+        continue;
+      }
+      const nextShare =
+        event.offlineSharePct !== undefined
+          ? event.offlineSharePct
+          : prev.offlineSharePct;
+      if (nextShare === 0) {
+        confirmedOutages.delete(id);
+      } else {
+        confirmedOutages.set(id, {
+          status: 'partial_recovery',
+          offlineSharePct: nextShare
+        });
+      }
+      continue;
+    }
+
+    if (eventType === 'restored') {
+      confirmedOutages.delete(id);
+      mentionedIds.delete(id);
+      continue;
+    }
+
+    // 'confirmed_outage' or 'partial_outage'
+    mentionedIds.delete(id);
+    const prev = confirmedOutages.get(id);
+    const share =
+      event.offlineSharePct !== undefined
+        ? event.offlineSharePct
+        : (prev?.offlineSharePct ?? 100);
+    confirmedOutages.set(id, {
+      status: 'confirmed_outage',
+      offlineSharePct: share
+    });
   }
 
-  const documentedKilled = (
-    Object.values(byTheater) as {
-      killed: number;
-    }[]
-  ).reduce((sum, t) => sum + t.killed, 0);
-
-  return {
-    totalKilled,
-    documentedKilled,
-    estimatedKilled,
-    anchoredTheaters: [...anchoredTheaters],
-    totalInjured,
-    totalDisplaced,
-    totalKilledAdjusted,
-    totalChildren,
-    byParty,
-    byTheater
-  };
+  return { confirmedOutages, mentionedIds };
 }
 
 export function getVisibleFacilityIds(
   events: ConflictEvent[],
   date: string
 ): Set<string> {
-  const ids = new Set<string>();
-  for (const event of events) {
-    if (event.date <= date && event.facilityId) {
-      ids.add(event.facilityId);
-    }
-  }
-  return ids;
+  return new Set(
+    getFacilityImpactStateUpTo(events, date).confirmedOutages.keys()
+  );
 }
 
 export function getTimelineDates(events: ConflictEvent[]): string[] {
@@ -4914,22 +4953,68 @@ export function getNuclearStatusUpTo(date: string): NuclearStatus | null {
   return latest;
 }
 
-export function getRecentEventStats(events: ConflictEvent[], date: string) {
-  const eventsUpTo = getEventsUpTo(events, date);
-  const dateMs = new Date(date + 'T23:59:59').getTime();
+export function getRecentEventStats(
+  events: readonly ConflictEvent[],
+  date: string,
+  dailyCounts: DailyEventCountsIndex | null = null
+) {
+  const targetMs = new Date(`${date}T00:00:00Z`).getTime();
   const severeCategories = new Set([
     'escalation',
     'retaliation',
     'military_strike'
   ]);
+  const dayMs = 86_400_000;
 
+  if (dailyCounts?.countsByDate) {
+    // Combine always-loaded curated events with the full deduplicated automated
+    // daily count index so counts and rolling windows stay identical before and
+    // after lazy-loading the event archive.
+    let totalEvents = 0;
+    let last7 = 0;
+    let severeLast30 = 0;
+
+    for (const e of events) {
+      if (e.date > date || e.id.startsWith('auto-')) continue;
+      totalEvents++;
+      const evMs = new Date(`${e.date}T00:00:00Z`).getTime();
+      if (!Number.isFinite(evMs) || !Number.isFinite(targetMs)) continue;
+      const diffDays = (targetMs - evMs) / dayMs;
+      if (diffDays >= 0 && diffDays <= 7) last7++;
+      if (diffDays >= 0 && diffDays <= 30 && severeCategories.has(e.category)) {
+        severeLast30++;
+      }
+    }
+
+    for (const [isoDate, entry] of Object.entries(dailyCounts.countsByDate)) {
+      if (isoDate > date) continue;
+      totalEvents += entry.total;
+      const entryMs = new Date(`${isoDate}T00:00:00Z`).getTime();
+      if (!Number.isFinite(entryMs) || !Number.isFinite(targetMs)) continue;
+      const diffDays = (targetMs - entryMs) / dayMs;
+      if (diffDays >= 0 && diffDays <= 7) last7 += entry.total;
+      if (diffDays >= 0 && diffDays <= 30) severeLast30 += entry.severe;
+    }
+
+    return {
+      eventsLast7: last7,
+      severeEventsLast30: severeLast30,
+      totalEvents
+    };
+  }
+
+  const eventsUpTo = getEventsUpTo(events as ConflictEvent[], date);
   let last7 = 0;
   let severeLast30 = 0;
 
   for (const e of eventsUpTo) {
-    const diff = (dateMs - new Date(e.date + 'T00:00:00').getTime()) / 86400000;
-    if (diff <= 7) last7++;
-    if (diff <= 30 && severeCategories.has(e.category)) severeLast30++;
+    const evMs = new Date(`${e.date}T00:00:00Z`).getTime();
+    if (!Number.isFinite(evMs) || !Number.isFinite(targetMs)) continue;
+    const diffDays = (targetMs - evMs) / dayMs;
+    if (diffDays >= 0 && diffDays <= 7) last7++;
+    if (diffDays >= 0 && diffDays <= 30 && severeCategories.has(e.category)) {
+      severeLast30++;
+    }
   }
 
   return {

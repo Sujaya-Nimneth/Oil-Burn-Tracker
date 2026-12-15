@@ -9,8 +9,8 @@ import {
 } from '@/features/impact/data/consumer-impact';
 import {
   getCasualtiesUpTo,
+  getFacilityImpactStateUpTo,
   getNuclearStatusUpTo,
-  getVisibleFacilityIds,
   getEventsUpTo,
   getRecentEventStats
 } from '@/features/timeline/data/conflict-events';
@@ -21,15 +21,22 @@ import {
   getSupplyDisruptionUpTo,
   getInfrastructureDamageByCountry,
   getEffectiveFacilityStatus,
-  getFacilityFireStatsMap,
   type FacilityType
 } from '@/features/fires/data/curated-fires';
+import {
+  selectFacilityFireSummary,
+  selectRegionalFeaturesUpTo
+} from '@/features/emissions/lib/emissions-selector';
 import {
   co2Equivalents,
   FACILITY_PARAMS,
   getCapacityCO2Estimates
 } from '@/features/emissions/utils/emissions-model';
 import { computePerilScore } from '@/lib/peril-score';
+import {
+  formatUtcTimelineDate,
+  getConflictDayNumber
+} from '@/lib/timeline-date';
 import { computeRecessionScore } from '../lib/recession-score';
 import { computeScenarioPredictions } from '../lib/predictions';
 import { IconClock } from '@tabler/icons-react';
@@ -63,14 +70,21 @@ export default function DeepDivePanel({
   onMapMode
 }: { onMapMode?: () => void } = {}) {
   const fireData = useFireStore((s) => s.fireData);
+  const fireDataStatus = useFireStore((s) => s.fireDataStatus);
   const loading = useFireStore((s) => s.loading);
   const timelineDate = useFireStore((s) => s.timelineDate);
   const storeEvents = useEventsStore((s) => s.events);
   const eventsWithTelemetry = useEventsStore((s) => s.eventsWithTelemetry);
   const casualtyAnchors = useEventsStore((s) => s.casualtyAnchors);
+  const dailyCounts = useEventsStore((s) => s.dailyCounts);
 
-  const facilityStats = useMemo(
-    () => getFacilityFireStatsMap(fireData.features, timelineDate),
+  const fireSummary = useMemo(
+    () => selectFacilityFireSummary(fireData.features, timelineDate),
+    [fireData.features, timelineDate]
+  );
+  const facilityStats = fireSummary.byFacility;
+  const regionalSelection = useMemo(
+    () => selectRegionalFeaturesUpTo(fireData.features, timelineDate, false),
     [fireData.features, timelineDate]
   );
 
@@ -83,10 +97,14 @@ export default function DeepDivePanel({
     );
     const nuclear = getNuclearStatusUpTo(timelineDate);
     const cost = getWarCostUpTo(timelineDate);
-    const facilityIds = getVisibleFacilityIds(storeEvents, timelineDate);
-    const supply = getSupplyDisruptionUpTo(facilityIds, timelineDate);
+    const facilityImpact = getFacilityImpactStateUpTo(
+      storeEvents,
+      timelineDate
+    );
+    const facilityIds = new Set(facilityImpact.confirmedOutages.keys());
+    const supply = getSupplyDisruptionUpTo(facilityImpact, timelineDate);
     const events = getEventsUpTo(storeEvents, timelineDate);
-    const stats = getRecentEventStats(storeEvents, timelineDate);
+    const stats = getRecentEventStats(storeEvents, timelineDate, dailyCounts);
     const peril = computePerilScore(
       nuclear,
       supply.productionPct,
@@ -102,12 +120,7 @@ export default function DeepDivePanel({
     );
     const oilDelta = impact.oilPriceBbl - BASELINE.oilPriceBbl;
     const perTaxpayer = Math.round((cost.totalBillions * 1e9) / 330_000_000);
-    const warStart = new Date('2023-10-07');
-    const current = new Date(timelineDate);
-    const warDays = Math.max(
-      1,
-      Math.round((current.getTime() - warStart.getTime()) / 86400000)
-    );
+    const warDays = getConflictDayNumber(timelineDate);
 
     const recession = computeRecessionScore({
       oilPriceBbl: impact.oilPriceBbl,
@@ -165,7 +178,7 @@ export default function DeepDivePanel({
       );
 
     const countryDamage = getInfrastructureDamageByCountry(
-      facilityIds,
+      facilityImpact,
       timelineDate,
       events
     );
@@ -241,6 +254,7 @@ export default function DeepDivePanel({
     storeEvents,
     eventsWithTelemetry,
     casualtyAnchors,
+    dailyCounts,
     facilityStats
   ]);
 
@@ -266,21 +280,9 @@ export default function DeepDivePanel({
     roleCounts
   } = data;
 
-  const facilityFires = useMemo(
-    () =>
-      fireData.features.filter((f) => {
-        const id = f.properties.matchedFacility?.id;
-        return Boolean(id && facilityStats.has(id));
-      }),
-    [fireData.features, facilityStats]
-  );
-
-  const satelliteCO2 = useMemo(
-    () =>
-      facilityFires.reduce((s, f) => s + f.properties.estimatedCO2TonsDay, 0),
-    [facilityFires]
-  );
-  const totalDetections = fireData.features.length;
+  const facilityFires = fireSummary.matchedFeatures;
+  const satelliteCO2 = fireSummary.totalSatelliteCO2TonsDay;
+  const totalDetections = regionalSelection.totalUpToDate;
   const facilityFireCount = facilityFires.length;
 
   const capacityEstimates = useMemo(
@@ -303,7 +305,7 @@ export default function DeepDivePanel({
   const co2ByType = useMemo(() => {
     const byType: Record<string, { co2: number; frp: number; count: number }> =
       {};
-    for (const f of facilityFires) {
+    for (const f of fireSummary.latestDailyFeatures) {
       const type = f.properties.matchedFacility?.facilityType || 'unknown';
       if (!byType[type]) byType[type] = { co2: 0, frp: 0, count: 0 };
       byType[type].co2 += f.properties.estimatedCO2TonsDay || 0;
@@ -317,7 +319,7 @@ export default function DeepDivePanel({
           FACILITY_PARAMS[type as FacilityType] || FACILITY_PARAMS.unknown;
         return { type, ...d, params: p };
       });
-  }, [facilityFires]);
+  }, [fireSummary.latestDailyFeatures]);
 
   const calcTooltip = useMemo(() => {
     const lines: string[] = [];
@@ -371,7 +373,7 @@ export default function DeepDivePanel({
 
   const dateFormatted = useMemo(
     () =>
-      new Date(timelineDate + 'T00:00:00').toLocaleDateString('en-US', {
+      formatUtcTimelineDate(timelineDate, {
         weekday: 'long',
         month: 'long',
         day: 'numeric',
@@ -419,6 +421,7 @@ export default function DeepDivePanel({
         facilityFireCount={facilityFireCount}
         totalDetections={totalDetections}
         curatedBurningCount={curatedBurningCount}
+        fireDataStatus={fireDataStatus}
         onMapMode={onMapMode}
       />
 
@@ -427,6 +430,7 @@ export default function DeepDivePanel({
         threatenedFacilityList={threatenedFacilityList}
         timelineDate={timelineDate}
         facilityStats={facilityStats}
+        supply={supply}
       />
 
       <CasualtiesSection

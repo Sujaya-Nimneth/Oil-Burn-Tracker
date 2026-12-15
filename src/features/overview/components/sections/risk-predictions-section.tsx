@@ -145,13 +145,14 @@ export function RecessionSection({
     <div className='border-b border-gray-200 px-4 pt-4 pb-3 dark:border-zinc-700'>
       <SectionTitle
         icon={<IconTrendingUp className='h-5 w-5 text-blue-600' />}
-        title='Recession Probability Index'
+        title='Recession Stress Indicator'
       />
       <div className='flex items-baseline gap-2'>
         <span
           className={`text-4xl font-black tabular-nums ${recession.score >= 70 ? 'text-red-600' : recession.score >= 40 ? 'text-orange-600' : 'text-blue-600'}`}
         >
-          {recession.score}%
+          {recession.score}
+          <span className='text-lg font-bold opacity-75'>/100</span>
         </span>
         <span
           className={`text-lg font-black tracking-wide uppercase ${
@@ -165,9 +166,10 @@ export function RecessionSection({
           {recession.label}
         </span>
       </div>
-      <div className='mt-1 mb-3 text-base text-gray-500'>
-        Likelihood of US recession within 12 months based on conflict-driven
-        economic stress
+      <div className='mt-1 mb-3 text-sm text-gray-500 dark:text-zinc-400'>
+        Weighted editorial stress indicator (0–100) from commodity prices,
+        supply disruption, inflation, and shipping — not a calibrated
+        probability forecast.
       </div>
 
       <div className='space-y-1'>
@@ -329,9 +331,10 @@ function PredictionCard({ prediction: p }: { prediction: ScenarioPrediction }) {
             {p.scenario}
           </span>
           <span
-            className={`text-4xl font-black tabular-nums ${p.color} ml-3 shrink-0`}
+            className={`text-3xl font-black tabular-nums ${p.color} ml-3 shrink-0`}
           >
-            {p.probability}%
+            {p.probability}
+            <span className='text-base font-bold opacity-70'>/100</span>
           </span>
         </div>
         <Bar pct={p.probability} color={barColor} height='h-3' />
@@ -349,7 +352,7 @@ function PredictionCard({ prediction: p }: { prediction: ScenarioPrediction }) {
 
         <div>
           <div className='mb-1.5 text-sm font-extrabold tracking-widest text-gray-400 uppercase'>
-            Why it&apos;s likely
+            Supporting stress signals
           </div>
           <div className='text-base leading-relaxed text-gray-700 dark:text-zinc-300'>
             {p.why}
@@ -417,11 +420,12 @@ export function PredictionsSection({
         icon={
           <IconTrendingUp className='h-5 w-5 text-gray-700 dark:text-zinc-300' />
         }
-        title='Predictions by the Numbers'
+        title='Scenario Risk Indicators'
       />
-      <div className='mb-3 text-sm text-gray-500'>
-        Scenario probabilities computed from current conflict data — supply
-        disruption, nuclear status, escalation tempo, and economic indicators.
+      <div className='mb-3 text-sm text-gray-500 dark:text-zinc-400'>
+        Rule-based editorial indicators (0–100) derived from dashboard supply,
+        nuclear, escalation tempo, and economic metrics — not calibrated
+        probabilities.
       </div>
 
       <div className='space-y-2.5'>
@@ -431,10 +435,9 @@ export function PredictionsSection({
       </div>
 
       <InfoBox>
-        These probabilities are derived from the same data powering this
-        dashboard — not opinions. As the numbers change, the predictions update
-        in real time. Scrub the timeline to see how probabilities shift with
-        events.
+        Editorial scoring rules update automatically as timeline inputs change.
+        Scores reflect weighted rule thresholds rather than empirical outcome
+        probabilities.
       </InfoBox>
     </div>
   );

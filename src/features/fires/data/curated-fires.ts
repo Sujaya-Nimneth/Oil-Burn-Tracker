@@ -1,3 +1,13 @@
+import {
+  resolveCountry,
+  type AttributableEventLike
+} from '@/features/timeline/lib/theater-attribution';
+import {
+  selectFacilityFireSummary,
+  type FireTelemetryFeatureLike,
+  type FacilityFireStats
+} from '@/features/emissions/lib/emissions-selector';
+
 export type FacilityType =
   | 'refinery'
   | 'lng_terminal'
@@ -708,19 +718,64 @@ export interface ChokepointDetail {
   blockedBPD: number;
 }
 
+export interface FacilityImpactEntryLike {
+  status: string;
+  offlineSharePct: number | null;
+}
+
+export interface FacilityImpactLike {
+  confirmedOutages: ReadonlyMap<string, FacilityImpactEntryLike>;
+  mentionedIds?: ReadonlySet<string>;
+}
+
+export interface UnknownLossFacility {
+  id: string;
+  name: string;
+  facilityType: FacilityType;
+}
+
+const OIL_LIQUIDS_TYPES = new Set<FacilityType>([
+  'refinery',
+  'oil_field',
+  'port'
+]);
+
+function normalizeImpactInput(impactOrIds: Set<string> | FacilityImpactLike): {
+  confirmedOutages: ReadonlyMap<string, FacilityImpactEntryLike>;
+  mentionedIds: ReadonlySet<string>;
+} {
+  if (impactOrIds instanceof Set) {
+    const map = new Map<string, FacilityImpactEntryLike>();
+    for (const id of impactOrIds) {
+      map.set(id, { status: 'confirmed_outage', offlineSharePct: 100 });
+    }
+    return { confirmedOutages: map, mentionedIds: new Set() };
+  }
+  return {
+    confirmedOutages: impactOrIds.confirmedOutages,
+    mentionedIds: impactOrIds.mentionedIds ?? new Set()
+  };
+}
+
 export function getSupplyDisruptionUpTo(
-  hitFacilityIds: Set<string>,
+  impactOrIds: Set<string> | FacilityImpactLike,
   timelineDate?: string
 ) {
+  const { confirmedOutages, mentionedIds } = normalizeImpactInput(impactOrIds);
   let productionBPDOffline = 0;
+  let gasOfflineBCFD = 0;
+  let lngOfflineMTPA = 0;
+  let storageAffectedMBBL = 0;
   let transitBPDAtRisk = 0;
   let transitBPDBlocked = 0;
   let facilitiesHit = 0;
   let chokepointsHit = 0;
   const chokepoints: ChokepointDetail[] = [];
+  const unknownLossFacilities: UnknownLossFacility[] = [];
 
   for (const facility of curatedFires) {
-    if (!hitFacilityIds.has(facility.id)) continue;
+    const entry = confirmedOutages.get(facility.id);
+    if (!entry) continue;
 
     if (CHOKEPOINT_IDS.has(facility.id)) {
       const blockedPct = timelineDate
@@ -737,9 +792,41 @@ export function getSupplyDisruptionUpTo(
         blockedPct,
         blockedBPD
       });
-    } else {
-      productionBPDOffline += facility.capacityBPD;
-      facilitiesHit++;
+      continue;
+    }
+
+    facilitiesHit++;
+    if (entry.offlineSharePct === null) {
+      unknownLossFacilities.push({
+        id: facility.id,
+        name: facility.name,
+        facilityType: facility.facilityType
+      });
+      continue;
+    }
+
+    const factor = Math.max(0, Math.min(100, entry.offlineSharePct)) / 100;
+    if (
+      OIL_LIQUIDS_TYPES.has(facility.facilityType) &&
+      facility.capacityBPD > 0
+    ) {
+      productionBPDOffline += Math.round(facility.capacityBPD * factor);
+    } else if (
+      facility.facilityType === 'gas_field' &&
+      facility.gasCapacityBCFD
+    ) {
+      gasOfflineBCFD += facility.gasCapacityBCFD * factor;
+    } else if (facility.facilityType === 'lng_terminal' && facility.lngMTPA) {
+      lngOfflineMTPA += facility.lngMTPA * factor;
+    } else if (facility.facilityType === 'storage' && facility.storageMBBL) {
+      storageAffectedMBBL += facility.storageMBBL * factor;
+    }
+  }
+
+  let potentiallyAffectedCount = 0;
+  for (const id of mentionedIds) {
+    if (!confirmedOutages.has(id)) {
+      potentiallyAffectedCount++;
     }
   }
 
@@ -747,7 +834,7 @@ export function getSupplyDisruptionUpTo(
   const transitPct = (transitBPDAtRisk / GLOBAL_OIL_BPD) * 100;
   const transitBlockedPct = (transitBPDBlocked / GLOBAL_OIL_BPD) * 100;
 
-  // Disruption level based on combined production + transit blocked
+  // Disruption level based on combined oil production + transit blocked
   const combinedPct = productionPct + transitBlockedPct;
   let level: 'normal' | 'mild' | 'severe' | 'crisis' | 'catastrophe' = 'normal';
   if (combinedPct >= CATASTROPHE_THRESHOLDS.catastrophe.pctGlobal)
@@ -761,6 +848,12 @@ export function getSupplyDisruptionUpTo(
   return {
     productionBPDOffline,
     productionPct,
+    gasOfflineBCFD: Math.round(gasOfflineBCFD * 100) / 100,
+    lngOfflineMTPA: Math.round(lngOfflineMTPA * 100) / 100,
+    storageAffectedMBBL: Math.round(storageAffectedMBBL * 100) / 100,
+    unknownLossFacilities,
+    unknownLossCount: unknownLossFacilities.length,
+    potentiallyAffectedCount,
     transitBPDAtRisk,
     transitBPDBlocked,
     transitPct,
@@ -775,10 +868,8 @@ export function getSupplyDisruptionUpTo(
 // ═══ COUNTRY DAMAGE AGGREGATION ═══
 
 /** Minimal event shape to avoid circular import with conflict-events.ts */
-interface EventForCountry {
+interface EventForCountry extends AttributableEventLike {
   date: string;
-  lat?: number;
-  lng?: number;
   casualties?: {
     killed?: number;
     injured?: number;
@@ -805,29 +896,10 @@ export interface CountryDamageEntry {
   hasOilInfra: boolean;
 }
 
-/** Bounding boxes for countries without oil infrastructure */
-const COUNTRY_BBOXES: Record<
-  string,
-  { latMin: number; latMax: number; lngMin: number; lngMax: number }
-> = {
-  Lebanon: { latMin: 33.05, latMax: 34.8, lngMin: 34.8, lngMax: 36.8 },
-  Yemen: { latMin: 10, latMax: 20, lngMin: 42, lngMax: 46 }
-};
-
-/** Bounding boxes for countries WITH oil infrastructure (for event counting) */
-const OIL_COUNTRY_BBOXES: Record<
-  string,
-  { latMin: number; latMax: number; lngMin: number; lngMax: number }
-> = {
-  'Saudi Arabia': { latMin: 16, latMax: 32.2, lngMin: 34.5, lngMax: 56 },
-  Iran: { latMin: 25, latMax: 40, lngMin: 44, lngMax: 63.5 },
-  UAE: { latMin: 22.5, latMax: 26.2, lngMin: 51, lngMax: 56.5 },
-  Qatar: { latMin: 24.4, latMax: 26.3, lngMin: 50.7, lngMax: 52 },
-  Iraq: { latMin: 29, latMax: 37.5, lngMin: 38.8, lngMax: 48.5 },
-  Kuwait: { latMin: 28.5, latMax: 30.1, lngMin: 46.5, lngMax: 48.5 },
-  Bahrain: { latMin: 25.7, latMax: 26.4, lngMin: 50.3, lngMax: 50.9 },
-  Israel: { latMin: 29.5, latMax: 33.3, lngMin: 34.2, lngMax: 35.9 }
-};
+const NON_OIL_COUNTRIES = ['Lebanon', 'Yemen'] as const;
+const FACILITY_COUNTRY_MAP = new Map(
+  curatedFires.map((f) => [f.id, f.country])
+);
 
 function classifyDamage(
   facilitiesHit: number,
@@ -874,72 +946,24 @@ const THREAT_SEVERITY: Record<ThreatLevel, number> = {
   low: 0
 };
 
-/**
- * Per-facility aggregation of live satellite fire detections.
- */
-export interface FacilityFireStats {
-  fireCount: number;
-  maxFRP: number;
-  totalCO2: number;
-}
-
-export interface FireTelemetryFeatureLike {
-  properties: {
-    matchedFacility?: { id: string } | null;
-    frp: number;
-    estimatedCO2TonsDay: number;
-    acq_date?: string;
-  };
-}
+export type { FacilityFireStats, FireTelemetryFeatureLike };
 
 /**
- * Aggregate live FIRMS fire features by matched facility ID.
- * When timelineDate is provided and features carry acq_date, only detections
- * within 7 days on or before timelineDate are counted so scrubbing back to
- * historical years does not overlay today's live satellite hotspots.
+ * Aggregate live FIRMS fire features by matched facility ID using the shared
+ * emissions selector so all views apply identical UTC cutoffs and daily rates.
  */
 export function getFacilityFireStatsMap(
   features: readonly FireTelemetryFeatureLike[],
   timelineDate?: string
 ): Map<string, FacilityFireStats> {
+  const { byFacility } = selectFacilityFireSummary(features, timelineDate);
   const statsMap = new Map<string, FacilityFireStats>();
-  const targetMs = timelineDate
-    ? new Date(timelineDate + 'T00:00:00Z').getTime()
-    : NaN;
-
-  for (const feature of features) {
-    const facilityId = feature.properties.matchedFacility?.id;
-    if (!facilityId) continue;
-
-    if (
-      timelineDate &&
-      Number.isFinite(targetMs) &&
-      feature.properties.acq_date
-    ) {
-      const acqMs = new Date(
-        feature.properties.acq_date + 'T00:00:00Z'
-      ).getTime();
-      if (Number.isFinite(acqMs)) {
-        const diffDays = (targetMs - acqMs) / 86400000;
-        // Allow 1-day UTC timezone grace ahead and 7-day freshness window behind
-        if (diffDays < -1 || diffDays > 7) continue;
-      }
-    }
-
-    const existing = statsMap.get(facilityId);
-    if (existing) {
-      existing.fireCount += 1;
-      if (feature.properties.frp > existing.maxFRP) {
-        existing.maxFRP = feature.properties.frp;
-      }
-      existing.totalCO2 += feature.properties.estimatedCO2TonsDay;
-    } else {
-      statsMap.set(facilityId, {
-        fireCount: 1,
-        maxFRP: feature.properties.frp,
-        totalCO2: feature.properties.estimatedCO2TonsDay
-      });
-    }
+  for (const [id, entry] of byFacility.entries()) {
+    statsMap.set(id, {
+      fireCount: entry.fireCount,
+      maxFRP: entry.maxFRP,
+      totalCO2: entry.totalCO2
+    });
   }
   return statsMap;
 }
@@ -974,10 +998,11 @@ export function getEffectiveFacilityStatus(
 }
 
 export function getInfrastructureDamageByCountry(
-  hitFacilityIds: Set<string>,
+  impactOrIds: Set<string> | FacilityImpactLike,
   timelineDate: string,
   events: EventForCountry[]
 ): CountryDamageEntry[] {
+  const { confirmedOutages } = normalizeImpactInput(impactOrIds);
   // Group facilities by country (exclude International Waters)
   const countryFacilities: Record<string, CuratedFire[]> = {};
   for (const f of curatedFires) {
@@ -986,45 +1011,51 @@ export function getInfrastructureDamageByCountry(
     countryFacilities[f.country].push(f);
   }
 
-  // Count events + casualties per country using bounding boxes
-  const allBBoxes = { ...OIL_COUNTRY_BBOXES, ...COUNTRY_BBOXES };
+  // Count events + casualties per country using shared reviewed attribution rules
   const countryEvents: Record<
     string,
     { events: number; killed: number; injured: number; displaced: number }
   > = {};
-  for (const country of Object.keys(allBBoxes)) {
-    countryEvents[country] = { events: 0, killed: 0, injured: 0, displaced: 0 };
-  }
 
   for (const ev of events) {
-    if (!ev.lat || !ev.lng) continue;
-    for (const [country, bbox] of Object.entries(allBBoxes)) {
-      if (
-        ev.lat >= bbox.latMin &&
-        ev.lat < bbox.latMax &&
-        ev.lng >= bbox.lngMin &&
-        ev.lng < bbox.lngMax
-      ) {
-        countryEvents[country].events++;
-        if (ev.casualties) {
-          countryEvents[country].killed += ev.casualties.killed || 0;
-          countryEvents[country].injured += ev.casualties.injured || 0;
-          countryEvents[country].displaced += ev.casualties.displaced || 0;
-        }
-        break; // each event to one country only
-      }
+    const country = resolveCountry(ev, FACILITY_COUNTRY_MAP);
+    if (!country) continue;
+    if (
+      !countryFacilities[country] &&
+      !NON_OIL_COUNTRIES.includes(country as (typeof NON_OIL_COUNTRIES)[number])
+    ) {
+      continue;
+    }
+    if (!countryEvents[country]) {
+      countryEvents[country] = {
+        events: 0,
+        killed: 0,
+        injured: 0,
+        displaced: 0
+      };
+    }
+    countryEvents[country].events++;
+    if (ev.casualties) {
+      countryEvents[country].killed += ev.casualties.killed || 0;
+      countryEvents[country].injured += ev.casualties.injured || 0;
+      countryEvents[country].displaced += ev.casualties.displaced || 0;
     }
   }
 
   // Build entries for oil countries
   const entries: CountryDamageEntry[] = [];
   for (const [country, facilities] of Object.entries(countryFacilities)) {
-    const hit = facilities.filter((f) => hitFacilityIds.has(f.id));
-    const capacityOfflineBPD = hit.reduce((s, f) => s + f.capacityBPD, 0);
-    const pctGlobalOffline = hit.reduce(
-      (s, f) => s + f.percentGlobalCapacity,
-      0
-    );
+    const hit = facilities.filter((f) => confirmedOutages.has(f.id));
+    let capacityOfflineBPD = 0;
+    for (const f of hit) {
+      if (!OIL_LIQUIDS_TYPES.has(f.facilityType) || f.capacityBPD <= 0)
+        continue;
+      const entry = confirmedOutages.get(f.id);
+      if (!entry || entry.offlineSharePct === null) continue;
+      const factor = Math.max(0, Math.min(100, entry.offlineSharePct)) / 100;
+      capacityOfflineBPD += Math.round(f.capacityBPD * factor);
+    }
+    const pctGlobalOffline = (capacityOfflineBPD / GLOBAL_OIL_BPD) * 100;
     let worstStatus: FacilityStatus = 'operational';
     let overallThreat: ThreatLevel = 'low';
     for (const f of facilities) {
@@ -1072,7 +1103,7 @@ export function getInfrastructureDamageByCountry(
   }
 
   // Add non-oil countries (Lebanon, Yemen) if they have events
-  for (const country of Object.keys(COUNTRY_BBOXES)) {
+  for (const country of NON_OIL_COUNTRIES) {
     if (countryFacilities[country]) continue; // already handled
     const ce = countryEvents[country];
     if (!ce || ce.events === 0) continue;

@@ -1,0 +1,26 @@
+{
+  "validMixed": {
+    "csv": "latitude,longitude,bright_ti4,scan,track,acq_date,acq_time,satellite,confidence,version,bright_ti5,frp,daynight\n29.2360,50.3210,366.4,0.4,0.4,2026-03-13,1015,N,high,2.0NRT,370.2,245.8,D\n27.5040,52.0080,371.0,0.5,0.5,2026-03-18,0950,N,nominal,2.0NRT,369.1,312.5,D\nnot,a,valid,row\n25.9280,51.5320,349.8,0.3,0.3,2026-03-18,1005,N,l,2.0NRT,350.0,4.7,N",
+    "expectedOk": true,
+    "expectedCount": 3,
+    "expectedSkipped": 1
+  },
+  "validHeaderOnly": {
+    "csv": "latitude,longitude,bright_ti4,scan,track,acq_date,acq_time,satellite,confidence,version,bright_ti5,frp,daynight\n",
+    "expectedOk": true,
+    "expectedCount": 0,
+    "expectedSkipped": 0
+  },
+  "allRowsMalformed": {
+    "csv": "latitude,longitude,bright_ti4,frp\nbad,row,only\n999,-999,350,10\nnotnum,50.1,350,10",
+    "expectedOk": false
+  },
+  "invalidApiError": {
+    "csv": "Invalid MAP_KEY",
+    "expectedOk": false
+  },
+  "emptyBody": {
+    "csv": "   \n  ",
+    "expectedOk": false
+  }
+}

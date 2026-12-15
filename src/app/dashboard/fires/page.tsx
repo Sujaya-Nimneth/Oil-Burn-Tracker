@@ -2,12 +2,14 @@
 
 import { useMemo } from 'react';
 import { useFireData } from '@/features/map/hooks/use-fire-data';
+import FireSourceStatus from '@/features/fires/components/fire-source-status';
+import HistoricalDateBanner from '@/components/layout/historical-date-banner';
 import {
   curatedFires,
   FACILITY_STATUS_ORDER,
-  getEffectiveFacilityStatus,
-  getFacilityFireStatsMap
+  getEffectiveFacilityStatus
 } from '@/features/fires/data/curated-fires';
+import { selectFacilityFireSummary } from '@/features/emissions/lib/emissions-selector';
 import FacilityDrawer, {
   FACILITY_STATUS_CONFIG
 } from '@/features/fires/components/facility-drawer';
@@ -40,10 +42,11 @@ export default function FiresPage() {
   const setSelectedFacility = useFireStore((s) => s.setSelectedFacility);
   const setMapMode = useFireStore((s) => s.setMapMode);
 
-  const facilityStats = useMemo(
-    () => getFacilityFireStatsMap(fireData.features, timelineDate),
+  const fireSummary = useMemo(
+    () => selectFacilityFireSummary(fireData.features, timelineDate),
     [fireData.features, timelineDate]
   );
+  const facilityStats = fireSummary.byFacility;
 
   const facilityData = useMemo(
     () =>
@@ -87,6 +90,9 @@ export default function FiresPage() {
             fire detection status.
           </p>
         </div>
+
+        <HistoricalDateBanner />
+        <FireSourceStatus />
         <div className='grid gap-3 sm:grid-cols-2 lg:grid-cols-3'>
           {facilityData.map((f) => {
             const config = FACILITY_STATUS_CONFIG[f.liveStatus];
