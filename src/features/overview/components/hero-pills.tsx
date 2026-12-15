@@ -13,10 +13,8 @@ import {
   formatCO2,
   getCapacityCO2Estimates
 } from '@/features/emissions/utils/emissions-model';
-import {
-  curatedFires,
-  getFacilityFireStatsMap
-} from '@/features/fires/data/curated-fires';
+import { selectFacilityFireSummary } from '@/features/emissions/lib/emissions-selector';
+import { curatedFires } from '@/features/fires/data/curated-fires';
 import { IconFlame, IconReceipt, IconSkull } from '@tabler/icons-react';
 
 export default function HeroPills() {
@@ -27,15 +25,12 @@ export default function HeroPills() {
   const eventsWithTelemetry = useEventsStore((s) => s.eventsWithTelemetry);
   const casualtyAnchors = useEventsStore((s) => s.casualtyAnchors);
 
-  const facilityStats = useMemo(
-    () => getFacilityFireStatsMap(fireData.features, timelineDate),
+  const fireSummary = useMemo(
+    () => selectFacilityFireSummary(fireData.features, timelineDate),
     [fireData.features, timelineDate]
   );
-  const satelliteCO2 = useMemo(() => {
-    let total = 0;
-    for (const s of facilityStats.values()) total += s.totalCO2;
-    return total;
-  }, [facilityStats]);
+  const facilityStats = fireSummary.byFacility;
+  const satelliteCO2 = fireSummary.totalSatelliteCO2TonsDay;
 
   // Capacity-based fallback for burning facilities without satellite match (synced to timelineDate)
   const capacityCO2 = useMemo(() => {

@@ -21,9 +21,12 @@ import {
   getSupplyDisruptionUpTo,
   getInfrastructureDamageByCountry,
   getEffectiveFacilityStatus,
-  getFacilityFireStatsMap,
   type FacilityType
 } from '@/features/fires/data/curated-fires';
+import {
+  selectFacilityFireSummary,
+  selectRegionalFeaturesUpTo
+} from '@/features/emissions/lib/emissions-selector';
 import {
   co2Equivalents,
   FACILITY_PARAMS,
@@ -70,8 +73,13 @@ export default function DeepDivePanel({
   const eventsWithTelemetry = useEventsStore((s) => s.eventsWithTelemetry);
   const casualtyAnchors = useEventsStore((s) => s.casualtyAnchors);
 
-  const facilityStats = useMemo(
-    () => getFacilityFireStatsMap(fireData.features, timelineDate),
+  const fireSummary = useMemo(
+    () => selectFacilityFireSummary(fireData.features, timelineDate),
+    [fireData.features, timelineDate]
+  );
+  const facilityStats = fireSummary.byFacility;
+  const regionalSelection = useMemo(
+    () => selectRegionalFeaturesUpTo(fireData.features, timelineDate, false),
     [fireData.features, timelineDate]
   );
 
@@ -267,21 +275,9 @@ export default function DeepDivePanel({
     roleCounts
   } = data;
 
-  const facilityFires = useMemo(
-    () =>
-      fireData.features.filter((f) => {
-        const id = f.properties.matchedFacility?.id;
-        return Boolean(id && facilityStats.has(id));
-      }),
-    [fireData.features, facilityStats]
-  );
-
-  const satelliteCO2 = useMemo(
-    () =>
-      facilityFires.reduce((s, f) => s + f.properties.estimatedCO2TonsDay, 0),
-    [facilityFires]
-  );
-  const totalDetections = fireData.features.length;
+  const facilityFires = fireSummary.matchedFeatures;
+  const satelliteCO2 = fireSummary.totalSatelliteCO2TonsDay;
+  const totalDetections = regionalSelection.totalUpToDate;
   const facilityFireCount = facilityFires.length;
 
   const capacityEstimates = useMemo(
@@ -304,7 +300,7 @@ export default function DeepDivePanel({
   const co2ByType = useMemo(() => {
     const byType: Record<string, { co2: number; frp: number; count: number }> =
       {};
-    for (const f of facilityFires) {
+    for (const f of fireSummary.latestDailyFeatures) {
       const type = f.properties.matchedFacility?.facilityType || 'unknown';
       if (!byType[type]) byType[type] = { co2: 0, frp: 0, count: 0 };
       byType[type].co2 += f.properties.estimatedCO2TonsDay || 0;
@@ -318,7 +314,7 @@ export default function DeepDivePanel({
           FACILITY_PARAMS[type as FacilityType] || FACILITY_PARAMS.unknown;
         return { type, ...d, params: p };
       });
-  }, [facilityFires]);
+  }, [fireSummary.latestDailyFeatures]);
 
   const calcTooltip = useMemo(() => {
     const lines: string[] = [];

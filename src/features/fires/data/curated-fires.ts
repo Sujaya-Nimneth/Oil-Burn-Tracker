@@ -2,6 +2,11 @@ import {
   resolveCountry,
   type AttributableEventLike
 } from '@/features/timeline/lib/theater-attribution';
+import {
+  selectFacilityFireSummary,
+  type FireTelemetryFeatureLike,
+  type FacilityFireStats
+} from '@/features/emissions/lib/emissions-selector';
 
 export type FacilityType =
   | 'refinery'
@@ -858,72 +863,24 @@ const THREAT_SEVERITY: Record<ThreatLevel, number> = {
   low: 0
 };
 
-/**
- * Per-facility aggregation of live satellite fire detections.
- */
-export interface FacilityFireStats {
-  fireCount: number;
-  maxFRP: number;
-  totalCO2: number;
-}
-
-export interface FireTelemetryFeatureLike {
-  properties: {
-    matchedFacility?: { id: string } | null;
-    frp: number;
-    estimatedCO2TonsDay: number;
-    acq_date?: string;
-  };
-}
+export type { FacilityFireStats, FireTelemetryFeatureLike };
 
 /**
- * Aggregate live FIRMS fire features by matched facility ID.
- * When timelineDate is provided and features carry acq_date, only detections
- * within 7 days on or before timelineDate are counted so scrubbing back to
- * historical years does not overlay today's live satellite hotspots.
+ * Aggregate live FIRMS fire features by matched facility ID using the shared
+ * emissions selector so all views apply identical UTC cutoffs and daily rates.
  */
 export function getFacilityFireStatsMap(
   features: readonly FireTelemetryFeatureLike[],
   timelineDate?: string
 ): Map<string, FacilityFireStats> {
+  const { byFacility } = selectFacilityFireSummary(features, timelineDate);
   const statsMap = new Map<string, FacilityFireStats>();
-  const targetMs = timelineDate
-    ? new Date(timelineDate + 'T00:00:00Z').getTime()
-    : NaN;
-
-  for (const feature of features) {
-    const facilityId = feature.properties.matchedFacility?.id;
-    if (!facilityId) continue;
-
-    if (
-      timelineDate &&
-      Number.isFinite(targetMs) &&
-      feature.properties.acq_date
-    ) {
-      const acqMs = new Date(
-        feature.properties.acq_date + 'T00:00:00Z'
-      ).getTime();
-      if (Number.isFinite(acqMs)) {
-        const diffDays = (targetMs - acqMs) / 86400000;
-        // Allow 1-day UTC timezone grace ahead and 7-day freshness window behind
-        if (diffDays < -1 || diffDays > 7) continue;
-      }
-    }
-
-    const existing = statsMap.get(facilityId);
-    if (existing) {
-      existing.fireCount += 1;
-      if (feature.properties.frp > existing.maxFRP) {
-        existing.maxFRP = feature.properties.frp;
-      }
-      existing.totalCO2 += feature.properties.estimatedCO2TonsDay;
-    } else {
-      statsMap.set(facilityId, {
-        fireCount: 1,
-        maxFRP: feature.properties.frp,
-        totalCO2: feature.properties.estimatedCO2TonsDay
-      });
-    }
+  for (const [id, entry] of byFacility.entries()) {
+    statsMap.set(id, {
+      fireCount: entry.fireCount,
+      maxFRP: entry.maxFRP,
+      totalCO2: entry.totalCO2
+    });
   }
   return statsMap;
 }
