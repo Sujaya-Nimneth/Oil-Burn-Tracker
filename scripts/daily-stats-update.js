@@ -174,7 +174,7 @@ function daysSince(from, to) {
 // Keep daily resolution for acute window (<= Apr 14) and from Nov 1 onward,
 // plus deterministic weekly checkpoints in between. Fixed schedule guarantees
 // earlier finalized dates are never retroactively dropped as `today` advances.
-function shouldEmitCheckpoint(date, _today) {
+function shouldEmitCheckpoint(date) {
   if (date <= '2026-04-14' || date >= '2026-11-01') return true;
   const daysFromBaseline = daysSince('2026-03-27', date);
   return daysFromBaseline % 7 === 0;

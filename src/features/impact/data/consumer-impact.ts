@@ -32,6 +32,8 @@ export interface ConsumerImpact {
   totalMonthlyExtra: number; // aggregate $/month per household
   headline: string; // one-liner for this date
   source?: string; // primary data source for this snapshot
+  modelVersion?: string;
+  revisionReason?: string;
 }
 
 // Pre-war baseline constants

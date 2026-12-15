@@ -571,6 +571,17 @@ export default function EventFeed({
                           </span>
                         </div>
                         <div className='flex items-center gap-2'>
+                          <span
+                            className={`rounded px-1.5 py-0.5 text-[9px] font-semibold uppercase ${
+                              event.id.startsWith('auto-')
+                                ? 'bg-amber-500/10 text-amber-700 dark:text-amber-400'
+                                : 'bg-blue-500/10 text-blue-700 dark:text-blue-400'
+                            }`}
+                          >
+                            {event.id.startsWith('auto-')
+                              ? 'Automated RSS'
+                              : 'Curated'}
+                          </span>
                           <span className='font-mono text-[10px] text-gray-500 dark:text-zinc-500'>
                             {formatDate(event.date)}
                           </span>

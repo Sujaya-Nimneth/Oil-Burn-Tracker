@@ -479,9 +479,14 @@ export interface WarCostSummary {
   weaponsBillions: number;
   resourcesBillions: number;
   economicBillions: number;
+  sourcedBillions: number;
+  modeledBillions: number;
 }
 
+const MODELED_COST_SOURCE = /\[OBT|operational tempo estimate/i;
+
 // ═══ MERGE AUTO-GENERATED DAILY COST DATA ═══
+const autoCostSet = new Set<WarCostEntry>(autoWarCostsJson as WarCostEntry[]);
 const allWarCosts: WarCostEntry[] = [
   ...warCosts,
   ...(autoWarCostsJson as WarCostEntry[])
@@ -491,6 +496,8 @@ export function getWarCostUpTo(date: string): WarCostSummary {
   let weapons = 0;
   let resources = 0;
   let economic = 0;
+  let sourced = 0;
+  let modeled = 0;
 
   for (const entry of allWarCosts) {
     if (entry.date > date) continue;
@@ -505,12 +512,19 @@ export function getWarCostUpTo(date: string): WarCostSummary {
         economic += entry.amountBillions;
         break;
     }
+    if (autoCostSet.has(entry) || MODELED_COST_SOURCE.test(entry.source)) {
+      modeled += entry.amountBillions;
+    } else {
+      sourced += entry.amountBillions;
+    }
   }
 
   return {
     totalBillions: weapons + resources + economic,
     weaponsBillions: weapons,
     resourcesBillions: resources,
-    economicBillions: economic
+    economicBillions: economic,
+    sourcedBillions: sourced,
+    modeledBillions: modeled
   };
 }
