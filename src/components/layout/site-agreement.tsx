@@ -99,9 +99,11 @@ export default function SiteAgreement() {
             derived from publicly available datasets.
           </p>
           <p className='text-zinc-200'>
-            This site contains graphic descriptions of war casualties, including
-            children and infants. The memorial section documents over 70,000
-            identified victims by what they were to the world — not by name.
+            This site contains descriptions of war casualties, including
+            children and infants. The memorial section presents individual Gaza
+            Ministry of Health registry demographics (age, sex, and list-update
+            dates where recorded) alongside regional aggregate totals for the
+            West Bank, Lebanon, and Israel — without invented biographies.
           </p>
         </div>
 

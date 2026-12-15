@@ -2,11 +2,22 @@
 
 import { useRef, useState, useEffect, useMemo, useCallback } from 'react';
 import { useVirtualizer } from '@tanstack/react-virtual';
-import { livesLost, CATEGORY_ICONS } from '@/features/memorial/data/lives-lost';
 import {
-  generateEntry,
+  sourcedLivesLost,
+  CATEGORY_ICONS,
+  type LifeLost
+} from '@/features/memorial/data/lives-lost';
+import {
+  formatRegistrySummary,
   REGION_NAMES
 } from '@/features/memorial/lib/memorial-templates';
+import {
+  parseMemorialDataset,
+  parseSavedMemorialProgress,
+  resolveSavedMemorialIndex,
+  type IndividualMemorialRecord,
+  type ParsedMemorialDataset
+} from '@/features/memorial/lib/memorial-data';
 import { getCasualtiesUpTo } from '@/features/timeline/data/conflict-events';
 import { useEventsStore } from '@/stores/events-store';
 import { useFireStore } from '@/stores/fire-store';
@@ -14,24 +25,11 @@ import { sanitizeUrl } from '@/lib/format';
 import { IconHeart } from '@tabler/icons-react';
 import SubmitDialog from '@/features/memorial/components/submit-dialog';
 
-/* ── Types ── */
-interface MemorialRecord {
-  age: number;
-  sex: number;
-  region: number;
-  date: string;
-}
-interface MemorialData {
-  count: number;
-  regions: string[];
-  records: [number, number, number, string][];
-}
-
-const STORAGE_KEY = 'memorial-scroll-index';
+const STORAGE_KEY = 'memorial-scroll-state-v2';
 
 /* ── Data loader with AbortController + error/retry ── */
 function useMemorialData() {
-  const [data, setData] = useState<MemorialRecord[] | null>(null);
+  const [dataset, setDataset] = useState<ParsedMemorialDataset | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState(0);
@@ -42,20 +40,10 @@ function useMemorialData() {
     fetch('/memorial-data.json', { signal: controller.signal })
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json() as Promise<MemorialData>;
+        return res.json() as Promise<unknown>;
       })
-      .then((d) => {
-        if (!d || !Array.isArray(d.records)) {
-          throw new Error('Invalid memorial dataset');
-        }
-        setData(
-          d.records.map(([age, sex, region, date]) => ({
-            age,
-            sex,
-            region,
-            date
-          }))
-        );
+      .then((raw) => {
+        setDataset(parseMemorialDataset(raw));
         setError(null);
         setLoading(false);
       })
@@ -80,31 +68,35 @@ function useMemorialData() {
     setAttempt((n) => n + 1);
   }, []);
 
-  return { data, loading, error, retry };
+  return { dataset, loading, error, retry };
 }
 
 /* ── Saved position ── */
-function getSavedIndex(): number {
-  if (typeof window === 'undefined') return 0;
+function getSavedProgress() {
+  if (typeof window === 'undefined') return null;
   try {
-    const v = localStorage.getItem(STORAGE_KEY);
-    if (!v) return 0;
-    const parsed = Number.parseInt(v, 10);
-    return Number.isFinite(parsed) && parsed > 0 ? parsed : 0;
+    return parseSavedMemorialProgress(localStorage.getItem(STORAGE_KEY));
   } catch {
-    return 0;
+    return null;
   }
 }
 
-function saveIndex(index: number) {
+function saveProgress(
+  recordId: string | null,
+  datasetVersion: string,
+  index: number
+) {
   try {
-    localStorage.setItem(STORAGE_KEY, String(index));
+    localStorage.setItem(
+      STORAGE_KEY,
+      JSON.stringify({ recordId, datasetVersion, index })
+    );
   } catch {}
 }
 
 function formatAge(age: number): string {
-  if (age < 0) return 'Age unknown';
-  if (age === 0) return 'Newborn';
+  if (age < 0) return 'Age not recorded';
+  if (age === 0) return 'Under 1 year';
   if (age === 1) return '1 year old';
   return `Age ${age}`;
 }
@@ -112,26 +104,21 @@ function formatAge(age: number): string {
 function formatDate(d: string): string {
   if (!d) return '';
   try {
-    const date = new Date(d + 'T00:00:00');
+    const date = new Date(d + 'T00:00:00Z');
     if (Number.isNaN(date.getTime())) return '';
     return date.toLocaleDateString('en-US', {
       month: 'short',
       day: 'numeric',
-      year: 'numeric'
+      year: 'numeric',
+      timeZone: 'UTC'
     });
   } catch {
     return '';
   }
 }
 
-/* ── Featured entry (hand-crafted, sourced) ── */
-function FeaturedEntry({
-  entry,
-  number
-}: {
-  entry: (typeof livesLost)[0];
-  number: number;
-}) {
+/* ── Sourced documented entry ── */
+function FeaturedEntry({ entry, number }: { entry: LifeLost; number: number }) {
   const safeSourceUrl = sanitizeUrl(entry.sourceUrl);
   return (
     <div className='border-b border-zinc-900/80 py-5'>
@@ -167,10 +154,10 @@ function FeaturedEntry({
                     rel='noopener noreferrer'
                     className='text-zinc-400 underline underline-offset-2 transition-colors hover:text-zinc-200'
                   >
-                    {entry.source}
+                    Source: {entry.source}
                   </a>
                 ) : (
-                  <span className='text-zinc-400'>{entry.source}</span>
+                  <span className='text-zinc-400'>Source: {entry.source}</span>
                 )}
               </>
             )}
@@ -181,23 +168,21 @@ function FeaturedEntry({
   );
 }
 
-/* ── Generated entry (from dataset demographics) ── */
+/* ── Individual registry record (strictly factual demographics) ── */
 function DataEntry({
-  index,
   record,
   number,
   onRemember
 }: {
-  index: number;
-  record: MemorialRecord;
+  record: IndividualMemorialRecord;
   number: number;
-  onRemember: (n: number) => void;
+  onRemember: (record: IndividualMemorialRecord) => void;
 }) {
-  const entry = useMemo(
-    () => generateEntry(index, record.age, record.sex, record.region),
-    [index, record.age, record.sex, record.region]
+  const summary = useMemo(
+    () => formatRegistrySummary(record.age, record.sex, record.region),
+    [record.age, record.sex, record.region]
   );
-  const dateStr = formatDate(record.date);
+  const dateStr = formatDate(record.reportDate);
   const regionName = REGION_NAMES[record.region] || 'Gaza';
 
   return (
@@ -209,27 +194,31 @@ function DataEntry({
           </span>
         </div>
         <div className='min-w-0 flex-1'>
-          <div className='text-xl leading-snug text-zinc-200 md:text-2xl'>
-            {entry.humanity}
+          <div className='text-lg leading-snug text-zinc-200 md:text-xl'>
+            {summary}
           </div>
           <div className='mt-1 flex flex-wrap items-center gap-x-2 text-xs text-zinc-400 tabular-nums'>
             <span>{formatAge(record.age)}</span>
             <span className='text-zinc-600'>·</span>
             <span>{regionName}</span>
-            {dateStr && (
+            <span className='text-zinc-600'>·</span>
+            <span>
+              {dateStr && record.dateType === 'list_update'
+                ? `MoH list update: ${dateStr}`
+                : 'Report date not recorded'}
+            </span>
+            {record.id && (
               <>
                 <span className='text-zinc-600'>·</span>
-                <span>{dateStr}</span>
+                <button
+                  type='button'
+                  onClick={() => onRemember(record)}
+                  className='cursor-pointer text-zinc-400 underline-offset-2 transition-colors hover:text-white hover:underline'
+                >
+                  remember them
+                </button>
               </>
             )}
-            <span className='text-zinc-600'>·</span>
-            <button
-              type='button'
-              onClick={() => onRemember(number)}
-              className='cursor-pointer text-zinc-400 underline-offset-2 transition-colors hover:text-white hover:underline'
-            >
-              remember them
-            </button>
           </div>
         </div>
       </div>
@@ -248,24 +237,28 @@ export default function WhatWeLostPage() {
     [eventsWithTelemetry, casualtyAnchors, timelineDate]
   );
   const total = casualties.totalKilled;
-  const { data: records, loading, error, retry } = useMemorialData();
+  const { dataset, loading, error, retry } = useMemorialData();
   const scrollRef = useRef<HTMLDivElement>(null);
   const restoredRef = useRef(false);
 
-  const featuredCount = livesLost.length;
+  const records = useMemo(() => dataset?.individualRecords ?? null, [dataset]);
+  const aggregates = useMemo(() => dataset?.aggregates ?? [], [dataset]);
+  const aggregateTotal = useMemo(
+    () => aggregates.reduce((sum, agg) => sum + agg.killed, 0),
+    [aggregates]
+  );
+
+  const featuredCount = sourcedLivesLost.length;
   const datasetCount = records?.length ?? 0;
-  const totalEntries = featuredCount + datasetCount;
+  const totalIndividualEntries = featuredCount + datasetCount;
+  const datasetVersion = dataset?.datasetVersion ?? 'v1-legacy';
 
   const gazaCount = useMemo(() => {
     if (casualtyAnchors?.regions.gaza?.killed) {
       return casualtyAnchors.regions.gaza.killed;
     }
-    if (records) {
-      let n = 0;
-      for (const r of records) {
-        if (r.region === 0) n++;
-      }
-      if (n > 0) return n;
+    if (records && records.length > 0) {
+      return records.length;
     }
     return null;
   }, [casualtyAnchors, records]);
@@ -273,55 +266,69 @@ export default function WhatWeLostPage() {
   // TanStack Virtual returns unmemoizable helpers; WhatWeLostPage opts out via 'use no memo' above.
   // eslint-disable-next-line react-hooks/incompatible-library
   const virtualizer = useVirtualizer({
-    count: totalEntries,
+    count: totalIndividualEntries,
     getScrollElement: () => scrollRef.current,
-    estimateSize: (i) => (i < featuredCount ? 130 : 95),
+    estimateSize: (i) => (i < featuredCount ? 130 : 90),
     overscan: 40
   });
 
   // Track furthest read position without reading localStorage during render
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [savedIndex, setSavedIndex] = useState(0);
+  const [savedOffset, setSavedOffset] = useState(0);
   const [submitOpen, setSubmitOpen] = useState(false);
-  const [submitEntry, setSubmitEntry] = useState<number | undefined>();
 
   useEffect(() => {
-    setSavedIndex(getSavedIndex());
-  }, []);
+    if (!records) return;
+    const saved = getSavedProgress();
+    setSavedOffset(resolveSavedMemorialIndex(records, saved, datasetVersion));
+  }, [records, datasetVersion]);
 
-  const handleRemember = useCallback((n: number) => {
-    setSubmitEntry(n);
+  const handleRememberRecord = useCallback(() => {
     setSubmitOpen(true);
   }, []);
 
   const endIndex = virtualizer.range?.endIndex;
   useEffect(() => {
-    if (endIndex !== undefined) {
+    if (endIndex !== undefined && records) {
       const last = endIndex + 1;
       setCurrentIndex(last);
-      setSavedIndex((prev) => {
-        if (last > prev) {
-          saveIndex(last);
-          return last;
-        }
-        return prev;
-      });
+      const recordIdx = Math.max(0, endIndex - featuredCount);
+      const activeRecord = records[recordIdx];
+      if (recordIdx > savedOffset) {
+        setSavedOffset(recordIdx);
+        saveProgress(activeRecord?.id ?? null, datasetVersion, recordIdx);
+      }
     }
-  }, [endIndex]);
+  }, [endIndex, records, featuredCount, savedOffset, datasetVersion]);
 
   // Restore scroll position on load (with timeout cleanup on unmount)
   useEffect(() => {
     if (loading || restoredRef.current || !records) return;
-    const saved = getSavedIndex();
+    const saved = getSavedProgress();
+    const resolvedRecordIdx = resolveSavedMemorialIndex(
+      records,
+      saved,
+      datasetVersion
+    );
     restoredRef.current = true;
-    if (saved > 10) {
-      const clamped = Math.min(saved - 5, Math.max(0, totalEntries - 1));
+    if (resolvedRecordIdx > 10) {
+      const targetRow = Math.min(
+        featuredCount + Math.max(0, resolvedRecordIdx - 5),
+        Math.max(0, totalIndividualEntries - 1)
+      );
       const timer = setTimeout(() => {
-        virtualizer.scrollToIndex(clamped, { align: 'start' });
+        virtualizer.scrollToIndex(targetRow, { align: 'start' });
       }, 100);
       return () => clearTimeout(timer);
     }
-  }, [loading, records, totalEntries, virtualizer]);
+  }, [
+    loading,
+    records,
+    datasetVersion,
+    featuredCount,
+    totalIndividualEntries,
+    virtualizer
+  ]);
 
   return (
     <div className='relative min-h-0 w-full flex-1 bg-black'>
@@ -337,13 +344,102 @@ export default function WhatWeLostPage() {
               aria-label='Scroll back to top of memorial'
               className='cursor-pointer font-mono text-sm text-zinc-300 tabular-nums transition-colors hover:text-white'
             >
-              {Math.min(currentIndex, totalEntries).toLocaleString()} of{' '}
-              {totalEntries.toLocaleString()}
+              {Math.min(currentIndex, totalIndividualEntries).toLocaleString()}{' '}
+              of {totalIndividualEntries.toLocaleString()} individual entries
             </button>
-            {savedIndex > 10 && currentIndex < totalEntries - 100 && (
-              <span className='text-xs text-zinc-400'>progress saved</span>
-            )}
+            {savedOffset > 10 &&
+              currentIndex < totalIndividualEntries - 100 && (
+                <span className='text-xs text-zinc-400'>progress saved</span>
+              )}
           </div>
+        </div>
+
+        {/* ── Collection vs. Selected-Date Ledger summary ── */}
+        <div className='mx-auto mt-6 max-w-4xl space-y-4 px-6 md:px-12'>
+          <div className='grid gap-3 md:grid-cols-2'>
+            <div className='rounded-xl border border-zinc-800 bg-zinc-950 p-4'>
+              <div className='text-xs font-semibold tracking-wider text-zinc-400 uppercase'>
+                Memorial Collection
+              </div>
+              <div className='mt-1 font-[family-name:var(--font-playfair)] text-2xl font-normal text-white tabular-nums'>
+                {(dataset?.totalCount ?? featuredCount).toLocaleString()}{' '}
+                documented in registries
+              </div>
+              <p className='mt-1 text-xs text-zinc-400'>
+                {featuredCount} sourced accounts ·{' '}
+                {datasetCount.toLocaleString()} individual Gaza MoH records ·{' '}
+                {aggregateTotal.toLocaleString()} regional aggregates (West
+                Bank, Lebanon, Israel).
+              </p>
+              {dataset && (
+                <div className='mt-1 font-mono text-[11px] text-zinc-500'>
+                  Version: {dataset.datasetVersion}
+                </div>
+              )}
+            </div>
+
+            <div className='rounded-xl border border-zinc-800 bg-zinc-950 p-4'>
+              <div className='text-xs font-semibold tracking-wider text-zinc-400 uppercase'>
+                Conflict Ledger ({timelineDate})
+              </div>
+              <div className='mt-1 font-[family-name:var(--font-playfair)] text-2xl font-normal text-white tabular-nums'>
+                {total.toLocaleString()}+ killed
+              </div>
+              <p className='mt-1 font-mono text-xs text-zinc-400 tabular-nums'>
+                {casualties.documentedKilled.toLocaleString()} documented ·{' '}
+                {casualties.estimatedKilled.toLocaleString()} estimated (OBT
+                model)
+              </p>
+            </div>
+          </div>
+
+          {/* ── Regional aggregates (no individual demographic invention) ── */}
+          {aggregates.length > 0 && (
+            <div className='rounded-xl border border-zinc-800/80 bg-zinc-950/70 p-4'>
+              <div className='flex flex-wrap items-center justify-between gap-2'>
+                <div>
+                  <h2 className='text-sm font-bold text-zinc-200'>
+                    Regional Aggregate Registry Tolls
+                  </h2>
+                  <p className='text-xs text-zinc-400'>
+                    Only aggregate counts are published for these regions — no
+                    individual demographics or person-specific links are
+                    generated.
+                  </p>
+                </div>
+                <button
+                  type='button'
+                  onClick={() => setSubmitOpen(true)}
+                  className='cursor-pointer rounded-md border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-200 transition-colors hover:bg-zinc-800'
+                >
+                  Submit general memory
+                </button>
+              </div>
+              <div className='mt-3 grid gap-2 sm:grid-cols-3'>
+                {aggregates.map((agg) => (
+                  <div
+                    key={agg.region}
+                    className='rounded-lg border border-zinc-800 bg-black/60 p-3'
+                  >
+                    <div className='text-xs font-semibold text-zinc-400'>
+                      {agg.region}
+                    </div>
+                    <div className='mt-0.5 text-xl font-bold text-white tabular-nums'>
+                      {agg.killed.toLocaleString()}
+                    </div>
+                    <div className='mt-1 text-[11px] text-zinc-400'>
+                      {agg.asOf
+                        ? `Coverage through ${formatDate(agg.asOf)}`
+                        : 'Aggregate count'}
+                    </div>
+                    <div className='mt-0.5 text-[11px] text-zinc-500'>
+                      {agg.source}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
 
         {/* ── Error banner if full dataset failed ── */}
@@ -352,7 +448,7 @@ export default function WhatWeLostPage() {
             <div className='flex flex-wrap items-center justify-between gap-3 rounded-lg border border-red-900/60 bg-red-950/40 px-4 py-3 text-sm text-red-200'>
               <span>
                 Unable to load the full registry dataset ({error}). Showing{' '}
-                {featuredCount} documented entries.
+                {featuredCount} sourced accounts.
               </span>
               <button
                 type='button'
@@ -365,8 +461,8 @@ export default function WhatWeLostPage() {
           </div>
         )}
 
-        {/* ── Virtualized list ── */}
-        <div className='mx-auto max-w-4xl px-6 md:px-12'>
+        {/* ── Virtualized individual list ── */}
+        <div className='mx-auto mt-4 max-w-4xl px-6 md:px-12'>
           {loading ? (
             <div className='py-20 text-center font-mono text-sm text-zinc-400'>
               <div>{total.toLocaleString()} people</div>
@@ -402,13 +498,15 @@ export default function WhatWeLostPage() {
                     }}
                   >
                     {idx < featuredCount ? (
-                      <FeaturedEntry entry={livesLost[idx]} number={number} />
+                      <FeaturedEntry
+                        entry={sourcedLivesLost[idx]}
+                        number={number}
+                      />
                     ) : records ? (
                       <DataEntry
-                        index={idx - featuredCount}
                         record={records[idx - featuredCount]}
                         number={number}
-                        onRemember={handleRemember}
+                        onRemember={handleRememberRecord}
                       />
                     ) : null}
                   </div>
@@ -422,20 +520,20 @@ export default function WhatWeLostPage() {
         <div className='mx-auto max-w-4xl px-6 py-16 md:px-12'>
           <div className='border-t border-zinc-800 pt-12'>
             <div className='font-[family-name:var(--font-playfair)] text-6xl font-normal text-white tabular-nums md:text-8xl'>
-              {totalEntries.toLocaleString()}
+              {totalIndividualEntries.toLocaleString()}
             </div>
             <p className='mt-6 text-lg leading-relaxed text-zinc-400'>
               {error
-                ? 'Showing documented highlights while the full registry dataset is unavailable.'
-                : 'You just scrolled past every one of them.'}
+                ? 'Showing sourced accounts while the full registry dataset is unavailable.'
+                : 'You just scrolled past every individual entry in the registry.'}
             </p>
 
             <p className='mt-4 font-mono text-xs text-zinc-400 tabular-nums'>
-              Across all theaters, the documented toll stands at{' '}
-              {casualties.documentedKilled.toLocaleString()} killed
+              Across all theaters on {timelineDate}, the documented toll stands
+              at {casualties.documentedKilled.toLocaleString()} killed
               (registry-anchored), plus{' '}
               {casualties.estimatedKilled.toLocaleString()} model-estimated
-              deaths in theaters without registries —{' '}
+              deaths in periods or theaters without registries —{' '}
               {casualties.totalKilled.toLocaleString()} in total.
             </p>
 
@@ -508,13 +606,10 @@ export default function WhatWeLostPage() {
         </div>
       </div>
 
-      {/* Submit memory FAB */}
+      {/* Submit general memory FAB */}
       <button
         type='button'
-        onClick={() => {
-          setSubmitEntry(undefined);
-          setSubmitOpen(true);
-        }}
+        onClick={() => setSubmitOpen(true)}
         className='absolute right-4 bottom-4 z-20 flex cursor-pointer items-center gap-1.5 rounded-full border border-zinc-700 bg-zinc-900/90 px-4 py-2.5 shadow-lg backdrop-blur-sm transition-colors hover:bg-zinc-800'
         aria-label='Submit a memory'
       >
@@ -524,11 +619,7 @@ export default function WhatWeLostPage() {
         </span>
       </button>
 
-      <SubmitDialog
-        open={submitOpen}
-        onOpenChange={setSubmitOpen}
-        entryNumber={submitEntry}
-      />
+      <SubmitDialog open={submitOpen} onOpenChange={setSubmitOpen} />
     </div>
   );
 }

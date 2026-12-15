@@ -91,6 +91,12 @@ export default function AboutPage() {
                 Facility matching uses proximity only — may produce false
                 positives
               </li>
+              <li>
+                Memorial records distinguish individual Gaza Ministry of Health
+                registry rows (showing only recorded age, sex, and MoH list
+                update dates) from regional aggregate tolls (West Bank, Lebanon,
+                Israel) and timeline conflict-model estimates
+              </li>
             </ul>
           </CardContent>
         </Card>
