@@ -6,8 +6,19 @@ import {
   THEATER_LABELS,
   type CasualtyTheater
 } from '@/features/timeline/lib/theater-attribution';
+import {
+  computeCasualtyLedger,
+  type CasualtyAnchors,
+  type RegistryAnchor,
+  type RegistryObservation
+} from '@/features/timeline/lib/casualty-ledger';
 
-export type { CasualtyTheater };
+export type {
+  CasualtyTheater,
+  CasualtyAnchors,
+  RegistryAnchor,
+  RegistryObservation
+};
 export { THEATER_LABELS };
 
 export type EventCategory =
@@ -4691,211 +4702,23 @@ export function getEventsUpTo(
 // a floor for registry theaters, the phase model only fills gaps and is
 // always reported as estimated.
 
-export interface RegistryObservation {
-  date: string;
-  killed: number;
-  sourceType?: string;
-  revised?: boolean;
-}
-
-export interface RegistryAnchor {
-  killed: number;
-  asOf: string;
-  sourceType?: string;
-  undatedCount?: number;
-  totalRegistryRecords?: number;
-  observations?: RegistryObservation[];
-}
-
-export interface CasualtyAnchors {
-  schemaVersion?: number;
-  datasetVersion?: string;
-  generatedAt?: string;
-  regions: Partial<
-    Record<'gaza' | 'west_bank' | 'lebanon' | 'israel', RegistryAnchor>
-  >;
-  sources?: Record<string, string>;
-}
-
 const FACILITY_COUNTRY = new Map(curatedFires.map((f) => [f.id, f.country]));
 
 export function theaterOf(event: ConflictEvent): CasualtyTheater {
   return resolveTheater(event, FACILITY_COUNTRY);
 }
 
-// Oct 7 Hamas attack event IDs (attacks ON Israel, not Israeli response)
-const HAMAS_ATTACK_IDS = new Set([
-  'oct7-rockets',
-  'oct7-nova-festival',
-  'oct7-beeri',
-  'oct7-kfar-aza',
-  'oct7-nir-oz',
-  'oct7-nahal-oz',
-  'oct7-sderot',
-  'oct7-other-communities'
-]);
-
-// Jan 2026 Iran regime massacre — Iranian government killing its own people
-const IRAN_REGIME_IDS = new Set([
-  'iran-massacre-jan8',
-  'iran-protests-erupt',
-  'iran-internet-blackout',
-  'iran-protests-suppressed'
-]);
-
 export function getCasualtiesUpTo(
   eventsWithTelemetry: ConflictEvent[],
   anchors: CasualtyAnchors | null,
   date: string
 ) {
-  const events = eventsWithTelemetry.filter((e) => e.date <= date);
-  let totalKilled = 0;
-  let totalInjured = 0;
-  let totalDisplaced = 0;
-  let totalKilledAdjusted = 0;
-  let totalChildren = 0;
-  let estimatedKilled = 0;
-  const byParty: Record<
-    string,
-    { killed: number; injured: number; displaced: number }
-  > = {};
-  const byTheater: Record<
-    CasualtyTheater,
-    { killed: number; injured: number; displaced: number; documented: boolean }
-  > = {
-    gaza: { killed: 0, injured: 0, displaced: 0, documented: true },
-    west_bank: { killed: 0, injured: 0, displaced: 0, documented: true },
-    lebanon: { killed: 0, injured: 0, displaced: 0, documented: true },
-    israel: { killed: 0, injured: 0, displaced: 0, documented: true },
-    iran: { killed: 0, injured: 0, displaced: 0, documented: true },
-    yemen: { killed: 0, injured: 0, displaced: 0, documented: true },
-    gulf: { killed: 0, injured: 0, displaced: 0, documented: true },
-    other: { killed: 0, injured: 0, displaced: 0, documented: true }
-  };
-  const anchoredTheaters = new Set<CasualtyTheater>();
-
-  for (const event of events) {
-    if (!event.casualties) continue;
-    const k = event.casualties.killed || 0;
-    const inj = event.casualties.injured || 0;
-    const disp = event.casualties.displaced || 0;
-    const adj = event.casualties.killedAdjusted || 0;
-    const children = event.casualties.children || 0;
-    const isTelemetry = event.id.startsWith('auto-daily-');
-
-    // Ledger split: model telemetry counts as estimated, everything else
-    // (curated, sourced events) as documented
-    if (isTelemetry) {
-      estimatedKilled += k;
-    } else {
-      const theater = theaterOf(event);
-      byTheater[theater].killed += k;
-      byTheater[theater].injured += inj;
-      byTheater[theater].displaced += disp;
-    }
-
-    totalKilled += k;
-    totalInjured += inj;
-    totalDisplaced += disp;
-    totalChildren += children;
-    totalKilledAdjusted += adj > 0 ? adj : k;
-
-    // Attribute casualties to responsible military force
-    let party = 'Other Forces';
-
-    if (isTelemetry) {
-      party = 'Estimated (Multi-Theater Model)';
-    } else if (HAMAS_ATTACK_IDS.has(event.id)) {
-      party = 'Hamas — Oct 7 Attack';
-    } else if (IRAN_REGIME_IDS.has(event.id)) {
-      party = 'Iranian Regime — Protest Massacre';
-    } else if (event.lat && event.lng) {
-      // Lebanon first — Beirut is at lng ~35.5 which overlaps Israel's range
-      if (
-        event.lat >= 33.05 &&
-        event.lat < 34.8 &&
-        event.lng > 34.8 &&
-        event.lng < 36.8
-      )
-        party = 'Israeli Military — Lebanon';
-      else if (
-        event.lat >= 29 &&
-        event.lat < 33.35 &&
-        event.lng > 34 &&
-        event.lng < 36
-      )
-        party = 'Israeli Military — Gaza & West Bank';
-      else if (
-        event.lat > 32 &&
-        event.lat < 38 &&
-        event.lng >= 36 &&
-        event.lng < 42.5
-      )
-        party = 'Israeli Military — Syria';
-      else if (
-        event.lat > 25 &&
-        event.lat < 37 &&
-        event.lng > 44 &&
-        event.lng < 65
-      )
-        party = 'Israeli / US Coalition — Iran';
-      else if (
-        event.lat > 24 &&
-        event.lat < 30 &&
-        event.lng > 46 &&
-        event.lng < 57
-      )
-        party = 'Iranian Military — Gulf States';
-      else if (
-        event.lat > 10 &&
-        event.lat < 20 &&
-        event.lng > 42 &&
-        event.lng < 46
-      )
-        party = 'US / UK Coalition — Yemen';
-    }
-
-    if (!byParty[party])
-      byParty[party] = { killed: 0, injured: 0, displaced: 0 };
-    byParty[party].killed += k;
-    byParty[party].injured += inj;
-    byParty[party].displaced += disp;
-  }
-
-  // Registry floors: for registry-covered theaters, the documented count
-  // can never fall below the registry figure once the timeline passes the
-  // registry's coverage date. Totals only ever reconcile upward.
-  if (anchors?.regions) {
-    for (const key of ['gaza', 'west_bank', 'lebanon', 'israel'] as const) {
-      const anchor = anchors.regions[key];
-      if (!anchor || !anchor.asOf || date < anchor.asOf) continue;
-      const theater = byTheater[key];
-      if (anchor.killed > theater.killed) {
-        totalKilled += anchor.killed - theater.killed;
-        theater.killed = anchor.killed;
-      }
-      anchoredTheaters.add(key);
-    }
-  }
-
-  const documentedKilled = (
-    Object.values(byTheater) as {
-      killed: number;
-    }[]
-  ).reduce((sum, t) => sum + t.killed, 0);
-
-  return {
-    totalKilled,
-    documentedKilled,
-    estimatedKilled,
-    anchoredTheaters: [...anchoredTheaters],
-    totalInjured,
-    totalDisplaced,
-    totalKilledAdjusted,
-    totalChildren,
-    byParty,
-    byTheater
-  };
+  return computeCasualtyLedger(
+    eventsWithTelemetry,
+    anchors,
+    date,
+    FACILITY_COUNTRY
+  );
 }
 
 export function getVisibleFacilityIds(

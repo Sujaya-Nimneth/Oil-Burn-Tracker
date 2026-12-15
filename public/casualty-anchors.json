@@ -1,21 +1,1646 @@
 {
+  "schemaVersion": 2,
   "generatedAt": "2026-12-13T18:35:18.958147+00:00",
   "regions": {
     "gaza": {
-      "killed": 72835,
-      "asOf": "2025-06-15"
+      "killed": 60328,
+      "asOf": "2025-06-15",
+      "sourceType": "moh_list",
+      "undatedCount": 12507,
+      "totalRegistryRecords": 72835,
+      "observations": [
+        {
+          "date": "2023-10-24",
+          "killed": 12264,
+          "sourceType": "moh_list"
+        },
+        {
+          "date": "2024-01-05",
+          "killed": 17711,
+          "sourceType": "moh_list"
+        },
+        {
+          "date": "2024-03-29",
+          "killed": 19681,
+          "sourceType": "moh_list"
+        },
+        {
+          "date": "2024-04-30",
+          "killed": 26305,
+          "sourceType": "moh_list"
+        },
+        {
+          "date": "2024-06-30",
+          "killed": 31947,
+          "sourceType": "moh_list"
+        },
+        {
+          "date": "2024-08-31",
+          "killed": 50355,
+          "sourceType": "moh_list"
+        },
+        {
+          "date": "2024-10-07",
+          "killed": 55416,
+          "sourceType": "moh_list"
+        },
+        {
+          "date": "2025-03-23",
+          "killed": 58563,
+          "sourceType": "moh_list"
+        },
+        {
+          "date": "2025-06-15",
+          "killed": 60328,
+          "sourceType": "moh_list"
+        }
+      ]
     },
     "west_bank": {
       "killed": 1134,
-      "asOf": "2026-11-30"
+      "asOf": "2026-11-30",
+      "sourceType": "verified",
+      "observations": [
+        {
+          "date": "2023-10-07",
+          "killed": 6,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-08",
+          "killed": 14,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-09",
+          "killed": 18,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-10",
+          "killed": 23,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-11",
+          "killed": 29,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-12",
+          "killed": 36,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-13",
+          "killed": 53,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-14",
+          "killed": 56,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-15",
+          "killed": 58,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-16",
+          "killed": 60,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-17",
+          "killed": 63,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-18",
+          "killed": 67,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-19",
+          "killed": 82,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-20",
+          "killed": 84,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-21",
+          "killed": 86,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-22",
+          "killed": 94,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-23",
+          "killed": 96,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-24",
+          "killed": 97,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-25",
+          "killed": 103,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-26",
+          "killed": 105,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-27",
+          "killed": 109,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-28",
+          "killed": 110,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-29",
+          "killed": 115,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-30",
+          "killed": 122,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-10-31",
+          "killed": 125,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-01",
+          "killed": 129,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-02",
+          "killed": 138,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-03",
+          "killed": 145,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-04",
+          "killed": 146,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-05",
+          "killed": 151,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-06",
+          "killed": 158,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-07",
+          "killed": 160,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-08",
+          "killed": 161,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-09",
+          "killed": 179,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-10",
+          "killed": 180,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-11",
+          "killed": 182,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-12",
+          "killed": 183,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-13",
+          "killed": 191,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-14",
+          "killed": 193,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-16",
+          "killed": 199,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-17",
+          "killed": 201,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-18",
+          "killed": 207,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-19",
+          "killed": 209,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-20",
+          "killed": 211,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-21",
+          "killed": 218,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-22",
+          "killed": 221,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-23",
+          "killed": 223,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-24",
+          "killed": 225,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-25",
+          "killed": 232,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-26",
+          "killed": 233,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-28",
+          "killed": 240,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-11-30",
+          "killed": 242,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-02",
+          "killed": 245,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-03",
+          "killed": 246,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-04",
+          "killed": 251,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-05",
+          "killed": 252,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-06",
+          "killed": 257,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-07",
+          "killed": 258,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-08",
+          "killed": 264,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-09",
+          "killed": 267,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-12",
+          "killed": 278,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-15",
+          "killed": 279,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-16",
+          "killed": 287,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-17",
+          "killed": 288,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-18",
+          "killed": 292,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-20",
+          "killed": 294,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-26",
+          "killed": 296,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-27",
+          "killed": 303,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-28",
+          "killed": 307,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-29",
+          "killed": 309,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2023-12-30",
+          "killed": 310,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-02",
+          "killed": 314,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-04",
+          "killed": 315,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-05",
+          "killed": 316,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-06",
+          "killed": 323,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-07",
+          "killed": 327,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-08",
+          "killed": 330,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-09",
+          "killed": 331,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-10",
+          "killed": 332,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-11",
+          "killed": 333,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-12",
+          "killed": 337,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-14",
+          "killed": 342,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-15",
+          "killed": 345,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-17",
+          "killed": 358,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-19",
+          "killed": 359,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-22",
+          "killed": 360,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-23",
+          "killed": 361,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-25",
+          "killed": 362,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-26",
+          "killed": 363,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-28",
+          "killed": 365,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-29",
+          "killed": 370,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-01-30",
+          "killed": 373,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-05",
+          "killed": 374,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-06",
+          "killed": 375,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-07",
+          "killed": 378,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-08",
+          "killed": 380,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-09",
+          "killed": 381,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-10",
+          "killed": 382,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-11",
+          "killed": 383,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-12",
+          "killed": 384,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-13",
+          "killed": 385,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-14",
+          "killed": 386,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-18",
+          "killed": 389,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-20",
+          "killed": 390,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-21",
+          "killed": 391,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-22",
+          "killed": 395,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-26",
+          "killed": 398,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-27",
+          "killed": 400,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-02-29",
+          "killed": 405,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-02",
+          "killed": 407,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-04",
+          "killed": 409,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-05",
+          "killed": 411,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-06",
+          "killed": 412,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-08",
+          "killed": 413,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-11",
+          "killed": 415,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-12",
+          "killed": 418,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-13",
+          "killed": 421,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-15",
+          "killed": 422,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-16",
+          "killed": 423,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-19",
+          "killed": 425,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-20",
+          "killed": 432,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-21",
+          "killed": 436,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-22",
+          "killed": 438,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-27",
+          "killed": 442,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-03-30",
+          "killed": 443,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-02",
+          "killed": 444,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-04",
+          "killed": 445,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-05",
+          "killed": 446,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-08",
+          "killed": 447,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-12",
+          "killed": 450,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-13",
+          "killed": 451,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-15",
+          "killed": 454,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-18",
+          "killed": 468,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-20",
+          "killed": 469,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-21",
+          "killed": 472,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-23",
+          "killed": 473,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-24",
+          "killed": 474,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-25",
+          "killed": 475,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-04-27",
+          "killed": 477,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-01",
+          "killed": 481,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-06",
+          "killed": 482,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-08",
+          "killed": 483,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-12",
+          "killed": 484,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-15",
+          "killed": 488,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-16",
+          "killed": 489,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-17",
+          "killed": 492,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-19",
+          "killed": 493,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-21",
+          "killed": 505,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-26",
+          "killed": 506,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-05-30",
+          "killed": 507,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-02",
+          "killed": 509,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-03",
+          "killed": 512,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-06",
+          "killed": 516,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-07",
+          "killed": 522,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-08",
+          "killed": 523,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-10",
+          "killed": 529,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-11",
+          "killed": 535,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-13",
+          "killed": 538,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-15",
+          "killed": 539,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-18",
+          "killed": 540,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-20",
+          "killed": 541,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-21",
+          "killed": 543,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-22",
+          "killed": 544,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-06-30",
+          "killed": 545,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-01",
+          "killed": 547,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-02",
+          "killed": 551,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-03",
+          "killed": 552,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-05",
+          "killed": 559,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-06",
+          "killed": 561,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-07",
+          "killed": 562,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-09",
+          "killed": 563,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-11",
+          "killed": 564,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-12",
+          "killed": 565,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-14",
+          "killed": 566,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-16",
+          "killed": 567,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-19",
+          "killed": 569,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-22",
+          "killed": 574,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-23",
+          "killed": 578,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-24",
+          "killed": 580,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-27",
+          "killed": 582,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-07-30",
+          "killed": 584,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-02",
+          "killed": 585,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-03",
+          "killed": 594,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-04",
+          "killed": 595,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-05",
+          "killed": 604,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-06",
+          "killed": 608,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-07",
+          "killed": 609,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-11",
+          "killed": 611,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-12",
+          "killed": 612,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-13",
+          "killed": 614,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-14",
+          "killed": 619,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-15",
+          "killed": 622,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-17",
+          "killed": 624,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-19",
+          "killed": 625,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-20",
+          "killed": 626,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-21",
+          "killed": 627,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-22",
+          "killed": 630,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-25",
+          "killed": 634,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-26",
+          "killed": 641,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-28",
+          "killed": 657,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-29",
+          "killed": 660,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-08-30",
+          "killed": 665,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-01",
+          "killed": 669,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-02",
+          "killed": 671,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-03",
+          "killed": 674,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-05",
+          "killed": 680,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-06",
+          "killed": 681,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-10",
+          "killed": 683,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-11",
+          "killed": 691,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-12",
+          "killed": 692,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-16",
+          "killed": 694,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-17",
+          "killed": 695,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-18",
+          "killed": 697,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-19",
+          "killed": 704,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-20",
+          "killed": 705,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-24",
+          "killed": 706,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-25",
+          "killed": 707,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-09-26",
+          "killed": 708,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-10-01",
+          "killed": 710,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-10-03",
+          "killed": 729,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-10-05",
+          "killed": 730,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-10-07",
+          "killed": 731,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-10-09",
+          "killed": 736,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-10-10",
+          "killed": 738,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-10-14",
+          "killed": 740,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-11-03",
+          "killed": 741,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-11-06",
+          "killed": 742,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-11-13",
+          "killed": 744,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-11-14",
+          "killed": 754,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-11-18",
+          "killed": 758,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-11-25",
+          "killed": 767,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-12-02",
+          "killed": 772,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-12-09",
+          "killed": 780,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-12-16",
+          "killed": 784,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-12-23",
+          "killed": 794,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2024-12-30",
+          "killed": 805,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-01-06",
+          "killed": 808,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-01-13",
+          "killed": 814,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-01-20",
+          "killed": 827,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-01-27",
+          "killed": 847,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-02-03",
+          "killed": 870,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-02-10",
+          "killed": 875,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-02-17",
+          "killed": 881,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-02-24",
+          "killed": 886,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-03-03",
+          "killed": 889,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-03-10",
+          "killed": 893,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-03-17",
+          "killed": 898,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-03-24",
+          "killed": 900,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-04-07",
+          "killed": 909,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-04-14",
+          "killed": 911,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-04-21",
+          "killed": 917,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-04-28",
+          "killed": 920,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-05-05",
+          "killed": 923,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-05-12",
+          "killed": 927,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-05-19",
+          "killed": 935,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-06-02",
+          "killed": 939,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-06-16",
+          "killed": 944,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-06-23",
+          "killed": 946,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-06-30",
+          "killed": 951,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-07-07",
+          "killed": 956,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-07-14",
+          "killed": 963,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-07-21",
+          "killed": 966,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-07-28",
+          "killed": 975,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-08-04",
+          "killed": 977,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-08-11",
+          "killed": 978,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-08-18",
+          "killed": 980,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-08-28",
+          "killed": 981,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-09-08",
+          "killed": 987,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-09-15",
+          "killed": 989,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-09-22",
+          "killed": 991,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-09-29",
+          "killed": 995,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-10-06",
+          "killed": 997,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-10-13",
+          "killed": 999,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-10-20",
+          "killed": 1002,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-10-27",
+          "killed": 1004,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-11-03",
+          "killed": 1010,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-11-10",
+          "killed": 1014,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-11-17",
+          "killed": 1018,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-11-24",
+          "killed": 1026,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-12-01",
+          "killed": 1030,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-12-08",
+          "killed": 1036,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2025-12-22",
+          "killed": 1042,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-01-05",
+          "killed": 1045,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-01-19",
+          "killed": 1047,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-02-02",
+          "killed": 1050,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-02-16",
+          "killed": 1053,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-03-16",
+          "killed": 1061,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-03-30",
+          "killed": 1068,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-04-13",
+          "killed": 1071,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-04-20",
+          "killed": 1073,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-04-27",
+          "killed": 1076,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-05-04",
+          "killed": 1079,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-05-11",
+          "killed": 1081,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-05-18",
+          "killed": 1086,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-06-01",
+          "killed": 1089,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-06-08",
+          "killed": 1091,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-06-22",
+          "killed": 1093,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-06-29",
+          "killed": 1097,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-07-06",
+          "killed": 1099,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-07-13",
+          "killed": 1100,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-07-20",
+          "killed": 1103,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-07-27",
+          "killed": 1111,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-08-24",
+          "killed": 1117,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-08-31",
+          "killed": 1120,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-09-07",
+          "killed": 1126,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-09-28",
+          "killed": 1127,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-10-12",
+          "killed": 1132,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-11-16",
+          "killed": 1133,
+          "sourceType": "verified"
+        },
+        {
+          "date": "2026-11-30",
+          "killed": 1134,
+          "sourceType": "verified"
+        }
+      ]
     },
     "lebanon": {
       "killed": 4047,
-      "asOf": "2025-12-30"
+      "asOf": "2025-12-31",
+      "sourceType": "official",
+      "observations": [
+        {
+          "date": "2024-11-27",
+          "killed": 3961,
+          "sourceType": "official"
+        },
+        {
+          "date": "2025-12-31",
+          "killed": 4047,
+          "sourceType": "official"
+        }
+      ]
     },
     "israel": {
       "killed": 1539,
-      "asOf": "2025-12-16"
+      "asOf": "2025-12-16",
+      "sourceType": "official",
+      "observations": [
+        {
+          "date": "2023-10-07",
+          "killed": 1139,
+          "sourceType": "official"
+        },
+        {
+          "date": "2025-12-16",
+          "killed": 1539,
+          "sourceType": "official"
+        }
+      ]
     }
   },
   "sources": {
