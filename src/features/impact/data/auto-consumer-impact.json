@@ -714,22 +714,8 @@
     "source": "[OBT phase-calibrated trend model]"
   },
   {
-    "date": "2026-11-30",
-    "oilPriceBbl": 92,
-    "gasPriceGallon": 3.59,
-    "groceryInflationPct": 5.2,
-    "monthlyGroceryExtra": 52,
-    "natGasMMBtu": 4.8,
-    "monthlyUtilityExtra": 32,
-    "shippingSurchargePct": 37,
-    "deliveryDelayDays": 10,
-    "totalMonthlyExtra": 106,
-    "headline": "Oil ~$92/bbl, gas ~$3.59/gal — Sustained maritime war-risk premium & regional attrition.",
-    "source": "[OBT phase-calibrated trend model]"
-  },
-  {
     "date": "2026-12-01",
-    "oilPriceBbl": 92,
+    "oilPriceBbl": 93,
     "gasPriceGallon": 3.62,
     "groceryInflationPct": 5.2,
     "monthlyGroceryExtra": 52,
@@ -738,12 +724,12 @@
     "shippingSurchargePct": 38,
     "deliveryDelayDays": 10,
     "totalMonthlyExtra": 107,
-    "headline": "Oil ~$92/bbl, gas ~$3.62/gal — Sustained maritime war-risk premium & regional attrition.",
+    "headline": "Oil ~$93/bbl, gas ~$3.62/gal — Sustained maritime war-risk premium & regional attrition.",
     "source": "[OBT phase-calibrated trend model]"
   },
   {
     "date": "2026-12-02",
-    "oilPriceBbl": 93,
+    "oilPriceBbl": 94,
     "gasPriceGallon": 3.65,
     "groceryInflationPct": 5.2,
     "monthlyGroceryExtra": 52,
@@ -752,12 +738,12 @@
     "shippingSurchargePct": 39,
     "deliveryDelayDays": 10,
     "totalMonthlyExtra": 110,
-    "headline": "Oil ~$93/bbl, gas ~$3.65/gal — Sustained maritime war-risk premium & regional attrition.",
+    "headline": "Oil ~$94/bbl, gas ~$3.65/gal — Sustained maritime war-risk premium & regional attrition.",
     "source": "[OBT phase-calibrated trend model]"
   },
   {
     "date": "2026-12-03",
-    "oilPriceBbl": 94,
+    "oilPriceBbl": 95,
     "gasPriceGallon": 3.67,
     "groceryInflationPct": 5.2,
     "monthlyGroceryExtra": 52,
@@ -766,7 +752,7 @@
     "shippingSurchargePct": 40,
     "deliveryDelayDays": 10,
     "totalMonthlyExtra": 112,
-    "headline": "Oil ~$94/bbl, gas ~$3.67/gal — Sustained maritime war-risk premium & regional attrition.",
+    "headline": "Oil ~$95/bbl, gas ~$3.67/gal — Sustained maritime war-risk premium & regional attrition.",
     "source": "[OBT phase-calibrated trend model]"
   },
   {
@@ -775,11 +761,11 @@
     "gasPriceGallon": 3.68,
     "groceryInflationPct": 5.2,
     "monthlyGroceryExtra": 52,
-    "natGasMMBtu": 4.9,
-    "monthlyUtilityExtra": 34,
+    "natGasMMBtu": 5,
+    "monthlyUtilityExtra": 35,
     "shippingSurchargePct": 40,
     "deliveryDelayDays": 10,
-    "totalMonthlyExtra": 111,
+    "totalMonthlyExtra": 112,
     "headline": "Oil ~$94/bbl, gas ~$3.68/gal — Sustained maritime war-risk premium & regional attrition.",
     "source": "[OBT phase-calibrated trend model]"
   },
@@ -921,6 +907,20 @@
     "deliveryDelayDays": 10,
     "totalMonthlyExtra": 94,
     "headline": "Oil ~$86/bbl, gas ~$3.56/gal — Sustained maritime war-risk premium & regional attrition.",
+    "source": "[OBT phase-calibrated trend model]"
+  },
+  {
+    "date": "2026-12-15",
+    "oilPriceBbl": 86,
+    "gasPriceGallon": 3.54,
+    "groceryInflationPct": 5.2,
+    "monthlyGroceryExtra": 52,
+    "natGasMMBtu": 4.2,
+    "monthlyUtilityExtra": 22,
+    "shippingSurchargePct": 39,
+    "deliveryDelayDays": 10,
+    "totalMonthlyExtra": 94,
+    "headline": "Oil ~$86/bbl, gas ~$3.54/gal — Sustained maritime war-risk premium & regional attrition.",
     "source": "Live market feed (Brent/Henry Hub) + OBT household impact model"
   }
 ]
