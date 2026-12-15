@@ -1,3 +1,8 @@
+import {
+  resolveCountry,
+  type AttributableEventLike
+} from '@/features/timeline/lib/theater-attribution';
+
 export type FacilityType =
   | 'refinery'
   | 'lng_terminal'
@@ -775,10 +780,8 @@ export function getSupplyDisruptionUpTo(
 // ═══ COUNTRY DAMAGE AGGREGATION ═══
 
 /** Minimal event shape to avoid circular import with conflict-events.ts */
-interface EventForCountry {
+interface EventForCountry extends AttributableEventLike {
   date: string;
-  lat?: number;
-  lng?: number;
   casualties?: {
     killed?: number;
     injured?: number;
@@ -805,29 +808,10 @@ export interface CountryDamageEntry {
   hasOilInfra: boolean;
 }
 
-/** Bounding boxes for countries without oil infrastructure */
-const COUNTRY_BBOXES: Record<
-  string,
-  { latMin: number; latMax: number; lngMin: number; lngMax: number }
-> = {
-  Lebanon: { latMin: 33.05, latMax: 34.8, lngMin: 34.8, lngMax: 36.8 },
-  Yemen: { latMin: 10, latMax: 20, lngMin: 42, lngMax: 46 }
-};
-
-/** Bounding boxes for countries WITH oil infrastructure (for event counting) */
-const OIL_COUNTRY_BBOXES: Record<
-  string,
-  { latMin: number; latMax: number; lngMin: number; lngMax: number }
-> = {
-  'Saudi Arabia': { latMin: 16, latMax: 32.2, lngMin: 34.5, lngMax: 56 },
-  Iran: { latMin: 25, latMax: 40, lngMin: 44, lngMax: 63.5 },
-  UAE: { latMin: 22.5, latMax: 26.2, lngMin: 51, lngMax: 56.5 },
-  Qatar: { latMin: 24.4, latMax: 26.3, lngMin: 50.7, lngMax: 52 },
-  Iraq: { latMin: 29, latMax: 37.5, lngMin: 38.8, lngMax: 48.5 },
-  Kuwait: { latMin: 28.5, latMax: 30.1, lngMin: 46.5, lngMax: 48.5 },
-  Bahrain: { latMin: 25.7, latMax: 26.4, lngMin: 50.3, lngMax: 50.9 },
-  Israel: { latMin: 29.5, latMax: 33.3, lngMin: 34.2, lngMax: 35.9 }
-};
+const NON_OIL_COUNTRIES = ['Lebanon', 'Yemen'] as const;
+const FACILITY_COUNTRY_MAP = new Map(
+  curatedFires.map((f) => [f.id, f.country])
+);
 
 function classifyDamage(
   facilitiesHit: number,
@@ -986,33 +970,34 @@ export function getInfrastructureDamageByCountry(
     countryFacilities[f.country].push(f);
   }
 
-  // Count events + casualties per country using bounding boxes
-  const allBBoxes = { ...OIL_COUNTRY_BBOXES, ...COUNTRY_BBOXES };
+  // Count events + casualties per country using shared reviewed attribution rules
   const countryEvents: Record<
     string,
     { events: number; killed: number; injured: number; displaced: number }
   > = {};
-  for (const country of Object.keys(allBBoxes)) {
-    countryEvents[country] = { events: 0, killed: 0, injured: 0, displaced: 0 };
-  }
 
   for (const ev of events) {
-    if (!ev.lat || !ev.lng) continue;
-    for (const [country, bbox] of Object.entries(allBBoxes)) {
-      if (
-        ev.lat >= bbox.latMin &&
-        ev.lat < bbox.latMax &&
-        ev.lng >= bbox.lngMin &&
-        ev.lng < bbox.lngMax
-      ) {
-        countryEvents[country].events++;
-        if (ev.casualties) {
-          countryEvents[country].killed += ev.casualties.killed || 0;
-          countryEvents[country].injured += ev.casualties.injured || 0;
-          countryEvents[country].displaced += ev.casualties.displaced || 0;
-        }
-        break; // each event to one country only
-      }
+    const country = resolveCountry(ev, FACILITY_COUNTRY_MAP);
+    if (!country) continue;
+    if (
+      !countryFacilities[country] &&
+      !NON_OIL_COUNTRIES.includes(country as (typeof NON_OIL_COUNTRIES)[number])
+    ) {
+      continue;
+    }
+    if (!countryEvents[country]) {
+      countryEvents[country] = {
+        events: 0,
+        killed: 0,
+        injured: 0,
+        displaced: 0
+      };
+    }
+    countryEvents[country].events++;
+    if (ev.casualties) {
+      countryEvents[country].killed += ev.casualties.killed || 0;
+      countryEvents[country].injured += ev.casualties.injured || 0;
+      countryEvents[country].displaced += ev.casualties.displaced || 0;
     }
   }
 
@@ -1072,7 +1057,7 @@ export function getInfrastructureDamageByCountry(
   }
 
   // Add non-oil countries (Lebanon, Yemen) if they have events
-  for (const country of Object.keys(COUNTRY_BBOXES)) {
+  for (const country of NON_OIL_COUNTRIES) {
     if (countryFacilities[country]) continue; // already handled
     const ce = countryEvents[country];
     if (!ce || ce.events === 0) continue;
