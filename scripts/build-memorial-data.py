@@ -325,7 +325,8 @@ def validate_record_counts(gaza_count, west_bank_count, total_count, existing_co
 def validate_output_batch(memorial_output, anchors_output, existing_count=None):
     if memorial_output.get('schemaVersion') != 2 or anchors_output.get('schemaVersion') != 2:
         raise RuntimeError('Schema version must be 2 across memorial and anchors outputs')
-    if memorial_output.get('datasetVersion') != anchors_output.get('datasetVersion'):
+    version = memorial_output.get('datasetVersion')
+    if not isinstance(version, str) or not version.strip() or version != anchors_output.get('datasetVersion'):
         raise RuntimeError('Dataset version mismatch between memorial-data and casualty-anchors')
 
     records = memorial_output.get('individualRecords', [])

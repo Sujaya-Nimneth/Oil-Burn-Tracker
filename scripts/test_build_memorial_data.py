@@ -1,6 +1,7 @@
 import importlib.util
 import json
 import os
+import subprocess
 import tempfile
 import unittest
 from datetime import datetime, timezone
@@ -12,6 +13,12 @@ _spec.loader.exec_module(builder)
 
 
 class TestBuildMemorialData(unittest.TestCase):
+    def test_rejects_matching_empty_versions(self):
+        for version in (None, '', '  ', 1):
+            batch = {'schemaVersion': 2, 'datasetVersion': version}
+            with self.assertRaisesRegex(RuntimeError, 'version mismatch'):
+                builder.validate_output_batch(batch, batch)
+
     def test_opaque_id_is_stable_across_earlier_insertions(self):
         csv_a = "id,age,sex,update\nabc-1,24,f,2\nabc-2,30,m,3\n"
         csv_b = "id,age,sex,update\nnew-0,5,f,1\nabc-1,24,f,2\nabc-2,30,m,3\n"
@@ -103,6 +110,15 @@ class TestBuildMemorialData(unittest.TestCase):
             self.assertEqual(anchors['regions']['gaza']['killed'], 1)
             self.assertEqual(anchors['regions']['gaza']['undatedCount'], 1)
             self.assertEqual(anchors['regions']['west_bank']['killed'], 508)
+
+            # Exercise the same Node validator that gates weekly publication.
+            with tempfile.TemporaryDirectory() as tmp:
+                public = os.path.join(tmp, 'public')
+                os.mkdir(public)
+                builder.write_batch_atomic(memorial, anchors, os.path.join(public, 'memorial-data.json'),
+                                           os.path.join(public, 'casualty-anchors.json'))
+                subprocess.run(['node', os.path.join(os.path.dirname(__file__), 'validate-datasets.js'),
+                                '--memorial-only', '--root', tmp], check=True)
 
             # Atomic publish failure leaves prior files intact
             with tempfile.TemporaryDirectory() as tmp:

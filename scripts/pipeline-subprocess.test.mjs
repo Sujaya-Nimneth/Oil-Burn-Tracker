@@ -22,6 +22,7 @@ function createSandbox() {
 
   for (const rel of [
     'scripts/lib/io-utils.cjs',
+    'scripts/lib/daily-counts.cjs',
     'scripts/daily-stats-update.js',
     'scripts/fetch-firms-snapshot.js',
     'scripts/headline-monitor.js',
@@ -34,13 +35,24 @@ function createSandbox() {
 }
 
 function seedMinimalValidDatasets(dir) {
+  const day = { total: 1, severe: 1, byCategory: { escalation: 1 } };
+  fs.writeFileSync(
+    path.join(dir, 'public', 'auto-events-daily-counts.json'),
+    JSON.stringify({
+      schemaVersion: 1,
+      countsByDate: { '2025-01-01': day, '2026-10-01': day }
+    })
+  );
   fs.writeFileSync(
     path.join(dir, 'public', 'memorial-data.json'),
     JSON.stringify({
       schemaVersion: 2,
       datasetVersion: 'v-test',
       sources: { gaza: 'test' },
-      individualRecords: [{ id: 'gaza:abc123def456', r: 0 }],
+      individualRecords: [
+        ['gaza:abc123def456', 24, 1, 0, '', ''],
+        ['', -1, -1, 0, '', '']
+      ],
       aggregates: []
     })
   );
@@ -393,4 +405,59 @@ describe('pipeline subprocess failure & validation behavior', () => {
     expect(mismatchRes.status).toBe(1);
     expect(mismatchRes.stderr).toContain('datasetVersion mismatch');
   });
+});
+
+it.each([
+  [
+    'auto-events-daily-counts',
+    (d) => {
+      delete d.countsByDate['2025-01-01'];
+    }
+  ],
+  [
+    'auto-events-daily-counts',
+    (d) => {
+      d.countsByDate['2025-01-01'].total++;
+    }
+  ],
+  [
+    'auto-events-daily-counts',
+    (d) => {
+      d.countsByDate['2025-01-01'].byCategory = { other: 1 };
+    }
+  ],
+  [
+    'memorial-data',
+    (d) => {
+      delete d.datasetVersion;
+    }
+  ],
+  [
+    'casualty-anchors',
+    (d) => {
+      delete d.datasetVersion;
+    }
+  ],
+  [
+    'memorial-data',
+    (d) => {
+      d.individualRecords.push(d.individualRecords[0]);
+    }
+  ]
+])('rejects inconsistent %s batches (%#)', (name, mutate) => {
+  const dir = createSandbox();
+  seedMinimalValidDatasets(dir);
+  const file = path.join(dir, 'public', name + '.json');
+  const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+  mutate(data);
+  fs.writeFileSync(file, JSON.stringify(data));
+  const result = spawnSync(
+    process.execPath,
+    ['scripts/validate-datasets.js', '--root', dir],
+    { cwd: REPO_ROOT, encoding: 'utf8' }
+  );
+  expect(result.status).toBe(1);
+  expect(result.stderr).toMatch(
+    /index differs|datasetVersion mismatch|duplicate record id/
+  );
 });

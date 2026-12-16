@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 'use strict';
 
+const { isDeepStrictEqual } = require('node:util');
+const { buildDailyEventCounts } = require('./lib/daily-counts.cjs');
 const fs = require('fs');
 const path = require('path');
 const { readJsonStrict } = require('./lib/io-utils.cjs');
@@ -43,42 +45,46 @@ function validateMemorialAndAnchors(root, errors) {
       )
   });
 
-  const rows = Array.isArray(memorial.individualRecords)
-    ? memorial.individualRecords
-    : memorial.records;
+  // The checked-in v1 records can coexist with a v2 anchor sidecar.
+  const v2 =
+    memorial.schemaVersion === 2 || Array.isArray(memorial.individualRecords);
+  const rows = v2 ? memorial.individualRecords : memorial.records;
   if (!Array.isArray(rows) || rows.length === 0) {
-    errors.push(
-      'memorial-data.json: expected non-empty individualRecords or records array'
-    );
-  } else if (memorial.schemaVersion >= 2) {
-    if (!Array.isArray(memorial.aggregates)) {
-      errors.push('memorial-data.json: v2 schema requires aggregates array');
+    errors.push('memorial-data.json: expected non-empty records');
+  } else if (v2) {
+    if (
+      memorial.schemaVersion !== 2 ||
+      anchors.schemaVersion !== 2 ||
+      !Array.isArray(memorial.aggregates)
+    ) {
+      errors.push('Expected v2 memorial and anchors with regional aggregates');
+    }
+    if (
+      typeof memorial.datasetVersion !== 'string' ||
+      !memorial.datasetVersion.trim() ||
+      memorial.datasetVersion !== anchors.datasetVersion
+    ) {
+      errors.push('datasetVersion mismatch or missing version in v2 batch');
     }
     const seenIds = new Set();
-    for (let i = 0; i < rows.length; i++) {
-      const rec = rows[i];
-      if (!rec || typeof rec.id !== 'string' || !rec.id) {
-        errors.push(
-          `memorial-data.json: individualRecords[${i}] missing string id`
-        );
+    for (const [i, row] of rows.entries()) {
+      // The Python builder leaves the ID empty when the source has no stable ID.
+      if (
+        !Array.isArray(row) ||
+        row.length !== 6 ||
+        typeof row[0] !== 'string' ||
+        (row[0] && !/^[a-z_]+:[0-9a-f]{12}$/.test(row[0]))
+      ) {
+        errors.push(`memorial-data.json: invalid individualRecords[${i}]`);
         break;
       }
-      if (seenIds.has(rec.id)) {
-        errors.push(`memorial-data.json: duplicate record id '${rec.id}'`);
+      if (!row[0]) continue;
+      if (seenIds.has(row[0])) {
+        errors.push(`memorial-data.json: duplicate record id '${row[0]}'`);
         break;
       }
-      seenIds.add(rec.id);
+      seenIds.add(row[0]);
     }
-  }
-
-  if (
-    memorial.datasetVersion &&
-    anchors.datasetVersion &&
-    memorial.datasetVersion !== anchors.datasetVersion
-  ) {
-    errors.push(
-      `datasetVersion mismatch: memorial (${memorial.datasetVersion}) !== anchors (${anchors.datasetVersion})`
-    );
   }
 
   for (const key of ['gaza', 'west_bank', 'lebanon', 'israel']) {
@@ -398,32 +404,17 @@ function validateAllDatasets({
     'public',
     'auto-events-daily-counts.json'
   );
-  if (fs.existsSync(dailyCountsPath)) {
-    const counts = readJsonStrict(dailyCountsPath, {
-      assertShape: (d) =>
-        Boolean(
-          d &&
-          d.schemaVersion === 1 &&
-          d.countsByDate &&
-          typeof d.countsByDate === 'object'
-        )
-    });
-    for (const [dateKey, entry] of Object.entries(counts.countsByDate)) {
-      if (
-        !isIsoDate(dateKey) ||
-        !entry ||
-        !isFiniteNumber(entry.total) ||
-        !isFiniteNumber(entry.severe) ||
-        entry.total < 0 ||
-        entry.severe < 0 ||
-        entry.severe > entry.total
-      ) {
-        errors.push(
-          `auto-events-daily-counts.json: invalid entry for '${dateKey}'`
-        );
-        break;
-      }
-    }
+  const counts = readJsonStrict(dailyCountsPath);
+  if (
+    counts?.schemaVersion !== 1 ||
+    !isDeepStrictEqual(
+      counts.countsByDate,
+      buildDailyEventCounts(hot, archive).countsByDate
+    )
+  ) {
+    errors.push(
+      'auto-events-daily-counts.json: index differs from published events'
+    );
   }
 
   const marketInputsPath = path.join(
