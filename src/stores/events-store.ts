@@ -20,7 +20,7 @@ export type CoreDatasetKey =
   'autoEvents' | 'dailyStats' | 'casualtyAnchors' | 'dailyCounts';
 export type DatasetKey = CoreDatasetKey | 'archive';
 
-export interface DailyEventCountEntry {
+interface DailyEventCountEntry {
   total: number;
   severe: number;
   byCategory?: Record<string, number>;
@@ -50,7 +50,7 @@ const DATASET_LABELS: Record<DatasetKey, string> = {
   dailyCounts: 'Daily event counts index'
 };
 
-export const DEFAULT_CORE_DATASETS: readonly CoreDatasetKey[] = [
+const DEFAULT_CORE_DATASETS: readonly CoreDatasetKey[] = [
   'autoEvents',
   'dailyStats',
   'casualtyAnchors',
@@ -79,7 +79,7 @@ function createInitialDatasets(): Record<DatasetKey, DatasetLoadState> {
 
 const VALID_ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
-export function isValidConflictEvent(raw: unknown): raw is ConflictEvent {
+function isValidConflictEvent(raw: unknown): raw is ConflictEvent {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return false;
   const r = raw as Record<string, unknown>;
   return (
@@ -94,7 +94,7 @@ export function isValidConflictEvent(raw: unknown): raw is ConflictEvent {
   );
 }
 
-export function isValidCasualtyAnchors(raw: unknown): raw is CasualtyAnchors {
+function isValidCasualtyAnchors(raw: unknown): raw is CasualtyAnchors {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return false;
   const r = raw as Record<string, unknown>;
   if (!r.regions || typeof r.regions !== 'object' || Array.isArray(r.regions)) {
@@ -117,9 +117,7 @@ export function isValidCasualtyAnchors(raw: unknown): raw is CasualtyAnchors {
   return true;
 }
 
-export function isValidDailyCountsIndex(
-  raw: unknown
-): raw is DailyEventCountsIndex {
+function isValidDailyCountsIndex(raw: unknown): raw is DailyEventCountsIndex {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return false;
   const r = raw as Record<string, unknown>;
   if (

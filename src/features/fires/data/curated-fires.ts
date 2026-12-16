@@ -515,7 +515,7 @@ export const curatedFires: CuratedFire[] = [
 
 // ═══ CATASTROPHE THRESHOLDS ═══
 // Derived from IEA emergency response triggers and historical precedent
-export const CATASTROPHE_THRESHOLDS = {
+const CATASTROPHE_THRESHOLDS = {
   mild: {
     pctGlobal: 2,
     label: '2%+ Global Supply Affected',
@@ -541,51 +541,13 @@ export const CATASTROPHE_THRESHOLDS = {
   }
 };
 
-export function getCurrentDisruptionLevel() {
-  const affectedPct = curatedFires
-    .filter((f) => f.status === 'active_fire' || f.status === 'damaged')
-    .reduce((sum, f) => sum + f.percentGlobalCapacity, 0);
-
-  if (affectedPct >= CATASTROPHE_THRESHOLDS.catastrophe.pctGlobal)
-    return {
-      level: 'catastrophe' as const,
-      ...CATASTROPHE_THRESHOLDS.catastrophe,
-      affectedPct
-    };
-  if (affectedPct >= CATASTROPHE_THRESHOLDS.crisis.pctGlobal)
-    return {
-      level: 'crisis' as const,
-      ...CATASTROPHE_THRESHOLDS.crisis,
-      affectedPct
-    };
-  if (affectedPct >= CATASTROPHE_THRESHOLDS.severe.pctGlobal)
-    return {
-      level: 'severe' as const,
-      ...CATASTROPHE_THRESHOLDS.severe,
-      affectedPct
-    };
-  if (affectedPct >= CATASTROPHE_THRESHOLDS.mild.pctGlobal)
-    return {
-      level: 'mild' as const,
-      ...CATASTROPHE_THRESHOLDS.mild,
-      affectedPct
-    };
-  return {
-    level: 'normal' as const,
-    pctGlobal: 0,
-    label: 'Below 2% Global Supply Affected',
-    description: 'No significant supply disruption.',
-    affectedPct
-  };
-}
-
 /**
  * Supply disruption synced to timeline — uses visible facility IDs from conflict events.
  * Separates production facilities from chokepoints (transit routes).
  * Global oil production baseline: ~100M BPD (IEA 2025).
  */
 const GLOBAL_OIL_BPD = 100_000_000;
-export const CHOKEPOINT_IDS = new Set(['strait-of-hormuz', 'bab-el-mandeb']);
+const CHOKEPOINT_IDS = new Set(['strait-of-hormuz', 'bab-el-mandeb']);
 
 export function isChokepoint(facilityId: string): boolean {
   return CHOKEPOINT_IDS.has(facilityId);
@@ -710,7 +672,7 @@ function getChokepointBlockedPct(chokepointId: string, date: string): number {
   return latest;
 }
 
-export interface ChokepointDetail {
+interface ChokepointDetail {
   id: string;
   name: string;
   capacityBPD: number;
@@ -728,7 +690,7 @@ export interface FacilityImpactLike {
   mentionedIds?: ReadonlySet<string>;
 }
 
-export interface UnknownLossFacility {
+interface UnknownLossFacility {
   id: string;
   name: string;
   facilityType: FacilityType;
@@ -904,7 +866,6 @@ const FACILITY_COUNTRY_MAP = new Map(
 function classifyDamage(
   facilitiesHit: number,
   facilitiesTotal: number,
-  pctGlobal: number,
   worstStatus: FacilityStatus,
   events: number
 ): { classification: DamageClassification; severity: number } {
@@ -1076,7 +1037,6 @@ export function getInfrastructureDamageByCountry(
     const { classification, severity } = classifyDamage(
       hit.length,
       facilities.length,
-      pctGlobalOffline,
       worstStatus,
       ce.events
     );
@@ -1108,7 +1068,6 @@ export function getInfrastructureDamageByCountry(
     const ce = countryEvents[country];
     if (!ce || ce.events === 0) continue;
     const { classification, severity } = classifyDamage(
-      0,
       0,
       0,
       'operational',

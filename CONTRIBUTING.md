@@ -1,102 +1,36 @@
 # Contributing to OilBurnTracker
 
-Thanks for your interest. This project tracks conflict-affected energy infrastructure using public data.
+Use Node 22 (22.12 or later) and Python 3.12 to match CI. Run `npm ci` then `npm run dev`. See [Quick start](README.md#quick-start) for Pages Functions and credentials.
 
-## Quick Start
+## Local checks
 
-```bash
-git clone https://github.com/Sujaya-Nimneth/Oil-Burn-Tracker.git
-cd Oil-Burn-Tracker
-npm install
-cp .env.example .env.local
-# Add your FIRMS API key to .env.local (free: https://firms.modaps.eosdis.nasa.gov/api/area/)
-npm run dev
-```
+| Command                                      | Coverage                                                              |
+| -------------------------------------------- | --------------------------------------------------------------------- |
+| `npm run lint` and `npm run format:check`    | ESLint and Prettier                                                   |
+| `npm run typecheck` and `npm run check:dead` | Application, Functions and unused code                                |
+| `npm test` and `npm run test:python`         | Unit tests, pipeline failures and the Python-to-Node dataset contract |
+| `npm run validate:data`                      | Published datasets and cross-file consistency                         |
+| `npm run check:secrets`                      | Staged credential files and known token patterns                      |
+| `npm run build && npm run verify:worker`     | Static export and MapLibre worker                                     |
+| `npm run test:browser`                       | Offline Chromium tests against the latest export                      |
 
-## How to Contribute
+Install Chromium once with `npx playwright install chromium --only-shell`. Rebuild after UI changes. Use the npm build commands so the worker is copied before export. Husky checks staged credentials and formats on commit, then typechecks and builds on push.
 
-### 1. Add or Update Facility Data (Most Impactful)
+Keep each PR focused on one change. Include a regression test for fixes. Never commit credentials, even if the pattern checks pass.
 
-Edit `src/features/fires/data/curated-fires.ts`:
+## Editorial and design review
 
-```typescript
-{
-  id: 'facility-id',
-  name: 'Facility Name',
-  facilityType: 'refinery',           // refinery | lng_terminal | gas_field | oil_field | storage | port | pipeline
-  lat: 26.0000,
-  lng: 50.0000,
-  matchRadius: 5,                     // km — for matching satellite fire detections
-  country: 'Country',
-  capacityBPD: 500000,                // barrels per day (0 for gas-only)
-  storageMBBL: 10,                    // million barrels storage (optional)
-  gasCapacityBCFD: 1.5,              // billion cubic feet/day (optional)
-  lngMTPA: 50,                       // million tons/year LNG (optional)
-  status: 'damaged',                  // active_fire | damaged | monitoring | offline | operational
-  attackDate: '2026-03-15',           // ISO date (optional)
-  newsSourceUrl: 'https://...',       // REQUIRED for confirmed strikes
-  description: 'Brief factual description of what happened.',
-  percentGlobalCapacity: 0.5,         // % of global oil/gas this represents
-  threatLevel: 'high',                // critical | high | elevated | moderate | low
-  whyItMatters: 'Why this facility is strategically important.',
-  ifDestroyed: 'What happens to global supply if this goes offline.',
-  supplyChainRole: 'What flows through it and where it goes.'
-}
-```
+- Follow [CuratedFire](src/features/fires/data/curated-fires.ts). Verify confirmed incidents against major reporting outlets and capacity against public disclosures, EIA or IEA data. Write original, factual, neutral summaries. Explain strategic importance, supply-chain role and uncertainty.
+- Keep oil production, transit, storage and gas units separate. The oil baseline is about 100 million barrels per day. Distinguish possible disruption from confirmed outages and recovery. Cite research for emissions factors and fuel assumptions.
+- Follow the [accounting policy](README.md#casualty-accounting). Review ambiguous locations and corrections. Explain changes to historical totals. Label automatic headlines, model results, effective dates and editorial scenarios so readers can judge their limits.
+- Keep sourced personal accounts separate from registry counts. Preserve unknown details. Never invent identities or biographies. Only link submissions to reliable, stable identifiers. Leave ambiguous older submissions unassigned.
+- Use Tailwind and the existing shadcn components. Review mobile layouts, keyboard and screen-reader use, reduced motion, back navigation and visibility of source and uncertainty labels. Preserve list virtualization and request deduplication.
 
-**Rules for facility data:**
+## Dataset releases
 
-- Every confirmed strike MUST have a `newsSourceUrl` from a major outlet
-- Capacity figures should come from public corporate disclosures, EIA, or IEA data
-- Descriptions must be factual summaries, not copied article text
-- `percentGlobalCapacity` should be calculated against ~100M BPD global oil production
+Start from the latest target-branch snapshots. Standalone update scripts read the process environment and can rewrite tracked data. Run trial migrations in isolation and mock external submissions.
 
-### 2. Improve Strategic Analysis
-
-The `whyItMatters`, `ifDestroyed`, and `supplyChainRole` fields tell the real story. Better analysis from people with energy sector expertise makes the tool more valuable.
-
-### 3. Improve the Emissions Model
-
-`src/features/emissions/utils/emissions-model.ts` uses rough FRP-to-CO2 multipliers. If you have domain expertise:
-
-- Suggest better facility-type-specific conversion factors
-- Add fuel composition adjustments
-- Cite academic sources
-
-### 4. UI/UX Improvements
-
-- Mobile experience
-- Accessibility (screen readers, keyboard nav)
-- New visualizations (animated timeline, smoke plume modeling, etc.)
-
-## Code Guidelines
-
-- TypeScript strict mode
-- Tailwind CSS 4 + shadcn/ui components
-- Test that `npm run lint`, `npm run typecheck`, and `npm run build` pass before submitting (`pre-push` runs the last two for you; `pre-commit` auto-formats staged files with Prettier)
-- No API keys in commits
-- Keep PRs focused — one feature or fix per PR
-- Factual, neutral language in all user-facing text
-
-## Project Structure
-
-```
-src/
-├── app/                         # Next.js app router (static export)
-│   └── dashboard/               # App pages (overview, fires, timeline, impact, lost, about)
-├── features/
-│   ├── map/                     # Map component, hooks, popup builders, GeoJSON utils
-│   ├── fires/                   # Curated facility data, facility drawer, fire list
-│   ├── emissions/               # CO2 model, timeline chart
-│   ├── timeline/                # Conflict events, event feed, timeline scrubber
-│   ├── impact/                  # Consumer impact data
-│   ├── memorial/                # Lives-lost dataset + submission dialog
-│   └── stats/                   # Stats components
-├── stores/                      # Zustand state (fire-store.ts)
-└── components/                  # Shared UI (shadcn/ui)
-functions/api/                   # Cloudflare Pages Functions (FIRMS proxy, memorial submit)
-scripts/                         # Data pipeline (headline monitor, stats update, FIRMS snapshot)
-```
+Deploy a reader compatible with both formats first. Generate the versioned batch, validate it and compare historical dates before publishing related artifacts together. Review unexpected differences and retain the previous compatible batch for rollback. Keep unsupported personal details and simulated observations hidden during rollback.
 
 ## License
 

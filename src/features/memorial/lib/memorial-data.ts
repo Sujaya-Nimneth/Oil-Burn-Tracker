@@ -1,4 +1,4 @@
-export const MEMORIAL_REGION_NAMES = [
+const MEMORIAL_REGION_NAMES = [
   'Gaza',
   'West Bank',
   'Lebanon',
@@ -6,7 +6,7 @@ export const MEMORIAL_REGION_NAMES = [
   'Iran'
 ] as const;
 
-export interface RegistryObservationSummary {
+interface RegistryObservationSummary {
   date: string;
   killed: number;
   sourceType?: string;
@@ -22,7 +22,7 @@ export interface IndividualMemorialRecord {
   dateType: 'list_update' | '';
 }
 
-export interface RegionalAggregate {
+interface RegionalAggregate {
   region: string;
   regionIndex: number;
   killed: number;

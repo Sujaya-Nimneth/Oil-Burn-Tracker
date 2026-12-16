@@ -47,7 +47,7 @@ export const CATEGORY_ICONS: Record<Category, string> = {
   infant: '🍼'
 };
 
-export const livesLost: LifeLost[] = [
+const livesLost: LifeLost[] = [
   // ════════════════════════════════════════
   // HEALERS — 1,722+ healthcare workers killed in Gaza alone
   // ════════════════════════════════════════

@@ -4,6 +4,7 @@ import {
   sanitizeMarkdown,
   buildIssuePayload,
   corsHeaders,
+  onRequestOptions,
   onRequestPost,
   resetRateLimitsForTest
 } from './submit';
@@ -215,4 +216,24 @@ describe('corsHeaders & onRequestPost', () => {
     expect(sentBody.body).toContain('`gaza:fedcba987654`');
     expect(sentBody.body).toContain('`v2-2026-12-15-11223344`');
   });
+});
+
+it('answers browser preflight with POST permission and a restricted origin', async () => {
+  const request = new Request('https://example.org/api/memorial/submit', {
+    method: 'OPTIONS',
+    headers: { Origin: 'https://untrusted.invalid' }
+  });
+  const response = await onRequestOptions({ request } as Parameters<
+    typeof onRequestOptions
+  >[0]);
+  expect(response.status).toBe(204);
+  expect(response.headers.get('Access-Control-Allow-Origin')).toBe(
+    corsHeaders()['Access-Control-Allow-Origin']
+  );
+  expect(response.headers.get('Access-Control-Allow-Methods')).toContain(
+    'POST'
+  );
+  expect(response.headers.get('Access-Control-Allow-Headers')).toContain(
+    'Content-Type'
+  );
 });

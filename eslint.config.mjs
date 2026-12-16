@@ -16,6 +16,20 @@ const eslintConfig = [
   ...nextCoreWebVitals,
   ...nextTypescript,
   {
+    files: ['scripts/**/*.{js,cjs,mjs}'],
+    rules: {
+      '@typescript-eslint/no-unused-vars': [
+        'error',
+        {
+          args: 'all',
+          caughtErrors: 'all',
+          argsIgnorePattern: '^_',
+          caughtErrorsIgnorePattern: '^_'
+        }
+      ]
+    }
+  },
+  {
     files: ['**/*.{js,jsx,mjs,cjs,ts,tsx}'],
     rules: {
       // Matches the levels the project previously declared in .eslintrc.json

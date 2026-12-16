@@ -283,7 +283,6 @@ export default function FireMap() {
   // would seed the fires source with stale (empty) data when the fetch
   // resolves before the map finishes loading. The refs are written in an
   // effect (not during render) so the map callbacks always read fresh values.
-  const fireDataRef = useRef(fireData);
   const matchedFiresRef = useRef(matchedFires);
   const eventsRef = useRef(events);
   const layersRef = useRef(layers);
@@ -291,7 +290,6 @@ export default function FireMap() {
   const facilityStatsRef = useRef(facilityStats);
   useEffect(() => {
     isMutedRef.current = isMuted;
-    fireDataRef.current = fireData;
     matchedFiresRef.current = matchedFires;
     eventsRef.current = events;
     layersRef.current = layers;
@@ -299,15 +297,7 @@ export default function FireMap() {
     facilityStatsRef.current = facilityStats;
     // Fires layer or active fire count changed → start/stop pulse animation
     animSyncRef.current?.();
-  }, [
-    isMuted,
-    fireData,
-    matchedFires,
-    events,
-    layers,
-    timelineDate,
-    facilityStats
-  ]);
+  }, [isMuted, matchedFires, events, layers, timelineDate, facilityStats]);
 
   const initMap = useCallback(() => {
     if (!mapContainer.current || map.current) return;

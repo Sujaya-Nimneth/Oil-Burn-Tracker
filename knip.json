@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/knip/schema.json",
+  "includeEntryExports": true,
+  "ignoreIssues": {
+    "src/components/ui/**/*.tsx": ["exports"]
+  }
+}

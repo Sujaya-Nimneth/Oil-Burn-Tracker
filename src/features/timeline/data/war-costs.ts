@@ -8,7 +8,7 @@
 
 import autoWarCostsJson from './auto-war-costs.json';
 
-export interface WarCostEntry {
+interface WarCostEntry {
   date: string;
   category: 'weapons' | 'resources' | 'economic';
   label: string;
@@ -17,7 +17,7 @@ export interface WarCostEntry {
   sourceUrl?: string;
 }
 
-export const warCosts: WarCostEntry[] = [
+const warCosts: WarCostEntry[] = [
   // ═══════════════════════════════════════════════
   // WEAPONS & MILITARY SPENDING
   // ═══════════════════════════════════════════════

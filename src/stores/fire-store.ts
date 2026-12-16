@@ -39,7 +39,7 @@ export interface FireGeoJSON {
   features: FireFeature[];
 }
 
-export interface FlyToTarget {
+interface FlyToTarget {
   lat: number;
   lng: number;
   zoom: number;
@@ -56,11 +56,11 @@ interface LayerToggles {
   facilities: boolean;
 }
 
-export type FireDataSource = 'live' | 'snapshot' | 'unavailable';
+type FireDataSource = 'live' | 'snapshot' | 'unavailable';
 export type FireDataStatus =
   'idle' | 'loading' | 'live' | 'snapshot' | 'stale' | 'unavailable' | 'error';
 
-export interface FireFetchMetaUpdate {
+interface FireFetchMetaUpdate {
   status: FireDataStatus;
   source?: FireDataSource | null;
   sourceLabel?: string | null;

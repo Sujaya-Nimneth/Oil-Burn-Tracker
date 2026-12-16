@@ -33,6 +33,9 @@ yarn-error.log*
 .env*
 !.env.example
 .env*.local
+/.dev.vars
+/.dev.vars.*
+/.wrangler/
 
 # vercel
 .vercel

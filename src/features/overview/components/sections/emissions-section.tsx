@@ -11,7 +11,7 @@ import FireSourceStatus from '@/features/fires/components/fire-source-status';
 import type { FireDataStatus } from '@/stores/fire-store';
 import { Row, SectionTitle, SourcesDropdown } from './primitives';
 
-export interface CO2ByTypeItem {
+interface CO2ByTypeItem {
   type: string;
   co2: number;
   frp: number;

@@ -27,8 +27,7 @@ export interface PerilResult {
   color: string;
 }
 
-export type PerilLevel =
-  'elevated' | 'high' | 'severe' | 'critical' | 'extreme';
+type PerilLevel = 'elevated' | 'high' | 'severe' | 'critical' | 'extreme';
 
 const LEVELS: {
   max: number;

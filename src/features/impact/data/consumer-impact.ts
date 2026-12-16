@@ -46,7 +46,7 @@ export const BASELINE = {
   monthlyUtilityBaseline: 120 // EIA RECS 2022
 } as const;
 
-export const consumerImpactData: ConsumerImpact[] = [
+const consumerImpactData: ConsumerImpact[] = [
   {
     date: '2023-10-07',
     oilPriceBbl: 85,
