@@ -2,14 +2,14 @@
   "type": "FeatureCollection",
   "features": [],
   "metadata": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "VIIRS_SNPP_NRT",
     "bbox": "30,10,65,40",
     "days": 2,
     "observationDays": 2,
-    "fetchedAt": null,
+    "fetchedAt": "2026-12-16T05:40:53.354Z",
     "count": 0,
-    "error": "FIRMS_MAP_KEY not configured",
+    "skippedRows": 0,
     "fallback": false
   }
 }

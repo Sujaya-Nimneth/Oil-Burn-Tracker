@@ -1,6 +1,12 @@
 {
   "schemaVersion": 1,
   "modelVersion": "obt-macro-v2",
-  "inputsByDate": {},
+  "inputsByDate": {
+    "2026-12-16": {
+      "brent": 82.38,
+      "natGas": 3.88,
+      "source": "Yahoo Finance (BZ=F/NG=F)"
+    }
+  },
   "revisions": {}
 }
