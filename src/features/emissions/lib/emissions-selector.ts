@@ -1,4 +1,4 @@
-export const FIRE_FRESHNESS_WINDOW_DAYS = 7;
+const FIRE_FRESHNESS_WINDOW_DAYS = 7;
 const DAY_MS = 86_400_000;
 
 export interface FireTelemetryFeatureLike {
@@ -19,7 +19,7 @@ export interface FacilityFireStats {
   totalCO2: number;
 }
 
-export interface FacilityFireSummaryEntry<
+interface FacilityFireSummaryEntry<
   T extends FireTelemetryFeatureLike = FireTelemetryFeatureLike
 > extends FacilityFireStats {
   latestAcqDate: string;
@@ -44,7 +44,7 @@ function parseUtcDateMs(iso?: string): number {
   return Number.isFinite(ms) ? ms : NaN;
 }
 
-export function isFeatureWithinWindow(
+function isFeatureWithinWindow(
   acqDate: string | undefined,
   timelineDate: string | undefined,
   maxAgeDays = FIRE_FRESHNESS_WINDOW_DAYS

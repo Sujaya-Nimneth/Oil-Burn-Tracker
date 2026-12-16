@@ -1,5 +1,5 @@
 export const CONFLICT_START_DATE = '2023-10-07';
-export const DAY_MS = 86_400_000;
+const DAY_MS = 86_400_000;
 const START_MS = new Date(`${CONFLICT_START_DATE}T00:00:00Z`).getTime();
 
 function parseUtcMs(iso: string): number {

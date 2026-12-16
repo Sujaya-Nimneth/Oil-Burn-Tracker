@@ -137,13 +137,6 @@ function parseFirmsCsv(csv) {
   };
 }
 
-function csvToGeoJSON(csv) {
-  const parsed = parseFirmsCsv(csv);
-  return parsed.ok
-    ? parsed.geojson
-    : { type: 'FeatureCollection', features: [] };
-}
-
 function isLegacySimulatedSnapshot(snapshot) {
   return Boolean(snapshot?.metadata?.fallback || snapshot?.metadata?.simulated);
 }
@@ -306,13 +299,7 @@ if (require.main === module) {
 
 module.exports = {
   MIDDLE_EAST_BBOX,
-  classifyIntensity,
-  isValidFirmsCsv,
   parseFirmsCsv,
-  csvToGeoJSON,
   isLegacySimulatedSnapshot,
-  readExistingSnapshotStrict,
-  buildUnavailableSnapshot,
-  redactSecret,
   runSnapshotUpdate
 };

@@ -1,6 +1,6 @@
 import type { RecessionBreakdown } from './recession-score';
 
-export interface PredictionExpectation {
+interface PredictionExpectation {
   label: string;
   value: string;
   detail: string;

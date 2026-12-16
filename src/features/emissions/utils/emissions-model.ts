@@ -196,34 +196,6 @@ export function co2Equivalents(tonsPerDay: number) {
   };
 }
 
-/**
- * Generate a human-readable calculation breakdown for a CO2 estimate.
- * Shows the exact formula and values so users can verify.
- */
-export function co2Breakdown(
-  frpMW: number,
-  facilityType?: FacilityType | null
-): string {
-  const type = facilityType || 'unknown';
-  const p = FACILITY_PARAMS[type] || FACILITY_PARAMS.unknown;
-  const result = frpMW * p.multiplier;
-  const typeLabel = type === 'unknown' ? 'unknown' : type.replace('_', ' ');
-  return [
-    `Facility type: ${typeLabel} (${p.note})`,
-    `Fuel: ${p.fuel}`,
-    ``,
-    `Formula: CO\u2082 = FRP \u00d7 86400 / (f_rad \u00d7 H_c) \u00d7 EF / 1000`,
-    ``,
-    `FRP (satellite)  = ${frpMW.toFixed(1)} MW`,
-    `f_rad            = ${p.fRad} (Elvidge 2020)`,
-    `H_c              = ${p.hc} MJ/kg (IPCC 2006, ${p.fuel})`,
-    `EF               = ${p.ef} kg CO\u2082/kg (IPCC 2006)`,
-    `Multiplier       = 86400 / (${p.fRad} \u00d7 ${p.hc}) \u00d7 ${p.ef} / 1000 = ${p.multiplier} t/MW/day`,
-    ``,
-    `Result: ${frpMW.toFixed(1)} MW \u00d7 ${p.multiplier} = ${result.toFixed(1)} t CO\u2082/day`
-  ].join('\n');
-}
-
 // ═══ CAPACITY-BASED CO2 ESTIMATION (FALLBACK) ═══
 //
 // When no satellite FRP data is available for a confirmed-burning facility,
@@ -284,7 +256,7 @@ export function estimateCO2FromCapacity(
 /**
  * Generate a human-readable breakdown for a capacity-based CO2 estimate.
  */
-export function capacityBreakdown(
+function capacityBreakdown(
   facilityType: FacilityType,
   status: string,
   capacityBPD: number,

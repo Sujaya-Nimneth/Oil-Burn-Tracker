@@ -8,18 +8,7 @@ export type CasualtyTheater =
   | 'gulf'
   | 'other';
 
-export const THEATER_LABELS: Record<CasualtyTheater, string> = {
-  gaza: 'Gaza',
-  west_bank: 'West Bank (incl. Jerusalem)',
-  lebanon: 'Lebanon',
-  israel: 'Israel',
-  iran: 'Iran',
-  yemen: 'Yemen',
-  gulf: 'Gulf States',
-  other: 'Other / Unattributed'
-};
-
-export const COUNTRY_THEATER: Record<string, CasualtyTheater> = {
+const COUNTRY_THEATER: Record<string, CasualtyTheater> = {
   Iran: 'iran',
   Israel: 'israel',
   Iraq: 'gulf',

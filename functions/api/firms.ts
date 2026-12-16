@@ -11,7 +11,7 @@ export const MIDDLE_EAST_BBOX = '30,10,65,40';
 const CACHE_SECONDS = 1800; // 30 min
 const FETCH_TIMEOUT_MS = 10_000;
 
-export const ALLOWED_SOURCES = new Set([
+const ALLOWED_SOURCES = new Set([
   'VIIRS_SNPP_NRT',
   'VIIRS_NOAA20_NRT',
   'VIIRS_NOAA21_NRT',
@@ -31,7 +31,7 @@ export interface FirmsQueryParams {
   source: string;
 }
 
-export interface FirmsFeature {
+interface FirmsFeature {
   type: 'Feature';
   geometry: { type: 'Point'; coordinates: [number, number] };
   properties: {

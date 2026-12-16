@@ -5,11 +5,8 @@ import {
   IconChartAreaLine,
   IconInfoCircle,
   IconReceipt,
-  IconHeart,
-  type IconProps
+  IconHeart
 } from '@tabler/icons-react';
-
-export type Icon = React.ComponentType<IconProps>;
 
 export const Icons = {
   logo: IconCommand,

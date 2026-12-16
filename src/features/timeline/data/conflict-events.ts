@@ -3,24 +3,15 @@
 import { curatedFires } from '@/features/fires/data/curated-fires';
 import {
   resolveTheater,
-  THEATER_LABELS,
   type CasualtyTheater
 } from '@/features/timeline/lib/theater-attribution';
 import {
   computeCasualtyLedger,
-  type CasualtyAnchors,
-  type RegistryAnchor,
-  type RegistryObservation
+  type CasualtyAnchors
 } from '@/features/timeline/lib/casualty-ledger';
 import type { DailyEventCountsIndex } from '@/stores/events-store';
 
-export type {
-  CasualtyTheater,
-  CasualtyAnchors,
-  RegistryAnchor,
-  RegistryObservation
-};
-export { THEATER_LABELS };
+export type { CasualtyTheater, CasualtyAnchors };
 
 export type EventCategory =
   | 'military_strike'
@@ -4757,7 +4748,7 @@ export function getCasualtiesUpTo(
   );
 }
 
-export interface FacilityImpactEntry {
+interface FacilityImpactEntry {
   status: 'confirmed_outage' | 'partial_recovery';
   offlineSharePct: number | null;
 }
@@ -4849,11 +4840,6 @@ export function getVisibleFacilityIds(
   return new Set(
     getFacilityImpactStateUpTo(events, date).confirmedOutages.keys()
   );
-}
-
-export function getTimelineDates(events: ConflictEvent[]): string[] {
-  const dates = Array.from(new Set(events.map((e) => e.date)));
-  return dates.sort();
 }
 
 // ═══ NUCLEAR THREAT TRACKER ═══

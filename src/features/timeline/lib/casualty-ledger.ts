@@ -4,14 +4,14 @@ import {
   type CasualtyTheater
 } from './theater-attribution';
 
-export interface RegistryObservation {
+interface RegistryObservation {
   date: string;
   killed: number;
   sourceType?: string;
   revised?: boolean;
 }
 
-export interface RegistryAnchor {
+interface RegistryAnchor {
   killed: number;
   asOf: string;
   sourceType?: string;
@@ -58,12 +58,7 @@ export interface FlaggedRevision {
   killed: number;
 }
 
-export const REGISTRY_THEATERS = [
-  'gaza',
-  'west_bank',
-  'lebanon',
-  'israel'
-] as const;
+const REGISTRY_THEATERS = ['gaza', 'west_bank', 'lebanon', 'israel'] as const;
 
 export type RegistryTheaterKey = (typeof REGISTRY_THEATERS)[number];
 
@@ -97,7 +92,7 @@ const IRAN_REGIME_IDS = new Set([
  * Select the latest eligible cumulative observation on or before `date`.
  * Supports historical observation arrays as well as legacy single `{ killed, asOf }` anchors.
  */
-export function selectEligibleObservation(
+function selectEligibleObservation(
   anchor: RegistryAnchor | undefined,
   date: string
 ): RegistryObservation | null {
@@ -130,7 +125,7 @@ export function selectEligibleObservation(
 /**
  * Resolve responsible party strictly from curated attribution — never from coordinates.
  */
-export function resolveResponsibleParty(event: LedgerEventLike): string {
+function resolveResponsibleParty(event: LedgerEventLike): string {
   if (event.id.startsWith('auto-daily-')) {
     return 'Estimated (Multi-Theater Model)';
   }
@@ -156,7 +151,7 @@ function isRegistryTheater(
  * Determine whether a modeled `auto-daily-*` entry overlaps an active registry
  * coverage period where double counting cannot be excluded.
  */
-export function isTelemetryOverlapExcluded(
+function isTelemetryOverlapExcluded(
   event: LedgerEventLike,
   anchors: CasualtyAnchors | null,
   timelineDate?: string

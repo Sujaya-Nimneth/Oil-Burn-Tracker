@@ -6,17 +6,6 @@ interface Env {
   GITHUB_TOKEN: string;
 }
 
-export interface SubmissionBody {
-  recordId?: string | null;
-  datasetVersion?: string | null;
-  entryNumber?: number | null;
-  humanity: string;
-  relationship: string;
-  age?: number | null;
-  region: string;
-  photoUrl?: string | null;
-}
-
 export interface ValidatedSubmission {
   recordId: string | null;
   datasetVersion: string | null;
@@ -39,7 +28,7 @@ const ALLOWED_ORIGINS = new Set([
   'http://127.0.0.1:3000'
 ]);
 
-export const ALLOWED_RELATIONSHIPS = new Set([
+const ALLOWED_RELATIONSHIPS = new Set([
   'family',
   'friend',
   'neighbor',
@@ -47,7 +36,7 @@ export const ALLOWED_RELATIONSHIPS = new Set([
   'community'
 ]);
 
-export const ALLOWED_REGIONS = new Set([
+const ALLOWED_REGIONS = new Set([
   'Gaza',
   'West Bank',
   'Lebanon',

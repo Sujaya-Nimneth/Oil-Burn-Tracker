@@ -1184,7 +1184,6 @@ export {
   LOCATION_GAZETTEER,
   safeParsePubDate,
   parseRSSItems,
-  extractTag,
   decodeHTMLEntities,
   detectCategory,
   normalizeCategory,
@@ -1196,7 +1195,6 @@ export {
   mergeIntoAutoEvents,
   isTrustedSource,
   selectHeadlinesBatch,
-  tokenize,
   matchFromCorpus,
   findVideoForHeadline,
   buildDailyEventCounts
