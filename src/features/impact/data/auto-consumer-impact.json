@@ -1393,5 +1393,20 @@
     "headline": "Oil ~$87/bbl, gas ~$3.67/gal — Sustained maritime war-risk premium & regional attrition.",
     "source": "Dated market quote (Brent/Henry Hub) + OBT household impact model",
     "modelVersion": "obt-macro-v2"
+  },
+  {
+    "date": "2026-12-17",
+    "oilPriceBbl": 88,
+    "gasPriceGallon": 3.67,
+    "groceryInflationPct": 5.2,
+    "monthlyGroceryExtra": 52,
+    "natGasMMBtu": 4.3,
+    "monthlyUtilityExtra": 24,
+    "shippingSurchargePct": 41,
+    "deliveryDelayDays": 10,
+    "totalMonthlyExtra": 101,
+    "headline": "Oil ~$88/bbl, gas ~$3.67/gal — Sustained maritime war-risk premium & regional attrition.",
+    "source": "Dated market quote (Brent/Henry Hub) + OBT household impact model",
+    "modelVersion": "obt-macro-v2"
   }
 ]
