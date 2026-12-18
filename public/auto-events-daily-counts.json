@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T04:25:21.790Z",
+  "generatedAt": "2026-12-18T12:10:08.859Z",
   "countsByDate": {
     "2025-10-01": {
       "total": 2,
@@ -1236,10 +1236,10 @@
       }
     },
     "2026-11-22": {
-      "total": 41,
+      "total": 42,
       "severe": 19,
       "byCategory": {
-        "chokepoint": 18,
+        "chokepoint": 19,
         "diplomatic": 4,
         "military_strike": 12,
         "escalation": 7
@@ -1332,11 +1332,11 @@
       }
     },
     "2026-12-01": {
-      "total": 26,
-      "severe": 18,
+      "total": 29,
+      "severe": 21,
       "byCategory": {
         "chokepoint": 5,
-        "escalation": 17,
+        "escalation": 20,
         "diplomatic": 3,
         "military_strike": 1
       }
@@ -1364,10 +1364,10 @@
       }
     },
     "2026-12-04": {
-      "total": 38,
+      "total": 39,
       "severe": 14,
       "byCategory": {
-        "chokepoint": 17,
+        "chokepoint": 18,
         "escalation": 9,
         "diplomatic": 6,
         "military_strike": 5,
@@ -1471,31 +1471,31 @@
       }
     },
     "2026-12-14": {
-      "total": 38,
+      "total": 39,
       "severe": 27,
       "byCategory": {
-        "chokepoint": 10,
+        "chokepoint": 11,
         "military_strike": 9,
         "escalation": 18,
         "humanitarian": 1
       }
     },
     "2026-12-15": {
-      "total": 43,
+      "total": 44,
       "severe": 29,
       "byCategory": {
         "escalation": 22,
         "facility_damage": 5,
-        "chokepoint": 7,
+        "chokepoint": 8,
         "diplomatic": 2,
         "military_strike": 7
       }
     },
     "2026-12-16": {
-      "total": 49,
+      "total": 50,
       "severe": 25,
       "byCategory": {
-        "chokepoint": 17,
+        "chokepoint": 18,
         "escalation": 24,
         "diplomatic": 7,
         "military_strike": 1
@@ -1512,11 +1512,12 @@
       }
     },
     "2026-12-18": {
-      "total": 2,
-      "severe": 1,
+      "total": 11,
+      "severe": 7,
       "byCategory": {
-        "chokepoint": 1,
-        "escalation": 1
+        "chokepoint": 3,
+        "escalation": 7,
+        "diplomatic": 1
       }
     }
   }
