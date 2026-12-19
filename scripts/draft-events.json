@@ -1,495 +1,5 @@
 [
   {
-    "id": "auto-is-iran-an-imminent-threat-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Is Iran an imminent threat? Eisenkot, Netanyahu will continue to clash over Iran",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yai04bVltbGdicTAySVQ4N2pfZGNLZjhLVEtDaElic1NxSk5NVGxISlktcUZSNURmRlZ6dGlMUGhvc2RyZUt2VzFnTDJ3ZThOdjZxZWFnUFAyajE0VWxHRDNtNjFocFItUDNtdFZYN3hOdERvYW5wczJsQQ?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-16T23:50:17.636Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-pentagon-approves-first-conscientious-objector-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-16T23:50:17.637Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-fire-kills-at-least-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Israeli fire kills at least four UN peacekeepers in southern Syria",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMVNTeG0tTWV4WXQ0UWVucEZUakdMNEduUFNCMWNoeUFkb2w0cU9OTDFncjRObW02YTFjdUtWZXNteTgyLWVoSnhzU3YzdjhzVDczY0tLc3VaQlhVUjRNTFlGUlNhVVhZMndvOTNuSC1JMU5nWU5RLThNT25NUTZ3Y256R0NadG84aFdLVHZSM3VVSFVsWkVxYWl1X2RHWUhQd2xhbE1mTXpGSkozTnRuMdIBtgFBVV95cUxQa1lwaThlU0g1RGlGaXdseHN5RVRvUW5rZ0JwTThBa0V1UWVESEEzWlg2N19fZWJLZU0zOWFSLTZCZjlGeHhCSmp3R3hSNFl2MnhhcC1pb3ZZLWVlandScmt1RGN1SFBkOC1WWDlsWnVxNXloaUdnekxic2ZRYVBlb0x2MEVaNHU3U1kwTjlSMGhhV19fbkZzclFYWGhKSFhQS0szVDd6bFV1MXprVVlidUNQZEd3Zw?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-16T23:50:17.638Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=k_i278LvKOw",
-        "label": "What’s at stake for UN peacekeepers in Syria after deadly Israeli shelling?"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "k_i278LvKOw",
-      "title": "What’s at stake for UN peacekeepers in Syria after deadly Israeli shelling?",
-      "confidence": "auto"
-    },
-    "lat": 33.514,
-    "lng": 36.276,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-irans-blockade-dilemma-escalate-in-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Iran's blockade dilemma: Escalate in Hormuz or risk economic collapse",
-    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVVjMHFIa1E5djRlM1I3V0QtazhPZXZnZFljQ1d5NmQzODV0VHIzSU9WMFQ1bWVmMW5WV3ladDlRY01sT3B4SjNMSTJuMmpzbjgxNjB2VTF1Y09YU01OXzVnNHh2eVVKazFDcHRDbkF4X2hpcHNRdUFLM0hCcWVRTlN2VnBYQmp0bzJTa014Yk5rTTlCcmhzX1dqRTJUZ2d0QVlhMi05ckNQOW42U1E?oc=5",
-    "source": "Al-Monitor",
-    "fetchedAt": "2026-12-16T23:50:17.639Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-strike-kills-at-least-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-16T23:50:17.639Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=k_i278LvKOw",
-        "label": "What’s at stake for UN peacekeepers in Syria after deadly Israeli shelling?"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "k_i278LvKOw",
-      "title": "What’s at stake for UN peacekeepers in Syria after deadly Israeli shelling?",
-      "confidence": "auto"
-    },
-    "lat": 33.514,
-    "lng": 36.276,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-film-on-hind-rajabs-killing-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd05taUszRXVJUEt6WEVsSnJmeWhMTjk5Qm5YY3haME9TNDhubGhvNF81eDdKdFhlZWZHOGpHdWJwX3VBZVJoN3Z1REFMbnlQVjNQLUZzZjdXS2YySVVpSExOVWlob0JJNjNYcmRJWXRIaFlMRmRndmtCeW5UcWt2a3pjbjM0T2NBU1hMNUNqZ2x6ZHNvbkd2MDRUZ3l5UDRpNXfSAacBQVVfeXFMTkVlNFFVMXhBbzhFaW5BWDFNSkdIbWJBc3hWZmdxZlZ1dndpWDNlYU9DVXZrYXRlYjY3N2RtbVMzVXpWQ0czcXBzanBOakQwZnNkMENFUm0yWWIyaG9xMl9tVy1XSlFrenZOMkdmTjVuaGM3MkRkeUdJMmZGdHNieWpqNks3RVdYcEdVaGtfclhKVnREZHViZE5fenpONkd5RzExWldUcWs?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-16T23:50:17.640Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-embassies-in-saudi-arabia-2026-12-16",
-    "date": "2026-12-16",
-    "title": "US embassies in Saudi Arabia, Kuwait, Bahrain issue security alerts over Iranian, Houthi threats",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUjJyMkhlQXp2blpvaHpCdXJKbEZQZTVtQURrNVhVUXVFaDJZV2xIY2NuUERGQUxHSEVXUmNDZmFlYkxGWTRMdnRLcjd3TTAxeEI3cjFiREpWV2VXa3psb3V3ams0cDJfQ000QklCeUVsdXhYeG5BcTNzQXpReGRlWkw2bU8zVFhhMGRlRmxsa09mSjZJbTNSQ29LaktTS3BCLVNQd1d2aTM3c3VzNmNLSWh4Mkx5UGFwekxoTDFEWmNtZW85S1ZMaVlIa1EyVWM?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-16T23:50:17.641Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 15.369,
-    "lng": 44.191,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-top-us-senate-republican-sees-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Top US Senate Republican sees no path for Iran war restrictions in funding talks",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdXNyekN2MGdYS3FIMTM0ZTJDcTVPNkRQOHVqRDRYQlRoY2JlWGF6NENQbW1QWEhsc2JyT3dYQXF0blMzU2w4NlhfNEczX0d4dV9wN0xOd0NNQXhla0JvSm5CelR6R1F0bnNEZ2h4R0c0aEdmZnpwTEQwaW1WRXJDbFFNcDI2M1huNk42dGtCSmFYN1VWdWdmYk9BMDZYaDU2eV84Q1ZmalNudUZseE8zakFMNzBSSmNlYXVMQ01lTVBSVmlX?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-16T23:50:17.641Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-conjoined-babies-die-as-israeli-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOajh5X0RQRlJXZHVwZUVkNXFoQ253RjBvSHVKc3JGMk04NFJsdTBlNWRkdUctWktwdDBKd1hrQnFZR0w0blpVeUQ3eGJXaGVzV3daOEFWNHVpeXZvOHk2RUNFODBtTWJKcHlsLXNJQ2dNa2Z6M3ExbzRvZnJtRE9Ual9qSGhUUklaYmpyS3k4SGw4Q0I0WDlHZFg4UTd6VWhDd0w5bmszY1ZjYjVIYXlNN2xHVVRKTmxNM0NB0gHAAUFVX3lxTE5VeW1RN0g2Um5RODF6S3lCOWRuWGJkN0R0dWltZ0lhVGdDMld0Q2puRjgyOEFXWmN4NFhmUXd3eDlOd0MzNUFiWEktV2M3dzJjdXFZMlAwTm45QVdNZk1pcVdNWDBtTml1M1R3aDk5X2xnZDJTU0NKN1FkMG5nLVNvcWZIVlJzVlVkamVxYWlmSW05N0Y5MklZR2xoSldQSG5FSU5RcFdVTldjOHVyeXNjcTNJOWxMcGhaRGxMUVFLeA?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-16T23:50:17.642Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=uFg1p5_ILOQ",
-        "label": "Conjoined babies die as Israeli restrictions delay Gaza evacuation"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "uFg1p5_ILOQ",
-      "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-liberia-considers-joining-stabilization-force-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Liberia considers joining stabilization force for Gaza after delegation visits Israel",
-    "description": "Via The Washington Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS0dUVlItWG5lWFdCczNyYTc0MExtcHlfaTFyd0RwRUF0MHlyTjh5Q2pHUTNqbzRqZGRsQTBxZUNkZU5EdFZvc3ZkUmw5NHRVcGMzbEZPa2Z5MVFqR3h5MFBvRURfNGdWZ3ZEOXh6NkNWQlYzMGdYUFZsMlhVWUVRV2RNS0hIU3VTOHUyaGJxT2pMb09DcExmWi13NUV4V2kySzN1UW5HcVN3RkVXLWZ1Z1hOaUdhMnJZekZMSVQyeFZfT2Y2V3dTUHpmcGlWaUJxbkJSLWx5dUh1UQ?oc=5",
-    "source": "The Washington Post",
-    "fetchedAt": "2026-12-16T23:50:17.642Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=a7U8omf5ISo",
-        "label": "Jerusalem Daily: Israel strikes near Gaza girls’ school"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "a7U8omf5ISo",
-      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-four-oil-tankers-on-fire-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2l2eUh0Mkt0NFdzbHkzSElhUUJhOUhoYU9pNVJpZE4ybTdaZURtbHBDcE5LTUZFOTR0WS14QWY4SHYwNENoT2NBNmNRLXU4YTVweGFnNHA1LTVFSjVtQTYzMmk3N2VJNUJ3bW9IT2RlQkpaVFZCak1RdTdkOXJueUlTei1tRGpkWk1sbkZEWGVoMTMyU3E1RXR1T1ZfZkFySVhocU10WDdGQQ?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-16T23:50:17.643Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-gadi-eisenkot-emmanuel-macron-discuss-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Gadi Eisenkot, Emmanuel Macron discuss Iran, Lebanon as Israel signals warmer approach",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzTndvY2w3Rzg0eGVTUDBYQmZxckxTaU9XY3VRWWlvY2hyc2IyV3NDTUVqcmFWNXVGenFQUEVkVnBnQkxSQ2xFdHJYempZblg5aDFEcVNTbE1ieWpE?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-16T23:50:17.643Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=a7U8omf5ISo",
-        "label": "Jerusalem Daily: Israel strikes near Gaza girls’ school"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "a7U8omf5ISo",
-      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-four-oil-tankers-on-fire-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Four oil tankers on fire in Strait of Hormuz, Iran's IRGC says",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GMFh0SDdueloxYXRFMHd1cHQybmxYWXhLRG1ETF9VWDFlZ1B1dGpNMllaVFgwSFF0YmI5SnB6YXF4cGRVNElDakRacVZTQm1EdXZ2ZGNXcGVXbldp?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-16T23:50:17.644Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-says-4-oil-tankers-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYXdFcDd0UVI0M1hIN0hXOUQzemNVdUpoVXVicjJjeGtZaVhydkpGeGVQNlBhUkpHVGw0VWwxT2lGaGMzOWdRZUhKLTlnRy1NVHR5bWs4cjQxOWlnTjVQQkRCV3ZRaFJMWlI5Y3AzclpIcmNGQUVoa0NScE1fTnNYektuVXFRb3FYRXFPOG1ELVRwZm1GZ1g0TWphSUtoZlVWazJ1YzZwTHdlODIzYlRUYjFmaHpzNFpmZmFxT3Z3dw?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-16T23:50:17.644Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-yashar-dismisses-exministers-lies-after-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Yashar dismisses ex-ministers’ ‘lies’ after they claim Eisenkot blocked Iran strike",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGdTbHhTVFQ5SHpEd1h0RU9lckhXRkZDTEd5SWxZM3FvVFVuOHFQdVBaeTR4LWlkY2N3OV9FdXdUUThOb3Zha19zNDM5aXAzaXVzb1VWbXRfTUpOZ3NGNkhqSTVCaUVEOF9fdmFEN1Q4RFVEc1Z0X09Ic0RwSFdYS3ZvYlo3RTZEd3ZZYTctM0xOQUZmUHhTTXNwVG05ank2NTluc19KVlZBRnEtSEHSAbMBQVVfeXFMT3doUHRpLUswZlZja2VNZ1M5cG05WjdFQks5Qk42SWlIMHlWM3V4OG9UUXN4am9GM29ITzFTaTNJdERfczUtaXBCSDAtbG80WTNxYldkSkU0c2FqVlFoSUxKbWM2RUFkNkMtZEJJRjFJZnR1YWdYWUpGRldkR1MyMS1CUkxOcjZiazFrZU5CQmUwWUdIYXJXN0JfNS12OUl1cG5COHJRY25xWFBnMVhrdGVwVUU?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-16T23:50:17.644Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-yashar-says-gadi-eisenkot-backed-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Yashar says Gadi Eisenkot backed joint Israeli American action against Iran",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XMWZ4MEhpNXZsR0ZMTl9qTlpLZVJHWEo5endsWlRYMHQ1dFFEOG5xb1EzR3Fob1FjYXdGRHl1NVE3RVNDa0EwMU01NTVTdVBCUDIwcmF3ZTB6RjQ5UmVlYjdBalVaZkdHdjZxVkhfelBDbnFEMFZ5bnVwTQ?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-16T23:50:17.645Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-threatens-offensive-operations-if-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Iran threatens offensive operations if US continues naval blockade",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcloySzJkTVVfOTFTdk9NYS0ySlZxZHM3dHM1bm1NTmVIa3VjbU1fUm50T3BLWE0yaWlZVVNqMnhtUklqYkttS3NDd0V4ZjhFS2ZGNWtQR05wZC14M2V5S1hBMlV5RmsyYUhFQmtnRmdVazVtc1NvYW9URE92MGkzaFoxS2dDS1RiQ29ZTmRud1UyMFYtOWRVM3ZkcTd4bFJlZWtqRzBJNXRRc1dZcXF1Ng?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-16T23:50:17.645Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-live-tanker-hit-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Iran war live: Tanker hit, sinks off Djibouti; Saudi power plant struck",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXNRRTVPYW5CU2kxNHZaODFqSUhfS0VERWttekpJc2N6d3RHSlc5eHByVTNCb25SbFp4T0lCa2toT01OVWJTVlQ1S0ppSmlPRi1GLTF3QnlRbDJJTTFGVG8zTFhkM0d5M3BQVjlzVWN3am5ldlB3WmdETkpZNjJUNkJERFZZX0xWWjRKdTI1WHdxdXhtX3g1NzR2SXhLeDMxVnF6b2hOeFNZNUktUTAxZTNzQjl6S3fSAbwBQVVfeXFMTkI0ZUxmTTdzVmFKNzJoVjJ6WmVkYm5ISWF6Yzhqcjh5NU1fTnd3ZkhnSm01bk5Fc2RDNlhxUm5ZM0JaT0Faa2M4R1NrVDVpM0cxd0N5R1pqVjk1dFdHcDJZWFNweTBIQ2t6cmZBbnJxNGxWQnZBQ3ozbUhpdlpkUFVHWXZlaG9mN3JWbUZsQmJHdDQwU3oyMk45YndQdXRXQnhQZmJnZW85RXdTQVdjdENRcmplNTVDVDJlVnA?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-16T23:50:17.646Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 24.714,
-    "lng": 46.675,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-he-was-killed-in-the-2026-12-16",
-    "date": "2026-12-16",
-    "title": "He Was Killed in the Strait of Hormuz. His Family’s Nightmare Had Just Begun.",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2NDWkN2NUZoVC1UNVJoSWRpeGlLc3Znb0lfdGtnR0NVTWx4emZ6WnJMVDBMcDhycDZBU09WVEpBa1ZuUE93blVzajJXSC1aMHdDRDlpRVZjWi1KTzhzNjFTZTJiUF80OFBISlktbGRFY0QzOGpZX2R2MWJaN09PUmpKXzBIanZlbGltdWpQN3hxb0U?oc=5",
-    "source": "The New York Times",
-    "fetchedAt": "2026-12-16T23:50:17.647Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-oil-prices-rise-on-us-2026-12-16",
-    "date": "2026-12-16",
-    "title": "Oil prices rise on US crude stock draw, Middle East supply risks",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdlhNZDJoOFZyRXVZdVpLVmJzU0x4aUpwZnc3NzQ0Nk8yNDhwMDJBTnZCc2xpdFZVd2VpU3pyVXJjb2tOWVZMdXFUTVZWZVVXVU1BZ3ktWFFQamN3bGlob1M3cUxmZ3RmYUdkeWhLejZtNDJScV9rbC1qNDNydW1FU2ZQQTdPcHF2Wnd2Zno4RE5fSExvc05hRzBUS1ZEVTF1RC1LcnQzRGvSAbABQVVfeXFMTkUwU1dwYlppVG0yemlpZjdTYl9GMzBUUTlwNFRnRmJzX05qNUdidTBBd0lSbXFGMzh0cWgybk03bTREc2NMVkdNdjRHdnRXNHV2OE96STJRNXcwcGs5SDFNYm1uOVpuOEhfMHRLOGtDNGZnX0FNQjdlQ2JwczhQOVBUa1F0cDE2NFM5WFM5M0h0YTVVOFYyR0Nad0M0NFA3NDZTMG1TSFNMYlZNX2NiU1k?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-16T23:50:17.647Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-isaac-herzog-meets-lebanese-christian-2026-12-15",
-    "date": "2026-12-15",
-    "title": "Isaac Herzog meets Lebanese Christian leaders, calls to end Hezbollah threat",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NTUQ0eGczUVNVS1RXdDAxNmZONUhheVY0Q3VFaXFPU2ZZaGMxdGtEZTA5eVN6aHZRWTBLUUhwQWpPQjhsdUd6OWUyM2tUUjBJZU0yMXd1UWtXR1JP?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-16T23:50:17.648Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-five-tankers-ablaze-in-strait-2026-12-14",
-    "date": "2026-12-14",
-    "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-16T23:50:17.648Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-washingtons-lebanon-framework-has-turned-2026-12-14",
-    "date": "2026-12-14",
-    "title": "Washington’s Lebanon framework has turned sovereignty on its head",
-    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTkJYQjdIWmVGYjdvai1jRXJ3S2h2ZUVPRXhoX0hvaW1PTm1MYWxycnVoTHFOVEliQVg2dW1zbGhydXc5REI3WE5rdl9uVkU0ZGJ6U1NyZ1p2UkdVeGJmaXBSa203X2JWcmFGS3pWdWtCT21XNnBpSDh5cmRLcmFaZVJNbGpDdU5QUUVlT3Y5eEVMY2FfNUFLMzMybnVRV0E?oc=5",
-    "source": "Middle East Eye",
-    "fetchedAt": "2026-12-16T23:50:17.649Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-threatens-to-escalate-protests-2026-12-14",
-    "date": "2026-12-14",
-    "title": "Hezbollah threatens to escalate protests as it blocks Beirut roads for hours",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMmREUW13eE5nRlg2bzlHc09wRDh2TFpEb0M5M2FacEs2ZzFXTU9QdVpJUjNpd3kxSEVhckFVaGR3Rk4zbWNWSThxSFVNQ3JDdEQ0Zk5pV1NDMUFHZXh0elg0c2lQWnJhWXplMDluaHJOZC1kZHRvVjJNVnktX1BaQlVEZnhyX0MwZzV1SVhoN0JRV285QmliTkJQMjE4SUZPamdRUzVUdTRwdmfSAbABQVVfeXFMUG9UMFZVb3RjQmpWaE9CQlBBNlA3bVMzTkRfaUs3UDNQN3djeGtkUFBLWW8zN2puVXRZVUk1NWNPTG1uS0E5d2daN2c0ZkNtWFlhcXE4WEQzbmh0OTA1Z0xqOFZUbHNOMEhRWGZ1ZlB1VFQ1eWtrMk5ERmRXTlJBalpzQjNLVG95cnp6dmxFYkE0SEFYYzRCN0s1ZW5DX3plblM4RmFMZS13VzJ5M015a1c?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-16T23:50:17.649Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=jzTvGkQ72-A",
-        "label": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "jzTvGkQ72-A",
-      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-supporters-block-access-to-2026-12-14",
-    "date": "2026-12-14",
-    "title": "Hezbollah supporters block access to Lebanon’s central bank",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZW5odHl5aVhodHpBYm1HbmZpRjZ4ZTBJbUs0VmJoQU1ZNFp5NmlvM2ZtSjYyUlJ0U0VoQnU3ZzdreGM2SXQtaHdjM1p6S1JTNkZCQmVpNllJbVJkaE1rS096eG9sakxYcmZpTC10dFVYODFReUpCRFl0bXRYWEZWT2M1QjBLTmkwaHpLMWhwZkF6OUtxMUI2bXhRYmR5QWZQQllWT2lYNXItbE96WnNj0gG0AUFVX3lxTE9Bd3dCMkg1NEQtWWtmb05JQmtjUzdNZTdlMGJTYUZLT25JeV9ldVNVWWd6VFlfVUdfaGVFaVNGU1FWX0hmbmtLWFFLMi1fZERCWFQzU2cwdWRLazYtLTlxOGxiZnowRlhfajI0ejFqNXlWV2dpVXFtU1h0YjNzdng0YXlUeVY2S2lRLWtXQTl3SFdOTno2cHE4cTlRcnEybWJuSlhPSWNvTVpnREhBeVgwWXNYNA?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-16T23:50:17.650Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-iran-war-live-houthi-attack-2026-12-17",
     "date": "2026-12-17",
     "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
@@ -3984,6 +3494,542 @@
     "lat": 31.501,
     "lng": 34.467,
     "zoom": 10,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-ukraine-war-iran-talks-gaza-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Turkish foreign minister",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGZ0WE12Y1pGSUluTnlqYkI2Y0M2Y2tVSWxuZ28xdDVyeGh2Q3ptY3BRNmF6Q0huU0tBMS1famxkZWJQOEVaRjVjLXhZRjVISEx0XzJfU3hNdXpYd0djSXBwRnFWSDdBclRzZm0xMFVNV1hHTzJOMXY2aFVMVWFXOUNLcm9GVEF1Vml3WVFfdTZ0OTJQS00zSnFDM19qZUMxLTNkaW5TNlBtNFpjOXgzSjFBVi1oS0NKd2ZB?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-19T11:38:04.325Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+        "label": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "1pkS3G0qHA0",
+      "title": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-exclusive-us-senate-will-probe-2026-12-19",
+    "date": "2026-12-19",
+    "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-19T11:38:04.326Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+        "label": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "1pkS3G0qHA0",
+      "title": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-live-irgc-says-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Iran war live: IRGC says 2 tankers on fire in Hormuz after hitting mines",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdDFhZUk4OGlzWEZMbDFBMjI5Sm9NVVRJS2M1VUR2QzlZZGRWZnh2a3pWYjdlZjRBeEcyMUdCbHd6bW10cC1CTUNJc0otc1lzN1d3UWJyVUVOeGFRSGk4UGd2R3FEZVJNVS1MV0xHbHBPOGtDR3hSWFpDcDBlSWZiSnBnc3ljbGU1SnZJTm15Z0xvQkJHYUYxNFdZUENQV0trLV85S3liSFRKRHM3TElDQUNwR090NzlTLXfSAb8BQVVfeXFMTmRYVG84N0FIOFFBamVYXzRWcGxtcDFpYzNpbmZISmJXVW0zY0tldkVBZnZmdE5iLVlaVm42d01zYW9GNWp3dGJaNzZhMTc0RWlJY19TaFN5a3VXNVZuTWQ2aFRid0xBUlhuZTdNMmdSWDNxXzZhY3ZUU01vTGFfQ09Ua3JqQW45ZUQ1UlVaeTRiaFUzVG54Nkl0aHZ6cHdpMnBrOU5rTVVxc3B3aGJMcTRILTBaTEs4dHpaVVFxajg?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-19T11:38:04.327Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+        "label": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "1pkS3G0qHA0",
+      "title": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-air-attack-on-central-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-19T11:38:04.328Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-says-un-resolution-disregards-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Hezbollah says UN resolution disregards Israel's occupation of south Lebanon",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdTJhV3A4b3RhQ2hIZm9NeEFObFg1VnFleGtBWTRRblJnYlltTHRJaTdOZ09VVFhJOGlFZUhaNjFKNFhkQU1kWDdINDlZb1ZHZWNpSkpYRVFTZVZncFM0ODJjZElVX0pEWkxiVUlBaFlMa2RQeElNY3BZM1B1cnRiVUtTaTQ3R3hDV2pwdjktNFR3OEhZZnZidklKQmU1Y3FPS2RoaExXUm1Dd2NlWkpKRi1JWlpJQ0lwTkdHSW1iSFMwT2pxbFJuSw?oc=5",
+    "source": "Middle East Eye",
+    "fetchedAt": "2026-12-19T11:38:04.329Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FfvIRwp6E5Y",
+        "label": "LIVE: UN Security Council meets on Middle East"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "FfvIRwp6E5Y",
+      "title": "LIVE: UN Security Council meets on Middle East",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-launches-largescale-military-operation-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaFQyM2JBM2RJanRVNS02NDZhRzVWb2NGTVhhNUNCa3dXaDQ4MDNtRm1TalpCMkRWbzhuYlB4aldQSmFWZWRyWkVES2ZhWFAtbTZzZ3lMbi1IS1RkNVowV3BkelBjcEF5TXd3WU5FUjZTWi03LTFZZGFTb3pfQ1RXSFkyMEVjZ0RoZ3c0a2llRVI1dWpuSGM0TXhrdVByRmdaRWRQVlJ6dk85X2QwUmpXSWJQNUtCTTRfSTIyMtIBwgFBVV95cUxOSEk1NDg5Vm80eXcyZE9XODdVOFJhUTdMVEJjQThoVjI0ZlpjWmY0UXI3dzlwNWNUR19DeTJpMzVCdlhjY2tNalNnTDJSX3BwbFVzaHlMVXo0TTMzelFueWNkcDJTd1ltOHJZOV9HaEtSZWhFY05hSHZKUmpObFVKZ2hGd2p6SlFDV1FyRUJmZnFPZFBqLVVFbDlpQjhlMUNaQ2gzUGpxOF9ueFRKTHQwcWpSY3RJRmhzZDFueTh2dVd1dw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-19T11:38:04.329Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=yg-sjJ67eVk",
+        "label": "Israel launches large-scale ‘military operation’ in occupied West Bank"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "yg-sjJ67eVk",
+      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "confidence": "auto"
+    },
+    "lat": 32.221,
+    "lng": 35.254,
+    "zoom": 9,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-no-more-american-blood-for-2026-12-19",
+    "date": "2026-12-19",
+    "title": "'No more American blood for Israel,’ ex-US representative says",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2plUzF6UnRtSy10Q2RKWldXTjBRRjF4Rk9rel9RbU5iTjhoSXFzdU4wc2l2Nm93NFl1aldDeVBja3BjVDNOTURyZ1ppX21UREMyaW8yQ0tycHBaMEtUNXFicjdmMU84U3E5VFlpdU9yWXNTNXVhTC04c0VVWUMyZ3NuQWlMNktYS3R4ci1fdE9JUk9Nc1NNN3c3TGRnSXZWMlFBLS13bw?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-19T11:38:04.330Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-amid-the-rubble-gazas-red-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdUdaT2xJNk5lMVo5b1pyUDVrLWRlaFk3VnpuOGZraDZtc0ZpVEhUS1RHOHF3SVNDNTAxMjM1RzNWQ1d4cktsUEROcC1Ib1Q3SWR4YXNHYU1tMXdZcnV6N0g2UkppR09ZX2c4VnBjMUpUVmJHbU5GZ3Y5bDIyTDZpenZXeG5TSEV6UzR1ZU1WM0VlVFNsUTZnS05lTkhfSHdBY0HSAacBQVVfeXFMTTZjUmwyNHR0QUlGS3FaUTQwVXJMNVVXZ29zQmozLVktNnBKeFlfMVBjNTBiWGpGNURMSUREUThscmFTZHhNSGNWRVd5dTV2WDRhNDVSVHdaT0xhWWVSZ01TYmp4ZDI3bThfRzBuZUpHN1dLODB3S1VNSjd6NHZCZm1uX0VQaFhjSnBpNWNoRUlUWU5PTWNzbUV3VHJHeGpSbUhqX1Y0Mk0?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-19T11:38:04.331Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-report-eisenkot-agrees-to-lebanon-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Report: Eisenkot agrees to Lebanon withdrawal in tandem with Hezbollah disarmament",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWxCSGNPSWxNUnFLdnhsckRMVklUemxFWS1DRTRUekVySmpjTER6SThhN2VKcjUxWGxWRVlNQkRiVHBWSXpmYzZkTVVjZHJQTkFXX0R6cG9qaC0yck83X2p1cG9sTkNSYTdURTZDckIteUJLTS11ZTlQVk5BOUx5WWVtRlB3MmdEYXYxdXRlTVA0UjNDNEFSSC01ZVMycENuRWxSNXNjTU05cGR1WGF3NEZDdmc5WndjNmtObk84Q3JsSUZQTFE?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-19T11:38:04.331Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanon-peacekeepers-to-continue-missions-2026-12-18",
+    "date": "2026-12-18",
+    "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
+    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnhrVS1jYlFhdkVkNGliM0NUV2tkdGJmYmhFb2ZmMm91MmROOU1NVkd6OXhST3pEcFdJOTFmSE1WcWFwaE14bnN4Y2dpUDhoUTFXSmpFSktKcFF5c2V3Z1FwS3J2Q0xJdmxOVnRNY05aVmRwSklyenpwbTJFZW5waldoNkhkWjRWckM0aHE0Y2lqTE9YMGVWeFJnbUYxVlZZdXgtdVpKR2V1eUR0ZzVEeXRObmJGZjVhTlctZHhrMUNJZw?oc=5",
+    "source": "Al-Monitor",
+    "fetchedAt": "2026-12-19T11:38:04.332Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FfvIRwp6E5Y",
+        "label": "LIVE: UN Security Council meets on Middle East"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "FfvIRwp6E5Y",
+      "title": "LIVE: UN Security Council meets on Middle East",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-saudiowned-vessel-attacked-off-east-2026-12-17",
+    "date": "2026-12-17",
+    "title": "Saudi-Owned Vessel Attacked Off East Africa",
+    "description": "Via WSJ. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjMwQ2xmbmg2a216em93bm5tc1QtSzBVMmdVMFNOQ1AzeFVqaDJsLUlRS0R5YUg1RVAweHp0SDhrTGJfYnZZVkJOYnpsNEdzRHZVa21SYmJNdWVXUjVyeWFmSk9BSExNSGpUZENHRmZSQ1pYSF9RaGlxY2o5UEplUHpnWFJFT3ZUS0ZDWlpCeFhNaUFwVG44NGs2WnlOY1NsWl9KWktWQTk5bTRn?oc=5",
+    "source": "WSJ",
+    "fetchedAt": "2026-12-19T11:38:04.332Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 24.714,
+    "lng": 46.675,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-why-are-the-houthis-targeting-2026-12-17",
+    "date": "2026-12-17",
+    "title": "Why are the Houthis targeting Yemen’s coastguard?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2R3YWtuTkFvNjEtQ0w3dHRSOW5rcGtSZEZ5Yl9DX0JyU2JheVVBYU1rVGhHcjVIVW5FRkhYTGhwRG9VZDBxdDNQMzRPVkxKc2dUVmFSSG5tamdvYmtHRkdUY1IyVUU4bEpJa1k1Z0wyNGFsREgyQXotOUh6ZEdMNC13M2Fkc3Y2aFM4SWZmeEVvQ0nSAZgBQVVfeXFMUEJwSDFROG14Q3NxelUxZ3gzMXRpT2tTdmdUM1M3VmxzeHVCOEJzbXJDYXFkbWxTZGpLTDBoVS1TMlJJR2R2NG4ybkhjUzA2THlXUXV3b0NXS2JxMkdrYVgtQlFEeVl3ajgwV3lPVWdMeXZ2STN5aWt5ZW9QRTdIeG02OWN3QnRnamJ4Q2lvWVBJeWtKdUhKNDI?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-19T11:38:04.333Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 15.369,
+    "lng": 44.191,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-satellite-images-show-houthis-digging-2026-12-16",
+    "date": "2026-12-16",
+    "title": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSkpoTmlDWm1kZ2VuUmtMR0dtZUVWbWcxcnBwVVpLbTNDUXRzMkN5WjNyV3JUdnVfcmhadmYxV1k3LXI4My1hSFJtMmstR0EyR0l1YWdwWS1hTVJTeGROS2JYaHB3OXk3TjQ4ODZ2VGplRVJSRi1mQTZrc2czUGNXVms5RkZwbUxZX2cyb2Q0aWNNdnlBdW1CZVhxZVF4LU0wSHRhVUZmQ2xlWTMtVEHSAbMBQVVfeXFMUFZPVy1oOGRRRHgyR3NfSXAxeHNCM2Uxa09KX2tVRWRaV2RXbFkxdEpQY3VEMjBnWS1XNjA5LXdkX2VFWENiRm0zcEhrRHNacFZYcW1oNjdmSnE5SmVMZFFmXy1jOFIyekFYVEp6eWlWYXM3RUNUS2t3aHBEVVdkVy1YbUN5eTM1WHNVenFQRXNQMHdnbi1OMDZtckg3MkJpeldmbG04Q1M4cWRLX1VqZTJpd28?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-19T11:38:04.333Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 15.369,
+    "lng": 44.191,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-pakistan-sends-troops-to-saudi-2026-11-29",
+    "date": "2026-11-29",
+    "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFVuenhBQlQzZUNjanBHN1A4eElOakl4VWVCbnpHNjFpMkl1OUczU01FdkdYN1lxbllaQ0xTMTdYTDE0akVDRlI5Qjhac0lwdDJKdzF0WGdKaW1iREoxOExta19RVWhyNU9Hd2hKVEZvWmpfcU5GMVRSQnAtVWZrQ3ZqQkRKamxadk05YmdkazhGRGJBa28xYkNydVVQSzJ6dGpqUU5UOWk1WTROU3VpT2FXVDA5TmlHUHEyaE9JLUJxZzBsSG5HeDFlVFI5dw?oc=5",
+    "source": "France 24",
+    "fetchedAt": "2026-12-19T11:38:04.333Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 12.583,
+    "lng": 43.333,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-usiran-war-live-updates-trump-2026-12-19",
+    "date": "2026-12-19",
+    "title": "US-Iran War Live Updates: Trump administration moves to send Israel $7 billion in arms",
+    "description": "Via The Indian Express. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSGhOMlJHelRTU3oxSWoyZ3NkS0hDbFZGajV3UFRXVnVJVjlTWm5mRFlxNHhNMFMwNEFCNkFIdjItOUFRaTBnQVRhd0ZSa18yQXpkWUJ4LTAySURYZ1BySHA3QzdyTEp5R3ZUVVdzNm5QeGM1anJXNnZlSENvUzQ4bkExUmdZbVpSUGlMNVVYVUhISEVzeVc0TXQ5NlhhblVOSXVWUTRhNmlGNENnd2Nsck1DdkhlTE1xLVFBWlBJSGNWM1RNWU11Sk1aWW41SDRhWEM5YmYybzU0NW5HSHlETk9YMG5MMjAycGZWd3MxVmxLbFh1aWfSAfwBQVVfeXFMT3NDRGhRMkdUOVZ5ZVo2ZUg5N0ZiZnhFLUM2WUZhTC1EcGNQbEsxVlFDUmh0TzB5N1dNWGZoWEd3Z3pQM2FKcDhVQlBiRHRqazh2MTBndnk1VXExdzlfNTlvX2VnUVU4OEhOX2hNdlZPTUphOTBlUWJFci11SFpXSlpVZVlFZlpkWVdXdmhaSVdXWEpwbG85MTVtUHdhMUJJTmxwMlZNVHhTYmUxR1VvalNTVnNkZGM5SERWTDVWajB3N3huTkw4MXd2SWFMWVc5TXNCclBWc0QtUzBnNGJkYy01Q09JTHBlQWh4YjJiNjJlTnBFX1JXcms5YU43?oc=5",
+    "source": "The Indian Express",
+    "fetchedAt": "2026-12-19T11:38:04.334Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-news-eight-countries-call-for-2026-12-19",
+    "date": "2026-12-19",
+    "title": "News: Eight countries call for secure navigation through #Bab_al_Mandeb amid #Red_Sea tensions\n\nThe ministers warned that disruptions to maritime routes threaten global supply chains and the movement of energy, fertilizer and food, with consequences for vulnerable populations both within the region and beyond.\n\nThey also welcomed the role of the Council of #Arab and #African States bordering the Red Sea and Gulf of Aden, alongside existing maritime security arrangements, including the European Union’s #EUNAVFOR #ASPIDES operation, the Saudi-led Multinational Maritime Defense Coalition and the proposed Multinational Military Mission in the #Strait_of_Hormuz.\n\nClick the link in the comments section",
+    "description": "Via Facebook. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOeHV3dHhKV2NRTkh0T1dsNVZoY2xaYW5lV1lpU3F2ektGM0Y1eFVtX2pDREt2RnVacXN6b0FQR1ZRSDZQeXkwcE84NzN5UXBMU2FuNG41bnRsY0NYNFYtV2hjaVZmVzdxYXMxQUxHeFktbzNzQ2ZocWRjY0c5ZHJ2QnBCWUtpZWYyMTZQYXZ2Y0JsQy0xcVlFSWQ1SUczVHlUNW1BWTcwNC1tWmFJYlc0WFdqeThsZW1hMGt4RjFRVTZCUUpkTWtlWlJlVDN5d1IzR1ZmcEg4ZXRBX0JFcWFR?oc=5",
+    "source": "Facebook",
+    "fetchedAt": "2026-12-19T11:38:04.335Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=yg-sjJ67eVk",
+        "label": "Israel launches large-scale ‘military operation’ in occupied West Bank"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "yg-sjJ67eVk",
+      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-hezbollah-prepares-large-rally-at-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Hezbollah Prepares Large Rally at Riyad al-Solh Square: 9 outlets compared",
+    "description": "Via NewsCord. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOenBZU2poWXhCNGJYVzhETzd3ZUZaNXJFdWN4cVp3c0JLMUIzWmRydS1pZjVselpFUmhTbi1hRG9CdGtlQURWTjVqcUZDbjFFLVlLdVEyaUk0aWpOeFlPM2ZTVUxoYmpaS21acVUwMlV5YVJlb3BMNEFqUlQxZ1FJbU55YkRTTGVLWGZ0Nkg1Mmk2emJFazhMc3RoUzlaM3lVaEtWcjJqTFJlSjNucDNVejZ3Vk1lQlZxR2ppM3RTRmNjNmpMVVpF?oc=5",
+    "source": "NewsCord",
+    "fetchedAt": "2026-12-19T11:38:04.335Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-hezbollah-rejects-un-resolution-for-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Hezbollah rejects UN resolution for UNIFIL’s phased exit from Lebanon",
+    "description": "Via The Arab Weekly. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM3NhYXZEMlRhd0I2RUJGRDRlWDZ5WGZXUTQ0Y294dk9IOUdKb1Z2RERXYkN6OU80cTNsZkR3Njg2X3JEcDRJa0R5T2JoU1U4bmk2ZUxHbEg0cHJpQkF1YUFicVRGcC1hTU5Ha3EyaE9JUjB2Zi1EN0ZrM19UMWdicmhJQUZ3cElvbEx5SlJB?oc=5",
+    "source": "The Arab Weekly",
+    "fetchedAt": "2026-12-19T11:38:04.335Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vI1uxl13v4Q",
+        "label": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "vI1uxl13v4Q",
+      "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-a-cbc-news-team-visited-2026-12-19",
+    "date": "2026-12-19",
+    "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
+    "description": "Via CBC. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQLTBHSk01a09WTFJUOC15NkZjTXhJVVd1czZHaFZMbEIzZUhMV3ZfckYtWVRVcVBHR0hMWXFyOHJUbWZ3M3NZdjNYNllDZUlod0hxdGFyVXY1RFpkamFsLTU0OVVpS1dBZHU2TGY2b3REVHpBNXFjTUtWNDc4MldZaE9EUV8yeFpmOHc?oc=5",
+    "source": "CBC",
+    "fetchedAt": "2026-12-19T11:38:04.336Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-whats-next-for-southern-lebanon-2026-12-19",
+    "date": "2026-12-19",
+    "title": "What's next for southern Lebanon after nearly 50 years of UN peacekeeping?",
+    "description": "Via Modern Ghana. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSVA0NXpQZUhIMWdHSVpSaGx0Q3A0bVo5S3B2YUlLdC1BMkdnMWRyYVR4TjNraWc1em02Nk9pRjNoZUR1R3RsMGdfWElhSTh5SjJ4TjdsWFFWMXREeEl3cE1raGxYeWtkekRDT0l5OWJ1LUtVdFAxTlNzdnRLVXlEekxwWHhCNkxWNTFFV0h1VUJYaWJGQWs2etIBlwFBVV95cUxNQ21ic1BvQ2x0UV9DTE1UZFlLd2wyMUhwSVg0SU5ZVjNtc1ZEQS02aGdDaFk3dkItT2t4TWdTaEFpZDlrZm5jTkpLaWFhRlp1aWkyQ3htWDlXQ1l6TEVVWlBYdFIxY1ZlWXlQaHIzQ0FzdzJFbEp3OEdBek5pZFV0Sjl2R01qN1NuUEtyRVNZdWREeWFqcGhN?oc=5",
+    "source": "Modern Ghana",
+    "fetchedAt": "2026-12-19T11:38:04.336Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-hezbollah-condemns-un-resolution-for-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Hezbollah Condemns UN Resolution for Omitting Israeli Withdrawal From Lebanon: how 11 outlets framed it",
+    "description": "Via NewsCord. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbXoyTWV4RXFQZGpFNmtJY29LOTlSWEV3SjJXcV9UNHYyTFdfalpHNW1mcW5BUGR0RUxXZW5jMFZycHp6LS0xN19EaGhCSWZhaWp0czVwZVA1djMzMGpvbndFOFVWWGFRNGdXMjB2dkpWRWVLNm05RTFHQW1JUFhKbXRFa09HZzNaNmdLOFRJZXRFN3ZHQkM2ZjRuUUNNVzJkdVlrVGR2SkxiVzZySUpIUWl2WXpNMDFReFUwTnpfQU5wU2JySG5XN3pOV2xWMEdXenRvbTFRZTQ1SEFQcTlEWUJMaHJFZw?oc=5",
+    "source": "NewsCord",
+    "fetchedAt": "2026-12-19T11:38:04.337Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=CoCLC3FXefs",
+        "label": "How do you rescue nine bison from a swamp?"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "CoCLC3FXefs",
+      "title": "How do you rescue nine bison from a swamp?",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-updates-us-war-on-iran-2026-12-19",
+    "date": "2026-12-19",
+    "title": "UPDATES: US War on Iran, Day 296 — Israel Kills 4 UN Peacekeepers in Syria",
+    "description": "Via EA WorldView. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY2lrS1JlLU53aXhjMjlUZ3I4MkxjMldORGFFUE5qcFBwR2Y1TFRwZ08tMHFqdEhvaW9ncHR0V0dIR2lrQkRLNGNFZ3V1cVFYU0lPYmtfdGJRRWF5cmUwSVpxUjZ0a1JheDV4Nm9PaS15YTc5VGMzV200c0s1dmdyblFTU1ZPdnJUVnJULV94cEc?oc=5",
+    "source": "EA WorldView",
+    "fetchedAt": "2026-12-19T11:38:04.337Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+        "label": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "1pkS3G0qHA0",
+      "title": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 33.514,
+    "lng": 36.276,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-us-approves-6-billion-in-2026-12-19",
+    "date": "2026-12-19",
+    "title": "US approves $6 billion in arms sales to Israel",
+    "description": "Via Al Arabiya English. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUN5NHhXX1VkbGF1THRYeUdtQ3dYX3ZUd1ZtRVMwVEdSMk9kM3FJc21TdkdLTUo0YWk2V2F6UUhGcEFXbGhfWkk2akh1UXdYOUhqdUJVYlVMVGY3UGlORGU0UzhOUWt5QUNtaFFRZnpLRDk0alBjb0VMdy15U3l3WFlTOW5EVFJfZDFYTXN6T1c1eXVSZ0dKaFFBU0dhRHNVSEdRb0Fn0gGrAUFVX3lxTE0tYkdNcXR4WFJIVnhUQWE5aUdNaGxEZUJfT0k2U2lJVHRoQkd0VzY0WDVhUzZrd0JWdjJ4b0ZDZzBxb1EyMVBNWWVhdjFrbERNMm0xbV83WmdCSjFLQUEzNHhjUnN2NVNFTHBkbFVXV2F3YkJ5aHBXM0hZWTlRWTFWVFd1NS0yT1hSMTk2aVptWlp1Q29CT0w1Q0s0OWl0TTBfWFVSWWRMY2I3SQ?oc=5",
+    "source": "Al Arabiya English",
+    "fetchedAt": "2026-12-19T11:38:04.338Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-us-approves-6bn-in-arms-2026-12-19",
+    "date": "2026-12-19",
+    "title": "US approves $6bn in arms sales to Israel",
+    "description": "Via Dawn. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA4VzhHQ1A0b05vSW5VbWJqQlh6dFlhMTNRUmFaYmp1Y0pnZnlLNGd0Y0xob2xOUXJIb0Y3U2Q0b181d3llTnA1dw?oc=5",
+    "source": "Dawn",
+    "fetchedAt": "2026-12-19T11:38:04.338Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-trumps-iran-war-push-naval-2026-12-19",
+    "date": "2026-12-19",
+    "title": "TRUMP'S IRAN WAR PUSH! Naval Blockade, Defence Bill and Billions in Weapons for Israel",
+    "description": "Via Mid-Day. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMDJmUzIyRXQySnlzalFZZ2hEMkt0N09LcS1WOVNKRDFudWkwbzAxM0tyNURWZ2RTcGJveHlzemM4dlVmTDFBWjlfTGptSGw0NFJtVXJibWRfNnBsa3l5djJjVXRwVl8wS1NIX2ZUN0ZjYjFUOGVDQUZ6cFpjUlR3dERuQlhuY3pMcXRjUnI3c2p6em5yT3Y5MmxTM09sdTFLNHhnX1lEVE9vdmZkeDlFTE9KU0pLYWROUWJzVmFhWGg4Y0ZEYVJKOWQwYl8tZ0RmcWlJ?oc=5",
+    "source": "Mid-Day",
+    "fetchedAt": "2026-12-19T11:38:04.339Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+        "label": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "1pkS3G0qHA0",
+      "title": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
     "casualties": null,
     "status": "draft"
   }
