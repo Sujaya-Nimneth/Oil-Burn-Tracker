@@ -1,583 +1,5 @@
 [
   {
-    "id": "auto-eisenkot-says-israel-wont-leave-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPME9xckl6bEZseVZPZXJUVmp0cUI4bjZtczZRLUEyRzJwY1hxUHRwajYzd3NMMzYzTzktQTRhd0ZFaWd0alZTdkpTaHp3RDRxZnVFcWlfeGZkTGpRbGhObGRENzVDMS1Jcy0ydk5GVmdqQkVtNG1mYzVJWlE1NHJIYVBmckN1OUlYcWxJaFdCZGxFaG8yOGdmOUlrcklGQjlWbG9yN0xiMnJJbzQ?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-18T21:41:48.809Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=7JJQdwoyvVA",
-        "label": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "7JJQdwoyvVA",
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-palestinians-say-2-teens-killed-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Palestinians say 2 teens killed in Gaza strike; IDF says it struck suspects who crossed ceasefire line",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdVlQQVBGWGVheHJiblZBVzBOTWlITlZFUE1rMzF5RE9nMmFTT3MyREFKem1MWnFhdnpkZFIwSTJRUlVqVDZrR2VsVXEyRzVLSHRXQWstTkp3bmIwQS05MV9Cd0hQeXNBRWQybVk4LUY5QU44Yy1UWVl5YTZvY25TYVJFSkNHcUNjejRkekFyUDUzeVZpcWNlMm1qa1ZlWm9QUHdnMTdFTF9qSUpqZ0R4djdNcW9MVUs0dUE2c1NhTE5US01pUHI3X2NmUVMzT0hhMXhwaG5DVGJKQVRjTkN4NA?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-18T21:41:48.810Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=9qWB9Gzc_Jc",
-        "label": "Baby girl dies from cold in Gaza as Israel restricts aid"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "9qWB9Gzc_Jc",
-      "title": "Baby girl dies from cold in Gaza as Israel restricts aid",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-opinion-the-law-wont-call-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Opinion | The law won't call Gaza a genocide. But the radical left won't accept that",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNanVoeDdCSExpbzZDaml6eEhlcEY3RnVObngxWGpXUnppRUJWQkN3b25ZeWR2NmlLOUNJdHU0eklGa2FnNkdvam55WGFEd2tqUTlMM2JPVnpwVVNYNFVyQTZhek54QUpZWVlUTlYycDkybmo1Nk9mZHd2NE5DTjFrSDJkc01hQnVTNkV4LUNXNU9mMmE4TXlLajNzVzNOcnIyR3c4emlBWlNwWkIwaGpnUFRTeGx0MTBZUXZEOUVZdTNhckg1T3BBQ2Y4ZU45b0xOM2lhQzduRjFSM2xfTE1MNFdnNWktVWNQeHJpZWFrSVg4VzR2OWhwbVZMSFFjd3VsNkM0b2hSN2Q5ak0?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-18T21:41:48.810Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-lebanon-cautiously-welcomes-un-resolution-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnRNU00yaTNzOHhxSGNaUmlSX3FJWElsQ2h6NDMtVURnYlZpRUNrNklyUE90M0lWRWJtcVRpbTBlNF9hMlNaT0JWU0ZSTTRSR1JXUTlTelJzVE1CcC1zWWZFeXc2WV91akdMYzBVQWJmaVZibWt5T04zRWVkOEZ0MkRaSHFHY2pBTnU1ZS1ZbW1CYVppM0RteGdtLXN1LXB3M0FLLThkdThGLVppbTN2aWlEamFzZUHSAbwBQVVfeXFMUFRPMmlldjBrUTRuOENWNEFtMkZZMlJWSFR3dHFOX29GRElfUzlNTk4tbTA5a1BHVllGaGFsVldFenZpVFFRTEFGMi1kTXl2dlh5czdyb3pJZy1Kei0wZFJxRWdhaFl4eVh1OUllVGRudXhCb3J5SmNYcG13Y3Z5RE4yaTFRMVkwVmpZTnM3cnZwcDI2QTJBVjlvczZFd3dLRkxiNzlvTW9hRUZhbnJSZmsxRkNiaTBtV2c4SXI?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-18T21:41:48.811Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=MzkYc2wldgI",
-        "label": "UN Security Council adopts plan for UNIFIL’s phased withdrawal from southern Lebanon"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "MzkYc2wldgI",
-      "title": "UN Security Council adopts plan for UNIFIL’s phased withdrawal from southern Lebanon",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-oil-tanker-catches-fire-after-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Oil tanker catches fire after striking naval mine east of Strait of Hormuz: Iranian navy",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHFsazRkVGE0ZnRLZFhDMXJIU3RmU2tuZ1U4TnRHQ2hHbVVLOE4xSm1BRFNIQllTUXZNQV9odnFCQkpCeGt0Q3BmbmtaTlZUS2dWVkRPSUF5U3ZLSTRtOWNpTXhDRmVXWkhKM3FISlR0Q1JybEdGWE5yUVJwdDBVdTQ2YVAzbFItUkJuSDF2cktuT2J3dms3RXlKcm13alBmUEtic2REbFA1QldaZDg1TkRESlhmUzdPVFp3YVJsdGdzTXNCUkJZ?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-18T21:41:48.812Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-lebanon-peacekeepers-to-continue-missions-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUW5PeEwwN2tKMVg3YlhPMlNQcEM1elV5SU1iR3h5dFpPWkV2aFcwTHM2OXpRc0QxM2xhRTEyLTBtLUx0TlY4QW1XdGxSQklpSlpGUTZDYUpObkMwNTBXZ1o1Ykp1QVZ4TGFBX2xmRlJpLUlmMWY5Y0c5NWpaV1ZHWmYyQjVLcGZ2QTFLWnNEQkJlQWY0TWZZRTN4RFAxcWQ3N3lmaUd4THE5ZVBHVlpHNmFQNHp2QWY0by1iOWNTN3JOM2N2ZjNhSg?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-18T21:41:48.812Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=MzkYc2wldgI",
-        "label": "UN Security Council adopts plan for UNIFIL’s phased withdrawal from southern Lebanon"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "MzkYc2wldgI",
-      "title": "UN Security Council adopts plan for UNIFIL’s phased withdrawal from southern Lebanon",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-says-un-resolution-ignores-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Hezbollah says UN resolution ignores Israeli occupation of south Lebanon",
-    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWFZWRVRfNjJ5dnNwb2loNV9ybVNvWmxnWWZDR1hTZlUxdWR4clFHQWliVDVGMHB5OHBtTF9WdkxaMzhKY3FTQklJbEpIRVBCUG9zLWVHazF5Z25zQ09vTXozVkxEbEhERXlLWGtwTm1VOTl5dF9GTWppekNxUnRLdExVZUFtTjd4TDE0RXhyWnBta2JWTml1Vl9qS0FpQ1B0RVF4Zmg2OUdFMEJnUEtESDl3N1E5bkpONkk3RzVMMjlHOWt1?oc=5",
-    "source": "Middle East Eye",
-    "fetchedAt": "2026-12-18T21:41:48.813Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=FfvIRwp6E5Y",
-        "label": "LIVE: UN Security Council meets on Middle East"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "FfvIRwp6E5Y",
-      "title": "LIVE: UN Security Council meets on Middle East",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-military-to-remain-in-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak9IRUZ4UWY4bXktSG5EaG9YWFdfUUJjcDJJNml0Z3RQREhqY0ZONmRDazhvY1RuRWtGZ1R6Q09NR3hoemtYRzZ4aWhBbjFUaXM5QW9nWWR5VFluanVNT24xYVczX19jSzZ0U3VIRHVHRWdwWXdPZkRnWHhBeE1NcFFYLTBRclQzbGc2akRoa0kzbVg5YkZaWXEwZXR4TXlEWFBXZNIBqgFBVV95cUxQNjNBakpWMnJDdHFXdWRsaHdnSXdEZGNxMnVxaE1UM183VmtHWXNzWG1qdlNTdUdQNllqdnlUdDc4Tm5VNXRGT09TRjVxSlZCMHFsN2E5MmVLSHZTYm5RZmd6VnlWTmZ4ZVFFb2JkWGNYNVY4VzlJTWlrc3pWZ1hJZkFUbTdHa2R2Nm5HdU1xN1JaRnlGbjB3UUFqUmhyWEQ0d0w4S2lNd3JUZw?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-18T21:41:48.813Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=7JJQdwoyvVA",
-        "label": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "7JJQdwoyvVA",
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-jerusalem-daily-gaza-baby-dies-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkdCb1NJQ0xZOGkwX2pxbDBxV253MHoyRlBqVGZrdWtwU3lUVVRsalFQOWJlb3JEdU5JWkRhYjVBX0lQaGltUXZnLUJoNDhUQWFTdUlteV9JQ21FckRZdkpFVzdDREVXQzQxWWY3Q0ZGdVBMWFpURFBVclk1c1BpUkViZUx0cmRmaHRqQzVZSDY5eU1hWnhEVDhlZlJHb09kMkHSAacBQVVfeXFMUGZUa3lQTUZkSnZQelh1N3NTZnR3MjFMa1NOcWpKclVobmRwSllWT2ZzeFJWcURCSzQzb3hlSDVWZ3dEUEhpTmpDODVPbU1OLUt3N1ZsMTNIQThNb1g0bVNJZmZSaF91TF9TeDFrUEJCLWM2c3l6aUdabWFveUlJTkl3WTZkbEZLOFVYUG55MXFHQWFKT05YN0h2ZmZhZV9obGE0S0psYW8?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-18T21:41:48.813Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=9OtvMa-05cw",
-        "label": "Jerusalem Daily: Gaza baby dies from extreme cold"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "9OtvMa-05cw",
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-miliband-warns-us-against-renewing-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Miliband warns US against renewing hostilities against Iran",
-    "description": "Via The Guardian. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWVdtSUQzbTRua1FKWXZjb1I3MGVOLVAyenZzNTZpaWQ5WEM2UzBzMXFXbkJfcFhpZzJjRFIxY3dzSWtMczZrMldHSjZScmx3cGJJWmlZZXFKUWhjZGQwWThyejFRY3VnbnNtZldNenk3SWtJNWNPN3Yza0l5MlpRSWl5ekd3TVVSRXZyZ05fVlptNW1DSWlna0ZVY3c3U3N6NHBhc2NsVEQ?oc=5",
-    "source": "The Guardian",
-    "fetchedAt": "2026-12-18T21:41:48.814Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-irans-top-diplomat-criticizes-european-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Iran’s top diplomat criticizes European ‘bias’ in call with Egyptian, German counterparts",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWEFqaW5lX1U5RlBsSE0xN29yTWxGZlVDdTluRV9rc0NfZ2ZvUktsSjVicDQxRzBGaEhtRWpIWXlJZ2tQVzg3ZWpxMFl0Ny1Rd2VzQVZsMk1YR3FlS2RuMFJEYXJkUXl5dklBYjNTd1JvMlMzNFVVUGpUeVlKbjdubWhPbUFCU0pPaFMtV2J5R1VmN0F1OTE1WUtxdXVCZFhpaURDV2dtckNSSkVQQzFqNnJDQ25YUWJ3Wm5xdW9GQUpOZEhBUVlEbzNQVm56V2RuNjhwSw?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-18T21:41:48.815Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-at-least-200-ship-attacks-2026-12-18",
-    "date": "2026-12-18",
-    "title": "At least 200 ship attacks in Hormuz since start of war",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVB5SXZVLTM1eEJjWWdNcExiOWJNb0ppa0YzTXJWN3dUc2ZaYVdIdGxYWXpFdzcwSlVOTUhoY01tMXVVdGlITXZENlJOVk1OUXo3Zk9WekhrbW5selYwMFZmZVFEcFBVV0NsVEFTNTFKTmlfbklmZXhVbi1oLXl4aV82TF9RU2lVRk5pcnJRbFZUb3VNM0ZfSTQtSHIyTHV3RGc?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-18T21:41:48.815Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=DAC4VRQGTj4",
-        "label": "Could ending the Ukraine war stop cyber attacks in the UK? | Sir Tony Brenton"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "DAC4VRQGTj4",
-      "title": "Could ending the Ukraine war stop cyber attacks in the UK? | Sir Tony Brenton",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-egypt-pakistan-call-for-breaking-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Egypt, Pakistan call for breaking deadlock in US-Iran negotiations",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcjZaelNYMlVHMUFBRU9Pekg3ems2bGhYT2liZlFHODFVdURlQTVqQXU0bGRrY01Da284U3owem8xTWVMRWt0TndvZ0V6dWJUaWJGSmFkSU5LUU12Q1JTSEt2eGN4ZjlCRGp4cTd5UlZoS2lPSlZkTnZFLUlXajAxYzQyUXJoa3p6ZHpMYklVOGhaeF81QVc3Y2JJcEN6Z3BZTlV0ZU9LSVgyUQ?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-18T21:41:48.815Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-premier-tells-modi-preventing-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Israeli premier tells Modi preventing Iran from acquiring nuclear weapons is Israel’s top priority",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQlFwMVJUMTFGbDNmMmZrdEVQTlFFWjF2M0ttQUU4bS1JZTZfdVM3MnVONXA3cHVvaElwd2lXNmJKX1VTYVp0ZW5BNS0zWGRZTmtjUGtGdElvdmF6NEN3QTZ0eHBKMHBGeUUwc0ZHVXhxdW9iZlcyM2pqbkkzNjJ3TE52TWVuY3IzT29XXzZNR0dKS2tWdnRkRVlkV2szMGpEOHJocXpEZUtJRFZqbWJocEh4MjkyVndtcmlJM2c0YzQ4Sy13dGVWVlNkeWVYYmlUYjJtcmx3?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-18T21:41:48.816Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-protests-dampen-christmas-tourism-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Hezbollah protests dampen Christmas tourism, deepening Lebanon’s economic woes",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTldzeGVtRWZWQnRIdGk0cTBDZDM3bXN6TFJ4WGxfZFpldXdqenF4bldTczRCbjVEX2Z4WGJ1ajV6WS1FLWN4eWJPSWprYTM3R3BVUHdEWEtUaXJjSGJDSG9pNndSVG84OHk1TEJrRDJ2dlgtOFFWRFhUYnNiOVR4REl6RGU2aXhIT2ZuajdxdTUwa0c0VDNPVmdOUGlzWm0xUkNUYTk2YmQ5WmPSAbABQVVfeXFMTlpvOF9FUmtiai1CZkpfQVB5QktEOTVjOFhCeDNaMGtmTmp0MVRtUWRxNmc1WFB0VUliX0JidjVkMmhJcFVrODJRNFdaLTZuMVh1RzlMMVNyb3Y5TVFhZDdrZVpiaXdDNHh1eUtwcnNtSVBNdGIxc1FpSDZ6d3pyMEE4VUJIc1Zjclc1eEd6V0pTd2FuTHpkZDlNY3FNTnM1NV9kSE5BSHgzbGliNC1UQUE?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-18T21:41:48.816Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-diplomacy-under-fire-gideon-saar-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Diplomacy under fire: Gideon Sa'ar on Iran, Europe, and the battles Israel cannot afford to lose",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83Z3RDaUNRUGVQeEd4cV9sWjVMdW1wTGQ1TlNINUVBRElmWEJkay0tb292R09FWTlSc0U1QktDMUQzQ2VIZ1NybDdkSzlKNWhvTzVkXzdWRE9IT2Zz?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-18T21:41:48.816Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-after-un-site-strike-in-2026-12-18",
-    "date": "2026-12-18",
-    "title": "After UN site strike in Syria, Zamir restricts artillery shelling to ‘confirmed enemy’ targets on all fronts",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUmstdFhaMl92VFVfNXN2eENLN0Y1Nlh2TkF5TGJVQ3NZQjRvb1c0WEVJaXl2YUY3X25wbW1OU0JjeTB2Mndoc09OelVNcDNGdG9MREctdld3Yml1a05kQ296U3FSX2xScWNYcTRiZllOcEhkRmhfeDNIelplMTdmd3QzNHYxUjcxLUpGcW9hWUFCX0djWkp5dHU2czZwd0NXYTVNQzZvZlF4azZ5T0dEd0pLZ1Z3dEUxLWUxNkpaVDZEeVV5ZEVlamgwa1HSAdIBQVVfeXFMUEs2c1ZrX2xEclBxX1d6d2h6UFYwZHpKZW9nb1lNUjhCdnp6c0NtcTIyWl93VHpkVlNSRE9hZU5fSm5oX1ktQXlvUEtaVWdvRElySGY3STk5OWJnblVGRG84VWl3akNTT1lxbEhUdkVxY0YxM3NDUlpvdl9XQWNVdGNlWk5TZlQzUWRQLUtPckktQjN5Nk40Q3E4dmdwbTFaOUNYRDkzSTNMYzNLbFM2X3JveTBuRjNlWTdTOXJIcGRWQ0hYd3hKMzJmVmJNX284WndR?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-18T21:41:48.817Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=9qWB9Gzc_Jc",
-        "label": "Baby girl dies from cold in Gaza as Israel restricts aid"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "9qWB9Gzc_Jc",
-      "title": "Baby girl dies from cold in Gaza as Israel restricts aid",
-      "confidence": "auto"
-    },
-    "lat": 33.514,
-    "lng": 36.276,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-live-irgc-says-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Iran war live: IRGC says 2 tankers on fire in Hormuz, Houthis hit Jazan",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHlaQTRwMzBSR3pqaWhqRDV3VUtuWXVGTjR5clYxUmg5UnFSXzZMWk1DbHRRaWV5SllhTmZBaWNCcHNmc0JXZjRDYTVCaTRMVnVGajlZVUxhdWtnQU9WaVNPekNDN3RwQTI5aUFpQjNfUkh4M2ZOQzV3OE1JUW1JVHR4S00wdXB2TkhoOXhmZThmSXdXeE5RZnBKMGVLME01WmRnekpDSVBsLXM1TzZVQTJHYmpMbmphSGJWcGJmONIBxAFBVV95cUxQbTRCZHN1ck5xWWpac0pBSkxBb1cwdzlZdTVCWllLX0M0a0pLbmhQZ1dTVmVSQjlWME9aYXVZTFMwM1ozWWlDQnJsc2YtZmplQzZmR2xIQVV1d2NJU1EyMGU2UGJUdDJ1TTYwXzNjTi1WT0l3SGltQW1SelpON0FNMzZYY0ZxNi1uMHd5NXNsSnZDbzVIcWZWeEZrdTY1VjdsTkt3UjJ2cmphWHUtQlY3ZkF3cWR5NEMtTE1CRElseDF5UWVt?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-18T21:41:48.818Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=3G1EdYpVth4",
-        "label": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "3G1EdYpVth4",
-      "title": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News",
-      "confidence": "auto"
-    },
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-why-iran-is-demanding-compensation-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1czVC1fZ0VwSzZ0akFpb3o2Sno4ek16UWk2ZkVUVEVSd0V0VjV3V0dHZV9Xa1A2YXpGWTF4bEJlTUg0SV9SQ05PSTJ6c0FGMmNWdzA1VFpSX1o1SW1JNmlLdkJJM1AyZC1UbnBqaG9SY1dEZVZPcnRMZmFaTmRZNTFOckRFYXVXcHozZHVva0hDUWpaWFNrTFE2SnpHeFJiMnp4dEJ6NGt2SzhYaFRMYVJzYWFmZ9IBuwFBVV95cUxPQUU2WnNPcEh5UURVMDJDSlI4bjAwZWFYQldwOU9lenI2a0pRM1VHS3hYazZjdXltYnNBVDBpaHZtMDlsSjBFVTFPQk9kdHpBTE1DWmhRRF9CWDY0cEJWZlk4aEVpbm1hNnIxSUtUVE5KMERMWGhYZllXaE1aMEM4WVRVMUNhc3M5Z2FkY2pFOE9DNHg0WUN4c2ZLNlBNeGVJamZBYVhYTmJ6SFBGYlhkZV9JM0VMbWhCaVN3?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-18T21:41:48.818Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=3G1EdYpVth4",
-        "label": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "3G1EdYpVth4",
-      "title": "What has happened in the Iran war this year, and what might 2027 bring? | BBC News",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-oil-set-for-weekly-gain-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Oil set for weekly gain of around 5% as Mideast supply risks mount",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVBNNnMyWFlCZVJFNGdwNnF0V0ZvaVV1ZEY4REk4MnB1N2Vxem5UZGpmREwxVDFLaW03UGRlZU1CWlhEV1NDY3gycjZxY3FuLUNuV0lyWWdrSlJONEVNbk1GbGZhTHQzMGhPcUFnZlkyOElNR0Nja1hqbzVlMkdVU0xyR1pUcmx0bVVlVm9IRW9VeTc4VUxSVUtueG55NVRydWhvX043cmh5Nk0?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-18T21:41:48.818Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-monthold-baby-girl-dies-from-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc2Z3clJCSEJGTVFnZTdyTUZfTXNBYmRWaTRBQUFRVDhZQzBla3ZUXzd4Nldia25rVG1PTGtEd1hRUWVxZllQZU1QYUhMaGxrTURsU2JYLUdOYTFQbnJGNGpRTmxwODBSLVM3SXhwT2Q2OEg2YjNnRUxLWGYyZXFCQ05udTBRTlZoSVV4OEFnazkwT0N6dWJ5M0xWa1laYjZjWElsUkF6WWltZzJsUW5LanlubTPSAboBQVVfeXFMTkRSX1BLM05UZnU4N2RfZnNYcGZJMkxSYnNPSkVFeFFic1dmZEVJV2JESGF4UkVSeEVONlVqX2pvQmh0VE1zUTg0RUxhMFlsNWJoQlpTWkZDaFJudHVINHptandlZHl3VHhYWG1DTjZ0bV83cEdYbFRkeWRiZnJPQjFqTjdTM2dtdjJDOVdtaTFHVGZBaGVYblBvOURSM1l0TDZGTHlMUDBQNDdhdV9raXlqSW5yODFMYjJ3?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-18T21:41:48.818Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=9qWB9Gzc_Jc",
-        "label": "Baby girl dies from cold in Gaza as Israel restricts aid"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "9qWB9Gzc_Jc",
-      "title": "Baby girl dies from cold in Gaza as Israel restricts aid",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-un-votes-on-terms-of-2026-12-18",
-    "date": "2026-12-18",
-    "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ2hvVUM1Z1lMZnAyd19NSElFV19FRjFISHlVRFRndncwM180WVBsdkFLZmx0MXBwTzZPOExDS2J6RHNQaFp3SUFJUEVGSDFnYkNXOFZOQllRWk55NE1TR1g3c1A0a1JYMEF6RlRVbFhyMW9hLVhsN0szQzlCcW90bnVIcDNNZ0k4RnZWbTFqbkVHcTM2ZGpKNnNRVWVVTXJQeUpTUHFsN1V0aDdG0gGyAUFVX3lxTE9oLUFsMVhQLUZud1kwako5bFFzYnJZTC1CZWoyNG5yNEhHSEpDU0I1RktaRGNLckpTTHpiRFhvbkdndEFWUWNjWDZpTzdVMVA2TTF6Y3BCazRubF92em5xTkVfUURobFp6dmhYY3htMGhpSUJLS3BjclViV3p5TEdiQlhObF9STG1QcWZ6b1VDNHlYWVdSLW96RzRrZzJUVE1YVGJhTGFSckJtM2p3MVZvQkE?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-18T21:41:48.819Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=GUF33ztvPzg",
-        "label": "United Nations peacekeepers are leaving Lebanon after 50 years. But is it the right time?"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "GUF33ztvPzg",
-      "title": "United Nations peacekeepers are leaving Lebanon after 50 years. But is it the right time?",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-havoc-dampens-holiday-spirit-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Hezbollah havoc dampens holiday spirit across Lebanon",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NT2JvZjY1RXZCZVdPZjVxVTR3Rml0eUgwN2QyUi0xTm1odTV5X29xTVR1MXlyOG82ZzF6STZpYVp2dTJUVE84V1BVcWRlNEVWNUEwMHJMSERWUGtm?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-18T21:41:48.819Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-gazas-new-gunmen-inside-the-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-18T21:41:48.819Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=yVGqRZlBASo",
-        "label": "The Gangs of Gaza: Palestinian militias working for Israel"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "yVGqRZlBASo",
-      "title": "The Gangs of Gaza: Palestinian militias working for Israel",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israeli-forces-wound-2-palestinians-2026-12-18",
-    "date": "2026-12-18",
-    "title": "Israeli forces wound 2 Palestinians in Gaza in latest ceasefire violations",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2Y2TW1Ga1pBVXc1b2kteERNM0hudE5WZ09DWE42S0gwMFN5SzRSeFl1bzlhTzVEcE5zdGs5a2Z1MWgwT0FsQlNsRkRjWWNLWTRZTFhSVWF3Umhnc3EwU3pkak5BTTByWnl6ZjNibC01bXNnUGZ3OEh5ZEtfWl80Vmk2Z0Y3NWdTLVRzMkRJYXZzd2lzWC1XNUdsei1qM09HbFVzOGxibW5tSlV0T0hySjlCMVlJZw?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-18T21:41:48.819Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=7JJQdwoyvVA",
-        "label": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "7JJQdwoyvVA",
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-iran-war-live-tehran-accuses-2026-12-19",
     "date": "2026-12-19",
     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
@@ -4336,6 +3758,603 @@
     "lat": 33.366,
     "lng": 35.433,
     "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-jerusalems-latin-patriarch-leads-prechristmas-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDVRSzFodGs1MTcwcWdsSU52S29LUEM2Mk1TZ0swLVlFMERPejktUHZsQWVSOGxoVGUzTng0M1JQRENJV05kX3ZrSTVmOHdzbE53N1hJTWd5blZLdDRZVzk0OUtESGNjeDVLTDVxbk85ekdKX250RHZNYjVLOWs3S1pFaVJRWU9jMmw3a0w3TDl6WnUzVlZESVA1TTEyNklZUHZpREtZRzdzaTdSbnUxZEtMNlI0X0xKN01hWtIBwgFBVV95cUxOQ1pkbDBET3ZZNzZSZ2VOckluel8wMFhkZ0lYY0FpR2t5YzFzdDNJTHNQUTRRLXoxUnBVZkJJUElJaHhlZmlIeU14QWRpaUR6LU5SWVRZS2Q5WnZLMWhKYUlmUzVYemMwYlFEaVFmeGttVXRPMmh2NFhyNXBvb2Y0NFBUTXBSWGM4VjhiTzR6VkRrOGtJOUZRNWxFMHYyTXJ0Nmdpbm8yQ2FRWTJNNzZjYzRmRlozTGFvSGk3MlBGWnJ6dw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-20T21:12:52.443Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TlCE1WQ6sDM",
+        "label": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "TlCE1WQ6sDM",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanons-president-hits-back-at-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "retaliation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-20T21:12:52.444Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-eisenkot-seeks-reset-after-netanyahu-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Eisenkot seeks reset after Netanyahu 'paralyzed' US-Israel channels: Report",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQUswdnFQbHFBZVliVDhOcmtyazNqdXY1ZVBKeEEzOUYtZkFnRW1EaU5HMjJpYXc2NnhmaWNFY0NzM0l2WWtObmFkS0N2aXh6SkRmblNyN2FDekw1TzUteFdmYXZWWkpCZ0dUOHItNVdyTnNscXBJR1otajA5NGp5YnpKa0ZabDB1ZW1YdElmWnV1YWJFTnlQSzNfZzhYOFdXSGx2QTFTWmdSYVlyRFhFNGx1c1FMdS0y?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-20T21:12:52.445Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-2-killed-after-mass-beirut-2026-12-20",
+    "date": "2026-12-20",
+    "title": "2 killed after mass Beirut rally, as Hezbollah chief says protest has ‘no limits’",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUxTYkJsSi12aWZ2YmFGZkZsUFNTb1RNRGs4eWNMV3loU2lJNTZtcGRROXp3emtCQlprRUhyeUswQjNmbDZVVi1Sak5wOVllMGR6V2EzcS1Zelk5S1UxZm9RQWpaNnEwd2lUazFUc2VtVzF4UTBPQnpGUi1sRVZodnB6WF9fNElNOGtDN3NjM2FTNVh3MEttSFhVOTJTekY1N3FKZXVvUExueEdoQ1J3c0xGY9IBuAFBVV95cUxPRFhwMmVkVXBMb0dzQktwNGNHUjZJVFgtQ0NwT0RhU3dWWDllT2VrdTN6NnZMRklRUmpBeGpWM1ctV0RZYjNKYVBRX2xRaEU2YVlOTTQxMHQ2NzRsd25QbWJJQ0lvazgyYVlFcURLdHUzYlFUTG8xcUJxWkFVeC1hNnpXODBONFQ0cmxqb1o5Y0hkZ0ZnNnFCeHRfcVp2X09uRWE4S2hsc2hORS1zYkRTd2hrLWtseW1E?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-20T21:12:52.446Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-supporters-stream-into-beirut-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "description": "Via PBS. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVEVMOVhTeGlpS3FjNXR3RU1mcnA0RXA1bzFRSEx1YUxhYlVJa2lFXzRBMFpLQUVjQ0JTb0x4cDBpNTNkUlZIVzZzb3NHZVNybDByalVwblAxVmQ4RTVMNm5GcGZkaGdjdG9uRm1RRU85WXZ2c1Iwc1hVVGFXLUZsLUI1RzhPY2U3QVdBTVZPRHRwcXEzVnNZNkhoTWZoSGItdGxraFBTSEE4cS1RWXNwYXQzam9vejNRUUE?oc=5",
+    "source": "PBS",
+    "fetchedAt": "2026-12-20T21:12:52.447Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-tens-of-thousands-of-hezbollah-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M?oc=5",
+    "source": "BBC",
+    "fetchedAt": "2026-12-20T21:12:52.447Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-in-israel-lebanese-christian-delegation-2026-12-20",
+    "date": "2026-12-20",
+    "title": "In Israel, Lebanese Christian delegation calls for Hezbollah disarmament, expedited peace",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMXZZc0RlamdDQks2Q084dmRVSVVCWFJVdW1XN1lSSDk1WVpISTdOd1h6RklHUGdDbzFtTlNCUFF0cTFRWFEwcGwwVlpYa053X3JOaVM5U0tnQU5TWUVfbkFfNnFpYlZhZWx5eHZTLWFWQXNfUlhNMlgzUmxidzdoTDVRNjJPRXRCeVdnLTRZYlpWRzltME91LUlydzlhN0JHbjhMcHlXZi1YMHdsLU5PZGdITjhjc1JRYkHSAb8BQVVfeXFMT1Q4aHV1TlVXWk1KZUFEVTFiMV9BLUlBLTcwbHlXcnIzbmlPRjIxUE4yQlRQc0NXVkpYcmtYa2F5UERQekRfVnpVZDQ3RGlYQjlpbVM2WjNvem5GbEV6c2hRS2IxbktLX213bzVDVW1mckhTWlZ1VlcweVY1Vi0zUTZnbGlSZTNWZVUwTDdGd09HMURibjFmcXQzTXBGN1hiN1FuSTltTGk0VXRaejE0UThCWjk2MlhNV2M2R2JFUVk?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-20T21:12:52.448Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=mS-EawMhB20",
+        "label": "Israel protests turn violent as Netanyahu calls to topple government | Reuters World News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "mS-EawMhB20",
+      "title": "Israel protests turn violent as Netanyahu calls to topple government | Reuters World News",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-im-a-shiite-from-southern-2026-12-20",
+    "date": "2026-12-20",
+    "title": "I’m a Shi'ite from southern Lebanon, I want peace with Israel - opinion",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xVHFrWUw1SHdWOTJRbmxkUUNNNHh2YjY1anpSbzEyVXhEeVZVZHFGUDZQMDkzSXBtbnhreTlCaHkyOU11Y2JpUlhZOUxlTWxGcV9RSEVsRQ?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-20T21:12:52.448Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-supporters-protest-lebanese-government-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
+    "source": "The New York Times",
+    "fetchedAt": "2026-12-20T21:12:52.449Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hamas-accuses-israels-eisenkot-of-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hamas accuses Israel’s Eisenkot of continuing Netanyahu’s ‘aggressive approach’ in Gaza",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2pJVlJMdEhGMGNOTjJIZkpYTXRMRGJjczVxOUpWSkZKbnlQNExXcUVFRFVzVUV6SnZCWUVlSEJLaG5oTWFyTk9odm9meWNRSHFzV3ZkemR4M3E1emt6bThONklFaWFUS05WVkctR2RIdXV4ZjFjdmlFXzBMSlZUY1BMX3VtczB4TG5LQTN1LTZoZVpTZDVfb21vOURfYXlpOXF4bE1MVUlqbmU5bGlCZUNSZWh3Vy1DVjlPVXZlTVJOQ1ZRV0t0dXhR?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-20T21:12:52.450Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9kTKBdqMNc4",
+        "label": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9kTKBdqMNc4",
+      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanon-1-killed-several-injured-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Lebanon: 1 killed, several injured as Hezbollah stages large anti-government protest in Beirut",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNk1sMmxKNnhUenNIOEJCSTZwb2d3MVQ1aENJVlJlSEhZX1MwamtEcWlwT1RDZHlnLUdUbmxEc3VGZThfeXRlRUNmSmtfcjBHZ0YtcDFpa1Ixa2tNR2s0emxYUVJzYlpzSk1GWkJxWkctdWVEWGx1UktrOGpFd2V3dkxtUnpLczBFVG5Qb19wZVpwQ2Fnd01kekpSN0dEUdIBngFBVV95cUxNUTBfT3N5LUpjRlQ0U05pRnc3R0NMd3hqYVUwb1FjY0ZhTDFBT3A3V2E1VjdLQ0xBZUM1UUFBVGZoXzZHR3VsNkV1OS1XZ0lQQkUzR3NnaG1TMWZhWWVaaVY4UlZ6TkIxNjlELUFpUUFlTW1pS0J5LVBVem94ZmpvdkpZRHNrNm9Ra1ByTFAzS0g3RFF3dFpoMVFxcExwZw?oc=5",
+    "source": "DW.com",
+    "fetchedAt": "2026-12-20T21:12:52.450Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-one-killed-in-hezbollah-rally-2026-12-20",
+    "date": "2026-12-20",
+    "title": "One killed in Hezbollah rally against disarming attempts by Lebanese gov't",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSFI2STNIWkJBYTd3TWVJZ2hycHhsdHhQaFpxby15Qnk1bC1Lb0JkNFVVU3FCT3g0ZkctN0FPOGNNbXA1aTFLUllGVXpJRkpiWlVpZ2JzNXdDWGlWbkszVnF1T2MwcHI4MmlsVGI4RFpWbVRsMzh6c0lGQ0JubEUwNTRpamdpME9pMXNDZ0xoLWNqbjRxSHRZcXJzYlhGU3p5ZU1fMHgtLVRLYXZSS3JIZWIwYTdtSkhUOGt3emxpVUU2Mmhud2RxaE5DTVh1QkZ3YWxnOTZkYzdpVkJrNXVlQ0Y2VFFFa0h6b0I2U3NNVTBvSmhfZWstTG56dENBUGpDZEViSUxSUTREZHhUckpxTUU1bnhzM1dWNUE?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-12-20T21:12:52.451Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=VCJd_VQU6_E",
+        "label": "Beirut shooting leaves one person dead after Hezbollah rally"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "VCJd_VQU6_E",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-live-specialist-assassinated-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Iran war live: ‘Specialist assassinated’ in Iran; 1 killed at Beirut rally",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-20T21:12:52.452Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=VCJd_VQU6_E",
+        "label": "Beirut shooting leaves one person dead after Hezbollah rally"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "VCJd_VQU6_E",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-attacks-kill-5-palestinians-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Israeli attacks kill 5 Palestinians, injure others in Gaza despite ceasefire",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlFtSnB0N0FINndqZVU4ZHpNZkh4cVhUbnQydl82UnNQVlVQWmc3RzRiZzBGRzBQQk5RZEhsSlhLbkpsbTdpTno2ZmhqTUQ4S25udUpPd0R1VDBlNVQ1VlJTLUJndVdQVldvTVBrUkN3cldqMXdjVG14TF8wQ0x6OUMyUEs2RDVQTUhlQlpzaW04VTFVeVpTdEREVWk3Ym5fd3FKeTFzLUo2ZjhmR3FoYk5jSWVBUjA?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-20T21:12:52.452Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZJqLphBSEtg",
+        "label": "Lebanon 2026: Israeli attacks, mass displacement and political turmoil"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ZJqLphBSEtg",
+      "title": "Lebanon 2026: Israeli attacks, mass displacement and political turmoil",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-says-mines-hit-five-2026-12-13",
+    "date": "2026-12-13",
+    "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-20T21:12:52.453Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-downing-of-us-f16-fighter-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5",
+    "source": "CBS News",
+    "fetchedAt": "2026-12-20T21:12:52.454Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-gazas-hollow-truce-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Gaza's hollow truce",
+    "description": "Via The Express Tribune. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51SVEwVTNSaFhYUktqeUNBeWR3V2pNZXA5ckhETXZBVjlvVGVnOWdtcmFpTHhORVBhQjkwNVplV0FlZTFWQWZLdV9CeEhHMHAwaHhXSDVmWE85SUNvOFV1T3ppTklMd9IBbkFVX3lxTFB5eEZ1N0pfTW1PakFHUGFocDBpUml0V0ZKSGVEYlFRdUFMaWNZTkFpVGQzc2dPTTh1ZWFGR3NCV1BJV1FzVWxtUklDOFFKcjQyTnczU1daTFlteHI4ZzloS2tOSE5qNnZnUmM1cWFR?oc=5",
+    "source": "The Express Tribune",
+    "fetchedAt": "2026-12-20T21:12:52.455Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-us-israel-war-fails-to-2026-12-20",
+    "date": "2026-12-20",
+    "title": "US Israel War Fails to Secure Victory in Iran",
+    "description": "Via cwibc.co.id. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FWUpJLWVZTjBwbk45QmNvNHNKLVN6QlNYTUFqYldVVms4eXhRNjN6dlg1QzhMOERWYkJGbU9nbDhiU2Vnd084U2V1Z2VZLUE0MmI4TnRhcVA2VGM?oc=5",
+    "source": "cwibc.co.id",
+    "fetchedAt": "2026-12-20T21:12:52.456Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Py205PunL5U",
+        "label": "Trump's Iran dilemma: Is 'no war, no peace' working? | The Bottom Line"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Py205PunL5U",
+      "title": "Trump's Iran dilemma: Is 'no war, no peace' working? | The Bottom Line",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-first-international-flight-from-kleiat-2026-12-20",
+    "date": "2026-12-20",
+    "title": "First international flight from Kleiat Airport marks setback for Hezbollah",
+    "description": "Via Israel National News. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5acUtTYXB0OWR5X0pzNHpjNjlVWnI4U3A3OUQ0NktxeFZiTmprN2ZXQjNGNlBxQmNjZDhVcXp0TUlnRW1RRzljZW5mSVpCZVRxX2VtTC1iZWs3QQ?oc=5",
+    "source": "Israel National News",
+    "fetchedAt": "2026-12-20T21:12:52.458Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-at-major-beirut-rally-hezbollah-2026-12-20",
+    "date": "2026-12-20",
+    "title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'",
+    "description": "Via The New Indian Express. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWdlM2V1UjFMWW9NVHpDYUNfa1FGSkFhYS1UOXFOdW1uR1RhT3ZCZjBqcURsS0JfQjBBLXlWdjVVM2hwTUtfZmtVSXBGS1JLdnhIUFpncjRQdGxYbUowek5Hcmp5U2R0ZEpmOU15NDZCRlFQd0dpZXFJNVVLMnZPaHdCT19sZm5qVkNFYlJJaUZVTGRDOG5yM2drWnlLS0RKdjBxSFp5dXc2MC1UV0xPazZaS1lfQmVEalRTR2pPRVpHd9IBzwFBVV95cUxNMnlSMzgxMy1fWjlEaHdocGwxaTl4dmRBenhFemREcmREbURKSS1UQnB0VUg1YjdZY0haTkJDYXpMbHZHMWFBUmlzSEJHaVJRVTlFQ1loVm5WUjNaelhRUVJXYmRDRWtJYUtjU2VpQVRYY2ttMjdJU296ems0SFdXMzA2VG5UMnVHSXZOZ2FRTzBIazktakpEUGFxbEZ0cHRaZmFWNFlsckJQQVhoaGtpQkVmcGxfRXF2d1FaSTNKQnRheUE5YjJoSXR0bjFnUlE?oc=5",
+    "source": "The New Indian Express",
+    "fetchedAt": "2026-12-20T21:12:52.458Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-deadly-car-explosion-in-iran-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
+    "description": "Via ABC News & Headlines – Australian Broadcasting Corporation. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVJRbTNTOG1jQmI4RjlfUmtpUmV4ZnRjUE5QZjd1MDYybFdkSnY3YzJQZmdZd2RWY1FKdE1OUTYwVEJzUlpkRnZDZVlMWVhURmNlbVc1UjUwWW1iMFBLSmFXTTZFdGpzWUNVQkdJeDJoc3FKZGptdGs2eU9PVEdqclJabEp1c1I5bmxXeVB2djg1bjZ5?oc=5",
+    "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+    "fetchedAt": "2026-12-20T21:12:52.459Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-hezbollah-supporters-flood-beirut-streets-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah Supporters Flood Beirut Streets In Protest Against Government’s Disarmament Push",
+    "description": "Via Arise News. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTFoU0c5ZUEwR29CQ0JvUU4wUVBBMjd0NmN2SlJNX3BZOVVycVlYRDJiRE5DV0lfQTVSV1RBOW44NllSZjV0NGVpdnhLMF9PaTVkaXZ4aExQWE15UUFIck9mX3RxVk9XM1ZqcE1ibkNxby1xcVVGOF84SWZPZk9vNmRDd3VhYTJRU2JIR3BaeXNuLWhRUl9adDBnNktGN0tCcjJZYW5BRFpOck8xTXdROA?oc=5",
+    "source": "Arise News",
+    "fetchedAt": "2026-12-20T21:12:52.460Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-hezbollah-supporters-stream-into-beirut-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "description": "Via Los Angeles Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU2RZN0diZEpobVV4YjlzQnIzQm91aEZWTmtndWRYbnhfbHRVeklHd0VKMW5wM3FobVV1S3FTWk45MUhFQ29hNGE3WkdhdzQyNC1YUUhoMXJhTEhobV9rcFVIdVlqbVdrZmpLckRsMXJleFlfRUZTUWw3SXk3c0JmbWJsRHFuQW9nZHItejFYTlN6YlAwaHZ4eU1tVjZDdG9uOWtWS2JRVHluZDEwNk5PS1RpaTQwNi1VX2NGRVI0NFQ5eWNkaGV3WDJqYWVtaXo4UVJV?oc=5",
+    "source": "Los Angeles Times",
+    "fetchedAt": "2026-12-20T21:12:52.460Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-thousands-of-hezbollah-supporters-hold-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Thousands of Hezbollah supporters hold huge anti-government rally in Lebanon",
+    "description": "Via 1News. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3hVcXVaQWJlSDdPbE91SzBCTnNSWFROUWlRRXVNV0tEMFdvSjVKbWJjOXZqS3JEVzljQnVwbXlKeTFJbGMtS3VaMlR5RElfN1hyMFFxR3BiVk5jYkxSOUYwSGhzSE9JMndwN1FGVkhleDdEX0pEdWp5LTVlUlBrdFJfVG5qVnN1bVN3cDNzLWZSTUNxbDBXWUw1a3hTdDFpeG5iSEQ0V0owM1A2dWFaOTh3?oc=5",
+    "source": "1News",
+    "fetchedAt": "2026-12-20T21:12:52.461Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FtBEu3BjoOo",
+        "label": "Lebanon tensions rise as Hezbollah supporters rally in Beirut"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "FtBEu3BjoOo",
+      "title": "Lebanon tensions rise as Hezbollah supporters rally in Beirut",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-hezbollah-brings-tens-of-thousands-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah brings tens of thousands into Beirut as Lebanon stand-off deepens",
+    "description": "Via 3News. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWTE14VUpyVWhBUUI0bFdMZmlnRHV3eVJXQ05CYUItcUFUT3lpMGlkZDFQRTV5TU1USllzNUo4WjFRUFRqbHI0akJVUGpHam1qcmRyWnB5dVRwaTJhOHlUQnFtSWRQOHRwYjBlNXk2U2NWZw?oc=5",
+    "source": "3News",
+    "fetchedAt": "2026-12-20T21:12:52.462Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "dVCgSQTxMfo",
+      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
     "casualties": null,
     "status": "draft"
   }
