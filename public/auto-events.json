@@ -31410,6 +31410,16 @@
     ]
   },
   {
+    "id": "auto-trump-white-house-accused-of-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5"
+  },
+  {
     "id": "auto-iran-war-live-tehran-warns-2026-12-20",
     "date": "2026-12-20",
     "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
@@ -31566,6 +31576,250 @@
         "type": "youtube",
         "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
         "label": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-israeli-attacks-kill-4-in-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWhfT3lua1NaQklSTEpjM2hiSk5IWjJyNkh1d1cwTmtJU0h6aFBiekpoMzE0YlpLYmI2bHlRVU1pamJjYlJRLVJOazQxNlJrRVVnVlBFUm54VTFsNXZjSDBTcmRkSUxsazRVY1V5ZDZCaUVnOGhrN3JXeDlQOXVab3duVE5SMkFMMUhhS3lFUW1SYnZ5MHFqTWozZTFBYm1jZkJOcElhZGVXUG9vaVItRnVjb27SAboBQVVfeXFMUC1ZTW1QSzVqTUl6Ung1cVVDb2JXbUtBc1FhRklVLVpqUS1pZlBIVmtmLVZPNFZ3RWJMdXFxSnRUWmxzcjFCSU9IRk1RbXJWT3RtWmZObHZFSU53ZjY2TUtFenpTcGRmNXhILWoxQXA3UE1DLXdtSzF4aUtySGQ5U3RPOFUwVTFFNE5hSkMwVDBObzBva0J4UzJ6UFhIYUZwekJwc2VqU2NRVzR3b3R5TzlTWGF4ektfZGNB?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=MIvhmDXTIjs",
+        "label": "Israeli attacks kill at least 12 Palestinians across Gaza as tanks advance beyond the Yellow Line"
+      }
+    ]
+  },
+  {
+    "id": "auto-arab-media-sees-an-opening-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Arab media sees an opening for regional peace under Gadi Eisenkot, with caveats",
+    "category": "diplomatic",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Va0hpbXdMbGYxNWVSTWd6MHZkZHFmWDNYcU5GYk85Q2lSWWdqMXNRS0s0b3IxTXpNSWdYNkhrSFBBcXdUMDZLZEQ3TXROdHM3aUxKZzIyaFZYNkVH?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=f4QcbuWYc64",
+        "label": "Israeli right-wing protests against Prime Minister Gadi Eisenkot turn violent | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-lebanon-2-killed-several-injured-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Lebanon: 2 killed, several injured as Hezbollah stages large anti-government protest in Beirut",
+    "category": "escalation",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNk1sMmxKNnhUenNIOEJCSTZwb2d3MVQ1aENJVlJlSEhZX1MwamtEcWlwT1RDZHlnLUdUbmxEc3VGZThfeXRlRUNmSmtfcjBHZ0YtcDFpa1Ixa2tNR2s0emxYUVJzYlpzSk1GWkJxWkctdWVEWGx1UktrOGpFd2V3dkxtUnpLczBFVG5Qb19wZVpwQ2Fnd01kekpSN0dEUdIBngFBVV95cUxNUTBfT3N5LUpjRlQ0U05pRnc3R0NMd3hqYVUwb1FjY0ZhTDFBT3A3V2E1VjdLQ0xBZUM1UUFBVGZoXzZHR3VsNkV1OS1XZ0lQQkUzR3NnaG1TMWZhWWVaaVY4UlZ6TkIxNjlELUFpUUFlTW1pS0J5LVBVem94ZmpvdkpZRHNrNm9Ra1ByTFAzS0g3RFF3dFpoMVFxcExwZw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-at-mass-beirut-rally-hezbollah-2026-12-20",
+    "date": "2026-12-20",
+    "title": "At mass Beirut rally, Hezbollah chief says protest against government has ‘no limits’",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUxTYkJsSi12aWZ2YmFGZkZsUFNTb1RNRGs4eWNMV3loU2lJNTZtcGRROXp3emtCQlprRUhyeUswQjNmbDZVVi1Sak5wOVllMGR6V2EzcS1Zelk5S1UxZm9RQWpaNnEwd2lUazFUc2VtVzF4UTBPQnpGUi1sRVZodnB6WF9fNElNOGtDN3NjM2FTNVh3MEttSFhVOTJTekY1N3FKZXVvUExueEdoQ1J3c0xGY9IBuAFBVV95cUxPRFhwMmVkVXBMb0dzQktwNGNHUjZJVFgtQ0NwT0RhU3dWWDllT2VrdTN6NnZMRklRUmpBeGpWM1ctV0RZYjNKYVBRX2xRaEU2YVlOTTQxMHQ2NzRsd25QbWJJQ0lvazgyYVlFcURLdHUzYlFUTG8xcUJxWkFVeC1hNnpXODBONFQ0cmxqb1o5Y0hkZ0ZnNnFCeHRfcVp2X09uRWE4S2hsc2hORS1zYkRTd2hrLWtseW1E?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-explosion-near-tehran-kills-two-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Explosion near Tehran kills two in suspected assassination",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-holds-largest-rally-yet-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah holds largest rally yet against disarming attempts by Lebanese gov't",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSFI2STNIWkJBYTd3TWVJZ2hycHhsdHhQaFpxby15Qnk1bC1Lb0JkNFVVU3FCT3g0ZkctN0FPOGNNbXA1aTFLUllGVXpJRkpiWlVpZ2JzNXdDWGlWbkszVnF1T2MwcHI4MmlsVGI4RFpWbVRsMzh6c0lGQ0JubEUwNTRpamdpME9pMXNDZ0xoLWNqbjRxSHRZcXJzYlhGU3p5ZU1fMHgtLVRLYXZSS3JIZWIwYTdtSkhUOGt3emxpVUU2Mmhud2RxaE5DTVh1QkZ3YWxnOTZkYzdpVkJrNXVlQ0Y2VFFFa0h6b0I2U3NNVTBvSmhfZWstTG56dENBUGpDZEViSUxSUTREZHhUckpxTUU1bnhzM1dWNUE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-supporters-stream-into-beirut-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+    "category": "escalation",
+    "description": "Via NPR. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-peace-with-israel-will-finally-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Peace with Israel will finally destroy Hezbollah, prominent Lebanese Shia political critic says",
+    "category": "diplomatic",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YYmZkNENMTzN5dnExaGhnNHVQNEtYdVFleWlicU04U0dhMzJiYVpfbm5JT2hjU2JiZ3BUcmZNdHA3dWJ0V2g5VHFYY3h2WmY5QlBSWGNCM3JiT1pV?oc=5"
+  },
+  {
+    "id": "auto-eisenkots-gaza-strategy-mixes-trump-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vVSKIVBYzAQ",
+        "label": "Gaza Christians celebrate Christmas at Holy Family Church amid war"
+      }
+    ]
+  },
+  {
+    "id": "auto-middle-east-oil-pipeline-expansions-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+    "category": "facility_damage",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5"
+  },
+  {
+    "id": "auto-iran-war-live-specialist-assassinated-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Iran war live: ‘Specialist’ assassinated in Iran; 1 killed at Beirut rally",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FtBEu3BjoOo",
+        "label": "Lebanon tensions rise as Hezbollah supporters rally in Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-how-severe-is-irans-energy-2026-12-20",
+    "date": "2026-12-20",
+    "title": "How severe is Iran’s energy crisis as winter sets in?",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjNET3gzbkZ4QVVuQlVlWGZXQnFBR3JxSHBBXzhaeF96U1VEa0R1aERtTDkxR2hpZm5pZjdKU0hSb3Vqc3V2N2xYU0FRNnlfNTh4d2V5dWc5bTE4OW56TmQtRjRLSGM4M3hGb3VmY2Z2dzllSndYOFMzckFCN3dPZDk3LS1sX290VlJwam00b0lQUGhXZDg0OdIBngFBVV95cUxOeUl2V0p4YVkzWi16RGNDblZRMkNJZjVzVkZzaEh5TmNVMlptN1ZmT2NYejl5Qkljcmhid3E2WTVvcjVjeERwaml2QUlBOUFNalMyRVN1T1hXeVNuT09CcktyUDU5ZU5ER0t2YU9LdEZ3UTN2d1MyRHBrTmI0S1NGNDRiOG4yendjMXpmVHpnQ0o5czA4WFVxOHJCNVN0QQ?oc=5"
+  },
+  {
+    "id": "auto-thousands-of-hezbollah-supporters-rally-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Thousands of Hezbollah supporters rally in Beirut on 20th day of protests",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGNOYXk0YnpQeDNZYlVwblFsWk82THBkNGZOZVp6NDRQd3RmTXk4Z1VCdUVINWQwcEVLdEZzLXFidzlTb1AwQWtJb180MDd0UlZCVDBRcGtaQW5aX09vcGstR0lXcVQ4SzlkYkFHd0ZCUTZ6QXBmX2xHYzhKdkg0UHlRclktZ1k0aTA4akhiUGs3LU90T1R1YXBpZ3JaajFFT2J4dmxERTFFelRNV2dNZmF0WFJiWGdRMFZ3?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-protest-backing-hezbollah-in-lebanon-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Protest Backing Hezbollah in Lebanon Draws Thousands",
+    "category": "escalation",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-stages-largest-ever-antigovernment-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+    "category": "escalation",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjJCOTA0VDY5RUNSMU5XN3pJSXAwMGZvMm9WMWNnM0ZOalZxRWZVbkJjRm5lVzhPVTlSazN1R21TRXFxZlpkXzVfc0oxcnFsTGRoZ1g1OWpxV25ERk1WeUdhcFpxWGtjSUF1bVNlazNkYnAxZEVLQzh2SHQ3djVBUzExSkhEbUxoWWtVUl96Zzc2d29kV0NpaUJYUHpMUkNVTmpNMkROQjFBcXFybUVqTHpEcGQtaVlEOHN0NQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-backers-set-for-show-2026-12-20-2026-12-20-2",
+    "date": "2026-12-20",
+    "title": "Hezbollah backers set for show of force in major Beirut rally on Sunday, amid mounting tensions",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc3FUeFhZWGpXUGNQMVlCQnFCMFdNTUtaenpsREpsckZiYWZqYXpHQ2FyanVJaHJyNl9Gd1VtWlJ5WFVldkVTekhqcmMtNWRibEJzWnR4S3k4YW9iTk1LT3ZkcGtDai1LSm9QZnRvaTN5WFYycHZ5Mzl3V0tzTDJsY21sMjN4bTYwNzhuemt2Um1sYVNNRjlqVlN1YVVBWTRYWkhzMWZLQWR1ZExYREdLbjI2SWtKZ9IBuwFBVV95cUxQOUJFMm9vbEhBV0FxeHBpaU5NSDVYSS1Ob3dicl8xWXR0LWU4bE5QSHRMU05pS25sTlFvbVNWeGR2LW9ERmVKZDA4MXR0TTJaV0plLU90cEV1dkV4ZFBheDF5UVZFb3JLNzJSZFRQN1hHS1BjN1N1dDZaRUlPb1RhbmNjaXVham9nbnh6b0NObVdmTXBXdFQtb0dBSzEzdjM2bnFTbW9RZEltcFBJRFRSeVdwVTcxXzJ3MERr?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FtBEu3BjoOo",
+        "label": "Lebanon tensions rise as Hezbollah supporters rally in Beirut"
       }
     ]
   }
