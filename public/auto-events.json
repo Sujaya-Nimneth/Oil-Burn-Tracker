@@ -24115,6 +24115,17 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQzBJWGhHenNITFF3cTRjbkRwRVNybm9KRFRwdWJXYVRfQWNtVlh3UlJMd21EOHZycjZqSHotVjdIV0xGcS1TSEd2Y01MdmJpQlQ5NXZtNzBrTFhJVVp2UGpLdGRqUTlNTllMOFlnUG1kSWlPYkllSVF4dkJ2dkF0cFFpeXZndmtLTXlzd0JfMXdjX3pxQnRNcXhEdF9GdTFWendpSy16cEZQTHhkVXRWdl9GV2FuUjZaNFBRVnNWQm9DMHl3?oc=5"
   },
   {
+    "id": "auto-downing-of-us-f16-fighter-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say",
+    "category": "chokepoint",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFDVmhfUHJYMHBfcUNxalFrX0xqZ01QemlhUEpPRGRKWWhOUE5FZGg3ZnBKaXVHSVVpY2JvQzZnUmJRNk1mMFhtU2x3U2d1NHZzZlR0MXo5Y2tOakdhcndIdGgxd3RNcmZNQ2pNcXBNUjZaOWt4dF9ycF9aeTRGVnNSTQ?oc=5"
+  },
+  {
     "id": "auto-iran-war-live-saudi-iran-2026-12-06",
     "date": "2026-12-06",
     "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
@@ -27964,6 +27975,17 @@
         "label": "Outrage after Israeli strike on UN facility in Syria kills four | AJ #shorts"
       }
     ]
+  },
+  {
+    "id": "auto-iran-says-mines-hit-five-2026-12-13",
+    "date": "2026-12-13",
+    "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+    "category": "chokepoint",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5"
   },
   {
     "id": "auto-three-tankers-ablaze-after-hitting-2026-12-14",
@@ -31820,6 +31842,223 @@
         "type": "youtube",
         "url": "https://www.youtube.com/watch?v=FtBEu3BjoOo",
         "label": "Lebanon tensions rise as Hezbollah supporters rally in Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-jerusalems-latin-patriarch-leads-prechristmas-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDVRSzFodGs1MTcwcWdsSU52S29LUEM2Mk1TZ0swLVlFMERPejktUHZsQWVSOGxoVGUzTng0M1JQRENJV05kX3ZrSTVmOHdzbE53N1hJTWd5blZLdDRZVzk0OUtESGNjeDVLTDVxbk85ekdKX250RHZNYjVLOWs3S1pFaVJRWU9jMmw3a0w3TDl6WnUzVlZESVA1TTEyNklZUHZpREtZRzdzaTdSbnUxZEtMNlI0X0xKN01hWtIBwgFBVV95cUxOQ1pkbDBET3ZZNzZSZ2VOckluel8wMFhkZ0lYY0FpR2t5YzFzdDNJTHNQUTRRLXoxUnBVZkJJUElJaHhlZmlIeU14QWRpaUR6LU5SWVRZS2Q5WnZLMWhKYUlmUzVYemMwYlFEaVFmeGttVXRPMmh2NFhyNXBvb2Y0NFBUTXBSWGM4VjhiTzR6VkRrOGtJOUZRNWxFMHYyTXJ0Nmdpbm8yQ2FRWTJNNzZjYzRmRlozTGFvSGk3MlBGWnJ6dw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TlCE1WQ6sDM",
+        "label": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war"
+      }
+    ]
+  },
+  {
+    "id": "auto-lebanons-president-hits-back-at-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies",
+    "category": "retaliation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5"
+  },
+  {
+    "id": "auto-eisenkot-seeks-reset-after-netanyahu-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Eisenkot seeks reset after Netanyahu 'paralyzed' US-Israel channels: Report",
+    "category": "escalation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQUswdnFQbHFBZVliVDhOcmtyazNqdXY1ZVBKeEEzOUYtZkFnRW1EaU5HMjJpYXc2NnhmaWNFY0NzM0l2WWtObmFkS0N2aXh6SkRmblNyN2FDekw1TzUteFdmYXZWWkpCZ0dUOHItNVdyTnNscXBJR1otajA5NGp5YnpKa0ZabDB1ZW1YdElmWnV1YWJFTnlQSzNfZzhYOFdXSGx2QTFTWmdSYVlyRFhFNGx1c1FMdS0y?oc=5"
+  },
+  {
+    "id": "auto-2-killed-after-mass-beirut-2026-12-20",
+    "date": "2026-12-20",
+    "title": "2 killed after mass Beirut rally, as Hezbollah chief says protest has ‘no limits’",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUxTYkJsSi12aWZ2YmFGZkZsUFNTb1RNRGs4eWNMV3loU2lJNTZtcGRROXp3emtCQlprRUhyeUswQjNmbDZVVi1Sak5wOVllMGR6V2EzcS1Zelk5S1UxZm9RQWpaNnEwd2lUazFUc2VtVzF4UTBPQnpGUi1sRVZodnB6WF9fNElNOGtDN3NjM2FTNVh3MEttSFhVOTJTekY1N3FKZXVvUExueEdoQ1J3c0xGY9IBuAFBVV95cUxPRFhwMmVkVXBMb0dzQktwNGNHUjZJVFgtQ0NwT0RhU3dWWDllT2VrdTN6NnZMRklRUmpBeGpWM1ctV0RZYjNKYVBRX2xRaEU2YVlOTTQxMHQ2NzRsd25QbWJJQ0lvazgyYVlFcURLdHUzYlFUTG8xcUJxWkFVeC1hNnpXODBONFQ0cmxqb1o5Y0hkZ0ZnNnFCeHRfcVp2X09uRWE4S2hsc2hORS1zYkRTd2hrLWtseW1E?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-supporters-stream-into-beirut-2026-12-20-2026-12-20-2",
+    "date": "2026-12-20",
+    "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+    "category": "escalation",
+    "description": "Via PBS. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVEVMOVhTeGlpS3FjNXR3RU1mcnA0RXA1bzFRSEx1YUxhYlVJa2lFXzRBMFpLQUVjQ0JTb0x4cDBpNTNkUlZIVzZzb3NHZVNybDByalVwblAxVmQ4RTVMNm5GcGZkaGdjdG9uRm1RRU85WXZ2c1Iwc1hVVGFXLUZsLUI1RzhPY2U3QVdBTVZPRHRwcXEzVnNZNkhoTWZoSGItdGxraFBTSEE4cS1RWXNwYXQzam9vejNRUUE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-tens-of-thousands-of-hezbollah-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+    "category": "escalation",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1cHNWTUNuSzdxQ0VjQzdUaHNZMWszWkJHRXl1d3FHUFpmQ2l0Zkh3OElPOWxaZGlGZ0NENGRwcHQwbjdjTndXTGlLLU43WkpMUWdsVm93RlRBN3M?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-in-israel-lebanese-christian-delegation-2026-12-20",
+    "date": "2026-12-20",
+    "title": "In Israel, Lebanese Christian delegation calls for Hezbollah disarmament, expedited peace",
+    "category": "diplomatic",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMXZZc0RlamdDQks2Q084dmRVSVVCWFJVdW1XN1lSSDk1WVpISTdOd1h6RklHUGdDbzFtTlNCUFF0cTFRWFEwcGwwVlpYa053X3JOaVM5U0tnQU5TWUVfbkFfNnFpYlZhZWx5eHZTLWFWQXNfUlhNMlgzUmxidzdoTDVRNjJPRXRCeVdnLTRZYlpWRzltME91LUlydzlhN0JHbjhMcHlXZi1YMHdsLU5PZGdITjhjc1JRYkHSAb8BQVVfeXFMT1Q4aHV1TlVXWk1KZUFEVTFiMV9BLUlBLTcwbHlXcnIzbmlPRjIxUE4yQlRQc0NXVkpYcmtYa2F5UERQekRfVnpVZDQ3RGlYQjlpbVM2WjNvem5GbEV6c2hRS2IxbktLX213bzVDVW1mckhTWlZ1VlcweVY1Vi0zUTZnbGlSZTNWZVUwTDdGd09HMURibjFmcXQzTXBGN1hiN1FuSTltTGk0VXRaejE0UThCWjk2MlhNV2M2R2JFUVk?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=mS-EawMhB20",
+        "label": "Israel protests turn violent as Netanyahu calls to topple government | Reuters World News"
+      }
+    ]
+  },
+  {
+    "id": "auto-im-a-shiite-from-southern-2026-12-20",
+    "date": "2026-12-20",
+    "title": "I’m a Shi'ite from southern Lebanon, I want peace with Israel - opinion",
+    "category": "diplomatic",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xVHFrWUw1SHdWOTJRbmxkUUNNNHh2YjY1anpSbzEyVXhEeVZVZHFGUDZQMDkzSXBtbnhreTlCaHkyOU11Y2JpUlhZOUxlTWxGcV9RSEVsRQ?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-supporters-protest-lebanese-government-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+    "category": "escalation",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-hamas-accuses-israels-eisenkot-of-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hamas accuses Israel’s Eisenkot of continuing Netanyahu’s ‘aggressive approach’ in Gaza",
+    "category": "escalation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2pJVlJMdEhGMGNOTjJIZkpYTXRMRGJjczVxOUpWSkZKbnlQNExXcUVFRFVzVUV6SnZCWUVlSEJLaG5oTWFyTk9odm9meWNRSHFzV3ZkemR4M3E1emt6bThONklFaWFUS05WVkctR2RIdXV4ZjFjdmlFXzBMSlZUY1BMX3VtczB4TG5LQTN1LTZoZVpTZDVfb21vOURfYXlpOXF4bE1MVUlqbmU5bGlCZUNSZWh3Vy1DVjlPVXZlTVJOQ1ZRV0t0dXhR?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9kTKBdqMNc4",
+        "label": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals | AJ #shorts"
+      }
+    ]
+  },
+  {
+    "id": "auto-lebanon-1-killed-several-injured-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Lebanon: 1 killed, several injured as Hezbollah stages large anti-government protest in Beirut",
+    "category": "escalation",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNk1sMmxKNnhUenNIOEJCSTZwb2d3MVQ1aENJVlJlSEhZX1MwamtEcWlwT1RDZHlnLUdUbmxEc3VGZThfeXRlRUNmSmtfcjBHZ0YtcDFpa1Ixa2tNR2s0emxYUVJzYlpzSk1GWkJxWkctdWVEWGx1UktrOGpFd2V3dkxtUnpLczBFVG5Qb19wZVpwQ2Fnd01kekpSN0dEUdIBngFBVV95cUxNUTBfT3N5LUpjRlQ0U05pRnc3R0NMd3hqYVUwb1FjY0ZhTDFBT3A3V2E1VjdLQ0xBZUM1UUFBVGZoXzZHR3VsNkV1OS1XZ0lQQkUzR3NnaG1TMWZhWWVaaVY4UlZ6TkIxNjlELUFpUUFlTW1pS0J5LVBVem94ZmpvdkpZRHNrNm9Ra1ByTFAzS0g3RFF3dFpoMVFxcExwZw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
+        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-one-killed-in-hezbollah-rally-2026-12-20",
+    "date": "2026-12-20",
+    "title": "One killed in Hezbollah rally against disarming attempts by Lebanese gov't",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSFI2STNIWkJBYTd3TWVJZ2hycHhsdHhQaFpxby15Qnk1bC1Lb0JkNFVVU3FCT3g0ZkctN0FPOGNNbXA1aTFLUllGVXpJRkpiWlVpZ2JzNXdDWGlWbkszVnF1T2MwcHI4MmlsVGI4RFpWbVRsMzh6c0lGQ0JubEUwNTRpamdpME9pMXNDZ0xoLWNqbjRxSHRZcXJzYlhGU3p5ZU1fMHgtLVRLYXZSS3JIZWIwYTdtSkhUOGt3emxpVUU2Mmhud2RxaE5DTVh1QkZ3YWxnOTZkYzdpVkJrNXVlQ0Y2VFFFa0h6b0I2U3NNVTBvSmhfZWstTG56dENBUGpDZEViSUxSUTREZHhUckpxTUU1bnhzM1dWNUE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=VCJd_VQU6_E",
+        "label": "Beirut shooting leaves one person dead after Hezbollah rally"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-war-live-specialist-assassinated-2026-12-20-2026-12-20-2",
+    "date": "2026-12-20",
+    "title": "Iran war live: ‘Specialist assassinated’ in Iran; 1 killed at Beirut rally",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=VCJd_VQU6_E",
+        "label": "Beirut shooting leaves one person dead after Hezbollah rally"
+      }
+    ]
+  },
+  {
+    "id": "auto-israeli-attacks-kill-5-palestinians-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Israeli attacks kill 5 Palestinians, injure others in Gaza despite ceasefire",
+    "category": "diplomatic",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlFtSnB0N0FINndqZVU4ZHpNZkh4cVhUbnQydl82UnNQVlVQWmc3RzRiZzBGRzBQQk5RZEhsSlhLbkpsbTdpTno2ZmhqTUQ4S25udUpPd0R1VDBlNVQ1VlJTLUJndVdQVldvTVBrUkN3cldqMXdjVG14TF8wQ0x6OUMyUEs2RDVQTUhlQlpzaW04VTFVeVpTdEREVWk3Ym5fd3FKeTFzLUo2ZjhmR3FoYk5jSWVBUjA?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZJqLphBSEtg",
+        "label": "Lebanon 2026: Israeli attacks, mass displacement and political turmoil"
       }
     ]
   }
