@@ -23128,6 +23128,17 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUxLNFI5UUoxdkxyZXRnWWtkSzlpUzUzb3Fia3Y1RG84aVpIcU5WbFBUbktqQzRkTnQybUdhdHV6aUFSTDdrMGE2czE5Uk1aaXFhNlpIbndmTjRvcHdKa3BaM25jX1FxaXRBTkV0SzNwbkh0ZGVhYkoteWpSX2xXcm5hWmhNRHZWU184UVdwUDNMV0lF?oc=5"
   },
   {
+    "id": "auto-us-investigating-downed-fighter-jet-2026-12-04-2026-12-04-2",
+    "date": "2026-12-04",
+    "title": "US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident",
+    "category": "chokepoint",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUxLNFI5UUoxdkxyZXRnWWtkSzlpUzUzb3Fia3Y1RG84aVpIcU5WbFBUbktqQzRkTnQybUdhdHV6aUFSTDdrMGE2czE5Uk1aaXFhNlpIbndmTjRvcHdKa3BaM25jX1FxaXRBTkV0SzNwbkh0ZGVhYkoteWpSX2xXcm5hWmhNRHZWU184UVdwUDNMV0lF?oc=5"
+  },
+  {
     "id": "auto-iran-war-live-us-air-2026-12-05",
     "date": "2026-12-05",
     "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
@@ -30166,6 +30177,23 @@
     ]
   },
   {
+    "id": "auto-security-council-live-from-golan-2026-12-17",
+    "date": "2026-12-17",
+    "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+    "category": "escalation",
+    "description": "Via UN News. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdW9IeERFcnJIQkdObGh2NkcxcGkxUUVhMHVpRThxTEtwcTdYdWUyM3M0NnFFUDJBTjRYczhmaWhSY3hGTm5UYnc4aHlFOU5XeXdBdE1nMA?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=U6xm5vwNhVY",
+        "label": "Security Council backs phased exit of peacekeepers from Lebanon"
+      }
+    ]
+  },
+  {
     "id": "auto-iran-war-live-eight-oil-2026-12-18",
     "date": "2026-12-18",
     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
@@ -31355,6 +31383,33 @@
     ]
   },
   {
+    "id": "auto-on-christmas-visit-to-gaza-2026-12-19",
+    "date": "2026-12-19",
+    "title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
+    "category": "escalation",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZmFNeUlhc1EyWU9QTzlYYkhncHE0aEg3emVjVE96Um01UXplUFJXelVZTUxjM2dnZ3pUTGVMRWhDbEsyTUFOdWEtSEtmVmdCbDctYk1QeGlCVzd4SUFpaFZuUEtoRFdpemNWMHZQVWdQZS05b25YN0hfa1Fkb0lzdURTd0wzRS1ZSWhhNmZZRVpENkNINTdRa3RTOEZ1MkxhSzhkRUZ4WkhSZjhkUFZxbS1ydlN3Vnc?oc=5"
+  },
+  {
+    "id": "auto-senate-will-probe-how-trump-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
+    "category": "escalation",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mVTNRVTJoYUk0R1dyaDhkazRnOFJIWEtDOGthbm12MEFKZ0dLRmkxUEMwakpteXNveW5xQzkwMlVDNTRNVVU1YUMxYmlRZ1JOOGxBYTVsX1gxMEkwOGE5MGNab2NGaWg3QmFqX0V5X0pJUzloN3FzMnBGdW7SAYIBQVVfeXFMTW5zZW5pSGs1bzJ6Qmw3TnNVOVh6eW96ZTl2c051SnQxN09QYU9ybHdBTlV1MzlIWUg0VkprSlZkWURRZFZOUmdXVW5mX3lTcjZCaUJxajFaam1uQ3dsbTFCY0hSbHhmNVAyNnlTSXdRX2tKLUdUd3Q1RlFwUHNKQ0RLQQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+        "label": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News"
+      }
+    ]
+  },
+  {
     "id": "auto-iran-war-live-tehran-warns-2026-12-20",
     "date": "2026-12-20",
     "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
@@ -31396,6 +31451,121 @@
         "type": "youtube",
         "url": "https://www.youtube.com/watch?v=jAeUmkfIPYQ",
         "label": "Why are US servicemen leaving the military? | AJ #shorts"
+      }
+    ]
+  },
+  {
+    "id": "auto-weakened-but-not-finished-lebanon-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWEFLWXh3Sjg2QkdWM1hhNDBSQnB1ZGo1Z3RPNkYwNXRZMzBlMElydllEWV84clgxX19BdnlRbUtZUWZVM3dpN2U1Qm5VZWRubDQwbHJUODBfVF9Wb010MUJhbW9FbjhHN3VwalgtcTBKQzNqYkNIOWt5VXFac1Y4UTJkMVJ1QVRkWWliNjQwc3p5emJNWmRKVTZzVVhtY016M1M1SmJHUkpTbU3SAbABQVVfeXFMUHhvQkhDUDZaaTFmN2FoRmRQeDc4eG5sZFVMSXo4bmJ5czNPSFFVSFlUdVM0NUF4Y2pPY2NQVVBQMWlmQWhjNW9raTFGSlF3dzgyQU9hZzVhSk5Rb0trbHQtSFUyV0paZU5mQ1JMeTJZcC1obU00aklocy1kRDlJNDhHVmRtZFJWQzVPSVUtd0dJZ2xuZmtITzA4azRvYkhQaXBrOGlsa1dFWGZ5b043Q0g?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-rallies-near-government-hq-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5"
+  },
+  {
+    "id": "auto-live-deadly-israeli-attacks-on-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Live: Deadly Israeli attacks on Gaza Strip as escalation continues",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=MIvhmDXTIjs",
+        "label": "Israeli attacks kill at least 12 Palestinians across Gaza as tanks advance beyond the Yellow Line"
+      }
+    ]
+  },
+  {
+    "id": "auto-dozens-injured-at-israels-biggest-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Dozens injured at Israel’s biggest protest yet against new government",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm8yWkVOd2RUcFNyOV9OSGpUN2hNMjNwUzJCYXEzUzF2WGk3ZUpxYlZqbU5aV2tpWGVuZS1WMldyT1l6RVNKVDBEb1RXZ3NuTnBXTUg2d25TVEFNS3JaWXcxMVkzb1lXYUVrNDhwTmJMUjdwQXFta2NJZHN4dzRzM2ZXUzBQY2swRDZzcU5obi1McHRhYTNFal9CXy1qVFdYYjgxZmM1U0RlYTTSAbABQVVfeXFMT1AzMFNuVUpuVVE5aU1lX3NubndwN1NlZE1oc3paUTJIOTE3cU80bXloU1ZOUjgxbmVQeVY3MHVPYXE2enVqMjJpbndoYlVfa1Q2dFJrcTVfUDNmQUY5a0dLQ3oyaEEtSExwemhGYXZ4QmZ4RXV2WHJUdzJkZWtyU013UHlCUjVpOVJnWC1MY1Z6enJXMjFWOHJPRVpKODUxd0hwTWVmWHA3SW1JQmJPRks?oc=5"
+  },
+  {
+    "id": "auto-israeli-strikes-on-gaza-kill-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Israeli strikes on Gaza kill 11 people, including mother and daughter",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=MIvhmDXTIjs",
+        "label": "Israeli attacks kill at least 12 Palestinians across Gaza as tanks advance beyond the Yellow Line"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-backers-set-for-show-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah backers set for show of force in major Beirut rally, amid mounting tensions",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc3FUeFhZWGpXUGNQMVlCQnFCMFdNTUtaenpsREpsckZiYWZqYXpHQ2FyanVJaHJyNl9Gd1VtWlJ5WFVldkVTekhqcmMtNWRibEJzWnR4S3k4YW9iTk1LT3ZkcGtDai1LSm9QZnRvaTN5WFYycHZ5Mzl3V0tzTDJsY21sMjN4bTYwNzhuemt2Um1sYVNNRjlqVlN1YVVBWTRYWkhzMWZLQWR1ZExYREdLbjI2SWtKZ9IBuwFBVV95cUxQOUJFMm9vbEhBV0FxeHBpaU5NSDVYSS1Ob3dicl8xWXR0LWU4bE5QSHRMU05pS25sTlFvbVNWeGR2LW9ERmVKZDA4MXR0TTJaV0plLU90cEV1dkV4ZFBheDF5UVZFb3JLNzJSZFRQN1hHS1BjN1N1dDZaRUlPb1RhbmNjaXVham9nbnh6b0NObVdmTXBXdFQtb0dBSzEzdjM2bnFTbW9RZEltcFBJRFRSeVdwVTcxXzJ3MERr?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=2gk4x05FnAo",
+        "label": "À Beyrouth, le Hezbollah organise une démonstration de force • FRANCE 24"
+      }
+    ]
+  },
+  {
+    "id": "auto-no-more-american-blood-for-2026-12-20",
+    "date": "2026-12-20",
+    "title": "'No more American blood for Israel’: Vance gets backlash from Republicans at AmericaFest - analysis",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05TmwzdTYwR0xUcnI3am44akJqNFU5d2VnMG1TQVV3VHU3Y3lyUWJOTEljeVhkT1dlbjE5TnY1MW91YkxUNzlscUhiNE9QYTJTZGtGaUo0ME9KVjZ0TXBrU09IVnQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Boh5s8n-ofc",
+        "label": "Brief: US approves more weapons for Israel as it kills 4 UN observers in Syria | The Take"
+      }
+    ]
+  },
+  {
+    "id": "auto-rubio-says-us-no-closer-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Rubio says US no closer to ending Iran war, Hormuz oil flows at 80 percent",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=1pkS3G0qHA0",
+        "label": "Iran steps up attacks on shipping as the war puts pressure on US military | BBC News"
       }
     ]
   }
