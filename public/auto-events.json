@@ -1,22 +1,5 @@
 [
   {
-    "id": "auto-jordan-caught-in-iranusisrael-war-2026-08-22",
-    "date": "2026-08-22",
-    "title": "Jordan caught in Iran-US-Israel war crossfire",
-    "category": "escalation",
-    "description": "Via ABC News & Headlines – Australian Broadcasting Corporation. Auto-detected by headline monitor.",
-    "lat": 35.689,
-    "lng": 51.389,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ0hOakNlaXpGOGc1QWRGYkZLeEtFb0YwUzBFYlo3X2VZcnQ1SGtxcFpJSHp3elFjelNoT3lELU80bWZ3SGNtdGRybjNKLThxS2xGeGx3R3QteUJ5bFR0WG9RQ1IydUU3T3FVdEs4bEdfMkxZOWRDT3dMWHlOM29TYlNSTUpIRzBXelZyNVkwWnRUN29WRWlYZ0s3c1lRMlk?oc=5",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Epg-n9hX5zc",
-        "label": ""
-      }
-    ]
-  },
-  {
     "id": "auto-after-6-months-of-war-2026-08-28",
     "date": "2026-08-28",
     "title": "After 6 months of war, Iran's battered regime remains entrenched",
@@ -30216,6 +30199,16 @@
     ]
   },
   {
+    "id": "auto-oil-prices-rise-as-middle-2026-12-17",
+    "date": "2026-12-17",
+    "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
+    "category": "chokepoint",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5"
+  },
+  {
     "id": "auto-iran-war-live-eight-oil-2026-12-18",
     "date": "2026-12-18",
     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
@@ -32059,6 +32052,233 @@
         "type": "youtube",
         "url": "https://www.youtube.com/watch?v=ZJqLphBSEtg",
         "label": "Lebanon 2026: Israeli attacks, mass displacement and political turmoil"
+      }
+    ]
+  },
+  {
+    "id": "auto-bulk-carrier-catches-fire-after-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Bulk carrier catches fire after projectile strike in Strait of Hormuz: UK maritime agency",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYk5NbkxrQkdVM0pfclloZjJaYmtNamxWQS1mdlRlNy15bkIxOFo0ekEtNTc1WTV0UXVmRHptVXd3UnpheHJDXzFSNG1nYjVvY1VLQUJqUndEYTdpQ3FzellCOTRkQ3JPYWgtQzVYeDVyRWFQMzVyekctZUNwQzRJVl9tUmpYN1c4aEFodUtURGhnOTVJOTRZUUQ1UU9kYUpUNDNCdktCMFppUEI4aWZXX3JlT2xScm5Wbjh3SHNfdEZZdjFia1JscA?oc=5"
+  },
+  {
+    "id": "auto-one-dead-and-several-injured-2026-12-20",
+    "date": "2026-12-20",
+    "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+    "category": "escalation",
+    "description": "Via Sky News. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEpVeWd4ZWE3R0VYbkp6YTRhVkZEVmVxNTVaQ0syS1BkbmplbVItMW1MRUZaWUt3YWFnWU5aOUJsSmFDeTYwSW5RbTRINEdZd0hMOS03bnllcld6cjZ2cmNQNUF4R2xSOUhENkxrcGhQR2ZubWJZcEIwdFkwd0tNSUhSUlU2QVR6YlphT1pyYWFWbHh5dFdMRVpfVl9OSE9tdHYwSERaMFdRdTAwYnRYREVVclBhT0RaUTlqUEVZUk0?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=d7pnGV-_RdU",
+        "label": "At least one killed, several wounded in Beirut shooting near Hezbollah rally"
+      }
+    ]
+  },
+  {
+    "id": "auto-iranian-army-says-another-oil-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Iranian army says another oil tanker caught fire after striking naval mine east of Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQ0dmWUwwd3BwNlI2aGxTMmliY2RicTUzRks2LWZzLU5vdjFTc1J3RGtleTYtQThDSjRlTS1qRlE1djc0SklzcnRDUTNBZTBYOG9lY3JIcHNQWmVURmdpLW55VURzbTJvODRwUHFXOGhJYmZ2cUtKYUp3ckxURncxYVhQVVpQQlh6N3FxZ3ZjOEFqN2pwOEtTSTZ4Zm16YUpWeGtHeXhsTWZKZ0g4Mm54VHZ1NnpKU1lKLVZZTWJxR1AwRElweXJsd0JmLW5Gc281d1o3QWlPcw?oc=5"
+  },
+  {
+    "id": "auto-one-killed-after-hezbollah-stages-2026-12-20",
+    "date": "2026-12-20",
+    "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+    "category": "escalation",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=d7pnGV-_RdU",
+        "label": "At least one killed, several wounded in Beirut shooting near Hezbollah rally"
+      }
+    ]
+  },
+  {
+    "id": "auto-eisenkots-message-to-trump-i-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Eisenkot's message to Trump: I won't BS you",
+    "category": "escalation",
+    "description": "Via Axios. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01LTNBUkxYWFRDYm9fOEUybW9neU15NnI5UVlRcHVxbzBmQTY2R2djWWVmQ0NPNjVVWWVubTlxVGxLaWwySEdFZzd6YXVpVGNBZURoakozR3lSM3hCQWpGVGxodGtDTEcwdzhzdXhfR2l5cW1YQzF1Nl9Mc0pkdw?oc=5"
+  },
+  {
+    "id": "auto-in-israel-diaspora-lebanese-christians-2026-12-20",
+    "date": "2026-12-20",
+    "title": "In Israel, diaspora Lebanese Christians call for Hezbollah disarmament, expedited peace",
+    "category": "diplomatic",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMXZZc0RlamdDQks2Q084dmRVSVVCWFJVdW1XN1lSSDk1WVpISTdOd1h6RklHUGdDbzFtTlNCUFF0cTFRWFEwcGwwVlpYa053X3JOaVM5U0tnQU5TWUVfbkFfNnFpYlZhZWx5eHZTLWFWQXNfUlhNMlgzUmxidzdoTDVRNjJPRXRCeVdnLTRZYlpWRzltME91LUlydzlhN0JHbjhMcHlXZi1YMHdsLU5PZGdITjhjc1JRYkHSAb8BQVVfeXFMT1Q4aHV1TlVXWk1KZUFEVTFiMV9BLUlBLTcwbHlXcnIzbmlPRjIxUE4yQlRQc0NXVkpYcmtYa2F5UERQekRfVnpVZDQ3RGlYQjlpbVM2WjNvem5GbEV6c2hRS2IxbktLX213bzVDVW1mckhTWlZ1VlcweVY1Vi0zUTZnbGlSZTNWZVUwTDdGd09HMURibjFmcXQzTXBGN1hiN1FuSTltTGk0VXRaejE0UThCWjk2MlhNV2M2R2JFUVk?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=HKKup82XCAw",
+        "label": "Hezbollah chief Naim Qassem says 10,000 killed by Israel | AJ #shorts"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-says-2-oil-tankers-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1Uza0VNN1FscGJKd1R3U09TWnFNYUNEYmlqTGpBMm9GQ2xuSDhpdnI2WHpqU1p2WkZYeXdDTlZEV0pHZnBTMUdZdmhseEljSGw2RXRaSjh5UmVCdVRJY284VXRtekRpWTk2M2wtZEp6LTAwcDk1QkxVaXdCaTJhaW44QVNuSW1uN1FkSEJWOXNMWkNjdVpTaTAtM2I0SkZDNXdjTg?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-supporters-protest-in-beirut-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+    "category": "escalation",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KRURMazZIYkY5NnJoNWhoYldwLTJJMUZWYTFhMjAwVGloYy1sZWhZVDhhSHFCOVFKd3J1VnhjV2tNR092RlBTUTVxSXlvcGdFeGgyalRVTEptVjA?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=IF6wHHJWV84",
+        "label": "Lebanon’s PM reacts after shooting death at Hezbollah protest | AJ #shorts"
+      }
+    ]
+  },
+  {
+    "id": "auto-iranian-technological-specialist-killed-in-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Iranian ‘technological specialist’ killed in allegedly targeted car blast near Tehran",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVJtLUVIZjFHWDNCYVc2UFl2RXlaNER4WmM3LUMyRHBGWnI1c1l4NlhRUnptc01UM1k2dU91SXJNc1c4NnZJMURmS01BLUJETkQ1bEx2YmZ2WnFHbEpXRnhRVFRhdUUyM1dmQkd2R3NsVHZra3RXck0zbURTXzZlcWJFcmpfQnJxNlBMZ1pnYXI5SDBESl9MQnBHdU5ubEdieUNGcENQMmgtSWhjUnFzTGVWeGPSAboBQVVfeXFMUG1tNUlycWZ6eEpIa25IcW9RV0pFMkVnOFI3bndWOFM1ejFjSXBLLTZFTEdPdUxOa2JDT1RKU3pUbFd2Q1FtZ2ZsWkkyX1NOaTJNVFByaWJGRlhBOEJ2c2pXdWpYbzZ2OUgtZmUwMU9HLW9feTdNMkV6QkF6ZERlV1YyN29QN05tNXNIQVBNWHU0TG5pN2g2OUNnaE9XeVBMYUNBbXlPd01XcTFvWGtHV28wUG9NT2Z1OEN3?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=HKKup82XCAw",
+        "label": "Hezbollah chief Naim Qassem says 10,000 killed by Israel | AJ #shorts"
+      }
+    ]
+  },
+  {
+    "id": "auto-lebanese-political-critic-hezbollah-will-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Lebanese political critic: Hezbollah will be destroyed through peace with Israel",
+    "category": "diplomatic",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YYmZkNENMTzN5dnExaGhnNHVQNEtYdVFleWlicU04U0dhMzJiYVpfbm5JT2hjU2JiZ3BUcmZNdHA3dWJ0V2g5VHFYY3h2WmY5QlBSWGNCM3JiT1pV?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=HKKup82XCAw",
+        "label": "Hezbollah chief Naim Qassem says 10,000 killed by Israel | AJ #shorts"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-war-updates-iranian-specialist-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Iran war updates: Iranian ‘specialist assassinated’; 1 killed in Beirut",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=d7pnGV-_RdU",
+        "label": "At least one killed, several wounded in Beirut shooting near Hezbollah rally"
+      }
+    ]
+  },
+  {
+    "id": "auto-at-least-one-person-killed-2026-12-20",
+    "date": "2026-12-20",
+    "title": "At least one person killed after Hezbollah stages largest anti-government rally yet in Beirut",
+    "category": "escalation",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjJCOTA0VDY5RUNSMU5XN3pJSXAwMGZvMm9WMWNnM0ZOalZxRWZVbkJjRm5lVzhPVTlSazN1R21TRXFxZlpkXzVfc0oxcnFsTGRoZ1g1OWpxV25ERk1WeUdhcFpxWGtjSUF1bVNlazNkYnAxZEVLQzh2SHQ3djVBUzExSkhEbUxoWWtVUl96Zzc2d29kV0NpaUJYUHpMUkNVTmpNMkROQjFBcXFybUVqTHpEcGQtaVlEOHN0NQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=d7pnGV-_RdU",
+        "label": "At least one killed, several wounded in Beirut shooting near Hezbollah rally"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-war-live-araghchi-says-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbG40bEc2MTFzX1lMUGJCZmMtaFZDWXdhdzZtdk83Ym9NUGVrb245RTRMN19RZURlbGJ0QjRFZ2E4NWVRSWRiS0dXcWtxX2dxZW9MZlhzcHlyMHhTaGh0dXBkZ2h2b3o0Yy1hTy1YdGViQVprdlB2eFh4TV9KOUsxRnl6Q0tJSTFTcVhHelc4eFJCQWtBNWVXOG5NbFpiS3U4Wm1EVzFISWE1bEhiUWw0dUZRMmtKWmJ1WWJqOFZ1R1HSAcYBQVVfeXFMUEFmOXkxV0FneVpRMXhIUEowczhyZFdTLUplVU55NFdFRC0zVER2U25IekZKUENNZXl0QU8xbVJiMUx6d015UkxFdTg2ZXhSQ0J1STFueWNxcHl1elN0d0NSc0NfRHhibEZFZHNUeTdMdmZlTUVVRktoSThRbnI5YTdJOG9HcXVRNUVPZzM0NDZDeDBEMVAwS2NfVUlNMFJvR0hfZ1ExTDZvTUFKY3BHaEhSbEEzTm1lWDNGUE00dWJ2TW5yNGNB?oc=5"
+  },
+  {
+    "id": "auto-palestinian-vice-president-french-foreign-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Palestinian vice president, French foreign minister discuss latest developments in Gaza, West Bank",
+    "category": "escalation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaHJySElrU0djekZONkdNZ0ZkU1g4YUxlS3ozcndMcXhSNS00ZTlUYlEtcENwaWR0ZUVXeWUxX1R2MTlzeHgxZ3RTMXpyYXN0RlRxWkxYMkg5ZGV1OU0wZXdCcjh3eUd0NVdxSW5uc3lCSkFqdExhWVFXaTBHQjI5ZjRhVjZVSUxsbnp0V2lnNW1VT3A2TkIzVmRjclJFZjZoR3NHRnpmQ0xVa0l1aGJKQXpHNlAxV1EzSUoteEZYeE5tcG1jZW1DbHU1a1J6V0dYZFZNUXI1QUg?oc=5"
+  },
+  {
+    "id": "auto-two-ships-struck-by-unknown-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - UKMTO",
+    "category": "chokepoint",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1X3RqcDR4M3BUUmxJZ0taV0p0RmUyZDMyTnVfdk9wVnlsR2FROW13ZkYtWHVsTHlVNTROTnd5RS02bXk1a3pVWmxRS1dBQ29mMGpleHk2UENsQ2Jh?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-chief-naim-qassem-says-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaGc5QTduaEpLOExSRjdBek1XcEpKeElidDU2M29Xb1hzMk91bGZJWS03VkVCYXFOZTVYRy1VYWc1N0g5dnowdGNtTHF1Y2lIOXZjcWk1MkhJOUVudWJtWnJVbDItNVhHRDdPYU5CdjVGM0N3QVU5ZDFaUzFjbkxVSTMzZUlfYXJUcmxrcGUtTzkySTlHemZGaEZwWEFpcGZMVFplS2NTUFZhMUnSAbABQVVfeXFMT2VsbE10czdGS01tSUxvbEVtdHJCTHJoUlZhYmlRQjdjaGh4TldiQWpsUWJubmgzX3ZON05XZ01KRFI3c1JLd2laYkh4eDhJRGlmOUVNX3kyZ0RHTnpmNTd4SklncTJJbFVmWkJwRFlPakw4NFZ2ZFVRQnpNNm5lWXdWWlEtOHdsU0s0dGZnbWV1YlZ1Y1Z0X2RZWS0tZEs1SXN1aTMzTlhxcGxueklvbE0?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=HKKup82XCAw",
+        "label": "Hezbollah chief Naim Qassem says 10,000 killed by Israel | AJ #shorts"
       }
     ]
   }
