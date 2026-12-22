@@ -31,6 +31,11 @@
       "brent": 88.32,
       "natGas": 3.52,
       "source": "Yahoo Finance (BZ=F/NG=F)"
+    },
+    "2026-12-22": {
+      "brent": 88.71,
+      "natGas": 3.49,
+      "source": "Yahoo Finance (BZ=F/NG=F)"
     }
   },
   "revisions": {}
