@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:39:32.389Z",
+  "generatedAt": "2026-12-22T22:49:14.832Z",
   "countsByDate": {
     "2025-10-01": {
       "total": 2,
@@ -1556,13 +1556,13 @@
       }
     },
     "2026-12-22": {
-      "total": 14,
-      "severe": 12,
+      "total": 39,
+      "severe": 30,
       "byCategory": {
-        "escalation": 8,
-        "military_strike": 4,
-        "diplomatic": 1,
-        "chokepoint": 1
+        "escalation": 21,
+        "military_strike": 9,
+        "diplomatic": 5,
+        "chokepoint": 4
       }
     }
   }
