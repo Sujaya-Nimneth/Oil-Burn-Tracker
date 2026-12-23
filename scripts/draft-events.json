@@ -1,561 +1,5 @@
 [
   {
-    "id": "auto-israeli-attacks-kill-4-in-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWhfT3lua1NaQklSTEpjM2hiSk5IWjJyNkh1d1cwTmtJU0h6aFBiekpoMzE0YlpLYmI2bHlRVU1pamJjYlJRLVJOazQxNlJrRVVnVlBFUm54VTFsNXZjSDBTcmRkSUxsazRVY1V5ZDZCaUVnOGhrN3JXeDlQOXVab3duVE5SMkFMMUhhS3lFUW1SYnZ5MHFqTWozZTFBYm1jZkJOcElhZGVXUG9vaVItRnVjb27SAboBQVVfeXFMUC1ZTW1QSzVqTUl6Ung1cVVDb2JXbUtBc1FhRklVLVpqUS1pZlBIVmtmLVZPNFZ3RWJMdXFxSnRUWmxzcjFCSU9IRk1RbXJWT3RtWmZObHZFSU53ZjY2TUtFenpTcGRmNXhILWoxQXA3UE1DLXdtSzF4aUtySGQ5U3RPOFUwVTFFNE5hSkMwVDBObzBva0J4UzJ6UFhIYUZwekJwc2VqU2NRVzR3b3R5TzlTWGF4ektfZGNB?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-20T16:58:51.650Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=MIvhmDXTIjs",
-        "label": "Israeli attacks kill at least 12 Palestinians across Gaza as tanks advance beyond the Yellow Line"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "MIvhmDXTIjs",
-      "title": "Israeli attacks kill at least 12 Palestinians across Gaza as tanks advance beyond the Yellow Line",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-arab-media-sees-an-opening-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Arab media sees an opening for regional peace under Gadi Eisenkot, with caveats",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Va0hpbXdMbGYxNWVSTWd6MHZkZHFmWDNYcU5GYk85Q2lSWWdqMXNRS0s0b3IxTXpNSWdYNkhrSFBBcXdUMDZLZEQ3TXROdHM3aUxKZzIyaFZYNkVH?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-20T16:58:51.651Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=f4QcbuWYc64",
-        "label": "Israeli right-wing protests against Prime Minister Gadi Eisenkot turn violent | BBC News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "f4QcbuWYc64",
-      "title": "Israeli right-wing protests against Prime Minister Gadi Eisenkot turn violent | BBC News",
-      "confidence": "auto"
-    },
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-lebanon-2-killed-several-injured-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Lebanon: 2 killed, several injured as Hezbollah stages large anti-government protest in Beirut",
-    "description": "Via DW.com. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNk1sMmxKNnhUenNIOEJCSTZwb2d3MVQ1aENJVlJlSEhZX1MwamtEcWlwT1RDZHlnLUdUbmxEc3VGZThfeXRlRUNmSmtfcjBHZ0YtcDFpa1Ixa2tNR2s0emxYUVJzYlpzSk1GWkJxWkctdWVEWGx1UktrOGpFd2V3dkxtUnpLczBFVG5Qb19wZVpwQ2Fnd01kekpSN0dEUdIBngFBVV95cUxNUTBfT3N5LUpjRlQ0U05pRnc3R0NMd3hqYVUwb1FjY0ZhTDFBT3A3V2E1VjdLQ0xBZUM1UUFBVGZoXzZHR3VsNkV1OS1XZ0lQQkUzR3NnaG1TMWZhWWVaaVY4UlZ6TkIxNjlELUFpUUFlTW1pS0J5LVBVem94ZmpvdkpZRHNrNm9Ra1ByTFAzS0g3RFF3dFpoMVFxcExwZw?oc=5",
-    "source": "DW.com",
-    "fetchedAt": "2026-12-20T16:58:51.652Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-at-mass-beirut-rally-hezbollah-2026-12-20",
-    "date": "2026-12-20",
-    "title": "At mass Beirut rally, Hezbollah chief says protest against government has ‘no limits’",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUxTYkJsSi12aWZ2YmFGZkZsUFNTb1RNRGs4eWNMV3loU2lJNTZtcGRROXp3emtCQlprRUhyeUswQjNmbDZVVi1Sak5wOVllMGR6V2EzcS1Zelk5S1UxZm9RQWpaNnEwd2lUazFUc2VtVzF4UTBPQnpGUi1sRVZodnB6WF9fNElNOGtDN3NjM2FTNVh3MEttSFhVOTJTekY1N3FKZXVvUExueEdoQ1J3c0xGY9IBuAFBVV95cUxPRFhwMmVkVXBMb0dzQktwNGNHUjZJVFgtQ0NwT0RhU3dWWDllT2VrdTN6NnZMRklRUmpBeGpWM1ctV0RZYjNKYVBRX2xRaEU2YVlOTTQxMHQ2NzRsd25QbWJJQ0lvazgyYVlFcURLdHUzYlFUTG8xcUJxWkFVeC1hNnpXODBONFQ0cmxqb1o5Y0hkZ0ZnNnFCeHRfcVp2X09uRWE4S2hsc2hORS1zYkRTd2hrLWtseW1E?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-20T16:58:51.653Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-explosion-near-tehran-kills-two-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Explosion near Tehran kills two in suspected assassination",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOalM0OXNHMzNhQVoxRFNRaGttd19WUE9FYmpuTTBIdGxPb2VVZkJKREp6QTVlQ2pEZ2trTllXNWZBcEF4Q2xZaERRUEQ1UHJxWV9kWVNTRzZWWFVSbFdmbDlmT01TY2dOX2hhZ1RwUUZmSGI4dGcyTUdFQndpTjdUYVBsdnI5Yk9lbkJCZFJLWS0yTnBRcko4YXNVdnBKdTktbWfSAacBQVVfeXFMT1ZYNlFyLUxEdXhkTXVUVVIyendYUlU4NnBpN1NYY0preUJWVmloNkk0M0tzR1RuWjdrZlZFWlZQQ25LU2RpUExZTXBzRjJkeUdhZmFiRTR5N09WSEF1WGlnWnhpbHpHVnFxNlNyUWhIZlJwQVBRQ0FOcXA3YXhDbmJmM3pIZzBTTVl3VVlSOWtwVnZKYkVSVWhrRVVScmdPXy1VWEFvY3c?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-20T16:58:51.654Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-holds-largest-rally-yet-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Hezbollah holds largest rally yet against disarming attempts by Lebanese gov't",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSFI2STNIWkJBYTd3TWVJZ2hycHhsdHhQaFpxby15Qnk1bC1Lb0JkNFVVU3FCT3g0ZkctN0FPOGNNbXA1aTFLUllGVXpJRkpiWlVpZ2JzNXdDWGlWbkszVnF1T2MwcHI4MmlsVGI4RFpWbVRsMzh6c0lGQ0JubEUwNTRpamdpME9pMXNDZ0xoLWNqbjRxSHRZcXJzYlhGU3p5ZU1fMHgtLVRLYXZSS3JIZWIwYTdtSkhUOGt3emxpVUU2Mmhud2RxaE5DTVh1QkZ3YWxnOTZkYzdpVkJrNXVlQ0Y2VFFFa0h6b0I2U3NNVTBvSmhfZWstTG56dENBUGpDZEViSUxSUTREZHhUckpxTUU1bnhzM1dWNUE?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-20T16:58:51.655Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-supporters-stream-into-beirut-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-    "description": "Via NPR. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
-    "source": "NPR",
-    "fetchedAt": "2026-12-20T16:58:51.656Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-peace-with-israel-will-finally-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Peace with Israel will finally destroy Hezbollah, prominent Lebanese Shia political critic says",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YYmZkNENMTzN5dnExaGhnNHVQNEtYdVFleWlicU04U0dhMzJiYVpfbm5JT2hjU2JiZ3BUcmZNdHA3dWJ0V2g5VHFYY3h2WmY5QlBSWGNCM3JiT1pV?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-20T16:58:51.656Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-eisenkots-gaza-strategy-mixes-trump-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-20T16:58:51.657Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=vVSKIVBYzAQ",
-        "label": "Gaza Christians celebrate Christmas at Holy Family Church amid war"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "vVSKIVBYzAQ",
-      "title": "Gaza Christians celebrate Christmas at Holy Family Church amid war",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-middle-east-oil-pipeline-expansions-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-    "description": "Via CNBC. Auto-detected by headline monitor.",
-    "category": "facility_damage",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmxUN3JOSnhVekFjWWdYUXJyYnNSaE1vQlFHaW92TFgwSVVZbFhqRktiZEZ3dnJTNEg2M1o2azREcjFYVHpFZlhuckR2SG1USVA4SkN0RE9ZM3NGT0JYZUhPaGpJbTR5RTU0eHNZNDhSRGc5ZUtvbXZXSDFBZHNmUDdkU25zRHFVeERWNTYyYTV4Q3N5NVlIWU5ZUERpTDVIMS1JVE1R?oc=5",
-    "source": "CNBC",
-    "fetchedAt": "2026-12-20T16:58:51.658Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-live-specialist-assassinated-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Iran war live: ‘Specialist’ assassinated in Iran; 1 killed at Beirut rally",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHR4V0tSMmNSZTllNjNPanVhWUJqWnlrN2UtUkNIYnZHX3N4dTVHb3NGSThqQ1E3bmhXNGMwUFI2TXNEcVlfRHFtRzQwRjlLTHdmZ1VJUDVnYTMzNWZzRkN1UnMwdkU1X1BwSW12ZGZYZWNRSVFlNEk5aF9LNnU4MVBYNS1JZncwbFFOMklCcFVHVWtNLWZqMUxnLTVqVjNnLVM1emhIblh1cTNsNTQzVFVGc0lyQlFz0gG-AUFVX3lxTE13LUNldkRMTWd3SDlWdGFMRFM5aDhHNHA0QTlQdTlNc1gzdTNRalladzY0Zm9LWndwa1VjVXRxbG1kTFU1M1pPeFZzNXVxMll4ZHo0SFBka0dET1ladWwydTVSYWQzSjJYWWRKazljSWFKUUtQODJKUzBWeFVmMEphQnhsd2p5RzJsLU1JcXNPYmlLN2VxWkY2dzJEdjhZY0RxSk9kZE1uTlFSaHRzRHNrazJQeTF2OGdIb0pHd3c?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-20T16:58:51.659Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=FtBEu3BjoOo",
-        "label": "Lebanon tensions rise as Hezbollah supporters rally in Beirut"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "FtBEu3BjoOo",
-      "title": "Lebanon tensions rise as Hezbollah supporters rally in Beirut",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-how-severe-is-irans-energy-2026-12-20",
-    "date": "2026-12-20",
-    "title": "How severe is Iran’s energy crisis as winter sets in?",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjNET3gzbkZ4QVVuQlVlWGZXQnFBR3JxSHBBXzhaeF96U1VEa0R1aERtTDkxR2hpZm5pZjdKU0hSb3Vqc3V2N2xYU0FRNnlfNTh4d2V5dWc5bTE4OW56TmQtRjRLSGM4M3hGb3VmY2Z2dzllSndYOFMzckFCN3dPZDk3LS1sX290VlJwam00b0lQUGhXZDg0OdIBngFBVV95cUxOeUl2V0p4YVkzWi16RGNDblZRMkNJZjVzVkZzaEh5TmNVMlptN1ZmT2NYejl5Qkljcmhid3E2WTVvcjVjeERwaml2QUlBOUFNalMyRVN1T1hXeVNuT09CcktyUDU5ZU5ER0t2YU9LdEZ3UTN2d1MyRHBrTmI0S1NGNDRiOG4yendjMXpmVHpnQ0o5czA4WFVxOHJCNVN0QQ?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-20T16:58:51.659Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-thousands-of-hezbollah-supporters-rally-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Thousands of Hezbollah supporters rally in Beirut on 20th day of protests",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGNOYXk0YnpQeDNZYlVwblFsWk82THBkNGZOZVp6NDRQd3RmTXk4Z1VCdUVINWQwcEVLdEZzLXFidzlTb1AwQWtJb180MDd0UlZCVDBRcGtaQW5aX09vcGstR0lXcVQ4SzlkYkFHd0ZCUTZ6QXBmX2xHYzhKdkg0UHlRclktZ1k0aTA4akhiUGs3LU90T1R1YXBpZ3JaajFFT2J4dmxERTFFelRNV2dNZmF0WFJiWGdRMFZ3?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-20T16:58:51.660Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-protest-backing-hezbollah-in-lebanon-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Protest Backing Hezbollah in Lebanon Draws Thousands",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
-    "source": "The New York Times",
-    "fetchedAt": "2026-12-20T16:58:51.660Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-stages-largest-ever-antigovernment-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjJCOTA0VDY5RUNSMU5XN3pJSXAwMGZvMm9WMWNnM0ZOalZxRWZVbkJjRm5lVzhPVTlSazN1R21TRXFxZlpkXzVfc0oxcnFsTGRoZ1g1OWpxV25ERk1WeUdhcFpxWGtjSUF1bVNlazNkYnAxZEVLQzh2SHQ3djVBUzExSkhEbUxoWWtVUl96Zzc2d29kV0NpaUJYUHpMUkNVTmpNMkROQjFBcXFybUVqTHpEcGQtaVlEOHN0NQ?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-20T16:58:51.661Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=dVCgSQTxMfo",
-        "label": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "dVCgSQTxMfo",
-      "title": "Tens of thousands of Hezbollah supporters in mass protest against the government in Beirut #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-backers-set-for-show-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Hezbollah backers set for show of force in major Beirut rally on Sunday, amid mounting tensions",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc3FUeFhZWGpXUGNQMVlCQnFCMFdNTUtaenpsREpsckZiYWZqYXpHQ2FyanVJaHJyNl9Gd1VtWlJ5WFVldkVTekhqcmMtNWRibEJzWnR4S3k4YW9iTk1LT3ZkcGtDai1LSm9QZnRvaTN5WFYycHZ5Mzl3V0tzTDJsY21sMjN4bTYwNzhuemt2Um1sYVNNRjlqVlN1YVVBWTRYWkhzMWZLQWR1ZExYREdLbjI2SWtKZ9IBuwFBVV95cUxQOUJFMm9vbEhBV0FxeHBpaU5NSDVYSS1Ob3dicl8xWXR0LWU4bE5QSHRMU05pS25sTlFvbVNWeGR2LW9ERmVKZDA4MXR0TTJaV0plLU90cEV1dkV4ZFBheDF5UVZFb3JLNzJSZFRQN1hHS1BjN1N1dDZaRUlPb1RhbmNjaXVham9nbnh6b0NObVdmTXBXdFQtb0dBSzEzdjM2bnFTbW9RZEltcFBJRFRSeVdwVTcxXzJ3MERr?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-20T16:58:51.661Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=FtBEu3BjoOo",
-        "label": "Lebanon tensions rise as Hezbollah supporters rally in Beirut"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "FtBEu3BjoOo",
-      "title": "Lebanon tensions rise as Hezbollah supporters rally in Beirut",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-white-house-accused-of-2026-12-19",
-    "date": "2026-12-19",
-    "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdENETmhTeFlwRTNBNHEwTHhJUnVZckdvM19fc2ZoVXZyZnBKWk1zMDFUajdWM0ducDV6S044VmVOZ0c5TGFVM2FrT1FoaVRuQU5EUFVINGFHVzFZc24tVDBYNXkxMUttdk1kZHZNMFNKdTBqUDVCQW81Y0JHVFc3OEpSVjgyeW54NHRuQzJNM3JUWkFNWXpWZUx1Wk1aeDR0X0RFb1NSMXdXaUs4MDFr0gG0AUFVX3lxTE9jeTVnSlE5TDJzZHFlZjBNQUhDdmlIOGZ0TERDMGhkUEROc0hMaEVudmZ5MHFBOGQ2Qksyd1FReWtWOEJod1dpLUpSRjYyQXp4WnNmVVFmZnpYbFhRcGdZQUk1Qm5xdzVOMWowOHZHLVdpdl9WZEpFS2hGZVlWSkQ5Q1djNGk0UTFaWUU4LV9JV1NKRko4Znk3SnQ0NkVHMjRUb0NaS01ZbVBySFNPYVlzVHB3RA?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-20T16:58:51.662Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-strait-of-hormuz-what-oil-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Strait of Hormuz: What Oil Markets Got Wrong in 2026",
-    "description": "Via Forbes. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2wxZjNBS0Z4b1pYbDFpN2haVGpfZ2xPdW82b2NHWWpiOHZKV0d0Sk5udDR3MmQ2VWhDV0lSSmtYZmdWS2syOWlQSkx5YmtFNUl0OXB5M2R4SWtzWXVER0lXZk1OellSbFI5UjI4S0ZUcWdQcDdwc09xbWl2akZzOGhRY254RTVoWVhjQmpxeVFmRHF4eWRMRElNRWFEb3BXNUV2c3ZHVDU2Zw?oc=5",
-    "source": "Forbes",
-    "fetchedAt": "2026-12-20T16:58:51.662Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "draft"
-  },
-  {
-    "id": "auto-pakistans-solar-boom-is-shielding-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis",
-    "description": "Via Crude Oil Prices Today | OilPrice.com. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnY5VnExNHoyWm1aVWExdGZHdm1hTng2dlQwbzlraWF1WmhpMVFNSDNGOWhGX1BVV0NqdTk1UnUtVmRBWVFSZnRmWV9QbFptdzZ3UnhQVV9hQWFZU2FVU3FfdGpwRzlUaXZ6NlJnaW1RUzc4MUxKQnNmVElZa0VuaGE3dmpQejVicmlDNG9oREpKMGFrXzJaQ0M0bnN1Wk9RTWNKeXhFLTcwSnM2N3BqV3RORTZKSlFk0gG-AUFVX3lxTE5Ld3FuTjJFNExmUlVzZjhfZC1EYVNTLVhPTURYQjRpbEp4TE1TNFBqYzVLZm95bmJJSUF3YjR5RXFYdHh3ejVKcUtIVUh6S0tKUFFNa3U1dG5IWUVBTnhCUnRDeVEyUS01MWhlYjQ2akZ3WE9iTlUtc01JLVhXOFktOXJHY3ZkV2sxSXZQWHdWcjdtb2k0WEFhYm45RnkxUkF1ZFl6M0xjV0lvUEdEZWs1R29GNlNwNkpua0xQS2c?oc=5",
-    "source": "Crude Oil Prices Today | OilPrice.com",
-    "fetchedAt": "2026-12-20T16:58:51.664Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "draft"
-  },
-  {
-    "id": "auto-israel-funds-5-palestinian-armed-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Israel funds 5 Palestinian armed groups accused of Gaza war crimes",
-    "description": "Via en.bd-pratidin.com. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sRTZNSXRTZWtfeDc5OXJ2QzcxT2EtMTNVTTIzbWczZ3Q0UmpxN3huQTl4eW9ZX2EyMTlaT002VTR4b2Q3TFN5Ni1hcFJZa2NyS2xxS1FTMlZBYjZuMzRfMDZZZUtGYnRf?oc=5",
-    "source": "en.bd-pratidin.com",
-    "fetchedAt": "2026-12-20T16:58:51.664Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=9kTKBdqMNc4",
-        "label": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals | AJ #shorts"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "9kTKBdqMNc4",
-      "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals | AJ #shorts",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "draft"
-  },
-  {
-    "id": "auto-iran-ramps-up-tanker-attacks-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Iran ramps up tanker attacks in Strait of Hormuz as 8 vessels hit in 24 hours",
-    "description": "Via Fox News. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xN3BWSGNxempYNjFyZzBZeGQ5TUZieHJwZEZ4dXlHdHFUcVpuZFBWX1RFbk9nNHJTNXVhUk9qQUw2QkJic3RRY2xLNmpzbldyVFZXczRB?oc=5",
-    "source": "Fox News",
-    "fetchedAt": "2026-12-20T16:58:51.665Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "draft"
-  },
-  {
-    "id": "auto-irgc-harassment-persists-in-hormuz-2026-12-20",
-    "date": "2026-12-20",
-    "title": "IRGC harassment 'persists' in Hormuz, shipping remains subdued: maritime monitor says",
-    "description": "Via Gulf News. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONC1nS2txS0dOX24tazhUanFNcXZZcnFBVzNGOWxHQ0dxNXFpTnBBT1RCOGxnMzdhWS02NFdnbnVOaWVUZk9SOG1DVEp0b1NicUNIREZEOGtUSHE4YTVHVnV4YzhULVNhVmNoZ2VBeDZIU3JoUzFydlh6dzhVVFFIczZMTUxGY1Jvb1VEM1JJNGktX0JYLXMwY2g3RjQ5X0NqdzBvbFdRZnVScEVnR1B3Qmk1UnlCSnQyU0IyXzB4WnFHVW_SAdYBQVVfeXFMUGNlWG1hdzV5OUpXQ1hxbnVuc3ZGeFctX09BRlJDWW9XVEhmRzZjUVFoLWlmbEtpbDdMeG5BRVJScmp0d0RyeFBfSzJidFlVNldQTzNMSWhpQkE0Uk5Kal84UzNaaEtsVkM0VnRESlMtM09aS244a01NXzJNSFQxWDJhLXR4cWtnMExDOTVnV0JSTXZjM0pRMFF5LWZoX3VFT211aUlRenFYOHNmdzNiWG5oU1R2V3lNSTJIMExVbmItUEtkZ2t1T3hkWDdVT2Zid3UxT3hHUQ?oc=5",
-    "source": "Gulf News",
-    "fetchedAt": "2026-12-20T16:58:51.665Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "draft"
-  },
-  {
-    "id": "auto-weapons-expended-in-usisraeli-war-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Weapons expended in US-Israeli war replenished: top general",
-    "description": "Via Mehr News Agency. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGZORWtURWM4ZmtJN1JzVFlua0JRSTdsYXZaSUNqbTdON1FETTFyV2NoYUhYN0dXWkozbVo4TkxRLUk4Y18tUUppYzVXVU9XN3ZyUGxMd0ZBWi1XYzFiS1ZLbE9WRVVGZmx2UWlGR1FTVFBVMXBKQm0wTTFURU5uZjFfdDVDY1ROQmxnRDlwMHVMLVRuSWRXOGFB?oc=5",
-    "source": "Mehr News Agency",
-    "fetchedAt": "2026-12-20T16:58:51.666Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "draft"
-  },
-  {
-    "id": "auto-lebanon-is-paying-for-the-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Lebanon is paying for the sins of others, again",
-    "description": "Via Mondoweiss. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONm1UcTUxS19UTkpoT2JJLVkwZDZ4dUtFbi1Eb2FXaXM4NXNIRTY5ZV84US1OX1ZObHl2bzJKeV85VVFBMHNxaWQwWF9VbngtWmd5eEtveGNWdFQtTXc4RUJ3WG9iVk0xT1pPQXZPT0pobW10YlJRVGMxTjBpWFdYajJ6QjY?oc=5",
-    "source": "Mondoweiss",
-    "fetchedAt": "2026-12-20T16:58:51.666Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "draft"
-  },
-  {
-    "id": "auto-lebanese-president-rejects-hezbollah-chiefs-2026-12-20",
-    "date": "2026-12-20",
-    "title": "Lebanese President rejects Hezbollah chief’s allegations",
-    "description": "Via Roya News English. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wTUxHRWxLVVFDMDBDSFQ1bWJFekMtVWRldVpWNjhGZTl1OWFuT3FVekV4WENIaHRFMTNnemZKam9KNDRiVEZFcA?oc=5",
-    "source": "Roya News English",
-    "fetchedAt": "2026-12-20T16:58:51.667Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "draft"
-  },
-  {
     "id": "auto-jerusalems-latin-patriarch-leads-prechristmas-2026-12-20",
     "date": "2026-12-20",
     "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
@@ -4245,6 +3689,544 @@
     "lat": 31.501,
     "lng": 34.467,
     "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-irgc-says-three-tankers-exploded-2026-12-23",
+    "date": "2026-12-23",
+    "title": "IRGC says three tankers exploded after hitting mines in Hormuz",
+    "description": "Via Euronews. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUtNOGhzV29LZzRSdzRFR2lOb2F5UzBqRHh6aWJhU0l4Y0g2Q3RzVlNub01vNVhWUFBWRlYtR3VvQ1VoSVZsQWljU09pbUZYalRUUHdxbVJLTmxpN2JVblZwN2Y3cFdOYXJ6NkYtaHhLZW81RWR3R2w2ZTJMTno1dzA1VzlWNmUwcEdBbUwyMmFaVVM2UmUwS3IyOHpJUk0?oc=5",
+    "source": "Euronews",
+    "fetchedAt": "2026-12-23T13:16:52.633Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-launches-strikes-on-lebanon-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Israel launches strikes on Lebanon amid Hezbollah protests",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHotOVhOcXl6SUdzcklfU0FsTHNhVkFLcnVQeHJPMEdrdHlzcUJpOVRZWXhzbk01bXVqMVV3U0xNUy1mVEh3R1NnRTQwR2dndzYtVUQyYnRKZjIzbDhrMXVERVpGOU5TZTNMRXRYRnB1ZjdUTDRSNXBrNEtFR0x2YTR3SGlObGVnUENzendxWU84X0lPYW1WUFFtU0V5dHR5V3ptVXN5UlZVdDl1NVpqaXRR?oc=5",
+    "source": "Middle East Eye",
+    "fetchedAt": "2026-12-23T13:16:52.635Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-us-approves-12billion-missile-warning-2026-12-23",
+    "date": "2026-12-23",
+    "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
+    "description": "Via Euronews. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmpqbXhtczd2dFk1MUNEOXJ6RGpPN25XSDB6MC1JM3dxYjZGaFJCZDZvbFEtbkNyR3JPZW5oYy1ISEp6TkFwX1NQQmpkazlJYW1RdURNS3h4cktRVGh2clBQVEFfVldOZUQtVDFsODBnaFA4dk9zelVOMDllX2pheHVPYXhORHVSZXc4bFNmUDJsVE9Ud2tlTUNqQVdKVF9PYzNBbk9paTFEU19fZjZpa3FVVnVic2FjWXlDWnFXTGpwV0VT?oc=5",
+    "source": "Euronews",
+    "fetchedAt": "2026-12-23T13:16:52.635Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 15.369,
+    "lng": 44.191,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-report-israel-warned-beirut-it-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Report: Israel warned Beirut it could resume war if Hezbollah protests threaten to overrun regime",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVUNrQ3BWSFljdXZ1X0xZTmg0SkFjTlhyeHBfZVhJdXE0V3o4SDRvSjhCdHpCd29Ka0E2QS1yS0NaVEJINWc3N0RYWmJDTmhGbjJMWUJndHBtc191OTZYSlBkNXlqOU5iMzg2Zi1ZTFRXUVpQbmtxYUF0Z2tvaVNuYXFBbGUyVVJiczlpNlZRMmhqaE5IOUh3Rnk5bFpkZ1c5bVI3Q2QzUWRWREZoQi1oY1RPZjlnUi1CSHh0b0hTbDNjYXpLdU5CbXA5MVBpandrX1lFcXJ1QmViQQ?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-23T13:16:52.637Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=J0L6xs0vr2Y",
+        "label": "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "J0L6xs0vr2Y",
+      "title": "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast",
+      "confidence": "auto"
+    },
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-idf-confirms-strike-on-underground-2026-12-23",
+    "date": "2026-12-23",
+    "title": "IDF confirms strike on underground Hezbollah missile plant deep inside Lebanon",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeGctS0pyQ0NPaU1RYzAzQy1XdGhpSk42Z3VpSE8tTnlyMFc2R1BKWXVrSXdXb3NIcmRtNzhNYko4MDZIQ3BmUklrOENEUG40Nm4zanZkSUl1SVRIQ3RrVjNxOXFQWU4tNXF5UnBBbFkwT3JBVGFCbzFBeTlaMkFUQ3NUZDIyZ0xLNTlMVWUwNkxZYWpEZkE3YVVVZ3g3ZF9QTU1ZRVktbXRkcjlMVENJQUx6ZEFBRDR0NkEtT3JrcXdRdw?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-23T13:16:52.638Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-blocks-roads-across-lebanon-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Hezbollah Blocks Roads Across Lebanon in Expanding Anti-Government Protests",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOWUloRXdvYlhpbUdiTW1qSXUycE9KdXB6WU4wNFQ3NVBBVndfS2ZwTjdvdWlBQjRvVTFsVXhfV0M2ekJ3RU5Bb3RDOHNJeDZmY0xKaGIxN0JwaTdJWDZ1VmN3RUlTbzFwODgzZjNtVTF3bkwwamdQN29jTUw0TTZYOF82ZTRvM3kzUDRUSVlCWmpLOU5sYU9Yb2hwY25wel9VY2Zjb0tES2tHcTd6NERMN1gyaUhSM1NSOVdVd2lsaFczclZHbWVSdUpfVUp1RC1EWERIM0lkRUJzb09YR0hwNEN1bmRFeXVCaXFVV2k5cTVrQnU3WXR1T0YwUDhsYnBVdnl2Zk9Ua1hIc3Z2YUljWXF3?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2026-12-23T13:16:52.638Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-live-irgc-says-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Iran war live: IRGC says 3 tankers on fire in Hormuz, US drone downed",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd3hHZk5GQktZcDVwMDdxR2lkLU9kZ0thbmhiQUxoYVhINU1wVDJpLUIxbU1vT2I0QTI5WG1mMGI1Zzc5Nk95LW54eER4Sy11UjhyX2JnOWx3MFlfakJIZTdfTFVBMEl0TVNPUjdoaXJldVE0bFBBZjN2RVVQeF9LX25IczRNVGo1VDVHTDNsVUFYSG91RDJpajZEMDFFSHVMVXBNNmFDSXcxTXpQbk9vZXV6NTgxVGxxNTZMVkRxZElOUdIBxwFBVV95cUxQcDFWSGFySUlLMVZBc3I2LTV5aTFSNTBGU29qdnljQjBOR1hURnpBS3A2c3RBRzVsS0o5Ukl5Y3pYcjZNRTl2RmwtTktVTks3YkFtUzEzdWN6Vmw4NS01eFlnaUdvTlJQd0ZHSThpOGN6V0Y2Zk5wdGctOGFvb3BzRXIzVDlZSFBfTGo2MVhvTVVqUU1NWEZSOTJCeUR6R3VlUHExdU1HeTNNdFhMV01mS3FsdEtNZXdHWWhhVXEyOEs3R1B6NHNB?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-23T13:16:52.639Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=PQ86CoW2_60",
+        "label": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "PQ86CoW2_60",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-protests-in-beirut-intensify-and-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
+    "description": "Via AP News. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzI1cWNYQXV1UGhpRV80ZkkxQk5keDliWHNLNGRIVUJuZDlFTDJuUmJKTUxORkFMNEprTmt1TXdRZ05VZWIwd1V6YW1NZk5oN1FwdFM3cTBtWG5Od255TmRuelFORnd4WENqQ0pTc015Z3FaY3h6U1lNMHZWTmdzMVJzSzlmdlZqZ3lwTlhzZFRSWlViYnFSb2dMUHFfSmZkSUdtY0FEclZ2c2tJWGc?oc=5",
+    "source": "AP News",
+    "fetchedAt": "2026-12-23T13:16:52.640Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-are-the-us-and-israel-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Are the US and Israel shifting strategy in the war on Iran?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-23T13:16:52.640Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=PQ86CoW2_60",
+        "label": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "PQ86CoW2_60",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-us-backs-israel-on-hamas-2026-12-23",
+    "date": "2026-12-23",
+    "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWjRIYjEzUVZKdHRyVnVmQTZZQ1lfbmROVEE4VmR6ZzlQWHRNMVpVanVJUFlBZW4tQk1YMG9ZQWxCUlBhSmdENHJMYmRmYnFMYXloeHdNMTFqR0x0NmdPc1J0eENQamFBam44MWNhU2FPWWkwejZLYmZ4SUlZTXpUYnVHYnNhWm1nMktXSTMydGlWWU5ONVBzd0JsUjlrSlNRWXl6eVcxSzdKam1V0gGyAUFVX3lxTE9rQWlwSEVseVdqdDVjeGtTbEllNzJtTmJ2bm5HeWdVNVYwRE0yS3VUb2NNQ2hxcWc1RTRhRmRrMlpycXh0U3dDZjFnUUN0b1NzNnR3VmF6cXBLQXFfeUdPYThBQ1RjY3JhSmFFNTdNa0cwRTJfOGlLU3lOdWVyUEtSZEJvQmlGdVdyQ1l0cWRtUWpPUTNMX3FWR1dPV1A0MUkyWW5DT2JKYUNRT2RMNlhBTlE?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-23T13:16:52.641Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Xszr8VGc9Nk",
+        "label": "What did we learn from the first Trump-Eisenkot meeting? #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Xszr8VGc9Nk",
+      "title": "What did we learn from the first Trump-Eisenkot meeting? #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-will-try-to-hold-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Iran will try to hold Hormuz 'for a very long time,' ex-US envoy says",
+    "description": "Via Euronews. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1ZFMXN3aTQ3WVRTSlR2YUtuTkdRTnN2LVZPV1JrQXhkaG9EcE5GM1BFQjhDaFRUVnA2TWJON0pCY01WOEFLSkhSMjdlMG1CZmN3TUVXTk42NjZBMk5rLXJjalR3QmVnMnhYTGcybFFQVE9KZHNDSWp6aXZMbkt3YzBueDkwSU9wWVE4UTQ1bzkzaDBJdTYxa2Y2T0Y1OHdOSXVxaS1KQm5KV0NyOWQ0X19lcGVoRHdxcnpF?oc=5",
+    "source": "Euronews",
+    "fetchedAt": "2026-12-23T13:16:52.642Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hezbollah-supporters-step-up-protests-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjc3MnJBWDg0QjJfaTFmUFZhYUU4UkduX1lNd1p6YWZTTTZWSzZ1R3h0RTNySkRtZFZNcjdJTjF5TFo0VTJ6SWpQazhnTWRJOTFxMTE1eHlCckh1Q2ZlSlhwRE13NWZ2UTdEeFo5aHByM19rZnRydlNiQnRYQmdKWFcwdE5yV0pMM2NjZXhTWVp4Zi0zQXpzWHJJVmpyemvSAaQBQVVfeXFMT2o4Rk9rcjU5VkRYV0IxVmdwakxGMDhIVnh6VWFsLUx0cEdRREdIZFdDMlI5alRycTJndWpuXy1fMHRBeUxsTGxWdDhyTmtRR1R4WU14ZG5ZeHBoVTVZSmVaNDctb0pmdi1hQTYtbjhuVWdzcnVfdk5hWWNjOExxR1hVZTJ6cW90eVJIQVp2cEhEajdBek1UNGhmcWNZYmJZdE9ROW8?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-23T13:16:52.642Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.894,
+    "lng": 35.502,
+    "zoom": 11,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-new-israel-pm-warns-iran-2026-12-23",
+    "date": "2026-12-23",
+    "title": "New Israel PM warns Iran after Trump says no war plans",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcFJvT0VTNGstM1pzZkI1UnJqd2xiRGFfNU56QlFHTGZOTUxYOGg0dWFoV2VuWExJT3ZaUFdJeG1HR01oRXlfQXBJcFJoTlN4WWRkZU1ab3F2YUZYMDJuZlRuUDE1V0xnamtZR3ZHUDRGWjAyZFlXRl9yUWxOZXV0Ym9MUU9JYnQyNEpURTZGWE5aQldtUWJLbFp2SVZRakw5VVdr?oc=5",
+    "source": "France 24",
+    "fetchedAt": "2026-12-23T13:16:52.643Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=PQ86CoW2_60",
+        "label": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "PQ86CoW2_60",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-usiran-war-triggers-profound-shift-2026-12-23",
+    "date": "2026-12-23",
+    "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-23T13:16:52.643Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanese-official-says-israel-threatened-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Lebanese official says Israel threatened action if Hezbollah not contained",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmQnNKRjBUOWxfQkxWM0lraXUwUXZIaENNMU1aSXptczNIVURGWXYtdlVVdXM0NW1HQmMyZGt6R25UN1JpODQ5RW44LS1fRFNFOGpZNk1NME1teUVG?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-23T13:16:52.644Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-trump-meets-israels-eisenkot-says-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS3FUczJ5QTVMZGFScmg1MVB6dG9EdEgtTW1uVloteVcwSlNVQzZ2U0hWeXhqSU1OZkFJb28xYkZaWFdIVHlFZHd4NVF0alhzamVtcFhFVzJ6MTF5UEVXS0E5NlpRZkR2WGgya1dMeWhiVTRDRGtybFBoTk9KUXlfQnpCVTlGNkZkVVJtczR5MEVKeW5UVjBOM2t1MFN0VkpHNVh6dGhzUEcyOUtl0gGyAUFVX3lxTFA5T0hJcXJIZWoyWEY3NXotM0ZEbFRxUHVOaDZTMDBCRGpUX2RIZmVoMndENHE1eEpYemQ4VDZReUprWVYyc1QzN3NPdEp5M2U5eFRpUHM4WThUNTBHZjNMMVIyRXMzZENBY0Nmd0h6MlZUeDFuamJaUWV5WFRTREVTWkNqLUhJdHlueDJjNElvSTdVQXRBUDFfWlZmamR4TFhKT0p2eGM4SkduYzVZeUxkUUE?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-23T13:16:52.644Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=pONcCgOccNo",
+        "label": "Trump and Israel's Eisenkot discuss Iran, Gaza and future US military aid"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "pONcCgOccNo",
+      "title": "Trump and Israel's Eisenkot discuss Iran, Gaza and future US military aid",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-agrees-to-syria-dialogue-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Israel agrees to Syria dialogue, PM says after meeting Trump",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-23T13:16:52.645Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=PQ86CoW2_60",
+        "label": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "PQ86CoW2_60",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 33.514,
+    "lng": 36.276,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-did-trump-and-eisenkot-strike-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZWM5REZ6TEFodzNHNEgtSTRIU3k0V2ZQWERESjdYRFp6QmVzaHJtQk5PNi1DUk1OblFPRU9WTXExUXVmSnlsLUZsZjhOWXRMLUItNzhmc3VJUGJEaXNmRzBISGk2X0RYVlJuOXY3dGI1cWtCSlBZVlpMNTBtY1Z1VnJ4V2ZPbW9udnh5QUpkU3d5TUxsZ3h4RnB5M1k3RWFJOERobEdVWVVnSkdlR1BuTl9oMWdUOE9LUFHSAb8BQVVfeXFMUHF3NFZKWXl3OTJTa0F2X2dMRW5UVU5sdndHeVdVWHl1dVNjM212XzBMRVAydDFaTEQ4T3pmZ3lYc2xqeVZqVjBTX1hLanNJY2k1NlBwcWc0NkpxUlhTcVBFYzc3TjNpd1d0VVk0d3ctclNHU0ZUd3Z5MFBjR3FPVUZVZXdSMmlBcGtNVExUQlN0dmZlTlhVS2xRdkc3b2VJTDkzVnN1bTZ2SW5oV1JWQlJpWjhMa1BrSXV5ZjN2WU0?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-23T13:16:52.645Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=PQ86CoW2_60",
+        "label": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "PQ86CoW2_60",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-qatars-hedge-against-hormuz-and-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWt6Z3V2RXlKOG9FQTRfZ0paZ3dsdk9LS2o5Vzl1ekdMOTBSOEVRaFVNcWxPX3NJTG9OZlAxOGZCNjMwb2ZKMHB1TXJqTHZtT0ZwYnhGa19FZWFIZ3BSLTZTZjNvR2UzdDhGcFBqWDNPXy02TG9ULUFteGd2dW0tSERhQnpINnpRdGd4dV9qVkk1a183UkpDaDl1QVYxQW4tMGxqZVNn0gGrAUFVX3lxTE5WVnllZmh1QWVtR2pRU0NJTDFyT3U0bXFfam9zTEs3dVlYanM3eDdVZnFETVhkRWdsZlNPQVpqaEZBRS1JbVNHSjVSN1RJTHVWNDhUWlh5MnpRd0VIeXprR19yWGprcmFUTU14UEd6aFR4SGJ5VlFDWk1TQmU4V1BYWWpsbjVrTnM1TjVWVjhqYk8xRTA5S0ktNWJEdVRIZEs4RDhLel9BZkhwZw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-23T13:16:52.646Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-eisenkot-says-air-campaign-wont-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Eisenkot says air campaign won't bring down Iranian regime, tempering predecessor's war goals",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd3AtYlhUQXI0NktCVEpUUEVNZm9pVGRVUTZDckptNEVGRWVKYnZLdlpZY28tRHFQM0psLVpueXA5bnFhWm85V01WNW5EWVk4d2h1ZEVJZ1U2Y0cyZnp4enFqQ0dZWS1ONFR1UVJQa3hrUk1PNGRfdHpGODUxa1Y4RnBFWE9pM1hPNVRXZTByZnR5UDR1QmNYQjVjVGltVjR5TGRGOFJ4Y2tjTVRUaE1OUzFicno4MmNoWUdKc3QyRTJSRkxVWllTNnNKUXV1aVhpRFE?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2026-12-23T13:16:52.646Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=PQ86CoW2_60",
+        "label": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "PQ86CoW2_60",
+      "title": "Did Trump and Eisenkot strike a chord on Iran war in first meeting? | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-trump-says-he-and-israels-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+    "description": "Via NPR. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtOExuTmlEdTloWjROc3JVeGlPWE1mczNZX01NdlFScVVpMk43ckZQZnNYNDlobERDLWpkb1dqWFk4MzhwZGNfMHl6TE5CMWVBOTVpN2Vpb0xIM1kzLUZBdG5NTDRSdXhtMnZV?oc=5",
+    "source": "NPR",
+    "fetchedAt": "2026-12-23T13:16:52.647Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=pONcCgOccNo",
+        "label": "Trump and Israel's Eisenkot discuss Iran, Gaza and future US military aid"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "pONcCgOccNo",
+      "title": "Trump and Israel's Eisenkot discuss Iran, Gaza and future US military aid",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-eisenkot-says-he-and-trump-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+    "description": "Via Axios. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tdGdQTHRPTzd5ZTZtVTRWRUwxSXgxd2tNYXcyaGFhRVcwMXlEcEdPS3JhY2x0Zm01T3A1RE1Oa1VhNzQ0SUtGODNtaUJVX1l2NHJQNXZXZ2VFRUkzVHdSeDZFckNSbUtKZE5HSzVpZURQdjZWNFJuUQ?oc=5",
+    "source": "Axios",
+    "fetchedAt": "2026-12-23T13:16:52.648Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=L2BOJRhae_o",
+        "label": "New Israeli PM Eisenkot meets Trump for the first time | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "L2BOJRhae_o",
+      "title": "New Israeli PM Eisenkot meets Trump for the first time | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-army-plans-to-reduce-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Israeli army plans to reduce troop presence in southern Lebanon: Report",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc0pmWHBQaFJXS0M3clc2Nndtd2xxb19ZWk9QQmJzVFdycm5uLVFaVEc1OU82eWxIdFRYZEdpZ2duQXNhYVRuUzhfSnVpT1BuWjVtWHJBY01oN3MzTXdkWnlJOUl2NDFSQ0pEdTNhWUI0ZUVKc1J6S19QR1dRcXB4QXpfOE52WGp3c2tBcEJSbWVZOEV6ZzJrUEV3ZmF2eWZ0UTRVQTd1Mk93MUg2bTIxWFhqQlNhUQ?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-23T13:16:52.648Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-new-iran-attacks-hormuz-clashes-2026-12-22",
+    "date": "2026-12-22",
+    "title": "New Iran attacks, Hormuz clashes intensify as UN announces progress",
+    "description": "Via Euronews. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXlJR0VHRTRhYWZHWjFVbm5HSEdmY2x1dFZfdDFDdUFvSXJDdVJYNWt5YnhicFpONkxQYmI3WVBZMVFYaTduLWRCdkMxOUd5ems5WG9QZGpXcXRsczNxWlgxNUNNc1dnRXhoVm9Nc3hqd2VCWHBCT3RScmZrb2tSYVVfN2hOQTMzQmQ4V2JuUkVBTkdNdWs1M2tXRHZpQ3lVV3A1S21VaV9kWF9vclV2Z2NteWM3cW9pWTlEOW1TMU5qMjlB?oc=5",
+    "source": "Euronews",
+    "fetchedAt": "2026-12-23T13:16:52.649Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-southern-lebanese-shiite-desires-peace-2026-12-20",
+    "date": "2026-12-20",
+    "title": "Southern Lebanese Shi'ite desires peace between Israel, Lebanon",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xVHFrWUw1SHdWOTJRbmxkUUNNNHh2YjY1anpSbzEyVXhEeVZVZHFGUDZQMDkzSXBtbnhreTlCaHkyOU11Y2JpUlhZOUxlTWxGcV9RSEVsRQ?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2026-12-23T13:16:52.649Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
     "casualties": null,
     "status": "published"
   }
