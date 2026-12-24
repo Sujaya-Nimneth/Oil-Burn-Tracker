@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:40:06.525Z",
+  "generatedAt": "2026-12-24T05:16:51.703Z",
   "countsByDate": {
     "2025-10-01": {
       "total": 2,
@@ -1311,12 +1311,12 @@
       }
     },
     "2026-11-29": {
-      "total": 37,
+      "total": 38,
       "severe": 23,
       "byCategory": {
         "military_strike": 8,
         "escalation": 15,
-        "chokepoint": 13,
+        "chokepoint": 14,
         "diplomatic": 1
       }
     },
@@ -1342,25 +1342,25 @@
       }
     },
     "2026-12-02": {
-      "total": 26,
+      "total": 27,
       "severe": 10,
       "byCategory": {
         "escalation": 7,
         "diplomatic": 1,
-        "chokepoint": 12,
+        "chokepoint": 13,
         "military_strike": 3,
         "facility_damage": 2,
         "humanitarian": 1
       }
     },
     "2026-12-03": {
-      "total": 25,
+      "total": 26,
       "severe": 15,
       "byCategory": {
         "chokepoint": 5,
         "escalation": 15,
         "humanitarian": 3,
-        "diplomatic": 2
+        "diplomatic": 3
       }
     },
     "2026-12-04": {
@@ -1440,10 +1440,10 @@
       }
     },
     "2026-12-11": {
-      "total": 41,
-      "severe": 31,
+      "total": 42,
+      "severe": 32,
       "byCategory": {
-        "escalation": 28,
+        "escalation": 29,
         "chokepoint": 8,
         "military_strike": 3,
         "diplomatic": 2
@@ -1545,13 +1545,13 @@
       }
     },
     "2026-12-21": {
-      "total": 52,
+      "total": 53,
       "severe": 34,
       "byCategory": {
         "escalation": 25,
         "chokepoint": 13,
         "military_strike": 9,
-        "diplomatic": 3,
+        "diplomatic": 4,
         "humanitarian": 2
       }
     },
@@ -1567,14 +1567,21 @@
       }
     },
     "2026-12-23": {
-      "total": 56,
-      "severe": 40,
+      "total": 62,
+      "severe": 42,
       "byCategory": {
-        "escalation": 34,
-        "chokepoint": 11,
+        "escalation": 36,
+        "chokepoint": 12,
         "military_strike": 6,
-        "diplomatic": 4,
-        "humanitarian": 1
+        "diplomatic": 6,
+        "humanitarian": 2
+      }
+    },
+    "2026-12-24": {
+      "total": 1,
+      "severe": 0,
+      "byCategory": {
+        "chokepoint": 1
       }
     }
   }
