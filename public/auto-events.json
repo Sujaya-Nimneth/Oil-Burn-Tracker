@@ -34512,6 +34512,36 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQm5tUVljOUdveFlhOEM5NlJ3bFowSE8tM09hdTBnMmZoalNKeWNYQU1NTS1QZDNDUUZXTUdDUEV2ei12bjI0TS1WU3REYXpCcjktOGRBZVVPdC0yX1JSTlA2Q25OeWQ5YkZCOWN5eWJXZ1hZTlZwbE16aEdza2Y0ZlBjeEF4TTdjSkJEYTAycEtoV2M0Q0c0MWpEMzg5M2dpZDZXWQ?oc=5"
   },
   {
+    "id": "auto-israeli-attacks-kill-at-least-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Israeli attacks kill at least five people in Gaza",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3EyQ1JoaXVSZ3ZHeEl5NUhDUkNmMmt0WkxnZHRCX2JPWmNSZVBVUWpOT2JodUNnMWczQkJoQ3B6OWZ4SXhkdmpwQmtac2JOWUpCTncwMzg2OGdyRjdBbDNPR1cxVVU4SGVLem5zUDVQc3RGNEVRS3lpS2dZYllfTHVLMEU1WExGODlBb1pjUzZJTkNBVGfSAZsBQVVfeXFMT0FVRVVVbkdCblZWVjNldmJielo2YkxVUXpfR3ctOXdiZ0x0dFNNeVlNaGJWZ0oyUjlOU1Q4V2VtOEx4NzJpLVFUX1pIZ0ZjSjZUakdibElnZXFPeW5xV2FucVk2anRleWp6OG83T3p4RHR0amtQck9EZlY5T3NZX1JBckVBLWoxbUJYVDlscGFFOWhKWVZxeS04czA?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-backers-intensify-fiery-protests-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Hezbollah backers intensify fiery protests across Beirut, clash with army",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMVpqbGl1MWRjeU9GV2UyYnFZRS1CMzVmV1JyU1EtejZwcHlJV3FGdEEzUWhPNEN2UzlrOU5ZNjhPX19ibV9wYU1nTkdkUUUwai0ta2M2LXJQUFRJdGZTblZzV3ZBOXA0TmlJN1NEQnBKem5KTzZZaWNDdDZ4bFdHT0N0N0VTNmxhVVowSkZSTGxnRnd6bVJmZmtaV0lMalg2RUtuN0swckhKOGxFbXBxejl2UUJqMThjTWc?oc=5"
+  },
+  {
+    "id": "auto-trump-answers-questions-on-iran-2026-12-23",
+    "date": "2026-12-23",
+    "title": "Trump answers questions on Iran, Syria, US aid, and Netanyahu-led protests; Eisenkot silent after brief statement",
+    "category": "humanitarian",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.514,
+    "lng": 36.276,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb0NVQ3JQYzlDNk9yQkhsdGZmZEVvWG56TFVIYTJVSHloU01BSVNOY3dPME1FOFJPazdvaWhuVmVGYmlobExYXzhXeTNJanNUNmhMaUtFMkFlX2toQ05GRmxJMmJLUnZxQ1l1NWg4QzNuNFpGTTRPX2FyODNlSjhaT1pGWWMxbUY4NEdEWm5QTTdNZE5RS2J2eUFhbzlBV2JiclUtZTkwcjRKMFF2TVBxaFlMbUpOeng1RTlqYmJ1VWptSTctOVl1TjFRZGMyXzZialVLckctSDk3XzZf0gHiAUFVX3lxTE1tTlNSdnh2c1dFelgyQzE5RF9XYlhlNGw0c3gwZVBTb2dqQlBjYmJoTnJjZUxndTdzMWJKT2d3cGxBSXRTLTJQQXdKNXVETGtpSlU0T1NnNU1wM2lnVXlUUG1BeTBMQXZTLU5saUhQUWo5MzVQOHM3bE9QT1N3YmJLVnZhTWkyLW00UUtDREtaUE13SXEwSnFxb2RfQmtBS0tkb2N5a2ZiRk43ckdkREtteF9Ubm1yaUNfQktNWUUyajNBVHNaZWNxMWpzbzZ0MTZyTVVKNDlPTXBscmM2N00tSUE?oc=5"
+  },
+  {
     "id": "auto-iran-war-live-houthi-drones-2026-12-24",
     "date": "2026-12-24",
     "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
@@ -34659,5 +34689,151 @@
     "lng": 56.25,
     "facilityId": "strait-of-hormuz",
     "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORHpJb3VHNzNGVU1WQmdsOXBXaGpuQzdidG1WZFRWUnlZQi11Q010NlZKNzhsRWI4VnQ3NVB4Um5kVlJqSU5lZXZocGN1c2t5RGdSSUsybnFrVFFaZFZTQkIzNmh6U0pMZFozQUdxbG93UFpXZVRjMUZoTURpTkZxaGdxc2FjaENXRzM2Ul9mR0FtVVY5M2V5VFg0WWVscXQtaVNzV19lQXBORWN4TjZYX2N0NVQyR2Z5QkRGcFdQZUJIN3JfT2d3LWVqM1E?oc=5"
+  },
+  {
+    "id": "auto-iran-says-2-more-oil-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Iran says 2 more oil tankers caught fire after striking naval mines in Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQnp6U3FRTS1fZ2lVLU95cGNseU9ieDJiandYdGRxal9PR0VLZXBkOTA0VU5Wd25ieVR2M0RrTUJBR0JqRGs1bkR1SlhtZGUtWkF0TTRQZUEwcGlSbjBrREVVdlZfVkpDWU04ZVRtS3dsU3gyamExSG1mZXpRNlR3VWQ2MThoMmh4ZEpDb29pZHhHSDlYaDJkZlJCUmtxR2pCQ0hKNzBNREJRQXdad0N4WVdEbWJWaUYzNEphNFZQbzkyYlBPaUllcGFGbVhmWEcwSHdqdFpn?oc=5"
+  },
+  {
+    "id": "auto-five-killed-in-iraq-attack-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
+    "category": "chokepoint",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.315,
+    "lng": 44.366,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qY0h6ZUp0UWRJSGE2VW1nU1FmVy1HRXFvNzNIYmpWd3FKTDNrbWZMbXBhaHFpZFdOQ1IwdUpObjVtcGtDaWhwLU9Yc0RlS0tzXzVLWlJ5eS0tbTlW?oc=5"
+  },
+  {
+    "id": "auto-not-a-stable-status-quo-2026-12-24",
+    "date": "2026-12-24",
+    "title": "'Not a stable status quo' in Strait of Hormuz despite Trump comments, says RBC's Helima Croft",
+    "category": "chokepoint",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2VpbUpRYnRUWjdiUGQ2TkVJNkFtbXo0ZnF0QWQ2TExUTXNmMnZtVGpKaXJoVzl3X0Z1S1NKNlUzNVZlUmZOcDJKOWFJakYwZ2t4Wmc4UjhYZFJKeTVKUHltdk1mUXBBMG5mbnhveXVnc216RlNVVkIzaGt1eEtKTlV5N0ViTTBZeVZyYmNnZDY4YXEtYk1TMUVyaHZNMHF5OVRTZFFqS2J1LURjUGFuZnlCR0ZYbE85aC1lMnZFQQ?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-pauses-protests-for-christmas-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTV3U05JY3VMRVF6R3BZUDJzeGpfdTdCM0RsMFY1Njh5UXZTSmpiYUpVd2VkNmlRSkRzVmc4cnJsUGhfWV9kWk81c09EeW9EeTB0OUp5VnkxQllVS2FDa1lpMGpPZGYzN2JoRHBFRFlKa3FtVzhPZDEzZlRlWC03b1YxeWRZOHhrLVR0QkpyNTN4Nnh4QXI2QWVUVkNTQkVZRWVUZ19IWkVuRk5jWE5hRU40c9IBuAFBVV95cUxNYlZ4RkZ6UHNqWVd3QVhLbTBIdnR5ajlUN296WGJBdnI4S2NEYVRJbDF0b1V0cnNTOTlQdXBQTXRHTU54ZlJ5czFlNnplRkROMl80a3FPNHZlNmJJbmtpSG9kSmpVTURhVnJJb0R2Q1E0VHI4ZmRhSklkSlFIQzFsUktqSXRGQmFLZnlBWHkxWnVUX3RtN2hiMmppMEFnaHZ4ZVU2c3dfaU9ieWxIQkFvUnZFV1pWdWF5?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D0j3nN_L35I",
+        "label": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem"
+      }
+    ]
+  },
+  {
+    "id": "auto-how-has-the-usisrael-war-2026-12-24",
+    "date": "2026-12-24",
+    "title": "How has the US-Israel war with Iran changed the Middle East? | 2026/04/17 15:32 GMT",
+    "category": "escalation",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94enMweEpqSWF0R2JzQmZkTVhZNW5hUDgxaUQ1SklQc0pLNER6NWVUMUZqRVVDbU5jYnAxZl8zcExhb0tHYWd5Q3Z2TGlPVmJhUmdRYWdhd0hVUQ?oc=5"
+  },
+  {
+    "id": "auto-eisenkot-convenes-security-cabinet-reportedly-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Eisenkot convenes security cabinet, reportedly putting together military campaign to support US blockade on Iran",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQm4tMXJ5Z0dfSlRWUW9qTnNVbUxTY1prVWFkM3RSXzBJZXFZZEtZTnhENGhMOHc4Rk0wdmFfOExKVTJPWFV1dVlLUDZObnUxTWtMOUZJTl9YUnN6NlVyY3NnRFh3Sm1zS2liLVR0Yk5RUE9YXzdzMVA1bUxCVF8zUURya281RXFsc05NQmdMME4tbGlVZU1rb2ZKekN5Z2tQa3daUGtsQlg1RTg0cTRuVWE2bUNiLVBnSUxSbFFJV3paWERjUmt0RzhFZlZKMWJxNDhfajRqTmVRLXdLQktKVWtWeU1tck5Ec3Z4VDRn?oc=5"
+  },
+  {
+    "id": "auto-idf-warns-another-israelhezbollah-war-2026-12-24",
+    "date": "2026-12-24",
+    "title": "IDF warns another Israel-Hezbollah war could erupt before long",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80MU5GZkdrSWllbm5BS3BoQ1JHV09lVDJQRjNNU2JFZGJ3Sng4T2p4NGlkWUVvMTVVQk1Fd0dXaUQ0NlpqSDhmUExSOUFZcHM3VzFyTklKZ2VPeVFoRWs4Umk2dXRub3NwSEZ5aGtR?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=DAC4VRQGTj4",
+        "label": "Could ending the Ukraine war stop cyber attacks in the UK? | Sir Tony Brenton"
+      }
+    ]
+  },
+  {
+    "id": "auto-two-indian-crew-missing-after-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Two Indian crew missing after tankers struck off Oman coast",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXZsNDlaaHZ3TEgtN2N3N2VjQXZLTFY4UlV1ekRQNFhzQlNGM2V3ZVhGanZ2anRPUlYzQThwdVhYU0hmVTd1a2VtSkZMUlV5Q1lFREdYTnhtbzJEWWxUc1NiQnRWdlFOSEtLOTJZcVducjBYX1NhMkoyWVQ1RkoxeUpwU2JZVDYybzlSNjh0OU9rbVBXalB5UEJ5MGFZWHQ2Q1RR0gGoAUFVX3lxTE9KbDZLVlNXZktyYzdRVU1YTzYwLXNvc2c3Nk5FWmN6TE9LZGRDeDVLY1FSVnQtMHFScDA5bjZYRlU0QURyUWpjemJMcDVPYTFfSkNacXZYTFpjMjNjM1N6d2NYZ3cwT2lFdTFEUDJFbUNzU2VfZ1RIeDVLYmpDS1JPNnN1OEJIUnRGaUpVejlOazF0MXp3bkxleHY1THVhV1Bjb2tvQVAxWQ?oc=5"
+  },
+  {
+    "id": "auto-iran-hides-protest-death-toll-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Iran hides protest death toll, exploits US-Israel war to silence dissent, UN say",
+    "category": "diplomatic",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uWTdtUGxZMklWX2NlaGNSQzd0bXdDNmdINVRVOVAtMjlIQXVSbkh6U19KWU9jQkVIOFE0UHREbDZaTks3UlpzVDJXdnMxX01kVDRFWG9oN2hmWGJaV29ud05pMjc0ZlZyTUE?oc=5"
+  },
+  {
+    "id": "auto-lebanese-army-is-not-strong-2026-12-24",
+    "date": "2026-12-24",
+    "title": "'Lebanese army is not strong enough to take on Hezbollah,' former UNIFIL officer says - exclusive",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sbmc2ZUk4bVpMYnQ3U3NLWmg2RWJYdHp2MDlTN2ZEaEJXbzF6SW5oamJwQ1cyNG80NjFrVVZuR3RoWUFWcjNBU2FILVZ2RFNUR0wtTXoyRlBNMGZt?oc=5"
+  },
+  {
+    "id": "auto-israeli-defense-minister-to-seek-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Israeli defense minister to seek prosecution of Netanyahu over ‘last-minute’ Iran strike order: Report",
+    "category": "military_strike",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQlVrbVJ3TTJ3ZXBPbkwwdWVEM2Q2UEM3ZWFKNEdhZWw1ZUJINHlORTNPTW9ncjUxZUpKc3JZQllSMXZkekdfYUlaLVBNMW5lRks1aElCQk5lWURxeXJCLVRuaDNjUDdIUTB6bXZoMjIwUG1CUFQ3UzNDQWNkTk1WZE44ZVJTLVhBbmhEWXdIcjhtVTJsZHVUTXpIZkl4em5MVG1MNUx1YzVhQ2I1QU1SYVFPTUhfeFkzaktrVU1UTFNBNG0xX0ZlTnBDWFBtMTdjOVRJNHlUWQ?oc=5"
+  },
+  {
+    "id": "auto-hegseth-denies-claims-of-wifes-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Hegseth denies claims of wife’s financial ties to Israeli billionaire",
+    "category": "escalation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU19udHowSGxBeEtXazdXOTVPMG52cUFLMkNtRUVkRTI3RHZhMGRUZGFMbFpUNkRyM3pyTDJuTGE5RlNnUWd4bXZSWlYxaTdJY2tjVVBGTXZVdXBkOWlxRW9QZmtjQ295RGNZaFl2MW10NEFXZ1ZLR21HLVBMWEN6N0g0RVpyUFI2dHlJX2VsenNWcFJyeDA3MWV2Tkw4WXNtOGNBcERpLW1uV0ZKVndwdg?oc=5"
+  },
+  {
+    "id": "auto-iran-war-live-3-vessels-2026-12-24",
+    "date": "2026-12-24",
+    "title": "Iran war live: 3 vessels explode in Hormuz as Iran claims downed US drones",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzRxeTVoU0Y1aFF2aWFQSmZwZjdUaWRhaEhremR4a0x5aDREbDd1UTg3VnV4M2l5RVRyMVNSc19DTkFnN281LVY1NFB5MlNvbUFQRDB4ck1HU05pYmtFc18xYnNuZkhtYVNpZTJHSHNua1lfRkxUSERGSjVBb1o4Znh1bkhyNEZMNnIxQ0ZiQ2plNUgtTjdvQ2EyVjJQenlhSmJPS2hydTE4Q3NEUERYT3F1bm9TczA4ZERiMVNSSdIBxAFBVV95cUxPRFhVcE5wWkhHWFlNQmxRSERHVXVBdlhJeEIwZGVNUTI1TkVQcFpqLTZMa1poaUowYkF5SFNzYUN6djdMVWd6ek5tS3hZUnFmY2xFa3NrY05EZkpSQ29FejE4MTg5MjlQcXhNZGZpYUhjRmFmOVpMQV9zWlVmbkZabTNpYlF5dmY4TjNxVEhxNE9MX1l0RzhyVTZDbzJJYTI5amxYNG5la19qVVNfaURFeGp3OFBWU2xkM0JQSHVNR0t3a2NR?oc=5"
   }
 ]
