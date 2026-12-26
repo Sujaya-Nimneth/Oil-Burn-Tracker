@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:36:48.977Z",
+  "generatedAt": "2026-12-26T21:30:00.363Z",
   "countsByDate": {
     "2025-10-01": {
       "total": 2,
@@ -1522,22 +1522,22 @@
       }
     },
     "2026-12-19": {
-      "total": 51,
+      "total": 52,
       "severe": 28,
       "byCategory": {
         "escalation": 20,
         "humanitarian": 2,
-        "chokepoint": 13,
+        "chokepoint": 14,
         "military_strike": 8,
         "diplomatic": 8
       }
     },
     "2026-12-20": {
-      "total": 54,
+      "total": 55,
       "severe": 40,
       "byCategory": {
         "escalation": 36,
-        "chokepoint": 5,
+        "chokepoint": 6,
         "military_strike": 3,
         "diplomatic": 8,
         "facility_damage": 1,
@@ -1578,10 +1578,10 @@
       }
     },
     "2026-12-24": {
-      "total": 34,
+      "total": 35,
       "severe": 18,
       "byCategory": {
-        "chokepoint": 14,
+        "chokepoint": 15,
         "retaliation": 1,
         "military_strike": 3,
         "escalation": 14,
@@ -1590,23 +1590,23 @@
       }
     },
     "2026-12-25": {
-      "total": 32,
-      "severe": 21,
+      "total": 34,
+      "severe": 23,
       "byCategory": {
         "chokepoint": 9,
-        "escalation": 19,
+        "escalation": 20,
         "diplomatic": 2,
-        "military_strike": 2
+        "military_strike": 3
       }
     },
     "2026-12-26": {
-      "total": 7,
-      "severe": 4,
+      "total": 21,
+      "severe": 16,
       "byCategory": {
-        "diplomatic": 1,
-        "military_strike": 1,
-        "escalation": 3,
-        "chokepoint": 2
+        "diplomatic": 2,
+        "military_strike": 5,
+        "escalation": 11,
+        "chokepoint": 3
       }
     }
   }
