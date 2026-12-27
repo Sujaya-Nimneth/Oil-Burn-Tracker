@@ -1,84 +1,5 @@
 [
   {
-    "id": "auto-after-6-months-of-war-2026-08-28",
-    "date": "2026-08-28",
-    "title": "After 6 months of war, Iran's battered regime remains entrenched",
-    "category": "escalation",
-    "description": "Via NPR. Auto-detected by headline monitor.",
-    "lat": 35.689,
-    "lng": 51.389,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QYkNLRnpPOFVuMEFXLVJmdG1MWUhLRC03QVRmT2xQQTlMSXVMalFWUW9jT05UTWpTbVJoX0tZWWlBZTREZGJoNko0cEhLNm94VUQ5S09KanZrOWhLQnZiRmlITXZFNlU?oc=5",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=AL3MxCdVxtw",
-        "label": ""
-      }
-    ]
-  },
-  {
-    "id": "auto-trump-used-to-say-he-2026-08-28",
-    "date": "2026-08-28",
-    "title": "Trump used to say he saw a quick end to his Iran war, but 6 months later he claims he's in no hurry",
-    "category": "escalation",
-    "description": "Via AP News. Auto-detected by headline monitor.",
-    "lat": 35.689,
-    "lng": 51.389,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUk44eE5qY2RCRDlrV18zU1A2dWFJWkJDdGVPWmpTNzlBRDMtZGpXakVucS01WFRkaVU1Z192cV9zbFI1SkRCSThzZWNlQkR1LVAzUnZrRE0yVkFtV2c1SzlOdXBiWm9obFhWMFJvVjh6RE10T3pLblA3dnBMZFZyOEZicS1mOU9vZHl4dUNMdldiMG9sZWVDTFFabUJwdHY3VXR5SHl3dw?oc=5",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=7m3FONscDq4",
-        "label": ""
-      }
-    ]
-  },
-  {
-    "id": "auto-iran-war-updates-irgc-says-2026-08-28",
-    "date": "2026-08-28",
-    "title": "Iran war updates: IRGC says ‘decisive control’ over Strait of Hormuz",
-    "category": "chokepoint",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "lat": 26.566,
-    "lng": 56.25,
-    "facilityId": "strait-of-hormuz",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTNoQ3VwTHlvc0t4V2pneTdmcUg5QXY0YXF1Vk5LMUcyZDNJTzJTUU5UUmxUN3Z2V1NremJnMWw5STJDMlp5QTZiSHc2Y2drd080Y1ctVmdIN1ZPd2lMdjlrTklDTUJIOFRWakw1QkxjM0U1ekYyTWpzTVdGS0NtNlJ5akFLdU5IR2RWdnA1dnRoM3M5RVJ4ODA3b3BwbHdrRVU3ajdQQjFIVmx6bHNHYmVITW0xZ9IBuwFBVV95cUxNT0ZhVXc5N0MzS0E5Q1BTM0JkV0xndFFBdG4wZ19ZbDhvTDA5SG0tcThhd1hDeFFPUU81QW9ra1FlY0xyMkZIWlZGS1FmLUhPeDlkd2hzQmVBSElwQmllbmJRM3kxZlE5d2p1SkpybUp0T1JTbUpGdXNRX29VWHlHZTE2c1RpbmtiLU55bFlNODJRLUREWHc3VHRkR1Flc21PQ3pidEhuRnA0UnBIWVNBc2pQa1NFN3MyMlZr?oc=5"
-  },
-  {
-    "id": "auto-six-consequences-after-six-months-2026-08-28",
-    "date": "2026-08-28",
-    "title": "Six consequences after six months of war in Iran",
-    "category": "escalation",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "lat": 35.689,
-    "lng": 51.389,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUEV1S2tFLUNEVG9hdmJ3dEF5YlBmWk8xT0wwWXN3MzZGOVYzX0xITXRLbGNuTUtscXl1Sy10NHlaelVXUHMzZVNYMm42TUVmNVN6UW1pLXV3MDF4YXpaLV82VE5QdXI3R19HemNya2U5LTg1RGFTZXdvdjZ6blJwUWllYVEyaE02cmoyVmdSU3o3SzNZ?oc=5",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=YZyjYSHZ1Qo",
-        "label": ""
-      }
-    ]
-  },
-  {
-    "id": "auto-why-many-iranians-are-losing-2026-08-28",
-    "date": "2026-08-28",
-    "title": "Why Many Iranians Are Losing Hope After Six Months of War",
-    "category": "escalation",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "lat": 35.689,
-    "lng": 51.389,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObVRaOXNfakN6eWJONXlsTmw2UFpacFk0cVVaSzRxbGxNRlRpV21WY2JIb1BxMUhnWkFmMXlGdUpfa2xoVzdWb0RUN3luQ0NIYVU4WklLNWlRNjhYUkNwRmlYVVV1ZENuRjZiMnNMaEl6aXlGTGJfcXdrX05TVGFkbWNDMHlldmZvTS1WN2xnQQ?oc=5",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=IiZvqBJJ854",
-        "label": ""
-      }
-    ]
-  },
-  {
     "id": "auto-iran-updates-irgc-attacks-us-2026-08-30",
     "date": "2026-08-30",
     "title": "Iran updates: IRGC attacks US bases in Jordan after US bombs Larak Island",
@@ -35735,5 +35656,155 @@
     "lat": 35.689,
     "lng": 51.389,
     "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaTREYnllVXdzVU96QWJJdGpJOE1NY1A3endVNHN6cWJXRXRFZ0dQc0cxVjVybjRzLTBMNktwOUVOd01vVC1kaG5NR3EwcENwUkd0ZzhPRElXbWROVFF4UVBKdFNKRFN5NGIyS01HWlRfa05mNUVWd1FuU2RLMFEyakxEUXpDOTBhRUp1cTRfb09BNzJaajkwVldKQ3hTcTRuTVJGM0U2R0Vsd1ZlejRGTGJJM3hEZ9IBuwFBVV95cUxNZWlRRnhPSDhpejhOSmtveEJOX3A5TjJCNWJkZmc4VzgyMDQteTlqQzlaMW5sOVVwNDZxeWFLSE1XSTRodmVXX204alNpSHpTNE0xUGlobHhCSFVHT055cjUwQThMb0Z6UlQ3cWVyMlpScXdDWDJMMC01NU5fRWFTZlhBNnVBMkc0aG4tTGNpZFIyaUZrSTlubGpFaDZROXNEbWYzR0ZxOTlucTFyamtNUlhkXzRQTWs0MXg4?oc=5"
+  },
+  {
+    "id": "auto-israel-says-it-targeted-hezbollahs-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Israel says it targeted Hezbollah's chief of staff in strike south of Beirut",
+    "category": "military_strike",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ0Zxd3RUbWpwMkxCNFBOYTdaZU5JcnZGTnlZa2hpR19jSjFYc1R4YWJQenExTDcwWjlyOTF4c0NOSnJyUW5yNElwZ3A0Z1dhSlBhcEF0bE1WU182S0lac0R5SEl4WGVfUHREX3Q3S0FLWlhYZHduYXR6X1pWSjhVUFlmcEtfQkttcGc?oc=5"
+  },
+  {
+    "id": "auto-israel-says-it-targeted-hezbollah-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Israel says it targeted Hezbollah military chief in first strike near Beirut since June",
+    "category": "military_strike",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5"
+  },
+  {
+    "id": "auto-israel-says-it-struck-a-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
+    "category": "military_strike",
+    "description": "Via PBS. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRklZQjVfY21wMXlrSzQzeWVSX3dHcFRLUXgzOFJHSmdtSndCbEpaNENhMGc0Z0htTHozUnltWGlOekZ2bG82SVlLb0d3Y0hCNVdEYTdTSlg3OXBaMXdabnNBcXZPUzhIeFZZeVZMZzUyVXlXYkFUVzktZmVWRjVvRzA4SW1SaklVckx1N01Ra1dyUEk2V2RkZFhBbWc5cXFlVlZVTnVtenBtckY4VWdONE1ib2d1THFaOTQyNEw1Q1BwTHBZTGVQdg?oc=5"
+  },
+  {
+    "id": "auto-idf-says-it-struck-senior-2026-12-26",
+    "date": "2026-12-26",
+    "title": "IDF says it struck senior Hezbollah commander in Lebanon to ‘remove imminent threat’",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUdBZzhqc25yTGFWcjBTVG1vRFN6VUkwSnIzSHhtU1hGUTExNnBqcjlBeFI0TmQ4UHZLZ3FiYlJBLWp5YUg3MlhkU1ExY2dwV2JYcjg0cDZJRWViMklYT3drV2ZXa1dMMTIwekVBNHhQaWVkcTNUMkthY2h0WlBSX3FTRGVxMDhJM3V4ek5QWVZvRFZlZEJGejB6NkUxdFBVU0YtcU55eWtMMU9JS2o1cTcwUGhoYjc2VWRQYzU1QkoxbzAyLWVB?oc=5"
+  },
+  {
+    "id": "auto-idf-hezbollah-military-chief-was-2026-12-26",
+    "date": "2026-12-26",
+    "title": "IDF: Hezbollah military chief was target of Beirut-area strike, was likely killed",
+    "category": "military_strike",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOWZoVlVpX1NITUlPTWxmZktvTnp5WkkyWGlZbnVyWFRuQ1BELVhINS1ZWDRUU1dlVGxzbjJNTlVTNGVYX3d4YnJWQUIzdTViR0tXS1NYYmUzZnhkdlM0TGE0cXdfNVNyRUFnek1BRHVUMXRsUTVrR3BtSjB3OU5pR3BpWnl5a0VRUlhURzhFaEJ1dWlNcXlVOFlidXJ1NWRrcl9KVXJUSWpOZDNlSVFMRTFuMEVkZVRIYUdKMzBocVJuLU5CbDJtSkl3?oc=5"
+  },
+  {
+    "id": "auto-idf-strikes-hezbollah-chief-of-2026-12-26",
+    "date": "2026-12-26",
+    "title": "IDF strikes Hezbollah chief of staff near Beirut, fate unclear",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56TGhuT016QXRKWklhUnF1dnlpSjd0cjRqZVRyUFlCRU91Tm9yUFBrOEhmWHNoUjdhb1cxdkNYN0g3bEVxcEJYM2lybjhWc2g4bkhMODRJajFQUmo5T1E1Mk4wZWdXQ29ZOTdFVzFB?oc=5"
+  },
+  {
+    "id": "auto-iran-war-updates-kataib-hezbollah-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Iran war updates: Kataib Hezbollah threatens US embassy in Baghdad",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlY5R2oxWTdBWDA3YzZMMnQ4RlQzc0kwMk5FUUF6THI3TjJGUW84SThZSE1HWVJCYXZoUDZ0Q2gwdVB2NzR2R1JDT3NCRm9OcmkzTmF3Szl3YVB3ZktZaG1kQ3FQNDZEODYyX2ZzNmZpVm5LS19TZm12cHBydHRZV0FLNGVETVZ4N3BXdFpVVEtoMzZLWXdGUFBrQWtMRzBMYXBVR1luTTVxVEpTWElnVXl1Mm56eFRYMkpQMVp30gHDAUFVX3lxTFBYelJtQzhHVXVyME5pRVZXMzlGeDRCREc1QkxKUHIzRGtDb25sUExyaklKN21aSDM1bU9KVTB1M2JkOU5YUXhfd0RLeTFZRWowVUQzVW5qOGdqTDd0a2pMWjZESjU5SDNoVlpQZlZkeTg5OW1XVk83ZlZkNXJKaTloNjZMNGVQYUw2dTVwUEJ1V2d1ZmhXcXE2dTZPMkY5aE9hTWlrbkxQcFgwS01CeFByUGxuVE9wNjgyaVRxLTJBVlh6VQ?oc=5"
+  },
+  {
+    "id": "auto-opinion-the-us-and-iran-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Opinion | The U.S. and Iran Are at a Stalemate. Here’s a Solution.",
+    "category": "escalation",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFp2YVVLMjdEM1hVZ0ttZ2hTZm1ZMjF1TEZUUzNLSHYtUE1lZ1ByTTBUSHZNeHRleVV4c2VWSjdxazBQdXR6SUhscG54UEM4RlhITW9zODB1SUVqcU9fYjhFem9ia0doWk1yRUpGQ1BGWkVLLTN0MEtRRTI5ZkVQS1l6VkFHdFRs?oc=5"
+  },
+  {
+    "id": "auto-iran-war-live-israel-kills-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnpHRzNEZ0xJY0hObzlxM1dvb3pOQnBLeFJPN0VBdG1HSWFqTWotNW9yV0NLejJybE45amhYN0hpN3FyWFZVbmsycUJIbndaMGV5RW53dS1LYU05c0pXaGxyeFJNZDc0dm40MDBWUGhZWUN2TDBlcm56bHR3TG1vT1JGOEdWS0tyNjlvZmM2cHNuTFlicHJvcHgwdmN3OGs3ZENINnY2OEFPVnRlemo1Nk5LcHhSRGE0eVU0Mjl1dzVYZ9IBxwFBVV95cUxNUS04aW5SM0NpajFqTVJBX2gyZk43MDFma2JNUWk1Zkc2Z2xCWHNMYzlncGZxWkEyaVlQLW9KZHJRZGlFemxqMzBLRUZIWk41aVk0UVh4YjRaNDRVZm1TWnVxYVN3UzNPLWs5WHJ5eGFCRXJQUzN1WnpKenBOcEY2Yi1wVTdIOWo2QVRWUnFYTHI0ZDY5TU5fV1Vsa1RvclBBNHgyY1gyUDlPUnZvOVF3MTJva0hFZjVfUUFtczNxa21TTm9LbW9n?oc=5"
+  },
+  {
+    "id": "auto-israeli-strike-targeting-hezbollah-commander-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX2N0Y1dSMEV4OV9HcWR6eWpNLTE5NlpZTlNIUkhLQVZQdjB3UnNWTmkwb0cxZ3RRdTQzX3dXVENGeTlGWEY1LVA5VUtzOXZlUC1yX2VyN3ptQkIydlFNU0NZa2ZvMkZDY3BnaXdpa2JLMk81bkJQM2FJRlp6N3BtV2NEZHFkMWo2Qzg5VUZic2dIRld3MzBTOEljMFNGQXNRWXdpcGZtczZ3cExYYkQtVVUySzNSSWtEc3dsb3dia9IBxAFBVV95cUxPR0pWVTB4OHJsY2R3cUtXaVlfSi00MXZUT3ZaZUFFYW5qZUJhTllaT2pFdG52Qml1cmt1YkJvNzVSOWhhMW8ta3ZIOS1JWU5CRWRkLUVIX3BGeXV1MnhEUVdTcGQyMVlXb2Q1bkpjY0U0bmhQVGJEbTk4Yk9CaWF2SkVHUnBTRVRnOWRHYlowMV9mcUtwM3VPWUZrSlo1aElfaTRzNTEwemNDQks3VjdfZVMtd09yYWhmOGhJYVpiWXRWdUNI?oc=5"
+  },
+  {
+    "id": "auto-israel-says-hezbollahs-chief-of-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg?oc=5"
+  },
+  {
+    "id": "auto-beirut-airport-to-suspend-flights-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFJuN05tc2hZeldHU09SVEc2Ylc1RGJZSlViN2pYUnBrR09wZjVkWmJfU0E0RWpiYW0wN3ZmbEVRU1BRMjMtLXpwMWE1ekJmeGNCTEx3MzlxcUJnbEZmQzhZRDVxOUk4TzRjUmJYVXFPc084eng5UlNSTWZUQmpHRUdFb25oeGVCaEZnWXVCS3NxNEdCbEhCZDFiMU1OaEZTOTVjeGV4WGVZZU53THpZRS0zU07SAboBQVVfeXFMT0NDcExWOUFEQzJmUkRDN0VZS25oaWp0TE93dmIzd3BWc2ZFN1NoSXFITk94SVRxZDdXUTZQRkhqQ0VXTjJQQmZIMXVBMEhCRlpFcHpoSzJEeGJnMGRJSW1EV3YzQTBCTFBFWWQ5cl9TMHpPWnZzcGtNLVV3Vzg1UWs1dWtMclhYa3NjT0xVSUJiSGkwcENiQ2FMSk9rYTYtMnJMcUpuWjBmWnd1ODI1MzBYOHRFQ2JXb2F3?oc=5"
+  },
+  {
+    "id": "auto-beirut-airport-suspends-flights-as-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Beirut airport suspends flights as Hezbollah supporters blockade access roads",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlJBMVhlOFJXMUtMNllQM2J2aldzNlFPUE9QQWxzX2lhV2d6UWlmcVZPZlJpUnpTN3V3RzBJUVZoMGl4M3hDMlNfd0tGOUhGdF9yektvNG0wWjdyS1NnVkYzVFlCb1VrNWlEdG92WFVnX18tdV9wWUVrNG1ER1VodndGdXE0bGxvYXRMU2RJaVNmZEZMOXFac0hSanNqVTNfSWl1aEtGcGpiUFV30gGyAUFVX3lxTE5UQV9Ud0VVTUpucWRfYlJSODJySEVuczI4NE1jZ0I0bkQtVXgwMjhHRnpuamk2MF9SU3o3X2ZUSTh6UWtEdEZFUDdHcVEtRDZnaTltUk9CWnhpc053cUJIbFE0SmpkeWhPeWJtVXpnMWZIWEQ1ZTVaaDcyNk5ZUWkyRHhkNEtUX0doNHdkc3pRQmJXNEQxQkZyRzVKV1hJcnVZVF94WHBjc0tja3J3WnZKTlE?oc=5"
+  },
+  {
+    "id": "auto-hezbollahs-top-military-commander-targeted-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "category": "military_strike",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5"
+  },
+  {
+    "id": "auto-israel-hits-military-target-near-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+    "category": "diplomatic",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5"
   }
 ]
