@@ -35806,5 +35806,369 @@
     "lat": 33.894,
     "lng": 35.502,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5"
+  },
+  {
+    "id": "auto-idf-confirms-wave-of-airstrikes-2026-12-27",
+    "date": "2026-12-27",
+    "title": "IDF confirms wave of airstrikes in eastern Lebanon targeted Hezbollah sites",
+    "category": "military_strike",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYU5mVld2MVEwQkxqRENKZlZnVFFrT2pQTGFBNjBtVWlIRng4V1VyLWxlWWVuNmtiUXpRWXp5UUVQcEk3LU1ReUhOZ0otazM4b0tOMmN6aTB4dzVCdWduYXVXT2dXWTcyMzBMQVM1Qlk2VzFoSE9xMTlJMThDUWhHbFBmbUk2SDMxUDhhLUFtb2Q3dE04Rk5DTmtMWlpxd1hkeXdyb1RwZ191ajRBb3d0SWd1M2xQLTJNZGxZeW1n?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Tq2_06CqhPg",
+        "label": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollahs-top-military-commander-killed-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "category": "military_strike",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vd2XYm19HxE",
+        "label": "Hezbollah's top military commander assassinated by Israeli military | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-israeli-strike-kills-hezbollahs-chief-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnJ6ZG1RUUhJMUxSU0RqZ2FHanFDV2ZlUGsycUNraUxKR3RvVk5VQWNlRVFiYTZxcl9MYnhuT1BUWV9PbTcyMFFibGtWajJkMDhFQm5tTmlLd2dLc25seUM5ZjFiQ3ExeXpsUVlwQ0FGc1Mwc0dCR1NMWmJJV1FSc0Npdkw2R0hNc29TeFo0cmpyaWpBdjNhRUpaenhkck5SMkRpckRhV0FDd0JodEtB0gG0AUFVX3lxTE9fRlRXaVNhLVJ5WW5wRXlMZDB1VjhMUFVaU0ZKQ04tNHhVY1BBQWtxbnY0ODJLbHo4dFZzZnhONmF2Mlc5MHUwY3EzVTFfSTdfdDJ5MUx2dWtKX1VBLU1LYnp2dTdvdEpXZkdPTVdITTlibVhzaHl3QkdQY2d5RUhsRGpWMXBoTUE2NUI3R045Y1d0dzhad29oZGRkYWRtcGtQYUxkd2hQeUZSaWZ6Y1UwUWctTg?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=N6aUTFJru94",
+        "label": "Hezbollah confirms senior commander killed in Israeli strike near Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-says-4-oil-tankers-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZnQwMFhlYk12UjZWTzNRcFBORXpDd3MwUGxHa3NMemV4VjFKc1J3b2ZOa3NJRGZLX1RYcGpXdTcxTW15Zmp3VGNnSTdxalJnc3BZd1BrcnI0dUdmQjBHSEV5aGZ3aU5PSGdzTTVWM2VkWFJBSlFqaTVwV0tvU0lubVFCdlo3cDdpT2ZraTRVSTJZcURFQWtnOFdjTzRFdU5HaVYtRURPNUlGUQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=zDdOQe37-Zc",
+        "label": "Strait of Hormuz attacks: Oman faces growing human and environmental costs"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-to-continue-nuclear-activities-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Iran to continue nuclear activities 'stronger than before', nuclear chief says - report",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtdF9xRHk5emd3UGg4UlBzQ3QxeTlwdFNCbldMZmYzQy1fb2h4VjMzb2Q1eFU1OUQyLUYycjk2QmVzbUNmZWJtR09GcWF3TXFVeF9JSFo4WDdrNE1lNkJ1ZHg5eXZVVFZKb3c?oc=5"
+  },
+  {
+    "id": "auto-israel-pounds-lebanons-bekaa-after-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ3BXQ1h0STBZUHMyWUlkVU56Y3V6MUs3LTI3WElvSWJDOVl4b0J3LVltLUUwUlJHbEw2V1lqa2JERUQxRWxBX3ZIQkt2YUctbjhoaWo3bXBiZ2RkM2ptMnVTZTRGbWlENVFCQUQ5SnpUbF95OGZPMnNVUTluYURzMUlOeUNMWkxwNFN4cVR6bUpibjI2NjFwS0hVazJHeE1ZYnZsX0QyZUdTVnJv0gGyAUFVX3lxTFBlckx4SWxteEhDNFNVWVZuQmRMd0NITk9ZcHF1WXlHd21rdmlJTU1aSDZFeVBSYXRNWHRaWGFtTE5XMUphNXRxV3hoYXBBOHV4RXhPYWhZMEJkUktFcjNfS3p5Q05tVzE1aUVaRnA5Z0xDTWlWdUc2R2FVbHBvc25kMUl0YmJfUnFVSTJDRFJFT0FpemZPZ2pyRVkyYUoxYVd2UDNfWVR2QlVXSDBKcHVjMWc?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Tq2_06CqhPg",
+        "label": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley"
+      }
+    ]
+  },
+  {
+    "id": "auto-you-think-things-cant-get-2026-12-27",
+    "date": "2026-12-27",
+    "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1lWcklRdGE2MkhwS1BsTldTSGx4am1feFZmMUVnTENJZllxd05PMmItdWEzUG1FQk1hMUUwUWdzOXZvUlRyUkUwR3BRTW5uRV90bEc3aUVscUFtaWJBeDFBeE8yN0tKQmEzN0k0MncxLTZIMWpxVXQyZGphbHJzbjRlVWloX0Jvc3NjWDlTQWdMbUZPa0JhaGxpOU9JTzhOZkQxUGNqY0t0Z0pvbktPZWFR0gG3AUFVX3lxTE9HSElMTk8tV3hQdFdQblNmNTZITWZFRkpjLTN6aHl0WkxIYnhSUzM0NHpjNjk2QTBIa2lZeGZ3bDFTdEZJSTFwcEVmSFMxMDJZYncxdTZxVVN2WWt0SlMwbUpmd3dhdm80dVRGSElVam81RnhQTnZ4OVdnREtzN3l1UFUySkYwZ1JOOUR1YmM1Yl9fMjFJZHk5NUhTV21BLWZ4UlFveHFLRGl1VmkzQjQ5MGlkQ09Tbw?oc=5"
+  },
+  {
+    "id": "auto-gaza-doctor-abu-safia-completes-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2E4aE84c3R3X0ljYjJzeWFlcU4taFVjN1hqN3VmMWhSU3lHTllTMUs3d2dnWXJfd0N0cExoV0N6em9qc2xnS2hnUzN2cG1WZXpNalN2WEJTbFIwdExINzRuVG1aZzdVcDlEVEEyZld2eDdlZEk5dHVTcEl6QkdrTFc0X3pHQzduRjZEUlJNTGVCaDROczNuWW16cThEelIzMGMtR0d3YkpZdWFialBoTjl5eXpJR0XSAbwBQVVfeXFMTnA4TXVpc2M1bVBzWnJDaFJiLTVPSThETGFfeVJpb0NXOXA3ZGhVVjJwYW1LWmE2ZkZucGNvaUQ5cml1Y0JMZGRsUkNYMF95WUp1TzdteFRTLTNoanNzUWpkUzRpc2pqXzJOa0ZZeks4VWFsNlMxN3I3MUJONnJkT29qSmFzVWUtYk5PWU5NNDNwNkFhdFowdmdybTFiM1NzeEoxdnRqRjBSN2NuR1JfbE5hY2gzelFPVmNnOVM?oc=5"
+  },
+  {
+    "id": "auto-israel-latest-defence-minister-warns-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel latest: Defence minister warns military will 'strike with an iron fist and without mercy' after attack in Lebanon",
+    "category": "military_strike",
+    "description": "Via Sky News. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORV9fV2VJTjJCMEJITDJGMTZlWXZIU3E1TFNqd0hWaDlyOGtJYjNvdnpFbzRzcDFfaHl0X2kzbXAwYVJTdkJiaFRiN1BjMFA5SVRtS3A3MEVuTnR2UVlOTjFDd3VjOENhcm1DRFRYSVlQS0dkcG5kdFlUVV9PQTNYWDkxNHAyczRWbDlJeXZuSEY1YU4wMlRlRmEzVjE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9gT11OLlGaE",
+        "label": "Chad's military says 56 soldiers killed in Boko Haram attack in Lake Chad region"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-strikes-east-lebanon-after-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel strikes east Lebanon after evacuation warning following death of Hezbollah commander",
+    "category": "military_strike",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFhNMksxTEQtTlF2MWNxQ2NWN2pSNkJpeDN3bzVNc19Na0I3ZnBhQkNmbGtDQ1FCb1JBZ0hrQlQ0NzdCQnBZeDVPeHo5d3h4eEcxc0xVWFJPM2FBQldnZGM2c0tmNG5ON0oyT2hEMlFLb05HZWFLOEF0SFhKTURDTjI1ZDFYc3JjSmpoTVVNNVdpbjFRLW1aNNIBmAFBVV95cUxPd25WT3hyam5udW5yNzYxUGE3dFgzUDlfTksyb0I5UjJnZ1JxV2EzMG9kSHR4RG0yUnNwNF93dkszcDI2TjkxbDFORmhTeWxldXdjeXpyUEk5ZHc3NjdBa0F6SDdhVmtDY2xZZWhzT2JlN3RLbnhrb2tLSzcyWEI1TkhCU0FKWmFqNnE4V3ZWR0VTemk2NE44eQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=N6aUTFJru94",
+        "label": "Hezbollah confirms senior commander killed in Israeli strike near Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-qatar-to-buy-millions-of-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Qatar to buy millions of tons of US LNG as Hormuz blockade, war cuts exports",
+    "category": "facility_damage",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdnpsSW1ia29jcllnbUxhel9EOVdNNnY1U3BkS0hRNlRUTWNsX3BtUE5ZV2FnaXBqbThuS0ZpazBVdjhlY0hPeTJGUnJNQ1k2VzRwaHNGbS1POVhtZWU3dzVGS2RpZG9wX0ZzRGwxVGpPa09sandTcVBGb0ZmVzh1MVhZTEt1Z0w4Tl9nLVRqUQ?oc=5"
+  },
+  {
+    "id": "auto-day-after-killing-hezbollah-military-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
+    "category": "military_strike",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOWFKcTBJZ01oN3BRME5WSklTN0tRdnJ6dmozQUhBcVM1b0xRVmFSQm9nZ1FYbHVrZzBQX2FCZUlWRXZaaFJMWmxPX2dXOUNfbkU5a2RFNlZ0UnZYOWNuU0t2V2xxNHZJbmU0VTd6OERYbjJ2ZjFtX1htdXNLM1IxUE50VXZtTjMtM3NtWDdkX1IwY29kbEVXYXlNUkE1VTUzREx1aTkxRUE1dU1DajVTcFM5V3VpQXpKTmRBckhR0gHDAUFVX3lxTE5ZZHlPdUw2RktJTlcxbHdNUGRLY0NKR0lQWldOSHBoU1dBTWVDeER5RGJTS1VaOUJRSlJvN1loMmtvNnFKOU92RzVoRk96MW9hUTBiWHIxald2UXFqcTQ0aTZsdVVMeTJ3ZGJTTGRhLXo4Wjl2Sno4QkZCN2tlc2plUUF6RC0wUHRBY0F1QTlSWVpMMjVnRU9ZNjl1U2RvTEpsU3N6dWh0aGd3WlJrbEp6NDc2dzhETl9CTG1fY3dWZWhVMA?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Tq2_06CqhPg",
+        "label": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-kills-hezbollah-chief-of-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel kills Hezbollah chief of staff Bilal Abu Issa in air strike near Beirut",
+    "category": "military_strike",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnhRaGVhZ3NrZW5RQ0R3TGZkQl8zZXBHZjRiMERoMVRNWGFNbk12aXlld0NWWm56V3BETVZYRkZvaE9LVjg4dmhCeFp2cG9HSHZwUGRWdktXeFBUOVBJNWN1VFNLWEg0eDZMTVNwZUNETXRnTkdVMGlpZk9XeVg4RzRtcG9TeEVpX0xQNHoxTUFaN1h6bndha0djSTZabjJCeG1IaGFBNFE0Zw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=N6aUTFJru94",
+        "label": "Hezbollah confirms senior commander killed in Israeli strike near Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-israeli-military-says-it-will-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+    "category": "military_strike",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=N6aUTFJru94",
+        "label": "Hezbollah confirms senior commander killed in Israeli strike near Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-report-idf-strikes-deep-in-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Report: IDF strikes deep in Lebanon day after targeting Hezbollah military chief",
+    "category": "military_strike",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEhTbktzT1F6cGR4Ulp1Vko5dGttUkhEZmdudTJjdEh3NEZRbzlPTk5ZbVBsTmdsTHBTR2syM1JXTVNEeVBtQ2xBdDI2YXNQMWxHb19vVGxvekRaUGd0LWJnN2l3MjNiRU5CNEl6dTE1VVVFQTRGQ1lPN05tZFlaclJsRlJzNWFRSVlwbURNMHJudXJjOUZZQVlHVmltTlpJX01iV0dFSk9FdDFYZlFrZVJzeEh2bG10OWNCNUlGX09NOHZiaERmRlhHRVduX25uVmZQVEVhaEpWZkNIUHZPSnJGTEpWYnhHZG9lVngzUll3a1NJazFhbER4bDZlbExyTlY5VHo0WlpRcFJEX0pGUWZvN040eFhZb3MyX1hjOVR4TzA?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-top-military-commander-killed-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Hezbollah top military commander killed: Israel air strike kpai Bilal Abu Issa for Lebanon",
+    "category": "military_strike",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5OVphTi1ZVVc1N2Fzc1VQSFRad1dqVUFpaTU5ZWJUcnN6RDU3SUQ2R0ZBaVJNSTdQX3ZZQzdZOTZPTDFldzFHcmRjNHhZaGxaS2VWdWVkb1l1c3N6cmfSAWNBVV95cUxOdzNNdXVkN0FmdWw1WXpKLU9uQWw1bDhjVzN4LVZhaXBuR2xFd3VyMmt4VTRDQmRxMEdQcUtnSUdJSE5Rak9TWHZ1MDBfY0lJWnRBN3U4Y091bVlXSUhNMHZvY1U?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vd2XYm19HxE",
+        "label": "Hezbollah's top military commander assassinated by Israeli military | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-kills-hezbollah-commander-lebanon-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnFBWXdZNlRRMGZnSEpfZ1k4SDlXLW5zQ3lmZklRdFRfdmZsV3ZBbmFXalROWms0VkpscmRNRGdjcDVLbndiZHl4S2h3NWhCTTFMYVJTV29sRU56WnJUaW43cXdFTy1ueVRucHJpOUdFcDdXOUZCSk1YaS1kWUEydXNjT284dVJraTh2RnlKRkJ2YWdRVU4tQ0Nnc2lDQlFoY2loRmJKVUlEdU1tLXVlTU5BN3TSAboBQVVfeXFMT2N0WGNQdVVTUGFWTjNkaUVLLWFIeHFQaXE3SGVDSEVkR1dWck1JNnBqX2N4V2N0aTJhVzNxdTBnTjE0RDlQUTN2aVNaYzVhal9tR25ELV9oY3k4cVB5UlltQ2RwOUM5QW9JOW9lcURHclBkSFA0ajhETDdJeDFYX290NlhyOWI5UU94NHRDQmdyV1VXYTJQUXVSd05sZnhUMVhfWERYdUszTkJmaFNoVmNiT2s3MUJCWjJ3?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=N6aUTFJru94",
+        "label": "Hezbollah confirms senior commander killed in Israeli strike near Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-israeli-fire-kills-3-more-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israeli fire kills 3 more Palestinian in Gaza amid renewed ceasefire violations",
+    "category": "diplomatic",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjN3VGVKLWlKT0dKa2Vfa3BuXzNhZ3gwc1RGUXhzWUk1SEJPNVpoTEo3dUFtM1NVNjRwU3Y5Qmt5OHZsVlFyeFpIeDBzWUJYT29lbEk0a2JzR2lockFTR1VqZUhNWXRTWjVQblhIM2M4TlA4azkzT0F2cGJaZUE4NGZzNmcxaThpUGtHc1dNdFVOQVR4ZnB2NXlBVnZWdzJhNDdnNnBHdGhZQktWdnJacDVaeTh2WmhRV1Ftc1Jn?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=K7r-AIpVyXk",
+        "label": "Fire engulfs retirement home in Brazil, killing more than a dozen residents | AJ #shorts"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-confirms-death-of-chief-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Hezbollah confirms death of chief of staff in Israeli strike",
+    "category": "military_strike",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWs4ZHJITzN4NTZoWkxzdXoxWHItMkdnRTdBVGs3NjdoQUxFcHdCSjlNaHpLTmM0QWFUMnN0R0pDY2MzeXlieExTOU12MjZfbEoyRldqc2dzMTRha3p0blpjYVhVSklvSC12SHhnOGZDU3JNbndlM1Z6RDZ4OV81cTY3cFNVVnQ5WWFrYVlkaGFPdw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=N6aUTFJru94",
+        "label": "Hezbollah confirms senior commander killed in Israeli strike near Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-netanyahus-iran-bombshell-risked-turning-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Netanyahu's Iran bombshell risked turning political theater into war",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90aVJmSWRDdldlNFBIYi1XcFNIc0x1c0dCXzV0bHFyMHNLaW5pbHZTaXBwWnVZcW1tRnlJdGNNcjV5LWdGVUNZNUFXSEc1WnVReHlKb19xZw?oc=5"
+  },
+  {
+    "id": "auto-protests-in-israel-and-lebanon-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Protests in Israel and Lebanon, crisis in Iraq reflect region at a political crossroads - analysis",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZUmRTdWJqTTFwMnh3bDBrNk80TUJGRXVfZk5INlU2M1luZC1ERDI3R3RpbHZkRXhTQndzSzdaZGZoYjlOQ1ZuZU9VZFlqZmNKQmdZTlVqY2VaMzlQ?oc=5"
+  },
+  {
+    "id": "auto-palestinian-killed-several-injured-in-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Palestinian killed, several injured in Israeli airstrike on civilians in Gaza",
+    "category": "military_strike",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0Fsa3ZvUExJWlhDV1A4R0tURExfUGZJSmdELUZuUDVhMEFLM1Myb0UwelVxc0ppaEJMMlFFdzloVTcxSlR6ajFmbV9zakhPQVNXLVhMM3JvNW1kb0doSW11WDJtLW5ra0VsX01qS0F4ZUZ0N0xNRXlkRGowLWZWNjAydnJ4SmJ1TU05SURoZDl6U1ZOUnVxdHg5Rm1OX2p5TXNlWWJ1SkZDdjE0SHNGcV8yNmp4VWdBRVNqNm5B?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Lo4SVqlBj4c",
+        "label": "Scores injured as Pro-Netanyahu protesters clash with Israeli police. #Israel #Protest #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-polish-psychic-predicts-usisraeli-strike-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Polish psychic predicts US-Israeli strike on Iran in March 2027",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wQVY5R2RPRjZZSnVKeTRrVC1MLVFJc2Y3NDMtUklsdld4azZsWlBya0RQeWJqdDNqV29KYnNTWlZ2MUdfWl9UX2tYZXFkbHFNdkE?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-faces-pressure-from-israel-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Hezbollah faces pressure from Israel, Lebanon as disarmament debate intensifies",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kQ0VhVlpoNVNkbWllUE5oVlljdnphTmN6SEo1YUM1STNrYzJrSkFreWxITHZqQkFSMlFEcGRTWkVBTWZMSGl6ekY2VjBtdFhISTBjckZHUjJPMVla?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-suspends-longest-sitin-after-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbFJuN05tc2hZeldHU09SVEc2Ylc1RGJZSlViN2pYUnBrR09wZjVkWmJfU0E0RWpiYW0wN3ZmbEVRU1BRMjMtLXpwMWE1ekJmeGNCTEx3MzlxcUJnbEZmQzhZRDVxOUk4TzRjUmJYVXFPc084eng5UlNSTWZUQmpHRUdFb25oeGVCaEZnWXVCS3NxNEdCbEhCZDFiMU1OaEZTOTVjeGV4WGVZZU53THpZRS0zU07SAboBQVVfeXFMT0NDcExWOUFEQzJmUkRDN0VZS25oaWp0TE93dmIzd3BWc2ZFN1NoSXFITk94SVRxZDdXUTZQRkhqQ0VXTjJQQmZIMXVBMEhCRlpFcHpoSzJEeGJnMGRJSW1EV3YzQTBCTFBFWWQ5cl9TMHpPWnZzcGtNLVV3Vzg1UWs1dWtMclhYa3NjT0xVSUJiSGkwcENiQ2FMSk9rYTYtMnJMcUpuWjBmWnd1ODI1MzBYOHRFQ2JXb2F3?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=N6aUTFJru94",
+        "label": "Hezbollah confirms senior commander killed in Israeli strike near Beirut"
+      }
+    ]
   }
 ]
