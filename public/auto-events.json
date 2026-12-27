@@ -36170,5 +36170,369 @@
         "label": "Hezbollah confirms senior commander killed in Israeli strike near Beirut"
       }
     ]
+  },
+  {
+    "id": "auto-tanker-struck-by-unknown-projectile-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Tanker struck by unknown projectile near Oman in Strait of Hormuz: UKMTO",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlBucEctYndWbWpvZ0E3QUkwTEZpQWgxeURGVkd3TlFjeUZwbHdaRWVrcUpoSjY0NlpveVhJc2VXX1V2X3FSNUVPWVhScVF4NmNYQVFBX01aSno1R1Rud0lVRFRFSnFRcjdTU0liVHEyaVFla2duYWFlYmlKenBVUkE1ZkZhQVU2Nm1nOHAzbjhFZ3FiNGNGc3ZQOVR2QU9LV3JlTHUtZE5TdjVJOGlMbW83YW1Vdw?oc=5"
+  },
+  {
+    "id": "auto-us-air-force-entered-iran-2026-12-27",
+    "date": "2026-12-27",
+    "title": "US Air Force entered Iran war short-staffed, burned through munitions, probe said to find",
+    "category": "humanitarian",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3lUQlNMMTBRNC1SUEp4UVI0Q05WWkp3QnVwUmtIOWhCdzIxOXZycUtvOE01VWRTV3ZnMXp4c3VxV1AzYkZDX0RBRnppc200Wkg2SFA0ZmRTQWU4NV9aNEpnSGt1YW1kejMwOTg0VWc0bDlZZ3FDN2VCZFZweDZpTzRNNmZtM1JoV1I5RHU0MjZxem9GbWtUUmF0VjhfUy1XTl9fTF9yM3pFOW55eTJfN2JUVmdyUGhFcnfSAb8BQVVfeXFMUC1rZHRmODFLZkdPM1lGVUZzNzlyLW9pUVhMazRKdUFFV0FsNHpQc1phUGdUcHVJZEZnVlJ0bkY1SG13YzkwWWxQWHBfUEQxTjROMWc0Y2VEWFQ5LVJGZ2VVSTdFbjhMMzh1X0hzeHlkUkxsWUE5SUhDUWFpMHdhRk5ZRF9ZNC1BNnl4WTZmN1k4dHNhSUtURjNBTlJXODFHOUpsd0pCNGE0SnlKUUpmSXZ2NG5KNDVjWHR1WVJTdlk?oc=5"
+  },
+  {
+    "id": "auto-israel-escalates-military-action-in-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+    "category": "military_strike",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlRZd0cwTm9lRFNKVUI2cDY4ZnYtQ3EtLXFDR09YdnFYRy1kSjdHUHRYVG1kYW5qdWNmVXMwSUFMNnBsUC1BT2g0TF81RHBEdGVHa2dBYjNzaDljdXhiX19UYk0xS1NLUHNfSldwanM3ak9rTnp4M0lhMld1SjIwaGRoNVZCOVBkWFJ3YUxSUGtDaDdMR0FWd1RBd21BTVQyX3JrdWlaSXMtTEMzT29xQ2tDSGJUcnRsemllUThRY1AzUQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-iranian-army-says-it-downed-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Iranian army says it downed US drone near Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSko3N1dFU095OTNfOUVQa2xsZ2N3cWF2eFB2ZlljQVNNWnVxNjhfR1RJQlp0ZzdyZ1U4WEs4azhENWtPdVdOTnNwVEFQbHFpZjRwZy1mdGdhU0RhMXlqeExzUlZXTlN6YmVXNXBaX2Y4ZWl0Y24wSzJreXR3bXZXQUVqYzNnOU5HeTRCdzF5MWUwNUt6LXF2aWFHWlk4STQz?oc=5"
+  },
+  {
+    "id": "auto-iran-condemns-israels-terrorist-killing-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
+    "category": "escalation",
+    "description": "Via Middle East Eye. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVY2VDhxYUQ2WFhpVzJWNlNCQUZacHJNVkZ6eVAtYWlrVWtmZEJ5TWlYLXlLdHM5VHZ6am1tekZKZl9nbWJZZks0ZXY0VUgxcVEzLWRfd0VBUVRSUjcwNVdQTnRNS19NRDBxWjdFX05hT3R0cTRkNEUtOTMxdWpxVElHRnYwREZ0WGFtbFJhYW5iaXVSQkpvYnVsNTBycW5qTXB1elZXMTZ5X2hOTzhpcjZ2UjZYdlU?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=6kYhr-fSDbY",
+        "label": "Israel assassination of Hezbollah commander signals new escalation"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-kills-hezbollah-chief-of-2026-12-27-2026-12-27-2",
+    "date": "2026-12-27",
+    "title": "Israel kills Hezbollah chief of staff in strike south of Beirut, armed group confirms",
+    "category": "military_strike",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUpZbGk1X0s2V19faE5HSWFPamVQV2ZuWHZHT0c0d3hod1g2T1QxX0pIZml6a2h4Wm1weEx0bGRiTDJmQlg0REU0QjFXa096NHFWaUE3SmZUbTAweFRHTk55Z2VwaVRtUVdJT051OUJxQlEtYmxSX0ZUd3lNam5qbWl4Tm5KR1R6dkh0OXJWYVlqS3hWcEVHY0lneGjSAZwBQVVfeXFMTklfVUtQYlNMRXFjTDlodmg1SERCdUpjZDNnbXkzajFrck9HN1d2WWZFbVZBdW10dl8xUHlmcHlQU05aSllsZWdTVVdic2xOVTA4RlI4Smh0dFB2d2owRTdpcG5yOTAwbGtPVFdsay00ZEVZWFdoMWdmcllXbEpIN093Y2pEZnhtSVFPQ01iMWQyV3g4d3ZBcGZVTUd2?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-secret-study-finds-major-planning-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Secret study finds major planning, communications failures left US unprepared for Iran war: Report",
+    "category": "escalation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnkwbWktSDJONE9EQmFCWVpxVkl3VXFqYWJLMGhTUUJFWkJSeFFLSWV5NnlMeGtCdDk4U2RhMjgxNHJVbGhyTVpVZy01LTR0Z0xlUzJsVkZ3NXI1YzI0Q0lsclNuaDlDaWpYdEI4aUlCNWpWZ29FdjEzRXE5RHFMZzBlTFdyNWQ0TVhWTWl2dTVIVV83QU81a0gyWWRweVBpZEt0RWRIakhaN1EtdEVibTFBdm1LbW5VejBYWlNvWGRrVW5UMmc2ZXo5NUJzcGJCNEtFck5LM0M?oc=5"
+  },
+  {
+    "id": "auto-israeli-fire-kills-5-palestinians-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israeli fire kills 5 Palestinians in Gaza amid renewed ceasefire violations",
+    "category": "diplomatic",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFlQdG1RM3ZlOWRmanc2RXVNZzNpRTlDVENQb2oyYUNjaFBac2FPd2ZLNkYzb0FrNmhKdnpSN19EZ1dWY29fc2lHTVFRNG5xVTJyRlNocDJBamZpbWFzdGpWV0VXZFV0bjh3LU9xaktfTGUwdmpIVTIxWmJleUc4SjNqeHQ1bFlGek9oUTJnR0xVdHE5ZVloSDZBQTZ6ZmFlenlhcDQ1TC1XVjZyZXd0eGdySQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-risks-new-hezbollah-war-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel risks new Hezbollah war after Abu Issa assassination",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uekYwT0pSdFNycGZ0OVNXWnNBTkxsaUk3VlkyYXNEaFJQdk9ZUVZOYmN6NGhHWWxOTXBpUWJFYm1wRGhHYjNvNEhTdkxQZ3lER0FoZUxrMlBueDA1dlA3dkpCSE5vSFlRRWFrMmh3?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-lebanese-citizens-challenge-decadesold-israel-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Lebanese citizens challenge decades-old Israel boycott law",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsSHExMV9iMFVTSU9NVzZhRk5xRlRvb0x3UTczT0tzYXhYWmpJck13TTZ1bktwT01tZTBxQ2E1NlNKQUJGc3NDS3ZVOGR6M2lROC0zYnZFTjhyYm12?oc=5"
+  },
+  {
+    "id": "auto-us-sent-secret-letter-to-2026-12-27",
+    "date": "2026-12-27",
+    "title": "US sent secret letter to Iran proposing direct talks within days to avert war; Tehran ignored it – reports",
+    "category": "diplomatic",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI5NEV3ZWRXX0lSRkY2VWh6RjdLX3dUOU1nN0ZrUVVZSTA0VXJjRFpFQUdmT1JyajRaQ1NDYTZVN3pPUmdEejJGVVd6NmpEaTBEOHZQejlLeFBYS3BZemRHQnpfbElfUEpWSHpRTll4ZkUyNDlkbkNLLUVPUWp2ZlNjM0VKVzNnUUFZYU1xWnl4bndoZWJaZXBoSjBpYlBkcENYNDI5X1lSZkhQM1FzVVBrUEdKLTY5cVRxTldWMjM5YzJ4MkU3LUxn?oc=5"
+  },
+  {
+    "id": "auto-syria-renews-offer-to-send-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Syria renews offer to send military intervention against Hezbollah in Lebanon",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2OC1VTlBmQ2MyNjVjUFh2cXdhWi1KQjZDODMyeWxKcUwzSnVsTXR3dmF4aDd5ajk1QjZVdG9GN05hSlNRX0xZX3F1cU1OV3Y4WktHdC1GUHRWeHN1?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-funeral-held-for-hezbollah-commander-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "category": "military_strike",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vd2XYm19HxE",
+        "label": "Hezbollah's top military commander assassinated by Israeli military | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-intensifies-strikes-on-hezbollah-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel intensifies strikes on Hezbollah in Lebanon following killing of top military commander",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FZHBHMUdOeFdTZ1ZWRzJPVzlGUXRkS2RzM29jU2lZMW85S3RtcVhJSEtCV2lOVkhvOExIdFNwRGM0R3RZQ2lnVUJCMkl2M0RXeWprVkE0anJqczlX?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vd2XYm19HxE",
+        "label": "Hezbollah's top military commander assassinated by Israeli military | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-vows-retaliation-after-idf-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Hezbollah vows retaliation after IDF kills its military chief in Lebanon strike",
+    "category": "retaliation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNRXhITWVBR08xYlBRZV81a1dTLW5JYnd2V25mZzZKM3NmSGtMd3diMzVWVWI2MzQ0d3NzeXE2c2FUQ0hqLTNEdWhBWkppdXVxUVU3MFA3WnljYkJZbE1qaWpuS0dvVUJ0TUtGN2NSNWQ4NVhUUHc5eUQ4ZWU0SDVaakx2NnhrOFliZW1namRrZU00MExrVTM0Rm5mREd0SVdsaUxfVGtPQ0pjcmtpME9FdEpIS2s4QWRTc3BvN3ozQ0JkVWVueTVaU1pSdEVPUFpOUjFQV3owTjFESkZ5bzR1UEgyTVVkc3drc2hBSkY1UzN4czFCak9jd29iMDZqSzQtcGhSbFZqN2Z4LWI2di11UTZGM1hFSDVabHJ2ZWxJb2hGTktyd2c?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-us-commanders-kept-in-dark-2026-12-27",
+    "date": "2026-12-27",
+    "title": "US commanders kept in dark ahead of Donald Trump, Netanyahu’s Iran war",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11eUNoNVRJdDF0RXl2NTBFZ01Pam5lZHRWRXRsLW5BRmU0Xy11ZlRHaHItbTgzMnRvYVVubG1NaUN0MkFrNlYzZlh6SWZrWTV1eDd3dUUzWXJvTHZOcmhJVWtsRXZaWGZZbFE?oc=5"
+  },
+  {
+    "id": "auto-israeli-air-force-officer-accused-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israeli Air Force officer accused of using classified intel to bet on Polymarket",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPXzdvdldQbVJWR3k2ZzBDZ3h1WDVYQjhrbmN3S0dMOTNKZDdjb0N1UkhOU2QwWUk3MzIyeW15aDQtb3dUc29Hb1RZUUUyRnk2bmZwVllSVVdkODBJTVFBNko2VmpoQlEzcUdTLXN5bWd6YTRFMUZyX1NLLVFPUjNfN2xMX0JCYjctX3VqdmEyN21hZ21xYXpKM0JsNUNLd0lkY3EtRFY3QzFjVlRTdEVOc1JBbXVFdWhjWHltdzNpbFh3YWZ0NjJDcGxLYTU3ZTk0S1BZVjRDajY3aFRFbFdfSDVhMERQamVDZTJET0hCNkFPUzVRT0gxMGlMQkpqRzUwM1NYNWN5RFVkRmkzVEtuY3UwVDhxellUc1RwLTZPN3paLWU0Rmc?oc=5"
+  },
+  {
+    "id": "auto-this-is-a-show-of-2026-12-27",
+    "date": "2026-12-27",
+    "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+    "category": "escalation",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WdkZBLUVkdk03Z0JpbEZtbWFPWmJOTmYzVUwwSExpQXY2UDNDWTBqZF9kR3Q0c05ZN1JsNy1QSTdpUXhfQWxCbVZLNXZLcVNHNFpJdEhqOW4?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Eykr_Lyr6mU",
+        "label": "Why you need a headset to see this pianist | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-iaf-reservist-indicted-for-using-2026-12-27",
+    "date": "2026-12-27",
+    "title": "IAF reservist indicted for using inside info on Iran war to net $52,000 on Polymarket",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEJvaTZvalA2Ul9aem5EeXFOZlEzbkw0cm9malNFN25LdkF2Uk91X3Ribm5FZ2VCVVQyUk9BMlo5akVYV1ZTczhwS1VVd1M3TGxEdXlyazh2eG5EV09xUnBDRE9oT3hFcVVlZF83Qk55Rm5XZm84eFUycm5hQ0RsUTVaRVNRcTJ3YlhSM29zNFBGQXNYSWdfYXBQT0RXTjFiR1lsdjI0cG1GQTRuczZzcnA0eEnSAboBQVVfeXFMTndjWVFmaUxpdUFoQ2ctRk5MdmRKaXRmb2ZEa3FsTTU3N1FRN25lSFRLNlgwUkVqbG1nMnJpcEFXMkJyVXh0OHBqTkNGTnUzZGRIWmdJQVY4OUxVbHRzLXR4THFsYjdXb0NMSlB1dU9Lb0dTQWEzX2ttUHpHY1lMR0dnSGdkb1kxVkVsRGpSWkNlbm9SeWJES0dTWXBGV0hKYlktXzRKNloyNC1SV0FmOGt5SG5VczhhLVFn?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-holds-funeral-for-commander-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1BfM2kwMF9wcWtHYWo1MHdCRUIwcTM4ZjdJaUQ5d0FITUl1VDNVZkZwQ3Awbk1ybXNpanpmaUpWM0VCOUhnR1RPSC1nb1Nvb2M3Q0FIMF9qUDhPb0dkUWlxblNKOXo3WXVuNl9pVU15dGZFM2Z4cEdTV05iMXR0enM1S2tWQmdiQmhTZ0swX2dVR19xR1NYNTlQQjktMC1uS2c3U2RFc2hwUm9Bc0dFUkVxVXPSAboBQVVfeXFMUHZPeUExQ1F1b1VfaHdKQXMyV1BSYlBYaUcwTUJQTU00ampaSFh2MUJxNWlCZ1RzbW16UjdDdFdHVUIxZHhpSmtnTGx1SWFQWVdGZFVZTkdkUUZmcU5Za3dWcDA2VEh5eURGd0loRUxDRUg0TmM2LTZ1aWV4N3MzZHQtZXN3ekJCR1lEeldPZG9zQlp2ZmowR3oxVDNnSFVFWElMVjBwM0tWVVZBc2ZmbXRDYUZMRVlyM0NR?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-sailors-killed-and-oil-spills-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2VaODFOR3VfNnl0SUtJRTRGRjNZakVwUEIwRGxyWm91MEtwT2dHNklqcnd2aFVBdFRBLXFGTmFnSXNGa2dEdGtGaFBLZEN4aU5wOXFmZVBZOXBBczlSTUwzRjdIc3hLRi1lNE5yd0M4RG1Ld1g3MHQ3X0xYcWNTLTRJeExuU0UxbndYckhhRFkwQXNaWldtY3F3alNIS2NuMGdwYTJsQzI4V3FVUzIxOFNGSVXSAboBQVVfeXFMUDNGdDBmWXJFZGdwNlp4S3ctQWJsNmdPdmt1N0kzemtlUldGRmN5eno3cmE3TTQ1b093S21wdVBsTlkwMHh4UTVQa1BDMGE3bENaR2tPUjhhZkJmck5LLWQxd25nVDg5ay1lLUlJLTUxV3BwWnl5RVBBcFowb1pQSkJPNldBVE41WjZhbFZfMkJWUGFEaWdEakxuM3JnaEhuQWYyNE9WNi1MckxQVVZJMUhOQ0RSbVlPSDhB?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ZVHpkFsonHM",
+        "label": "Naval blockade and IRGC controls choke off vital oil route in Hormuz"
+      }
+    ]
+  },
+  {
+    "id": "auto-the-first-wish-is-to-2026-12-27",
+    "date": "2026-12-27",
+    "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMFRQSmRVdm5kV3d3WmpLeThjcDBJc1RVMjFMWVlkdmF1SFlsTk1FcWNJYzlXeEdKalhCS1U4MS00Y1h4bnRraFVDTEs3MjYtMzBSc3U1TDU3dnhfMFprRVFXSTIyM052RU1vUUJzRGZaQ0t1d0Rsc0toNVB6VnRwU3VnOWtSUE54S1BBSUtLZ3FZa2lURXdNbFBxRWx6REluYXZIbHdaRDFUdXkxLUxCVFhNQ2wwVC1iNzZIMU0xcTlwQdIBxwFBVV95cUxPckIxUWNsOVRQQWxSQ3FjVEVzYUd2TjZ6dmRsMHIxdUVyelJTS253YUlTa251QjBjTG1oZmhmTk92UXRZX0MyS3M2cDFPSFdZM3U5N3FldV9peUYzRElTS0tOSUprQ0hnR3BaX3p5VHBOZG9YbWRlaGZEZmR3SDlBQVdjYkoyTzAtd0ZOTnVfSDNTR0pHU0U1N29oeV9pWFp0OVVyRXBEVjZCQTFOSUpfYU9vZlJTU3E2N2VXSTlBWFZkdHVLLTZz?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=X5qf-6XncWc",
+        "label": "Gaza’s displaced children share their wishes for 2027"
+      }
+    ]
+  },
+  {
+    "id": "auto-jerusalem-daily-israel-kills-a-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 32.085,
+    "lng": 34.782,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWdBamV1Z05DWGpJc25RTHpBUk0xQ0dUZzRlak9PU3IyZlFDcXBpVkI0Qnhrb2FWMlppSEpWRWppeldmdWI1djB5X09ndDhuNTB2NENtektJcWpiM2ZIcHA5S29zODBvWkRGTzRnbXN2bS1nZ3BQTUJDSnhaS2M4R0dwZ3J6LXhjT3hYX09GZkxueGJ4NGROb3pkU0lvYUgwakJOcUxKMEdUMDFwZjFwUmxsLW5fN2o4cFNEWFZzeEdmSnhy0gHKAUFVX3lxTE9naHpkTF9oUTBYV1N3a0cwOVVQWkVQUllmMGpUSTRSS2pvZVdPVGJxNEdzUDJud0NhRERmU0JLdHg3RU03N05BS05TUjZaQ0tVNFd5MDF5OGwzNmRNbXcwUU42MkdlN3lDMHBKcVptRGNhQVloaHFyYlBvTVhDX3kwVzQtcXBsVXZsaWdMVkwySVM2R1dsY2xvZXY5NkowZFEtbGl6SHNkY1FUTzBwc1hTWndUZ2thTk1HN211bGRNSnJIRTBNeTA5eWc?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-kills-hezbollah-military-chief-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+    "category": "military_strike",
+    "description": "Via NPR. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGRnQnRjLWhvWU5fWDBRaGZnUlI3T21QaFVaMW9adEZITzBmY2thY1BuM1U4XzZjNWc3TTk3RmZiMHJzeWtBSzdZVGYwLXprUmRlbkE1T2p1OWhBaW5OYlJIbUliLWdWWTR0Y0FCVnd0OU93QV8wQ0tJSlBWQXFTaTZTa2NtSTZTOG5WVDQwSGk4RDBhMkFjb3RVSnF6WUViel9XamEzUktCTW8?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=TfPFp-Q850s",
+        "label": "Israeli strike south of Beirut kills senior Hezbollah military leader Abu Issa"
+      }
+    ]
+  },
+  {
+    "id": "auto-israels-new-leader-faces-turmoil-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon",
+    "category": "escalation",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbXZPTGJ2TTNxSi12d05pQjNxUDlnWHhjbGlGejhnaFBzNEJpUmVYcGhQSnlGZGlyZGhRNXdsaXVlLTFoTm9PU0ZvTkdzSmhHS29mRGI3VGF3Unc1ME1wc1h6QnlIX0IwbmJGMmp4Vnl0VmZUeXhZY0dSUFQ3dTJJU21nTmdOSncxOXllQ1lsMUxwVHY2Tk5sQnpvVzVxYnlzS3QtN2F4SlF2MzVJbzFlanh1VUk4NlU?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=vd2XYm19HxE",
+        "label": "Hezbollah's top military commander assassinated by Israeli military | BBC News"
+      }
+    ]
   }
 ]
