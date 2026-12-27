@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "datasetVersion": "v2-2026-12-20-9e917443",
-  "generatedAt": "2026-12-20T09:47:59.117374+00:00",
+  "datasetVersion": "v2-2026-12-27-0c1d6a81",
+  "generatedAt": "2026-12-27T10:47:18.425001+00:00",
   "regions": {
     "gaza": {
       "killed": 60351,
@@ -57,8 +57,8 @@
       ]
     },
     "west_bank": {
-      "killed": 1132,
-      "asOf": "2026-12-07",
+      "killed": 1134,
+      "asOf": "2026-12-14",
       "sourceType": "reported",
       "observations": [
         {
@@ -1621,6 +1621,11 @@
         {
           "date": "2026-12-07",
           "killed": 1132,
+          "sourceType": "reported"
+        },
+        {
+          "date": "2026-12-14",
+          "killed": 1134,
           "sourceType": "reported"
         }
       ]
