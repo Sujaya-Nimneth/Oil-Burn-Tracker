@@ -1,15 +1,5 @@
 [
   {
-    "id": "auto-iran-updates-irgc-attacks-us-2026-08-30",
-    "date": "2026-08-30",
-    "title": "Iran updates: IRGC attacks US bases in Jordan after US bombs Larak Island",
-    "category": "facility_damage",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "lat": 34.374,
-    "lng": 49.241,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZmpwLVVHQTNwYU5qS2JESWg5anN3UmVFQi1xY3l4enR4dXYyOG11em9OR3ZzR29Kazhzczd4Q1FfajBPd0ZBS3Q5cVNFdkNfSDNvQ1FsenQxWG5lUi12clZwaW5KYzZmb3FZVUNROVY4MThsUkJhQ21QZkN5TE5XNDZQRXYwcndYb2NtTWVCdjMyTXA5UnVvSHFLU3J0akhySFVPclpoUGpZSWE2MTM3TDVCZUFEREZoalHSAb8BQVVfeXFMUFdNYVJpZ0Rsek9Zc3NPdGdDNk1LU3g3clRKWEdxYkRjMndFRm80YVAzVGVCWnVQUGdid0ozVDl1al9zQ251SXhyM08yLU1RRVNEb21peEFuZm8xRXQ3cV83VFY3TTFEeWJxU0tZbFJmeVM4TklDZWdqcTltX2xsZ2VWWWk4VElCVWlkTm1jaWZLdVIyN29KU25mTW5aYUEyRVNnNWhhYUU2UDFCWEdQdi1RRlJDMk9MY1diWHpNNUE?oc=5"
-  },
-  {
     "id": "auto-iran-war-updates-trump-says-2026-08-31",
     "date": "2026-08-31",
     "title": "Iran war updates: Trump says US could still ‘smack’ Iran",
@@ -21996,6 +21986,23 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2JOOUV0ai1LNlVSb0hwNllmNzgyVzZpVU1vbVFsRjk4TUpSYzF0MG5FUUtiY2g1dXhrb3Fma294UEVEN3V4TUlEdkNJVXVzWHZHc0NaeGo5d1d2LW44S2VZWFFaYWdBTHhMSElhd2dGbFk0WEtfMUZaMk5YOXBob0JUdUc2Ymx2SWxpbFI1YklGc1JCM2lkdW81MktpektHVlVNdk1WOGVxci1QdDZWeHlnRGhRNlVM0gG-AUFVX3lxTE1taU1pVWVGS3NmeGJrcWEyalpYUFgwYXdfVjNFNDBQc2VvNkR1NzVEXzFwVlRLWFFiVHBjeXNkb3hYWUpjLUtyaDNxNWs3b0VBSEJfZDdfUnZ3QTdwNVQzTXNvdXJJS29WWUo4NHo2TWRBcHgxY01ZYVFnUklhWEpCSm9rcERZRzZSdlBzQ1hsTnV2amZQZU1ILXhaMC1KMmtyTXhMRlNwNmNtVnRWZHRZRFVjdWExcTEtZGo5cEE?oc=5"
   },
   {
+    "id": "auto-oil-extends-rally-as-mounting-2026-12-01",
+    "date": "2026-12-01",
+    "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+    "category": "chokepoint",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOdUYxclFLWjR4dmVUOXp0ZUpsQlJmTjdXTl9MdVFJMlJrWEotUkhPNDY3Y3M5TmhVLXJ0QlROVFBkNGtfVlRLekstVUhMbTU5V3llaElkQVlPTmVHZU93c3RFVXl4LXNNRlNEeDZvTnB0Z21tRmtrbWZURlTSAYIBQVVfeXFMT0E0OGJJTzBmakZhbVAwSnVQQWJCQm5XZWRPQTRsMkV6bUZ5c1JET0lMc19qOTVHOUtqZmE4eFh3ZGVyN1RUdFdnRHdhbzJvVlZVMF9MNENwMC04RG12eTBrWHhOWXBjX1RKT3AtUS16NDhDcEFhT3ptdVZkVHVlV0ZBQQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=LwvYfB6JNys",
+        "label": "Paris demonstrators rally in solidarity with Cuba amid US attacks"
+      }
+    ]
+  },
+  {
     "id": "auto-un-cites-reasonable-grounds-to-2026-12-02",
     "date": "2026-12-02",
     "title": "U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon",
@@ -22591,6 +22598,17 @@
     "lat": 33.366,
     "lng": 35.433,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15TnUzVGwyREdCbWhwb0M1SXJ3SF8yNzkwTzd4dEpCSVlTSFJkbV8zeUlUdV9Ud0FNVS1vTFE3UXFadmtRUVdRdjBjNV9iSUQzVWtJdXQ0TXFPYlAz?oc=5"
+  },
+  {
+    "id": "auto-strait-of-hormuz-fighting-hits-2026-12-03",
+    "date": "2026-12-03",
+    "title": "Strait of Hormuz fighting hits highest level since summer as US losses mount",
+    "category": "chokepoint",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGdnZlLTRPNHhoa1pueEg3c25aUlNtOHo0TjJNYXFUVlg3b2RMcFVzdzhxdFFFUUY4N1g5WXJyTG5waTFVTmtJbWx2OTU3Z2FmM0V4c3l0UVhFMlk1a3JF?oc=5"
   },
   {
     "id": "auto-iran-war-live-saudi-air-2026-12-04",
@@ -28470,6 +28488,16 @@
     "lat": 35.689,
     "lng": 51.389,
     "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0VFhYMWdHNzZoZ09mWVRRV1hrTFR3NHJyb3BqMEhvTlpac0M0cXpSWnk5anVfd0xEdUpmX3hYUXV5V3ZVZVlQdkpMSVNHWi1mWUtETTZDSTh4amEzLTY3U2FkdUoxS3JUMWg5TGxUbllNQ2R1X25wQzczVmF1QQ?oc=5"
+  },
+  {
+    "id": "auto-usisraeli-strikes-grow-as-fuel-2026-12-14",
+    "date": "2026-12-14",
+    "title": "U.S.-Israeli Strikes Grow as Fuel Depots Burn in Tehran",
+    "category": "military_strike",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYzVqeS00a1haZGNBUzdlbDVMMGdxWHVpN1F0blpRX2Jpb2FRR29iejB0cHE4LUxhdUR5LUhqcU5qV3NQVS0tdEJyZWRVVFhtSDBaQ2k4X2t0RFcta2FiRTZZWWY0bnFpeTJaOXVNNXN5UjNodGlud1o1emtLTmwtcw?oc=5"
   },
   {
     "id": "auto-oil-prices-edge-higher-on-2026-12-15",
@@ -35389,6 +35417,16 @@
     "sourceUrl": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNckljZGxrMVItOEt0TEpBUjRRd3djVTM2b3JmMTlIZFRnemtUNE5tMkJrak1RRzBoNFFvV3M4UW52d0czWWZSenRaN1lZN0Y3bjZXOG1uM1E1QTdIUkx0MFZwRnh4Mkl2M1RTOFh1WVhnazZ0c2ZIVXpzWnBGQ2JTOWNoY00tSzFBTmVpZ3VQMDA4YXhxejNBbFRnbnRyc3RuZ1ZvMTMtd2hRNTl5b1QwUE9vUGhjVUtZWllmc2FfeEJoanFiWk9PdHZkcFJEXzJsZXlObnNacms1dURVNkM0MGdNYkVzNFVkcW5WUmN0THZlTHhwZjhTU25WWjlQT242VE42WFdsLUlRbHpsNDlJX3o4S1cyN2toZ0JUU1lHeEEtLW5fVDVr?oc=5"
   },
   {
+    "id": "auto-yearender-global-oil-markets-brace-2026-12-25",
+    "date": "2026-12-25",
+    "title": "YEAR-ENDER - Global oil markets brace for 2027 surplus after turbulent year",
+    "category": "escalation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWpsTnNEUWw1MDdhVEtvV0FnQ2stbUZXemVuQjNoUl9PQ0V4R0NRVTZ2aGk5ejEtU3paWFNtM203cXFOaGczNjJOeHhNaWl5UlB4QWw1UzNCNHpGRS1hWDREbUQyQ0pGUWROVGUxTXFlQlptZDRKVFAzQWtmc2M5ZTkzdWU1UDItclRPVTVMaGRTcHo5RF90Yy1FSFJMU0NDRWtIMW9tbkVoaUNranczUWFuZmg?oc=5"
+  },
+  {
     "id": "auto-iran-war-live-tehran-sees-2026-12-26",
     "date": "2026-12-26",
     "title": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
@@ -35736,6 +35774,36 @@
     "lat": 35.689,
     "lng": 51.389,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMFp2YVVLMjdEM1hVZ0ttZ2hTZm1ZMjF1TEZUUzNLSHYtUE1lZ1ByTTBUSHZNeHRleVV4c2VWSjdxazBQdXR6SUhscG54UEM4RlhITW9zODB1SUVqcU9fYjhFem9ia0doWk1yRUpGQ1BGWkVLLTN0MEtRRTI5ZkVQS1l6VkFHdFRs?oc=5"
+  },
+  {
+    "id": "auto-hezbollah-says-top-commander-killed-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
+    "category": "military_strike",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGZDYXpWX0JhUjg3UndfNkVRblRVQXAybXgxRzA1UEpkX2YyTkR3OURwX0hsUzgya09pTTE4dmh6Z3J1aWQzUks4MC02UXI3RzBtbjhDYU85Ny14aHFjNzIwZTNLbHdrdmZRRG1VTVNOZ18tMlFaMXRwdFFXdTB0aVRMRE1jME9WSDVGcGp5amhPeG5fbzAycEVQZ1ZPWjJGLUZWZG1tcUpkSG01TGJ6VF94T2xDVlUxX1JN?oc=5"
+  },
+  {
+    "id": "auto-israel-carries-out-more-strikes-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Israel carries out more strikes in Lebanon a day after killing Hezbollah commander",
+    "category": "military_strike",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQndOcU1wdGpkYzlZZ3hacEl4X3dFc2EwRDRNVGU1a0d1djNJVm9jSmFKb1daTS13OTdzWDhEX1ZYcnJqS1pKVW1NLTd2eEYxNklrTC1RdllMUTZRNVhibDBBOV9nWTNEb1pmM0YyX2Z2SkdmQVV6Um80ajhwQlU1Mi0wVFhaOXk1?oc=5"
+  },
+  {
+    "id": "auto-israel-says-it-targeted-hezbollahs-2026-12-26-2026-12-26-2",
+    "date": "2026-12-26",
+    "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFJZVDRMY05ReHIwWFBuamd1UkxWYnp0M04yZG5EaTI3ejBRd2NvendTNXBNdDdjNk1UdXlCSDVoZ0Q1THRIQnljZ29ScXpCNjlnRXpvQmlONG13LVlNNW5FVXZKUDljcWdKMk5uM3pHeTZXNzRzaDdnb3V6Zm9KSXhBeEVvMlBwTGlMWHd2akFRN2E4UHRubXlFYS1kQzVQUXhmVVcyazlNMzBueTBreWNn0gG3AUFVX3lxTE1uWFJRYUNkYnhFQkRfMkdMOTRoMllNX0poQUV4eWplVWNCY2hOSjlsSkU2MU85bXpkVXd1OGMyTmhZcDBTdGR5aEwwZFpGSHVKVGdndjRncnNzbE8temhqcG5LdEdVSFk5WG91YnYxMmExWHRGQWRGWG9DTHl1d1hQY1dyVlp4SWZuZko2VGhxbkM0eHZMdTM2V1dwMll2b3BUcEs4MTlkMGhnbTEwZVdpUjc3ZkZzbw?oc=5"
   },
   {
     "id": "auto-iran-war-live-israel-kills-2026-12-27",
@@ -36826,6 +36894,61 @@
     ]
   },
   {
+    "id": "auto-israel-kills-hezbollah-commander-as-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Israel Kills Hezbollah Commander as Mideast Tensions Flare",
+    "category": "escalation",
+    "description": "Via Bloomberg. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMXpXLVpOQjhnQlBjdlFRdHNSQ0xfeGV0RkRwVER5c1NSS3hzYWZ1RHFtYmV6Q1ZpTkhxUU4zRTg4aVcwSXd6X1NVTnpUanJBYUFFWUZLaXlpY3ZMZ2NFX1FWMDNMWHJCZzk5VldNYjhENjF0cnNBYXpEeVAxNEJldGw5Wi1Ya1FnMEpLN09CYjRNZDVCUHN1MEtPelNiVS03ckhhZHM3OUJwVFp2ZURFaEVvXzk?oc=5"
+  },
+  {
+    "id": "auto-why-israel-launched-new-strikes-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Why Israel launched new strikes on Hezbollah targets in Lebanon",
+    "category": "military_strike",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWtxTXFyY1oxREE2MEs3amllTjFaWWRCZlFCckJXNFBZcmVfcWI4WlVUSXZwWlNKdkpKNXlyV09Ba2hScVhGVHJkQWZSSTVYbEhWbXdKenRENExSSUlvVlZvQUlDUE5naF9ZVTRCOTRFX1JESlBzZi1sWWRPSW9mN0pFZEpkbHo2RktnTldCRkQ0QmNzVWUtYlNZVzlMcExIeEE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=gXm8R2PH2WQ",
+        "label": "Why are some Cubans celebrating US strikes on Havana? | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-qatar-shifts-to-resell-millions-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Qatar shifts to resell millions of tons of US LNG as Hormuz blockade, war cuts exports in half",
+    "category": "facility_damage",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdnpsSW1ia29jcllnbUxhel9EOVdNNnY1U3BkS0hRNlRUTWNsX3BtUE5ZV2FnaXBqbThuS0ZpazBVdjhlY0hPeTJGUnJNQ1k2VzRwaHNGbS1POVhtZWU3dzVGS2RpZG9wX0ZzRGwxVGpPa09sandTcVBGb0ZmVzh1MVhZTEt1Z0w4Tl9nLVRqUQ?oc=5"
+  },
+  {
+    "id": "auto-idf-strike-near-beirut-puts-2026-12-27",
+    "date": "2026-12-27",
+    "title": "IDF strike near Beirut puts Eisenkot's freedom of military action to the test - analysis",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Geml5c1l3Q08tcTZVWFpSZmRHS3czYUx2MlVHaUI0U2hoOTE2bmx2R0R6cjhKYV93c3hDbzU3UTRoYl90ajVGd0J1UFVmOEFBWkNNWUdVeU55VDRETm5qcEZudjVhQ3pCSkxKSkp3?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=FK3VfJGqXhQ",
+        "label": "Could there be further military action against Cuba?"
+      }
+    ]
+  },
+  {
     "id": "auto-iran-says-3-more-tankers-2026-12-28",
     "date": "2026-12-28",
     "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
@@ -37146,6 +37269,196 @@
         "type": "youtube",
         "url": "https://www.youtube.com/watch?v=yJyA2hCH8WQ",
         "label": "Israel military denies strikes that caused fire near Beirut"
+      }
+    ]
+  },
+  {
+    "id": "auto-75000-palestinians-killed-in-israels-2026-12-28",
+    "date": "2026-12-28",
+    "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWZuZTlFREhnYVcyeWJsckV5SThTampmdW5NWDZCZEZYVHRobDRma1FEY0RodXBxWHBzbzdSTWY1dS1fTlNIdE5wMmJmU1ZiMkhBblozQ2QtNWhmQVU4UkktUkRrVDFyaFFRWTZ2QUpRZWJ5X3VsZEFWYWpiUVFUMWNLY2tIVVVkUWpDVGxxMm8zNUREOHZINVFyQjRPOUhPQTdXSS1kVy1OamJPUGtR0gG0AUFVX3lxTFBqVkFJTXE5dmxhTHBFeDU0WmwwNVctMlBnVDFuVmR6RU50TmFLOHNnMHM0SnJIbkFNSENIU3M0RVc5anRqQXVFak5nU1VXODFkMG5NeEV5dXJjNTQwWS1kSm5GcDZwcFBCa3hmS3JuRlZkR1M4X2ZKcFlzeWFzM2tnY3p2cTJZcE1FbGtieV8yQXNjdVRWbURlZXhaV1lybG5hMWI0RlpwQVRIaDBvdG44Ukd1VQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=qXaSHDiZkqQ",
+        "label": "75,000 Palestinians killed in Israel’s genocidal war on Gaza"
+      }
+    ]
+  },
+  {
+    "id": "auto-israel-police-adopting-ai-that-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Israel Police adopting AI that scans traffic camera footage for violations",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zSGRWVnZ6SnhxNXNSVU1tbU5xek1obmpKU3lfVmk4bUd6d3c0WFU5d21HdjhkTFBOOHh3QUJBM19ORFpweTdGWnNLWWNHYlNFLTJHLTdMOWNUdHhm?oc=5"
+  },
+  {
+    "id": "auto-eisenkots-dual-strategy-in-lebanon-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Eisenkot’s dual strategy in Lebanon: Strike Hezbollah, advance diplomacy",
+    "category": "military_strike",
+    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUN2OXVFWnhqNUxaUTdfZjRrYnRUbG5sQ3RYdThTMVNwMFduR3ZzejFmeGl1UTNKWmN3TVVlMHczWFppNlNMSHJlandiVjgwX3JNTXpGV0RPdFdFS1YyOUNiUkJHd1FGMUFJWF84ZkpwX1R1cmhTVXdVVHk5T2tyTmlidGw2UlFRVEJESGxEenJGVTdXRE5oNDdLWjRXeUdDZHhBcGZYQWlYVGJ2dXNLMw?oc=5"
+  },
+  {
+    "id": "auto-trumps-war-on-cuba-is-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Trump's war on Cuba is a double-edged sword for Israel",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qMEJPMkYtczYxTm5peTdJcmlvaVN2R1NwbEtBejZHaC1KT21GZUFVLUNTWEdVMW1DRVppZzJldUx6U04ydVoySUN0b0JjTUQ0OFRGVjNKMjViZW44NU5INTRMNGlZa2JpMEV3RG5WOGdieFFYTzRXU2dzaw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ECgzkTPqreE",
+        "label": "US strike on Cuba: Experts weigh Trump’s drone threat claim and fallout"
+      }
+    ]
+  },
+  {
+    "id": "auto-gazas-death-toll-passes-75000-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Gaza's Death Toll Passes 75,000 Since October 7, 2023, Health Ministry Says",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPR0VGS0JhMkVQMENWa0ozMlNtQnJNTkYyc1IxYTY1X2doX0F2a0Q5c1ZneUJxZ2dSd3hFU24wckhpdUFtZHVUUzI5emx0enpCdUtreW9KZHduazlEMllsMnFKNHB6dVpVZ3dSY2YtOG1Ic3hVR3JNRXJCOVNSeGw0ckJhZmRac3pLQ3NmNkIyY1F5NFYyUXJKRUxYelU1cVlmWUdhbVAtMWlfQUk2aFM3aHYwUnFka3BGRFFfdGRpRXoyaTB2NUtqbkxuZU9vZWdUNVZnVVMySzFvZTB5VFFUYk9Yak84QVFvbWtlMGZHSUloS1RlQ0lj?oc=5"
+  },
+  {
+    "id": "auto-al-jazeera-visits-a-cafe-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbkl0MlR4WWhNYUNPQmlMeVJYYWd0TFdLbGRtTTNYWlV0V2J0TFB4UFhEYzRQX3h1Y0Y1c2hkVGl0VDExNGRTSU5HTVhzbDBxOXJxRUFyLTlTcURYaGVIdnZlbENXYWc4NEhIajFPdjlmbWNpS3VKQVYzUkhCQlZxS1I2cHlObGtXWHlJQkw5bGJ3RHZLZExadktrVFYzMHJJcFVrR0d4OGZhY2wtLWlB0gG0AUFVX3lxTE5mVmZ6a0poVUJJOFNfUlJQckdfN3lkeXhjX2dKOW5feEpBZHJHV0xNdGsxOUlpSjBzeXFrcEJMMVg4eTM0TzJEck9Md3o4VExZVkR5TkV5dDFYcEpZZ09uZnUxWHE3LWxIMzdlSWU4ZV9KenVKMXhrS2ZUak0wMlBEMEotdVRsVVVoYmxrWmNEVVRycTlVLTR4c01lU2Z5eHdOSVZUM2dwMGEtQVRibUdGMGVfNg?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=udXsBx1pQrM",
+        "label": "Al Jazeera visits a cafe overlooking the battle for Hormuz"
+      }
+    ]
+  },
+  {
+    "id": "auto-they-cant-do-a-damn-2026-12-28",
+    "date": "2026-12-28",
+    "title": "'They can't do a damn thing about it': Trump renews threat to strike Iran's Pickaxe Mountain",
+    "category": "military_strike",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QVUJRTWxKN1JfVVU3aFRLMGp1OV9lYW9zNV81aEszS2Rqbm8tQU9HVEFicVktNnlodFdZNk9wd3dodGNvUl9zZ0U4c2gzd082aS1nOW1aYV9ZRWJWdWxPajkxZjc0emhPTlE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=x8d2pLdIMa8",
+        "label": "How will Cubans be feeling about the US strike? #Cuba #Havana #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-death-toll-in-israels-genocidal-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcGRkTEc1a0V1bk5peEZkWG5oY1hmWkFfOHBfM1Y3cG5ZTThMak9BWExaNEotdmdOcFFFV2JVQl9HRGhoazZKdmJlMEdSNGtybFZqUUVSeVp2MEYwWTJVRTZzRDlpNFI1RzVGcG50YlZmcXdkQjJaS0RMaTAyNjNmM0VIWVV5TE5JWVVyRXhZSlFnZzJfdTRVWkM5VUJzeTIteTV3QVlzejg2cFdOMEHSAbMBQVVfeXFMUDUzT1VibVY0YVgyNGFzM29LUk1fUlVFbzZHZDd5RkR0T0NURmw4aE1UNVRMVTdyTWtkQ1gzZXF6WDNvSWNHX0dZd2dsb0dTb2ZQS3FhVlZxTElUamRFdFh1YnlEVmQyTkd6Nk9ORjFsNDl5NXJJNzhUbWhvMmVWWU1vWGg2TjAwMHp1YTZfQ0M0aTJTZkpoWDEtUVdMQWktWFhlYzdiXzFibVZDNW1vWnp6TEk?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=qXaSHDiZkqQ",
+        "label": "75,000 Palestinians killed in Israel’s genocidal war on Gaza"
+      }
+    ]
+  },
+  {
+    "id": "auto-gaza-death-toll-hits-75000-2026-12-28-2026-12-28-2",
+    "date": "2026-12-28",
+    "title": "Gaza death toll hits 75,000 as Israeli forces kill Palestinian nurse",
+    "category": "escalation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0VQNEgzVEowbFFPOEZTaER5VnVveFFMOWJEWFh5NUVLVVVXd18wY0hIRndmM1ZKbnM1LWI0MEgxWG5HWWxTM1Z2VEN3VjgzRnl4TXc5WklsT044QkdLVUlyN3BqMmFSRUJ0dlUyYlNqaWRuUzVfN1h2Rkx6RVpLNjNEU0lqb2w0cnh6a1pEZmJxVTZNZF9lRzRCU3d1TXNYVk83WVZzcjNaRWlsX05GZ0ctNA?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=qXaSHDiZkqQ",
+        "label": "75,000 Palestinians killed in Israel’s genocidal war on Gaza"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-dismisses-leaked-us-talks-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+    "category": "diplomatic",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZlc4a0pERC11dUlsei1zd1l3VDZSRFZmVlBMYXk2RDdLR05JVXFBQUVqM0xmT0QyWTFvOC12aWVvR3IwY1ZuXzU0aWhoUF85Wmp4TzZKaGxhd1pKcGJSUUxLdzlkcEpNT3QzY2txN2l5bGphNm11M0xEOFZUUmJKSDRNTUpnX3JsRVNtRGVTZDI2dw?oc=5"
+  },
+  {
+    "id": "auto-iran-says-direct-talks-with-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Iran says direct talks with US ‘meaningless’ without addressing sanctions",
+    "category": "diplomatic",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbW5Gd3o0eFlSZl9MVkVMQXRMY19XcXVhaGtMU2lVQWtyR01kMHVqVm1XbEhzV1dyaUhja3hyYjVkZ1FZSGZmZXBidkI5emJ4dkd0RHd4c3A3N0NmUDJVVnFQWktWaVZkMUtBS0NDdnZJaWVBcGZ1TVFsMFd3UC1RdFM5cFU0Z0x3cVpoT2dyb3dDZjVybHkxX255R1V0dzhoT3RaS1phSTVYaHJRd1FGZDBn?oc=5"
+  },
+  {
+    "id": "auto-jd-vance-scott-bessent-sent-2026-12-28",
+    "date": "2026-12-28",
+    "title": "J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded",
+    "category": "diplomatic",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb1NBZjFaQVdZTlhaRko2LWdqYnBmaGhGbElpUVl3TWN6d216SHJlaHp2T0hQRHVqdlVkdlJ1LUJOelJiNXlzaTJFWWdaZWFxbzlmR2FpaUxjT284QWtJSHlTdWpYdmdNVjdhZklYS0xGQUV5cW1JQUxPaDBsVklreExYSmxjcVNiUDkyVWxKQm1sMXE5WFE?oc=5"
+  },
+  {
+    "id": "auto-us-military-says-it-destroyed-2026-12-29",
+    "date": "2026-12-29",
+    "title": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
+    "category": "chokepoint",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5VEZiWEFIZlp4R0ZaZE1EQWwxSklDdTlYd0NhSUo0T3h5Q2NoSDF6UWJqT2ZPT2VhM0VUQ0U1ZU4tVU90UThZa3huTmgxN1lZenJRdWNjV3NnalhPcjY3RUtmRGI2UnPSAWxBVV95cUxOUGE5bUZ6eHRZUG5wZVdxOUtOMFNrT3JnTjZ2U3lKRmxLMTNVckhYeDRkaThmOVNESVBaeEJGdzlEejZSS2xoY1Z3RURoOWZwaG9aYnJHdU9kUkJCeWktclpXQ2NrREw3dEVaaDU?oc=5"
+  },
+  {
+    "id": "auto-moroccos-israel-ties-face-public-2026-12-29",
+    "date": "2026-12-29",
+    "title": "Morocco’s Israel ties face public opposition over Gaza war",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGptRG5pa2tkV29CcDZCcUNRdXZKb1l6SklZdnhpTEl1emNwZFEzUlNjNW91YXo4ODZVY1B6bS1oVTFpdE1haEh6UWxGcmZzM0tzaHJNRGxjVTJRQTFUT2xBVnFya2c4U09LdEt0QzRMdVpUcjVoWlRvdy1ob3ZqczBHMU81YW8zUmdLOVlkNDd5TlFaSWt3SVlDLUQyMFNi0gGmAUFVX3lxTFB0QlgzYk1JejFjQ3ItQ2FURmp2blgzNk9Md3d1RmdnUlZueEJxTzlVTjhzWUF5dVl4cDBiUmppcnVkQ3A2VmdqWDl4RlhLVzl0QVlScVFxcnZldG5Lb2EzNHh2bFRWdWt2a0t4aVdpeXVPVmZiNS1BdngxdHVVNjd2bkNVTGRXdy1udGV1a040X0oyNkVFVmtGY011VXRIYVJfbV9QNXc?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=qXaSHDiZkqQ",
+        "label": "75,000 Palestinians killed in Israel’s genocidal war on Gaza"
       }
     ]
   }
