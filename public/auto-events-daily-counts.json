@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T14:42:00.913Z",
+  "generatedAt": "2026-12-29T23:12:58.556Z",
   "countsByDate": {
     "2025-10-01": {
       "total": 2,
@@ -1321,10 +1321,10 @@
       }
     },
     "2026-11-30": {
-      "total": 39,
+      "total": 40,
       "severe": 25,
       "byCategory": {
-        "chokepoint": 6,
+        "chokepoint": 7,
         "escalation": 18,
         "diplomatic": 7,
         "military_strike": 7,
@@ -1342,10 +1342,10 @@
       }
     },
     "2026-12-02": {
-      "total": 27,
-      "severe": 10,
+      "total": 28,
+      "severe": 11,
       "byCategory": {
-        "escalation": 7,
+        "escalation": 8,
         "diplomatic": 1,
         "chokepoint": 13,
         "military_strike": 3,
@@ -1471,10 +1471,10 @@
       }
     },
     "2026-12-14": {
-      "total": 42,
+      "total": 43,
       "severe": 29,
       "byCategory": {
-        "chokepoint": 11,
+        "chokepoint": 12,
         "military_strike": 10,
         "escalation": 19,
         "humanitarian": 1,
@@ -1600,21 +1600,21 @@
       }
     },
     "2026-12-26": {
-      "total": 34,
-      "severe": 29,
+      "total": 35,
+      "severe": 30,
       "byCategory": {
         "diplomatic": 2,
         "military_strike": 13,
-        "escalation": 16,
+        "escalation": 17,
         "chokepoint": 3
       }
     },
     "2026-12-27": {
-      "total": 87,
-      "severe": 75,
+      "total": 88,
+      "severe": 76,
       "byCategory": {
         "military_strike": 34,
-        "escalation": 40,
+        "escalation": 41,
         "diplomatic": 4,
         "chokepoint": 5,
         "facility_damage": 2,
@@ -1633,12 +1633,13 @@
       }
     },
     "2026-12-29": {
-      "total": 19,
-      "severe": 9,
+      "total": 38,
+      "severe": 23,
       "byCategory": {
-        "chokepoint": 9,
-        "escalation": 9,
-        "diplomatic": 1
+        "chokepoint": 13,
+        "escalation": 18,
+        "diplomatic": 2,
+        "military_strike": 5
       }
     }
   }
