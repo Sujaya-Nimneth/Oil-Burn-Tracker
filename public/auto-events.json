@@ -1,15 +1,5 @@
 [
   {
-    "id": "auto-iran-war-updates-trump-says-2026-08-31",
-    "date": "2026-08-31",
-    "title": "Iran war updates: Trump says US could still ‘smack’ Iran",
-    "category": "escalation",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "lat": 35.689,
-    "lng": 51.389,
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaHJoVXZ2MzBnaVRCSDBFYmJNWUNmdUR4Mmx0cHVXV20xY3V1VjVoRXVabXhZdWtnWDdEc2NBUTNOUGNMM0JHcWhXajlTSE1KWHBKQ3hiUHJaRWc0anpsYlk2SkNGZ294VW5EajFyV2VkUXAwRjNwT29FWTVXMXZvdmptRnhPanFnMXhJaFlhQ0lDWWdTN21mTDdfSU9zX05nWFFKS1VHRlZfTGM0bmJ5X2htLThpYWFXZDV1VWFBcVnSAcYBQVVfeXFMTVl0eWRfNVlPelc5SGNoSFdpd2xSeVJUZEhMOTNmbDlldDJCUzJfNDZEcTdTaHlFMjlDRkQ1YkVJWGVNNWZ5UWFESW1fZ3dHOS03S2k0ZXhTd01nSlFnaEk3aG9SVDE1dk40ZjB2cFZ1TVFrNVZnTnJ3cC02ZEY1RUZhOXdYTllOWWFkcS12eENQS0h6ZlVOYTcyZWxxZE5SSHJvZ1hVR2Q2S2ZPcGtpdC03ejZpWURIbzVGd003bEFwZkVFejd3?oc=5"
-  },
-  {
     "id": "auto-iran-war-updates-us-launches-2026-09-01",
     "date": "2026-09-01",
     "title": "Iran war updates: US launches new strikes, kills 4 at Sirik wedding party",
@@ -22014,6 +22004,16 @@
     ]
   },
   {
+    "id": "auto-oil-prices-climb-amid-middle-2026-12-01",
+    "date": "2026-12-01",
+    "title": "Oil prices climb amid Middle East supply concerns",
+    "category": "escalation",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "lat": 29.5,
+    "lng": 48.5,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3o1QjY2eEY0Um4tVm1tblFQSm94emRoTTdKLW5Mckh0TjVZNDFwZTJqdlRUWTFNTEozdHo4RURUU0NqSV92MU5ud0tqQUdkMkg0VW14TzBjVUZ1VnRrdVVDTzhWaWxyRThrUERDekpGaDVqTldWRENMMXRlTk1XWkdMZ3NPYndxR05CVE84cWVGYjhQcVHSAZ4BQVVfeXFMTlBzUmEyeFNqYTR5U2xJODF0WWJPRC1FZzFlN3VGV3ltMHBXakFBLXhiajIzSVVMbzBkS0ExLUs3QTEyZHBXYWxhVW5TUWJ2cmV3YUxLYjZDd1RLX0pqb2Q5anhmQy1LRkNtbjh6aTYycFd2elJma0JaN0FhOGhmTmtwYkxPOEpoLTc2RTlDcV85cTNEcW1ER2VNQTFmcVE?oc=5"
+  },
+  {
     "id": "auto-un-cites-reasonable-grounds-to-2026-12-02",
     "date": "2026-12-02",
     "title": "U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon",
@@ -35874,6 +35874,16 @@
     ]
   },
   {
+    "id": "auto-israel-says-it-targets-hezbollah-2026-12-26",
+    "date": "2026-12-26",
+    "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+    "category": "military_strike",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQamVXLVMyZjNHNWpfaS02YXdkZmJ6Tlo4ZTR3b010ZFNpYmJGTnFKMUJWZXBxeUxJSW5SVHhzUGNuZHNmSkE4dmRHWVRoMjNkRTBINFV5SURiQ0E2NEFiRk5rcDdMeGtOQWhFclNPQ09WdE84MzhKUzBHQ2xBQkhTWXZUUXlSUXhFVDRj?oc=5"
+  },
+  {
     "id": "auto-iran-war-live-israel-kills-2026-12-27",
     "date": "2026-12-27",
     "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
@@ -38052,5 +38062,130 @@
     "lat": 33.366,
     "lng": 35.433,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGMxX2xNWWtJWDB4TDljX2ctb2NZYlFHb19lRUpxbk5hV3ZMOWVtSVBkY1dWWm1YQi1zUHQxZU5uOVRVTHFQS0o0T2Y0R29yUWxMblNfQkUtUzg2WTZKNkhVTlFXZHJKQndGN3BEc3htQlFMQXd1OXFoSkwwQmdkY0NxM0U0TEVBY2hj?oc=5"
+  },
+  {
+    "id": "auto-iran-warns-seoul-over-expanding-2026-12-29",
+    "date": "2026-12-29",
+    "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXRNODJUbThaUXVRSEs1RXl6b1NBbHp2UWxUbFd5eU9OakRRNGVMcnV1MjdlSnZXNTBnYlFNMExuaGxyS3QxMEhTcnhheEMzdm9yaUJ2VjZDTDVxTG9aWE9sY2JISU4zUkpaY1JDLWVpNzQ5MXBmZzhkeThsdEFLNjd5T1pRV1JnaXotbmp1dDZoU0JtWEJHNlh2QXRLYVBzc2VDTkpUV1ZBR2dVRG5rdkdR0gG3AUFVX3lxTE1mQS0tUmlSZlY3SXVJc0NqWktJMVFpX1NtS0Nfd2ItTXB5UDBDdWVQZXgtU2xKUWJETnVPRWZXeHNQSGRKUGlLeUN3cXFlcTl0Yk80TE54UDVzMUZUbi1uOHFjaG1OdndLck1CMDduMnhmODZEWDdMZWtRRXRhYzhScGcxb0c3aUx3a2ZVbWNHWkpvY0p5aVpsZDV1S2ZtTk5xamdxTlZsTkJ6clJzWUJPVHhGUEFQOA?oc=5"
+  },
+  {
+    "id": "auto-trump-was-briefed-on-israeli-2026-12-29-2026-12-29-2",
+    "date": "2026-12-29",
+    "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
+    "category": "military_strike",
+    "description": "Via CNBC. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeGJmYk0yMlo0dENWVEhUcGcwcHF4ZlNlZ3AwTmZZT3FXblNhUFZrMXluMklocmdxYkM2bG1DMjdiY18xcnZkMUNaRS11clZJbUdrOVFuMEdtY3pBcU1CSUhVTmtJNUNBNExxVnVDemh5S1F6eWt1UFhjX1ZSUGdCbVdlTVZPNl96N0dMQlJ6QVVOcFHSAZgBQVVfeXFMUDdaeExzbnRPeUlMUEFGSmlzeE9ySEZkeHJlOUkweTNabU5EZXd0S0QwaEQyTFloa1p0VXU0WWpvSXFqMWp6M29fbnd5S1RfRFl2TFJ3dXo1c2hPaXZldVBpQlpHX00zNmFnVWEydFZxRjhKTjA2T1U0V2pjUERIb0V2Tk1MSTdoTFdTTUZYX01JUUxXazRjQkM?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=j164rjqyOFs",
+        "label": "Trump says Rubio holding daily talks with Cuba after US strikes"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-supporters-block-beirut-roads-2026-12-29",
+    "date": "2026-12-29",
+    "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+    "category": "escalation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 33.894,
+    "lng": 35.502,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHpyd3Y0NnVYWUY5SUxSMzctMDJsR2FFVDNrdnJNNGN4OEoyaHc2NlFhcThuWjBlV2Y5Ykh5UmV4ODVzM3BUUm05QTRCQlRHX3ZqQm9MeThDUWtZT3hfRlZSOU8zNU82YVJnX0JNSGoyLUdXSVNXRUM5UkdGaGo1bzZ4UFJ2YlI0NlRuZXNHMTRyb0t5NFA3WUwyR185Ym5IQUtvRDBwMXlwVFBwVkE5MkdIN2xyMlpI0gG-AUFVX3lxTE1aUEV3Nkk5MFVTYXc5eUlsdkFtbnFRWThhRVY4OWJQemFld0dKSmRvQURXaUR2VzBPYTV4bkJycUlTNHBTX2dOc1dtNXB2Vy01XzJyOXRnNkduOFJHeVk2RGhyWVJWWjkybjJhVFduR2dfRUpLenRqTUlXNW9uWmN3eXZDZXp1ZnQ0RDNQOWtDamsteDlJSm9QYVI1dnFIX0I5MEctdVRsU09SeE8waHVKaXgwN1pJbVNMSkJualE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=N5DSrNNFHkM",
+        "label": "Hezbollah supporters block Beirut roads over push to disarm group"
+      }
+    ]
+  },
+  {
+    "id": "auto-can-iraqs-crackdown-on-kataib-2026-12-29",
+    "date": "2026-12-29",
+    "title": "Can Iraq's crackdown on Kataib Hezbollah offer lessons for Lebanon's standoff with Hezbollah?",
+    "category": "escalation",
+    "description": "Via DW.com. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSFlBa3VMUHNobkNkeDhFZnlVOUJfbGpaUzRQa2VsMlNFcXo4VGZCcl9sanA1ek82MlhkRm16ZVVGdm1IS2RKZTFxVUJkblc0SmRPcG5NQldpa0kyTUJoZTVWVmFMd1EtUi1TT2drck54R0ZlLTRhSGY5amJIdGUtQUtxNS1tcVREMXhqTkx30gGOAUFVX3lxTE9qcGdxRTFib3QwVDNuN1UzWlotU19INlEyN01uclhud3ZrNExaUFBueEEyUm9tLUZuNlJiY1ZsWHdUR0FBakxobnJoT0Rvb0tHSjQ0SkhFQnBQVlp2MXk4VVVzNk1JRGFDRHRWODQwZVNLelIzaUxvMmNsTXpYQlozY0dXZlpNUlhxRWUxaWc?oc=5"
+  },
+  {
+    "id": "auto-israel-holds-unconventional-terror-weapons-2026-12-29",
+    "date": "2026-12-29",
+    "title": "Israel holds unconventional terror weapons conference in shadow of Iran threat",
+    "category": "escalation",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PU2lWMTF5aDB4OTJKeXdaamNhMFRWLVJHWWk0TDNubEs2eUdwYzJEcWVCaml5aFRtWjNqTWRJTXRkYlYyNkc2Y2dGdlpmTnhuaW9tZjM1MWFVeDJIc1FaVGtUVlo1SllOMjhVU1ln?oc=5"
+  },
+  {
+    "id": "auto-analysis-striking-iran-within-minutes-2026-12-29",
+    "date": "2026-12-29",
+    "title": "Analysis • Striking Iran 'within minutes': Does Israel need Lieberman's Missile Corps?",
+    "category": "military_strike",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZ3VWd0tGdDdiS3lsM2hfZ2lCZDlQdjVMdVhtNFZvYTU3ekIzZ3NseEhfZGYxTzlTdjZWLWo0SXM5b3dTTm05cDhzN2VpQzBKY2pHSnM2OUxmVDBvY3dUQVRydWVRX3VtZ3JFNlluVFZ3dXEzSXJqVUlLSW9kSXpLNzY3RDJvLVNDVVNxWW5rNWU4eVRheE5Rc1N4MjIxdFoxdWR1YzJiVFk2LUhOLXY4SHBDbTVJZ3hod1J3TFFpWDl1d3RZX1M4SWJ4dXVpVmhsdlN3ZjMwdVlCX09LUEdzYjVSWElKeUtHOWZzanBSczY3YzU5TEtpTTFqS3BDUU9zdWRmQ0RPVzJxb0hoN01RQjhoMk8?oc=5"
+  },
+  {
+    "id": "auto-video-killed-at-home-the-2026-12-30",
+    "date": "2026-12-30",
+    "title": "Video: Killed at Home: The Toll of Israeli Strikes on Iran’s Civilians",
+    "category": "military_strike",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZVFDa2EtU2NiVElveFpfTjdVS2EyUG9HUldlTVZNY1h1NGQ2QTUxQXR6bWpsaFg1WTI4ZWRPclNncmYyZGxXeGd4cXFCMEtRQ3hUaF9NV0JRNkNSQWdpb0MzNG9PdTZ4R0ZqNnlXa3BZVEZ5NUlBMW13bjJ1NExobUhtVWFRZDJpSHliclU5cFJNT25PSWtUTUJ0clpZUHlZRnRIZklMMjlXcEE?oc=5"
+  },
+  {
+    "id": "auto-iran-war-live-tehran-says-2026-12-30",
+    "date": "2026-12-30",
+    "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea’s Hormuz mission",
+    "category": "chokepoint",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "facilityId": "strait-of-hormuz",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0ctWV9QSUNXd0NxbS15aTBySEV0ZXpmUXJha1AyVGRnbTY4dVJLYk9ORFlnOENvMkZFdFFVM2FGNkxxLUFmWlFBZFNkZ1R2RGVpdU5rSnNqMmZVRk0zaWJGVmVJSWlkTVZCclhycnBZTk4xQkxzMzZfZWozVUstc0NleDNXNjlaRjE0b2djOUZ2WnItRkFsYmtSYVFiMDJQdmFCYTlKMjA1VlZ3cS1STXVXZXg1b2FIX2xJc1dqRdIBxAFBVV95cUxOR0JYV0dCWWhEcTZIZGtSVlRlaVYzZnI0Mk9SYTNVM0dqSUN6US1oM3ltTUg5RWp2MlRGREtMSWsxcEJiM1IyYTRWU2RoMUVEc1A5R0dnRG5FMjdYdkZOejVHczh0VkhXM2x0R0toT1g4aWFTazhqN2NUdzlZYlhyaHhQb2hqVlNtR3Etc1NiQ2xYWGhzd3prQzVmUEpyYzY2Yk1Za0ZTbnlZNFAwUVNuUXlGVXVVeWlfb1dWZk9NSEI3OEhK?oc=5"
+  },
+  {
+    "id": "auto-us-rushed-into-iran-war-2026-12-30",
+    "date": "2026-12-30",
+    "title": "US rushed into Iran war and kept allies out of loop, leading to tragic missteps, NYT reports",
+    "category": "escalation",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ1RGSEpSZlI3S3dQMlVGWldYRkJDZmgyenNFaTlLRjNVdzJFNGtzaDYtMndVSW5KT0JONE1yMjFsNmcwVzM2aHdvNjJhczRWcFNzWV9ZemVoRDJzaXc2VVFkNTZhRjllTnlBTGl3UzRCb1QxSmpTUDhEeWFSY2U5dmh1bUVYdmdxSGNFX1NlQ09CSWlQNUFMQ2RSWEhHbDcxQUVzanp3YXMweXNNbDdlSVQ2LVdjcU9BOVhmM3dn0gHDAUFVX3lxTE9vOVd0LVpzNTJPc3hkNFlrdUJMYm9LVnkzWGRYU0JCRDVLM3pfZkJEck1sb2JpMnd6aU56NGMtZFEzOGVkQWtWcURjNldNM1FnaGhZdVNpMnEwQVVacU9MV000dHNIWjF4dms2OUVSV2lTRmo4V1lHX2cyTENsNHRGd2wyYWN1OTNMSXdyMnp0N1JfeGtHZFRKbEgzYURVcHB6NVZ6a05CR2VhemNsM192bEdJa0hoQm03d0RyUXBZQXE4aw?oc=5"
+  },
+  {
+    "id": "auto-israels-challenge-finding-new-ways-2026-12-30",
+    "date": "2026-12-30",
+    "title": "Israel's Challenge: Finding New Ways to Pressure Hamas to Disarm",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 31.768,
+    "lng": 34.851,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbHRGdTZ0MHJyd2l5LWo0VW1CcS1ZbDZLZndrY051VXhpRWFGVnhRZVhsRTZ5TnlZLVo0VnBqVFRRSWdnUHljaU5FS0xNajQyRGFHSTEwWmx1d3ZmVDhOX1BGcG9fRjYxamtTc3RMdWxNN0x3TWFpUkxHR193SnV1Um5LZXNERkQxNnVVUVZkYWhqdFc2RnRLSkJ1aUtXejJDV3EzbDk2Vml1bG1KWS16b0ctM1VpLWVPLUpJSnZvUmdmU3Y4ZktfVk1ST0FLd3RTSEszSlE0Tnh6dlhjamNXOUR3R0ZmSU0wLVBuTlFPV0dYYVptSmZxZGpieGN2N0g3dWc?oc=5"
+  },
+  {
+    "id": "auto-analysis-eisenkot-revives-the-war-2026-12-30",
+    "date": "2026-12-30",
+    "title": "Analysis • Eisenkot revives the 'war between the wars' before finishing the one in Gaza",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 31.501,
+    "lng": 34.467,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNanQzdmxYcmxlcWVsU0piWkJWV1dSbnJiYlFUVVVrVzl1VzV2eXZFUWNhOGpnUE1sVm91Tkxnb0FWUElaVWZINmlsazFEbXBsTFZPRlZxWkZKcXktZjAwczRWaHVCZy05MEVVcl9tMHU4d0M4cHRlNmRlV2R3RlJtbUxPSUtFcm9EcTBqTVNEbnJTUkJTRkVwN1lnWFVxV2pUQXJWQmc1NTN5RVF2UkY0OHZnTmxzeW5WUEdJbmJ0ajl4QVU4aWU3VHdTcUJJWG4wR1VsX0xwSUwwc0tVVWlMMzhPOWQ3cWw0bTJ6OE83M3NhS1hzVTZLTzJqQWhraUtsZFRoQlFHc3VMUUN1azBDM2hEREJxQnlnSTU2UzFVWQ?oc=5"
   }
 ]
