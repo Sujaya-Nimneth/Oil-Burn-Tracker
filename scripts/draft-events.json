@@ -1,481 +1,5 @@
 [
   {
-    "id": "auto-iran-says-3-more-tankers-2026-12-28",
-    "date": "2026-12-28",
-    "title": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmRXT2traFpBZUV5Nkl3dURDZFN6RDBSdE5rR3ZOd083QW9IdTZhaG1vaEQ0U01MbFE2THc4UDlaOVZacTQxU0ViXzYydGIxSjNlak42MjFSRWREbG1pbVFnbThCSjZPZE5ESGpTYllFUm5haXRRUWdtZ2dmS3E3cmpuNFZiR3l0Nk1XWEhrRFdvb1dJb1h6V251bm1nanQ3RG95XzVwa1k3N2l3TGhyRVFrbmxtaHJ0NXFnMXZUY0c?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-28T05:14:00.213Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-analysis-the-key-to-dismantling-2026-12-28",
-    "date": "2026-12-28",
-    "title": "Analysis • The key to dismantling Hezbollah lies in Beirut, not more Israeli assassinations",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNbGJKNEktRUtkOU5LdGo4MW5VTFlzb3prUml2dnFHVS1ocWtCR0JGcGZhUU10TF92ZE5zYWtuTm9pZzVFUHBTQ2NsNS10RmxRNkp6WEptT1hFdkRCazlHVWpFRXZZNzNxNU9MNzZDTHBrRVViWXZFUUdIMXpCUWloMlNwM1VhMmtjbk1FbjJuUnVOUWRUY0xjX3hZLTl0UWJpSjVpN3Rod2pYWkcxN1FEcEtWYklub09sWlU0Nk5OVFZoWHpBbXNVUVdxSHhheDZXUG8tNzQwUU56cVUyekc0M0lMRkhsRmRHR19SZnB0aDAzZmpqemdzcUZnRGpCSUo3NzJ5b0lEMUZFTzZnZGZNSGE3ei12YjhYTHJ1bkF3MUFQbUdIdHpJ?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-28T05:14:00.214Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-war-live-tehran-to-2026-12-28",
-    "date": "2026-12-28",
-    "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPV2ktT2Y3WnFjOTkxQ05aSzNsSzhyVDhGQlJFQ1AyMnNhTDdXVXBxeVZQdnRwOE4tYUJVZm1uOUctQXhYREpZVy1MSlpCeUtCZmVod0JsTm1hVlkxU3ZqZVRXTWlqdDNOczNsM0Vha2J5Z3FXX29fUnBacUdsTlpHTU40bDBmYTdiV2s3dmkxZ1kycE1zTjR3N25wNGZhcTdXM0tRUjF1Tk5CelBPcUFZMVM2SHBMV1FaVVctdzFR0gHDAUFVX3lxTE42bF81M3o2VkNHSk8zbGJuZnBfbC1nY0dUZFA1cGdHc3NxUF9ZRnpjdGEwd1NwQi1nb2xSX19oMW1CdTR5T0NwSENEcWJZU05OT2J3aXNjMGNvWDRlTG9ucS1feG5zYlFYb0tWNkJWb1dFWGQ4TDcxdjVMSDFTYmtXanF4aHZwTFU2VzBkVFhQSFZGXy1UR1AzTTdDUmpub05BNVQ1V1RBdHhlVFpBR2RZTjR2NHB3YkxpU0thM1FNLVpoOA?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-28T05:14:00.215Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-launches-wave-of-strikes-2026-12-28",
-    "date": "2026-12-28",
-    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-28T05:14:00.216Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=PG0I-aBqJ8o",
-        "label": "AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "PG0I-aBqJ8o",
-      "title": "AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-three-blasts-destroy-buildings-in-2026-12-28",
-    "date": "2026-12-28",
-    "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRGtWSVNRMkFsQkdNcUlmWkZNclpzd0c1NWdQb3ZLY1pFWEV4Qm5GUHVIZUpldWotakJNY2ZhTDVXSUNrODJ5ckNjTGxXRmhpTkJXSUtuZWZmNF9lVFBJOFI4eTFINXoxNElfaHVEQ3NqVjlWc0hYNGFWcHFmcHdhX1BhVVE4dzc5blZmOV83QXBfZkV4cVE2aFF2TTBodEFZ0gGmAUFVX3lxTE8zWlJTWEdCWVVORjRDY19yQVVBTERNQl9nQndIYjBrS1ZSSXdQOG9oSlJmTkFjLTlKWlFudzdNNkVYVTVYdTRHQk1Sc0NraXYtekFoYTdBOEs4eGRwWEZBb2xiNXltLUdlbUpyMHVOQW5BeEU0Z2JFaVNGWGttQ08tMk9jcGNrQ0FJZmFER01YS3gxV2NNZ2FPN0I4bGhZT3BWSnBsUVE?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-28T05:14:00.217Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-analysis-after-years-of-war-2026-12-28",
-    "date": "2026-12-28",
-    "title": "Analysis • After years of war, Lebanon is caught in another conflict it never wanted",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTU9Gd25ld0h5a2JuOGdjY2dOQWhUaWNOeU1mTUZuRnYzN2xxQmxvRThaSWRMaFVESzNWdEpjQk91NW9NR2tfdUt0RmNpYzBMV096VWRtaER6LU51Q0RNZGNQQmVUZEhUSEFYXzQyNkNkQUJEUDFwMGh5d0tXbFdUWlNJUl9oNjZleGpWSzRJNkYzR01qTEJSMlFueWZoeEhCaDk5MkM2WXFYLVZMLTd5bzJqTVp5Q1pSNWpla1ZqZ1FqZ0FiVXdqdWJrMlJpdjdldjd2MWxvZ2Q3c01ZUXpwSC04cmxoV0hLR090RlBfdzR1OFpGaDhMTVU3SGxleEMybmN3TkhVM19VMmpqQ2xRRTR5YU1rQjZyRlhKQUxR?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-28T05:14:00.217Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-mp-says-chemicals-at-2026-12-28",
-    "date": "2026-12-28",
-    "title": "Hezbollah MP Says Chemicals at Beirut Factory Caused Explosions, Not IDF Strikes",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTVhZS3Ztb1k4WmdLd3FBS0xFUGdMNzNjVHRndVJZZExrcmFPNWZRV3pOei1GWmZtb0lZRjNBS2RiMTRNYlhKelVOSFFjRlBvWlN1ZVV2eThYR0h3WWduS3VCeE5GMERydTRubUdrbURPWm9oMmIwVFdBdUc3alB3UDNDLTR1VkU5cENUc1haeG1qNFVQTTg3UjNoZGdPY2JmMkVqRkp0UGpZR2V4bnRKcWZmOWg0YTNtaUM3V29MLUVWNE1IcnYyNFBDTTc1cWZPMjVtZEN5WUI4WUwxZmdIRjhnSXA5akpEUWhXeUtFZjRvLWYwcmww?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-28T05:14:00.218Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-warns-it-will-strike-2026-12-28",
-    "date": "2026-12-28",
-    "title": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
-    "description": "Via Sky News. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWkdXQ19WNFhZLXh4TTl4VGZLX1JQc3ZxSmV0dTlldWlaSHV5cUY4ZVhKbGNJbHc5Mm5sZ2JUTFZ1QWxCR1dZajF2ZWJqR2tQcE9RRnlsSDBNaEZOUUx4ajhMT0ZGN0phc1N0dW10ek5YNlB2QlF4cWUxNUZoZmNTekV2QWxLRUtLS2hZTFhIUDNPWEZXVnpabDBKakM5Z0dWVElUWV8wUEZBS2s0TGozVWxIZXBzU0RXNnVCRzNGaw?oc=5",
-    "source": "Sky News",
-    "fetchedAt": "2026-12-28T05:14:00.218Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-idf-denies-attacking-lebanon-after-2026-12-27",
-    "date": "2026-12-27",
-    "title": "IDF denies attacking Lebanon after reports of strikes on Hezbollah stronghold in Beirut",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmNDBENnJTVTNQSV9keVZJaEJBVWVaRmR2VEQzWFgyYVZqNHh5b3RxREpkUDBpVXBTRXZmUjgyakJ4bHdKVjNmeVFUNDV2bTRSOUZ2ZEpNUC1pUjRSd05XRmVlY0RCUUpkcFh2NWhR?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-28T05:14:00.219Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=PG0I-aBqJ8o",
-        "label": "AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "PG0I-aBqJ8o",
-      "title": "AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-idf-carries-out-series-of-2026-12-27",
-    "date": "2026-12-27",
-    "title": "IDF carries out series of targeted strikes as Gadi Eisenkot takes office",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZenpEdGlwS2p3bWxHWjhFaElYQmhyVko3X0dIWXdiaEE2a0VhNlhBeGREcHlXcWphY0tTTzRQb0dkaWZid1JsMm1GdElOa1FUTmdHR2FfQTIwM09CSGQ1YmxmY19xSVE3cDk2ZXVB?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-28T05:14:00.219Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-opinion-editorial-eisenkot-military-assassinations-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Opinion | Editorial • Eisenkot, military assassinations are not the way",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVkFFemhJU2pwak80LW9Ea0x4T3RlNzFqX3hFbGNzSWQzWlo5dkdTUjYyekJsWUh5aFpWRklkSmJWUThtYUltX1A0WTR4RmZMbTRKRHVDQWw5N0tKWnFScmhBX0tidF9DNUY1S2R3blQ0Y2MwVXdOa1NYbS00ME16ZjIyUG0yNWQzbGNqdll6YXEtZHR5bTFwSS14dWhOSTZmRlVObEpiek0wUGd6MlF3Ump1SzlwaVc4Q2pCUm5DSmNraTRLSTk4dkFocmR0VS1mZEhRT2g2NVhjVTZ1UVNNMQ?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-28T05:14:00.220Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-warns-iran-treading-on-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Trump warns Iran 'treading on very dangerous territory,' 'overplaying their hand'",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHZaV3hBV21HaHpDWklJSW5tdV9NbFFNMW1iU0N3OGt2Y05hTU1VaEpoaGF3UkljTUFRaHJCSTlRUW5jaVNidVV5MGc4Z3NtUko3ZHN0ZnVtbVo3X1ZrT1Bsa180c0V4aDA2N0RpM2pZZ2VqRlNKLTBiaHVZbFl5eFZ1REpIY044M2VPUVRoXy1rMXdUWlp4YkRLN3dFUno1WXV5amd4TkllVUNDZEstUlRSRmZ3SUZrRWc?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-28T05:14:00.220Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israels-eisenkot-vows-a-firm-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
-    "description": "Via PBS. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTk5HbU5KMU1BVG12WXE3ZFVldVZqN09VVy1SN05oNVphMm12dWI0QzZqNzRnMENrRVNNdDNzdkQ2dVJwSm1HQW54bWFNUUdubWYtb21Ma3EwbXhSTS1ZZERLbnVSN2RDMHR4OVF0NXQybG1zY1lwcmxmOWYtNXE2UmJLeHRnYkUyZXAwRlZXaG1nejI4eTY4LWJEcmViTFM3NWl2dTRsS1dNQTBZcHhuNjJWXzhFTm45SUcwUDVfWlJfNGht?oc=5",
-    "source": "PBS",
-    "fetchedAt": "2026-12-28T05:14:00.221Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-idf-reserve-officer-indicted-over-2026-12-27",
-    "date": "2026-12-27",
-    "title": "IDF reserve officer indicted over $52,000 Polymarket bets using classified intelligence",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlTGR3bi1NN0Z6VGphTnVNUzFzNExsU2wzaElhaGxPYTZBdDdTemQwWHdXLXdiVGxnTXdNbFkxTUtTdXpvY29NdGdwdDl2MTFvQmhBNVFFR0ZNLXFrNThienJtUkFZbjJrMThJTkctZEExZw?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-28T05:14:00.221Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-kills-top-hezbollah-military-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
-    "description": "Via WSJ. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdDJCQ0RUSzZVUEFHWEhZbjQ0RGg4dXFLMXUxQ2pGeHZkX2M0N3hITy1RUEtFRUtobjNNcjFOXzNXUjBwRnkzalQxUHI0NlFtX1Y4TVB5VmFlaHp0ODRlMVlGb3JCVEQyc25ua2Y5Y2kzYnhlVUVPUDJaZGdzQlNjMkI5OXhSV25FdUNmYXM1YnVIaXYtUDdIVHpxbDZ0anZ3aTBwY1VR?oc=5",
-    "source": "WSJ",
-    "fetchedAt": "2026-12-28T05:14:00.221Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=vd2XYm19HxE",
-        "label": "Hezbollah's top military commander assassinated by Israeli military | BBC News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "vd2XYm19HxE",
-      "title": "Hezbollah's top military commander assassinated by Israeli military | BBC News",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israel-kills-hezbollah-leader-with-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Israel kills Hezbollah leader with strike in Lebanon",
-    "description": "Via NBC News. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVHdNY1ZaeWhIc3BUNExGNWdVTy1lNi1TUmVhbmxvVk1yQ2dMNGJBa3ZNN3c4YU11MzV1WFBXZGhSTmxpMGVCa1NCNXZVWmxLMmJDSjBoSHNkTC1FMjdMblUycFFZVGZFeWZ1QURZeGNCOEJ5NG9WMldQOElhYjFEQnNnLWREVWtjZk1EdDMyLWphTTBTTFVzUzgzTEtCRFJNdGtoRQ?oc=5",
-    "source": "NBC News",
-    "fetchedAt": "2026-12-28T05:14:00.222Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-says-it-will-continue-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Iran says it will continue nuclear activities 'stronger than before'",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-28T05:14:00.222Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-irans-nuclear-activities-are-stronger-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-    "description": "Via CNBC. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBVNGFheU5CWHE5ZHdVSWo5SFAxT2docUlRaE5kME5jdlBxX1lRVEVKZm82a3FpTF9TUU9YNUFQemJXei1RMzA3MDh5Tk1zbFZNXzNVMVJWejNVZ1Vtb0wta1VuRnFGcXA1Q2ZUUWdJZzM4MHdMNGtlYTY3WkctVVIyNmNTZmNkSnFnS3FKZFMyWEdtWlphX2ptb0VnUHNaeWtzc9IBqgFBVV95cUxQYlc5dkJnMGRjaUtQbkJZTDhJUm5oZjZmZTJrLXFaYkJEVnpnUXBEQWtoZXR4SW9UckhXWm1BdndaQmdGWm9CT0F3Rmphekl1Z1ZtY3V5M1FjOTU1Yy1vMk9pb2p5WTFMZnN2ZzBtcXY1bnp5MnFIODdqcmV3cTlQY2RGSWt1RHJFZlVQc1cxZHE5b0xCVnRUeVJ3dlpCejAyWFFXWWp0QVBKdw?oc=5",
-    "source": "CNBC",
-    "fetchedAt": "2026-12-28T05:14:00.223Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-commanders-killing-thrusts-lebanon-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVnlNdDFrTU96YTZoek0xNnNBRzk0aThHS2paUXloWlkyYWs1Y1dpa0czeGlDTkxGZU5UeVdZYWJCNDl1SXNHWTRIMUxnRWRybEU4YzZUVTdwcFVIVDBGa2c2WEpZc3FtTmFaSTR6OVRjTjZ5V2RTdDBlQkxqM2M0ZEpDdVRtNm5hQjdZeWppY2x6NGpyb0xJckZYX0F6NkdNUThyUHQ5NW5WRVF3R1BOeExYbHM1RnE5NzN6WtIBwgFBVV95cUxQTkZ5elA0amY2VGlwcnlsOVNaQmpKQ1NYQ1BuTFlIQ2Z0Tkk0WGlaSElLUVhCb0tLMTZoaHQ1eDIyRW1LYjN0bWFoVXVnNjlFV2lZV3ZmRDQ0U3hjY2xhaGZVVXBtaDhSXy1sYWhOSmlkOHh2ZWlOTWxmaURNMkVMNTFDQ1g4VnVRRTFkak9nSVRWWW9MZUZHXzgxenNja1Y3VVNBUUJKS1M4VzVvV2ltLW5VV3h6SnpLamp3cFhvYW56Zw?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-28T05:14:00.223Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-condemns-israels-killing-of-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Iran condemns Israel’s killing of Hezbollah commander as ‘terrorist act’",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlRqS0xnUWRxeklvNlNhNmxHNjREQlpOODRMNi1Fb2JZTU5PdDhYWEQ3UU1yTGktSGpXT2JjSmxOVVhsVVV6T29nTy1kLTRYZWN4S25qNjJYOWViTlVZU3ZHcVZqNmdWMXZMU1AwazhPYV94ZnJFWFNTbmpod3pORVVJczFaWEhEa2ZfZFF3Nmk1NHpTME5UdmkzVkRHS3VteGRmOEszWGxIQ21wcVMwSzNqRFIyZw?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-28T05:14:00.224Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-says-commanders-killing-by-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOczFuRENteXRhNGQ4aW95SWsxMDlSdTNPYzNwMm96eWdvNTJQUlBkRkZTbWZDd2JyNmtPMzROOFE5bUVUOWNvWjl4ekJHdXE5NnVhMG51UDc0cnNETzBoU184R3I5aG9aS2h1UkhfZ3NYVG1nUDZySUdwUG00UXVucGJCUEV0aDE5NWxhbVZSOU91SzZWeHVhUXQ2SjhTWFdCRmNEeWZOMmhJV3RRd2pJUC1kbmhGRlFQa1BUNXZ6V3BFenJR?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-28T05:14:00.224Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-idf-strikes-deep-inside-lebanon-2026-12-27",
-    "date": "2026-12-27",
-    "title": "IDF strikes deep inside Lebanon following killing of Hezbollah military chief",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEhTbktzT1F6cGR4Ulp1Vko5dGttUkhEZmdudTJjdEh3NEZRbzlPTk5ZbVBsTmdsTHBTR2syM1JXTVNEeVBtQ2xBdDI2YXNQMWxHb19vVGxvekRaUGd0LWJnN2l3MjNiRU5CNEl6dTE1VVVFQTRGQ1lPN05tZFlaclJsRlJzNWFRSVlwbURNMHJudXJjOUZZQVlHVmltTlpJX01iV0dFSk9FdDFYZlFrZVJzeEh2bG10OWNCNUlGX09NOHZiaERmRlhHRVduX25uVmZQVEVhaEpWZkNIUHZPSnJGTEpWYnhHZG9lVngzUll3a1NJazFhbER4bDZlbExyTlY5VHo0WlpRcFJEX0pGUWZvN040eFhZb3MyX1hjOVR4TzA?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-28T05:14:00.224Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=PG0I-aBqJ8o",
-        "label": "AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "PG0I-aBqJ8o",
-      "title": "AI data centers, Greenland's economy and Israel's Lebanon strikes | Reuters World News",
-      "confidence": "auto"
-    },
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-to-continue-nuclear-activities-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Iran to continue nuclear activities 'stronger than before,' nuclear chief says - report",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtdF9xRHk5emd3UGg4UlBzQ3QxeTlwdFNCbldMZmYzQy1fb2h4VjMzb2Q1eFU1OUQyLUYycjk2QmVzbUNmZWJtR09GcWF3TXFVeF9JSFo4WDdrNE1lNkJ1ZHg5eXZVVFZKb3c?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-28T05:14:00.225Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-analysis-israel-thrusts-itself-into-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Analysis • Israel thrusts itself into Lebanon's internal crisis",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMlpKdmttcXZMTVRqOHo2MWpzSXRTdkJRNTNrZ1VYM1BBVjBLQXdfbXJJTlZqNWc0YjdrNHA1bGJyQlV3TUdaQkh1VnY0dDl0U1B4ZDBEUHlvTVlLY1JHTkk0V1FxU0k0MXVMeUpRdVFCSzRKLThlMnFjLVRCa25kOFBOUUhlVWJ1U3lObHBzUHRKc0UxeWNzNFQyM2V2WTUtcmIxcmZTc2FTXzQwRmwwTjZvYThnSlVTem9ZeFRYUUdfdmhtcEJnT3hMZjNmLVRJMVhLSTMzdVZfVjBoVEFwMERQdG4taThET3czX0JPYzEwYndQaVl6T3NvQkFGR1YzYnNQS3h2UlFrd3VMX3BnV0Rqcw?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-28T05:14:00.225Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-hezbollah-military-commander-bilal-abu-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Hezbollah military commander Bilal Abu Issa killed in Israeli airstrike near Beirut, militant group says",
-    "description": "Via Sky News. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW5WWlAwdDlGUlctZHF5TERHSGJrUlNKcTNyM1FWQWxiNDhucWQ3MGtoNzdHU1V5R0tDa2NHZGZyRTQ3bzkweUlZd1RLLVJHbmo0NHVoMnhrek5xVjNlUmZFVC1IX19oOVhpYzF1bUxFM2Y4Q1IwaDM0cEk5dUc2THNVRFhpenlJLU1jQ2NmcENYZXlDam9wTlh1Z3RVWlNZVV9RamxEZ1pZOVU?oc=5",
-    "source": "Sky News",
-    "fetchedAt": "2026-12-28T05:14:00.225Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=vd2XYm19HxE",
-        "label": "Hezbollah's top military commander assassinated by Israeli military | BBC News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "vd2XYm19HxE",
-      "title": "Hezbollah's top military commander assassinated by Israeli military | BBC News",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-iran-war-live-trump-boasts-2026-12-28",
     "date": "2026-12-28",
     "title": "Iran war live: Trump boasts US in ‘total control’ of Hormuz",
@@ -3987,5 +3511,613 @@
     "zoom": 10,
     "casualties": null,
     "status": "published"
+  },
+  {
+    "id": "auto-iran-war-live-more-tankers-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY2RwTTZrelFjeWxyRnl0TlM3T2JFZG9ub0xyRkhXbENYcW82OUFHdnczYjR6UFY0dXNOSVdXRVYtWXZwWTI3Z3l6ejlNTVc5V3lrNk5xeTlnT1JtVmxKb0Y1SmdPMGt4ZWlCVmR6Nng5VnpnV2xWcWVCTHNUSTJSd3R6dDVxclFieklmb3VmbkthQ1hPOW44NGY3Qi1qTkJVTlUwRjNvdWR1OGY4ZlM3bm0yaDBTa3EtTnd5TzRxeGhOY03SAcgBQVVfeXFMUElkeEg5RzN4aENxQnhMLWRPVS1uY00zODFweFkwcDhNY2lLYTN1ZWVVVmlpYndITEJEX0lyNW5QZ09HMThxZFpFbzMzM2RyMWpveThWYS05ajBuWDI5aVZvQ0FZVTJpV2FtVHJtcHdJdTdRNEZzcVBrTWl2c3czR09sZ3hiYzFKZGp0dVhlWUdhSTMwd2Z0MnJjNXR5eml5bEhFZncwNkpSUlRYVFNVczdSRzVFMjRCQm96d3ZKYi1xeE55TjZrN2o?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-31T05:27:52.827Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=6Wjsspf4D8U",
+        "label": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "6Wjsspf4D8U",
+      "title": "Two fighter jets catch fire after collision at Arizona airport. #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-how-tehrans-secret-plans-and-2026-12-31",
+    "date": "2026-12-31",
+    "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z2QTZ5RG0xRHB2ekNWWk5yRnV6eDF1YTdCdU41QVRQNW9UbEdqd2h0MUc1WURvZk1WNmE5V0tlem9iaXVSVkxSVmxkMEVDaFg2dmgwQV9kN1RsRlNpanNSVkVFZjdGeTVta3dVeWZmWXhxT2NVXzdKMS1CTTFQTXVVNjctZmhLUzFaR1F2TFNPMU5tS0FZd0JRNUw2d2NFLVF4?oc=5",
+    "source": "The New York Times",
+    "fetchedAt": "2026-12-31T05:27:52.829Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-guterres-praises-unifil-mission-in-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlp2S00weXQtWWx3ME9rVzhPS3RYU1A1SE5NdllpbnNoZHB1cGJhN0pMcEk4UWp3dVp6X0Z5SzZ3MWlEcWZxMUZBQm82U1A1NmNwbkJSS21lWVpMZGFtd1VqN2hHWXQybjd4VnJ3YWtDdzN5Yk9aWUJOWmFCRkxLY2R2MmlTWmNsdW9YS3dHaXJCd1FhYTE0MG9idDZJWkJ3MkJ2bjJNS19JUWlxM2Zabk9jMNIBuAFBVV95cUxPVjB1NFRaQ0JVc01KVzFyZElDbkE1c0tsNUdjRG9OS0lIaVVBX21zdG9Id2N4S18yTFZBb3NXNGx1TVRURjU3RTJPeS1EMjhlMDNYekQwM2JZYUVRTWt0ZDBJamsxcmthdjhXSkV6V0gtMmhSYmtoWWJkOVE0TmRycGNCRHFUWFBrQXlvWExVWG5RYUJzc2FvWEZJY3QzSUZsUExxaUplMWFxbjVEX2ZRbFZoM0ZqSUZp?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-31T05:27:52.829Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-trump-reportedly-mulling-new-attacks-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Trump reportedly mulling new attacks on Iran",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbXJSVkxQQmp0dHc2dEFETTFzZ3J0QlJLTVR3RjNpSnk2YUxfbkIyRi0zZFc1ZE5ZWXFYWmNtR1pzNVRoQllXZ3RjUC1fWnprVTVweTNXU2l5bS14MnBkU0JManlkR1FNbzlvNmQwaFlWbTZnSGxzYnR4ZVdMb1BUNGxIVWZWd2V6bG1IR0NnbEQ?oc=5",
+    "source": "The Guardian",
+    "fetchedAt": "2026-12-31T05:27:52.830Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=cpv-o5i-jHA",
+        "label": "Donald Trump suggests Iran supplied Cuba with drones | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "cpv-o5i-jHA",
+      "title": "Donald Trump suggests Iran supplied Cuba with drones | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-drone-strikes-syrian-passenger-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0FjY21zcnBFeG9BQ2x4V3VxTU04UGVwVjAyQ0Y0N3pfY2NWb3pVS3h2Y24xSlQzdGM3OTQtS01BRGRic2FPX21SZ1NRR2JOcHBZREVoVkJtd3hMR3ItR09raDN0SWpDZnV5RWJDU3pnZlc0Z0JlQzhMRDQ3cWt2WWdMWXVMSktKQUlyUXN1WVhaLTVyUjc1MUNOMkNmT0FCXzJRYVdHSVBaWUw3WTloUVMwaVNGWk1IN25Z0gHAAUFVX3lxTE8zMXU2ZFFpSzdmTXR6NG85emtrZl9QNWNCMm1menQ4aTN0Z0E1RkFZbE5JcUtlb202bTMwOUhwZnVUOEE0VUNXVnp5ZUVST1hKMTRsOFBXb1ZFZUZ6QjV1eUd1MV9WMFhOcFBGTmxjZTJTdjVobmxwVXFEMml5UWpZOWVfQWVHWjg5QzI1Z2dwQm9wdW9ZODFZN1Jkb0hDYUtZanhxdFhHLXd1YjV2U0Y4VXhXX05XVEJaalktS0k5eA?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-31T05:27:52.830Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=zarTppE_M74",
+        "label": "Israeli drone strikes Syrian passenger bus in north Lebanon"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "zarTppE_M74",
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-trump-weighs-new-round-of-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Trump Weighs New Round of Major Strikes Against Iran",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5",
+    "source": "The New York Times",
+    "fetchedAt": "2026-12-31T05:27:52.831Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9CvS4eMsNa0",
+        "label": "Trump to meet security team as US weighs resuming strikes on Iran: Report"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9CvS4eMsNa0",
+      "title": "Trump to meet security team as US weighs resuming strikes on Iran: Report",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-on-heightened-alert-amid-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Israel on heightened alert amid fears of a potential Iranian or Hezbollah attack: Hebrew media",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnlNbzUxT2VqbUstRnJUMy1oUEVKNEJlaHZBMWZNMGdwX0FWZm02SjJXUTVta3lUOWNlMkxCU1czMUpnMUkxY1VsQ1A4cFpocXlRSlpwUkNHQm1pa1hVMV9lWWVXcWRBYUk1R2w0YXo1eHhBa3dtM0poN3YzWEV5Y1Q2RnFpQXlDX0wwczdGVEN4cFJOejg1MHVzTDVmb1EwZ09iQnZTcFhWa1AxVVNXQ2UtaDlyRVhFT3EzZUx5d2ZaQTFjQ3k5M0VnYkFLeTVzYmUtcw?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2026-12-31T05:27:52.831Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D9dA2FXdMZ8",
+        "label": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "D9dA2FXdMZ8",
+      "title": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-updates-houthis-bomb-2026-12-30",
+    "date": "2026-12-30",
+    "title": "Iran war updates: Houthis bomb Jazan, dozens wounded in Yemen’s Taiz",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0ctWV9QSUNXd0NxbS15aTBySEV0ZXpmUXJha1AyVGRnbTY4dVJLYk9ORFlnOENvMkZFdFFVM2FGNkxxLUFmWlFBZFNkZ1R2RGVpdU5rSnNqMmZVRk0zaWJGVmVJSWlkTVZCclhycnBZTk4xQkxzMzZfZWozVUstc0NleDNXNjlaRjE0b2djOUZ2WnItRkFsYmtSYVFiMDJQdmFCYTlKMjA1VlZ3cS1STXVXZXg1b2FIX2xJc1dqRdIBxAFBVV95cUxOR0JYV0dCWWhEcTZIZGtSVlRlaVYzZnI0Mk9SYTNVM0dqSUN6US1oM3ltTUg5RWp2MlRGREtMSWsxcEJiM1IyYTRWU2RoMUVEc1A5R0dnRG5FMjdYdkZOejVHczh0VkhXM2x0R0toT1g4aWFTazhqN2NUdzlZYlhyaHhQb2hqVlNtR3Etc1NiQ2xYWGhzd3prQzVmUEpyYzY2Yk1Za0ZTbnlZNFAwUVNuUXlGVXVVeWlfb1dWZk9NSEI3OEhK?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2026-12-31T05:27:52.831Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 15.369,
+    "lng": 44.191,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-exclusive-trump-was-briefed-on-2026-12-29",
+    "date": "2026-12-29",
+    "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+    "source": "Reuters",
+    "fetchedAt": "2026-12-31T05:27:52.831Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=cpv-o5i-jHA",
+        "label": "Donald Trump suggests Iran supplied Cuba with drones | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "cpv-o5i-jHA",
+      "title": "Donald Trump suggests Iran supplied Cuba with drones | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanese-army-disputes-israeli-account-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Lebanese army disputes Israeli account of strike on bus near Tripoli",
+    "description": "Via Goa Chronicle. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVV9XX3ZOM182S215RTllcnZxdGtDZ1ZfSGZaVmo0QzZ5dkN2NmRnRGJiNWQtdG5Yck9melV5a09qVE1CTlNMSGN6RjA3OU9SOC1GTFJuM29IeHpGTWNwSWtwYlE4ZmtKRk5CTGlKNkNKWWpvY0xHRVpQUTFrZDNxYkJoQk9wdmltNWhFWkoybVNUSHhvenBUSEt3?oc=5",
+    "source": "Goa Chronicle",
+    "fetchedAt": "2026-12-31T05:27:52.832Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D9dA2FXdMZ8",
+        "label": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "D9dA2FXdMZ8",
+      "title": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim",
+      "confidence": "auto"
+    },
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-israel-strikes-bus-in-lebanon-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Israel Strikes Bus in Lebanon Over Alleged Hezbollah Weapons Shipment",
+    "description": "Via The SOFX Report. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN293LS1uUC1YcUpWTy1qd3pMNlRadmo5SU1XZVFGdG9oNFl6ZTFNRk1Oa3AwV0RWT011Y0FpSTliU0ZTNndXU0s2bHdIT29qUy1xaU1KQ3pCNFgzZ19iTmkzcEdsQUN3b1JKY25VY0dYMVRuRDdHYUNYQmt6NnVwcy1xZE9BQ3B4dWtuMGJ5ZHNCUVF2TVE?oc=5",
+    "source": "The SOFX Report",
+    "fetchedAt": "2026-12-31T05:27:52.832Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D9dA2FXdMZ8",
+        "label": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "D9dA2FXdMZ8",
+      "title": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-us-tests-lasers-to-protect-2026-12-31",
+    "date": "2026-12-31",
+    "title": "US tests lasers to protect nuclear weapons sites from drone threats: Report | Hindustan Times",
+    "description": "Via Hindustan Times. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRWpNNE5COXl5eTBzM1F4UEEwXzRST3FLbVpKSWdIT0Z6bkRsZXBYckJNNk15Mk5pakl0WU9aOFMtZDRTcTRCQ1lTaDBmMU9OMFV0OU1FakxMT3phR3NNSVo4X3JYSUFHNldxbXNDWWVqZkNxYmsyb0lRUU5KYmRlby1qZ3VLQnJMLXEwZFZKSUpGQUtDaVJFNE9jNFU2Z0gxVEZVT1ZxMTQtQmo4UkJObXBXWWlhSGVEdy01MG5KeHJHeFBZeTJPc3FhYmN6dnJXdFJreTZfZjhzU0xIWEHSAeMBQVVfeXFMUFZpUmtrNC1uNDNKMEw4NG9xc3ZieXZscGl2UnhmX0tWcEl3NllLT25ESUJtR0Z5MVNyelIwOE4zN0pWdWp1dTZXN2J4U3pLUG5wYlBqZUVRRHIzaUhXSE9mRTIxMHVIZzNDS3lETS1Jc2pxbE9jakFNbEFYeDRKeVAwYlp4eGF4Y3JITEJPcmFBUHA5TWpWd0dWMnRaRjIzcUxEblEtM3R5VTJJQ0ZuQXVsa05qWFA5ZkhoYXdzMzh1NUxqNzJocThqVlJuQ0ZjanNSUlF1Z1lWY3B4VFpJeDkzcUk?oc=5",
+    "source": "Hindustan Times",
+    "fetchedAt": "2026-12-31T05:27:52.832Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=M4SAkY2-Xxc",
+        "label": "Sudan’s FM says it has evidence RSF drone attacks were launched from Ethiopia"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "M4SAkY2-Xxc",
+      "title": "Sudan’s FM says it has evidence RSF drone attacks were launched from Ethiopia",
+      "confidence": "auto"
+    },
+    "lat": 29.5,
+    "lng": 48.5,
+    "zoom": 5,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-oil-falls-after-us-crude-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Oil falls after US crude stocks rise by five million barrels",
+    "description": "Via Goa Chronicle. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR29NUUtXSVN5SjFWQ1VablNhQ29Oclh2QzJRS0pseGZMNXlxX0M5eXZRNUF4TzVIZ3ZKQ3FFaU5XZkxpLW1TX2E2aWlYYUJ0aGEtLThQWU90bkdiVjlXeTRPZ0VrVkd0ZDV6aEJsRmpEbDA2MXA3eU40cEkwQWh4Z1oyZS1wV0lVQlN6OGdlWQ?oc=5",
+    "source": "Goa Chronicle",
+    "fetchedAt": "2026-12-31T05:27:52.833Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 29.5,
+    "lng": 48.5,
+    "zoom": 5,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-middle-east-conflict-trump-weighing-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Middle East conflict: Trump ‘weighing fresh military strikes on Iran’ amid escalating Hormuz attacks",
+    "description": "Via The National. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblgtQl9EaTdXVkFiOWNBWWI5YzBmWi1xYjIycHpsakxqQXBuekdfS1M3YzBhdjZJc3RQSWJxTWRtYXVhSDAyVUtWN05sVVM0X2VucUEtb1ZOaWY5UlN0TXV6M2xHWDJKTE1CcWUtdFBlbjZuNzJoWTF3WWVCLVMyVkhRVFJleDV2Wnd3alNfclhVUQ?oc=5",
+    "source": "The National",
+    "fetchedAt": "2026-12-31T05:27:52.833Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9CvS4eMsNa0",
+        "label": "Trump to meet security team as US weighs resuming strikes on Iran: Report"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9CvS4eMsNa0",
+      "title": "Trump to meet security team as US weighs resuming strikes on Iran: Report",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-trump-weighs-renewed-strikes-on-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Trump weighs renewed strikes on Iran, Israel puts military on high alert",
+    "description": "Via Iran International. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LSTVHajFQb2M0Qm9oRzcxdXAyeVQxeDllQzl1R3NmMHZSc2xXTHNFa0k3SVNUUmtYRHpPYkl0MjNmU3ozTGJTMUtLVkM4OFo5RUE?oc=5",
+    "source": "Iran International",
+    "fetchedAt": "2026-12-31T05:27:52.833Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9CvS4eMsNa0",
+        "label": "Trump to meet security team as US weighs resuming strikes on Iran: Report"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9CvS4eMsNa0",
+      "title": "Trump to meet security team as US weighs resuming strikes on Iran: Report",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-from-us-losses-to-nuclear-2026-12-31",
+    "date": "2026-12-31",
+    "title": "From US losses to nuclear threat, how Trump misled Americans on Iran war: Report",
+    "description": "Via India Today. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNc0k4eFl5UWI5ZldCckRVeFFPQWczMkJUSlQ1aDdKTGdMWko2MWVGVlJERUNLR05sc2l2emJ2cGdVNzBUVDVTdnMxaER6c0RuYTIyc0Y3bDYzQjdiTm1keGNTRHJYQk15bnhkbUxBUFY1djZqUEhDUUE5TDB2MXh1NW1tS3RSODgyOVpLSnREZlBVWTJZN01QR0QyQmlGVHNfM3FpSkM4NVgzODcyLXZ2NDA1U0FpY0RpSl9ueDZ3eFRlbjRGQWJiLUJxeEFXemtpS1hQN1pLMXhKR0NJbHZZcEdfQkNsQkZ4YVNJRC16YUJWYzNf?oc=5",
+    "source": "India Today",
+    "fetchedAt": "2026-12-31T05:27:52.833Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=cpv-o5i-jHA",
+        "label": "Donald Trump suggests Iran supplied Cuba with drones | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "cpv-o5i-jHA",
+      "title": "Donald Trump suggests Iran supplied Cuba with drones | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-trump-considers-major-iran-strikes-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Trump Considers Major Iran Strikes as Advisers Split Over Military Offensive, Israel Raises Alert",
+    "description": "Via Arab Times Kuwait News. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUtITzd5aVNNNVJ6UEszRWNBbTRiYmh2SUFSNV9mZFpOdjVPNWhVM0V2Sml3b2c3enJwY3RCcDZIY3lxNlpZdWU2RW9EbDcwOExEY3NybkF1YVBnekxadFZZNGRxcXpERkl5YUthY081OEV0WUlIOVA3XzRnek5ySWNnTGZDSWo5c3M3cDhQelV4cm9BQjdPTXNRNkw3VTR5eEJVVVdZM0g1Zjc0RUoyU1FUT2N2aGU1cnRJSkFDTG02WHRYdEpieV81Q0tsZm8?oc=5",
+    "source": "Arab Times Kuwait News",
+    "fetchedAt": "2026-12-31T05:27:52.834Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9CvS4eMsNa0",
+        "label": "Trump to meet security team as US weighs resuming strikes on Iran: Report"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9CvS4eMsNa0",
+      "title": "Trump to meet security team as US weighs resuming strikes on Iran: Report",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-iran-update-december-30-2026-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Iran Update, December 30, 2026",
+    "description": "Via Institute for the Study of War. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa1EwTXdkc2NjZmlXRXZuUkh2Nk9FOExNWmRQYXBydXRyQXpMY2FrUFdIeWJZWjFETjZCMG5DTVJyN25aTU9oQnJjSEx2UV9iaXNQUDNHV0J6am9GODRkVi1hclNFeWlta09zYXhqMnlzbnBlNDhULTcxbkRyR3ZZSXlIZTRhUQ?oc=5",
+    "source": "Institute for the Study of War",
+    "fetchedAt": "2026-12-31T05:27:52.834Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-trump-weighs-fresh-iran-strikes-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
+    "description": "Via Investing.com. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNURQUVpRYVQ5aFA0MlJQbWQwOHZYWGlyLVdHVVpHMmVkbW11QjhlYWJ3TXp6NG1UVnU3X1RNZWNwVGktZmsxRG94aVQtQzFLWUI5N3ByUHNrcGdsSkYxWmZ1NkNfeUFsZVdLMUU2UWxmNzZKbkxlRkZHYmYzdHVWNmxVRWVoRVF3OEQwUnAzQVF1bUV1dnZXNWY5ejYxTGgxVElZWDByVUFjcC02YXRFNFFlRXdlQXFRUTByejVXWjJfaWV6WVhBMC1n?oc=5",
+    "source": "Investing.com",
+    "fetchedAt": "2026-12-31T05:27:52.834Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9CvS4eMsNa0",
+        "label": "Trump to meet security team as US weighs resuming strikes on Iran: Report"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9CvS4eMsNa0",
+      "title": "Trump to meet security team as US weighs resuming strikes on Iran: Report",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-iran-live-updates-trump-expected-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Iran live updates: Trump expected to hold high-level national security meeting on Iran, officials say",
+    "description": "Via ABC News - Breaking News, Latest News and Videos. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkNjdXg4VGxtZDRoaGRIY1BVVkdpcnJQMUM0a2JRZTE5Y2N5RmtuSTFfbmFFX0tkUkt5Ymx4eUZwcTJIaUtrN0F5ZEFwWVI4VG5WVVpvMmVmeTZqWjJ1NVR5eTJ4SHhMcEVjMUlKN1ZwN2FtdjRuRmVob1Zod1I3V2JKaTBWa21uTUl2cTNla1hNaGRuTGJWNFpHY002QnpZcTBmTWhkS2c4T1FpdmNqR0lFOA?oc=5",
+    "source": "ABC News - Breaking News, Latest News and Videos",
+    "fetchedAt": "2026-12-31T05:27:52.834Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9CvS4eMsNa0",
+        "label": "Trump to meet security team as US weighs resuming strikes on Iran: Report"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9CvS4eMsNa0",
+      "title": "Trump to meet security team as US weighs resuming strikes on Iran: Report",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-israel-strikes-bus-near-tripoli-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim",
+    "description": "Via Modern Ghana. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tNFpJUUZkMF91ZWlSbTBkMk5VcnIxcURwblFwSTJiVjNyYnlEWEQ4aF9ZMUluQTlsWGx4Z09uUFVQc09qYVFaQlN6NmFMSEF4dW51Rll2Wm10MTVVYi1zelNkY3dEcnM?oc=5",
+    "source": "Modern Ghana",
+    "fetchedAt": "2026-12-31T05:27:52.835Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D9dA2FXdMZ8",
+        "label": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "D9dA2FXdMZ8",
+      "title": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-lebanese-army-says-bus-hit-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Lebanese Army Says Bus Hit by Israel Near Tripoli Held No Weapons, Detains Two Syrians",
+    "description": "Via Around Prague. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTl0TFVWYlcwSUpjQXNrMFhkNElidm5yZld3YS1wbW05MVdaSFZuWUV2THZDMF8xZXBRcUx5NjNsdlRWcjRjUDhDaGdKX3Z2STlQLUdjdkp2R3R6aVcxUzRjNW5zU3R4OVFIcGFsaERxNjhfcjhnRmc1YWh4VkE3akJ0Z2ZOY0o2N2ZLdE9tWXFFWU41X0tFSTFGZVpMcFNDc3l4RDV4R3ItbU9ialhCLVRtSDF5UQ?oc=5",
+    "source": "Around Prague",
+    "fetchedAt": "2026-12-31T05:27:52.835Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=D9dA2FXdMZ8",
+        "label": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "D9dA2FXdMZ8",
+      "title": "Israel strikes bus near Tripoli as Lebanon denies Hezbollah weapons claim",
+      "confidence": "auto"
+    },
+    "lat": 33.514,
+    "lng": 36.276,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-trump-weighs-major-strikes-on-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Trump weighs major strikes on Iran as Israeli military goes on high alert – NYT",
+    "description": "Via Iran International. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtQ09ZRE8tQmktUVJKY1FBX3JZcWRBSTNOOENrcGdGaS1iTEFPV3lvbVZta2NmRGNJQ3ZrZkVBUmFfbEtvbE1DT2Y5Z09keC1FQ2c?oc=5",
+    "source": "Iran International",
+    "fetchedAt": "2026-12-31T05:27:52.835Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9CvS4eMsNa0",
+        "label": "Trump to meet security team as US weighs resuming strikes on Iran: Report"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9CvS4eMsNa0",
+      "title": "Trump to meet security team as US weighs resuming strikes on Iran: Report",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-israeli-fathers-describe-protection-and-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Israeli Fathers Describe Protection and Strain Amid Gaza Border Threats",
+    "description": "Via Bioengineer.org. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSXcwTDhMbk8tSklTZnlQekQ5TGdJZFhnZGJLZjNDZ05Vb0t1MzE1ZGNhSUI2c05qTVlibEs2RUYyY2M1eV8xSElyd3BPWmJtVEM3YjMwSzFDWGZDZ2JFcENaZWVjOVpGT20zb1VIcDZtMTRfS2s3TXRSTHVfRXVCRjZ5SU4xVWNoVzc3TExfN3ptTkRuSmZZT2psUVk?oc=5",
+    "source": "Bioengineer.org",
+    "fetchedAt": "2026-12-31T05:27:52.835Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-2026-yearender-catastrophe-conflict-and-2026-12-31",
+    "date": "2026-12-31",
+    "title": "2026 Year-ender: Catastrophe, conflict and a changing world order",
+    "description": "Via NST Online. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPM0pmcWhjMlBFUGd3bVRGNnVOUTRRdHRLQ0VMa2lZdGtoU2Y3STk2NkxWbzM0d1pYRTRqenAydUc3YjZteDBCZDNWazVYQ1RjaV9CbGp6U05qQXdGM1I4SFN6YWpuV293RWJKQzhtRTlsRXdwNWlhVWlXWkVwQ2w1RkM5TGkzM2syVE9vckowY284RnZyYjI0T2NITmtNLU9rYzB1TkpjUzhNc0R6VlJiQmRMR04yUUF4cEtzVEg2V0ZVMDBTNTRFYVhyb9IBvgFBVV95cUxPSUk2X2laWW5LbXBTWG1SLW5HUG9xYjlSVGo2bEE5MUhSSFNCQVZGOGdqMnZ5SW43clJVWGxEU3pna3ppVWdCczdTbjJaMGlnVE83eUhHSWRwazVoRzFGV0VocVNqUURRX3RHcWFvcnBfUldNV2dwUU9UdTc5bGM3RGFoSzhlelF3ZE1Eb2NIMG5tdXZ2WTBvLVB4Ui1jYnZGZHlrMEoyRkYxejY2M3hsdm0yT1NORlEyRVlaQXR3?oc=5",
+    "source": "NST Online",
+    "fetchedAt": "2026-12-31T05:27:52.836Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 29.5,
+    "lng": 48.5,
+    "zoom": 5,
+    "casualties": null,
+    "status": "draft"
   }
 ]
