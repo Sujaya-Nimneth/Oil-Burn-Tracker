@@ -1,513 +1,5 @@
 [
   {
-    "id": "auto-oil-prices-dip-despite-gulf-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Oil prices dip despite Gulf tanker attacks",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-29T23:12:58.508Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-gaza-death-toll-passes-75000-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Gaza death toll passes 75,000, Health Ministry says",
-    "description": "Via The Washington Post. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdC1kdU5qcXFYMlluQWV1a29NTXhiaGZaTmRuZ214bDRnRENUQnhuTWdrUnFTX2dCcEhFTGplcVJiRXFpeXpVVnF0ckRyanFHaUUtc0hhV043cWZKRGh2Y3Z3MUhwSlluVGVETm1jdC14SGVaZW1TY1dqVjlQMHNMRzQteTYxc2hNNnRaM1VOd0xFck93b092c1k4N3N2OVk?oc=5",
-    "source": "The Washington Post",
-    "fetchedAt": "2026-12-29T23:12:58.509Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-was-briefed-on-israeli-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Trump Was Briefed on Israeli Intel About Iranian Drones in Cuba, Sources Say",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLU84OFFWNzVlbDVJSEhuY0syZ0s5UzFxaXB1VW4tNlZrbm50WndqWS1qczllaEVjOWJRQmllRGgzYjlKZUpHWHNHa1g2eGdabFhGbmtIVjlPeVRDekIyakFmZUZZSzV1QUZPVGh2bTFIUVhUN190OWhhR0duaTFFMm5CU3JwNmVmWThGdVJ6eVo3NFFoR2oteFhnUkhaS0J1dmhCM2FHbThuU1I5MU8yVTRvbmVhNndzdy0xNXZNWkdTaXRJSjUySmEzN2s2TGtfQUFIVlhXZnpXMGFtcmxBWFBtSW1HODQ0V2pIZG5xaTJiN09IQlJFeUtn?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-29T23:12:58.510Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Q3bP75qv7xs",
-        "label": "'Not drones that would have threatened Florida' says analyst on Cuba drones. #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "Q3bP75qv7xs",
-      "title": "'Not drones that would have threatened Florida' says analyst on Cuba drones. #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-south-korean-parliament-approves-expanded-2026-12-29",
-    "date": "2026-12-29",
-    "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-29T23:12:58.511Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-exclusive-trump-was-briefed-on-2026-12-29",
-    "date": "2026-12-29",
-    "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
-    "description": "Via Reuters. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
-    "source": "Reuters",
-    "fetchedAt": "2026-12-29T23:12:58.511Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=MySk_7lEab4",
-        "label": "Trump faces mounting questions over Cuba strikes | Reuters World News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "MySk_7lEab4",
-      "title": "Trump faces mounting questions over Cuba strikes | Reuters World News",
-      "confidence": "auto"
-    },
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-scoop-vance-meets-israeli-security-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
-    "description": "Via Axios. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JSE1KNmJNVVYxUlJkZkVoTlFjeXA4ZXhsSzdSTkE1TXRmeHFYTEJqTUVkYVN4bUY1OHRfU25SYXRHcjJDM2FYU2UwQ2FCM3JZaDl0WEJKcmswZldqQlhPWUZJQmk3eERYUHp5cDZqNA?oc=5",
-    "source": "Axios",
-    "fetchedAt": "2026-12-29T23:12:58.512Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-seriously-considering-renewing-iran-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Trump ‘seriously considering renewing Iran war’ — report",
-    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVmw2dWpkWU1RY2xrVy12d2gxT3VQUUpXQXNvejVuNDFTY0J4a25DdGFlVkgxVjhjMUZiN3gyYUthOGNNbUtDQ2kxNWdMcFFpc196UlF3MFFzblo2VEVxZVRKTlAxbDhzXzQ5QU9yZUVZR2VRUnFKck9ldEotbUN1SEFyYVFnMXkyaEVrb3ZQZGp3Zmd5U3RNV0dOQlBuTGM?oc=5",
-    "source": "The Times of Israel",
-    "fetchedAt": "2026-12-29T23:12:58.512Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-vice-president-to-meet-2026-12-29",
-    "date": "2026-12-29",
-    "title": "US vice president to meet Israeli security adviser for talks on renewed war against Iran: Report",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "diplomatic",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNExFd3NwV05EdnFuMjl2RHAxRTNYZjZKNmNoWWRQd1VEV1Nwb2thbjlzWU5UbGxqZ0hFcnFvMXBqQXhNLUp3cTlteDMtWGR5RWM3QlNUSHNoT2YzNkVNdjRyTHpXVGw2eUJycktqRVVFNGV3NUtFSjZnRDllRExaSFFBYzdXMThIcFEtU3dVd1hSTWdOY1pBYjZ5NUR6azhnN19KOHR4ZklVMUxoVDMwcmJzN2V4aF9FMWhyTXQtVHdZZTRDTllhUlE5OHZHV3M?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-29T23:12:58.513Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Tq0rdFwoiyI",
-        "label": "Cuba president denies talks with US at rally. #Cuba #Havana #US #BBCNews"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "Tq0rdFwoiyI",
-      "title": "Cuba president denies talks with US at rally. #Cuba #Havana #US #BBCNews",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-noncompliant-tanker-catches-fire-after-2026-12-29",
-    "date": "2026-12-29",
-    "title": "‘Non-compliant’ tanker catches fire after hitting naval mine in Strait of Hormuz: Iran",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNczY2T0NSaGVrVG1VWXFIaklRUzdoREZHcXhnSmsxRmN5UlAyQnlMSGdUU0NremlkRm45S0ktMFJoSnE3VzF0WWllSHR3WVE2dV9ob09DX0dyeXB6SnlWeTF1OVMxNzE4SVQyUUdoUHNZZGQtcWhqeU9mdzIwVWY3Q2lUckpzck5ubHVRd2x3RHR0SzJVVHliSFJjdHppZVJlR2RaLW1lVzVINFNGOW04QmRtcDhRYjBVWTZwN1gwOTFZM2ktN096bg?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-29T23:12:58.514Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-analysis-what-trumps-cuba-strike-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Analysis • What Trump's Cuba strike means for Israel – and the war with Iran",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOR0NoYVBpemZTZXlBQlBrR1A0ZDhkWkhibWtHSE8yZVJQRnBMWjE1NVpkaHJGck9jam1acHU2Ul8xNXQwWDJ6RXJ4QjdzREY2V3FvOVRkRlV5VUNCbTJpUU5mSlhwTGdPaTM1OGN1Qkp1V2ZfT19yYzdIZVFmZkFkYnBvOEl5eXI0bm9GR0RvcjdvcEt2UmR4aHRlVzZwYm4wYktmaENnSXQ1anBqd2xRNFFLdUdydUJuRmhzVmhvbzhfQmRJSmNVMldYaWV5M2Z0UHdMZXdRV0RiZjFybEhqMVg3cDE1SHVlTkxoRC15TE9xVEk?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-29T23:12:58.514Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Jo3VxZcPNXE",
-        "label": "Our reporters in Cuba tell us what it's really like there | BBC News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "Jo3VxZcPNXE",
-      "title": "Our reporters in Cuba tell us what it's really like there | BBC News",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-number-of-palestinians-killed-in-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-    "description": "Via The Guardian. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQanhub0dpRlprQzhFakU1ekVCRmZZMl82UU5OS0toMGp5TzJaOHNhamZGTFRXN3RNaGhkcnNUeFYzQ0N0NGNVb2lDcHBxUTN5cXdFMlNBZkduLUNvSWhzVDN4aWQzak90QVV0NHNpQkUyZE9uSDdNVDR0c1VyY1I1YjlmYjhkaUJsWE5vNGhYSFNBRmVFTWhTSEZuVWFBSU5PRjBVbVA4QWRqbjYxNnR1UQ?oc=5",
-    "source": "The Guardian",
-    "fetchedAt": "2026-12-29T23:12:58.515Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-why-is-trump-doubling-down-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOGN1RTl2UmhIc3R2M2FCUTZVQlpZUjRsX2p2OFlSdGk3RGswLUhUVk1tcFRtZGt5OEVJSVZKa21FSTlmRERNeHlta244OVJFaUJTTEgtV2xzZTZpemwxWElEVUZfYlJhb1RtODlKQkJJN0M2SElYMTNqSlZuRF92TnBNTm1PaS1RbzFRU3NNME1ySF9Nd2kxYnhiZ9IBoAFBVV95cUxNdEZTSXRjQlJrdnpCY3pDVXhtMkw2VHppV3pRVmh3OUhXd1FZTEY5NnMwUXFQZTB1TVNuWGg0RnN3aHVXUUdLbEhWSnVYZ0VxdXJVUWlkUG5HaW5aWWRTUm1ReFRvREpteEktMzNjTG1tMU43MHY5aWxKZENLVWVoNjVyTlVGWTM0NElMMmQxMTh2aHV3cXR3WW53VDZQOEtf?oc=5",
-    "source": "Al Jazeera",
-    "fetchedAt": "2026-12-29T23:12:58.515Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=NyfK8jdmnOY",
-        "label": "Why has Trump attacked Cuba now? | Inside Story"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "NyfK8jdmnOY",
-      "title": "Why has Trump attacked Cuba now? | Inside Story",
-      "confidence": "auto"
-    },
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-israels-national-security-adviser-nitzan-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Israel's National Security Adviser Nitzan Alon to Meet U.S. Vice President Vance",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOYThrdy1FUm1QRnE3MTN6dmsxeTV5U0FHZU9Fc20yc0E1eXVCWTlmQlhIanA0VjRlSHpSeE14VGRoNDRGM21ROGtaLUdwOUdZSlZHQmNIelBndFBWSExzbXJCS2htWXRQbUNFdWUteFJmM04wMGVhaVo0cEREVHRmNjc3MGd0UFpFSjFXZV81eEZzSnRmbTY0eTc4NGNzcnlVYWtTR3NkamNWdXVIU2oyZ0dPTFhYQzA2ZlBoV0hBNGxJUGh6LUhtZVBhWWtkZE5UVHF1WC1UZnRsYXA0SU5mMlpnTnRjR1ZTMnltS3g3NC1qeTltWFlpS1VHN2lHZlBHbTduMEhaa3NMbURBdmN5c2VNeEhlZkZ0ellVUG5QNUhmazVN?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-29T23:12:58.516Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-with-us-backing-eisenkot-draws-2026-12-29",
-    "date": "2026-12-29",
-    "title": "With US backing, Eisenkot draws red lines for Hezbollah in Lebanon",
-    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUklnQnJqRTZQTGozbXVHRkIya3ZaNU90aGFHS2dtWGFKVDExQlFJVTMzM3J1cXp3NklSMFNWX2hmbVQ0R1lEd2NfdmZhbmZWQ2xsZk9ibkxpUW9sQzJVckpqWjMtelVkalJDNGZ1OE1XNFRwTUNaWHNqNEVzOEJNTDEtVVhDVFRhQjB0XzBESVo2ODV6ZDBYT1lUNXRzVlE?oc=5",
-    "source": "Al-Monitor",
-    "fetchedAt": "2026-12-29T23:12:58.516Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-trump-says-iran-war-would-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Trump says Iran war would end 'immediately' with bipartisan unity in US",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTG9fVm1XZjB4VGsxN1FTUXgyYmFFbTJtU0RfeGU3ckZtcmJua0dmV2E4RVgtOGp3V205NXY1QzJ1WEt6bTl0VVJEWF9KM3k0bkFzNkkyWnZMUWs5ZXM3S0MwaUZVSGtobURRcVYyNlNBLWxEZG5uSGwwUUVhR0FpcUlLb0hoTkx0bUVVVFliZUJ4eHYzOHpkV2NwWDRzNlpPbFNyTndnYUI2NkJ4?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-29T23:12:58.516Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-seafarers-suffer-deadliest-month-since-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Seafarers Suffer Deadliest Month Since March as Iran Steps Up Strikes",
-    "description": "Via WSJ. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTdOQk1QQkV0YUZQbFRBYVVwcHhJNDVMNlFackNmR3hPbGhJc25DdTNSVlByZHJUalVMdGgzMElaVmJKd2NVaElRckp3WGhZV0NESWxhUmkyMTRXSURUTzZ6MVY2QTZlMzJmTEdGSndyQi00ZnItTUVmYUk2bUlaSVYyMFBOcmQtekMtNFNoNXZjR1pNVHlYcExkR3JxY2R4VlZad2ZwdGwzSzRiYTZ6cUhfQ0lJcTQ?oc=5",
-    "source": "WSJ",
-    "fetchedAt": "2026-12-29T23:12:58.517Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-iran-says-us-attack-on-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Iran says US attack on Cuba aims to conceal its ‘strategic failures’ against Tehran",
-    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
-    "category": "military_strike",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXNONkM3VHpJV2tVandBVEVHOWdtZW9HOFI4aTg2czIzYUxwajdKV0k0TjJUdDhJaGc4elg0clFtNFM0MXM3OWZ4YlJ0eHBGMHN0WkEyN3NKWXY5aXJpVnFpTUxWcWdVUXNTOXNZc2c5b0NFZmtGUkJDYUpNQ1lob2RRZjR6dnVLZ3pZLUFnUXlIZmUxSWxVZG5JQm9DRkdUd1JkU0ZRaUNZd3NJaXdwV3V0Tjc5LUU5MzNhTms2aw?oc=5",
-    "source": "Anadolu Ajansı",
-    "fetchedAt": "2026-12-29T23:12:58.517Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=Jo3VxZcPNXE",
-        "label": "Our reporters in Cuba tell us what it's really like there | BBC News"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "Jo3VxZcPNXE",
-      "title": "Our reporters in Cuba tell us what it's really like there | BBC News",
-      "confidence": "auto"
-    },
-    "lat": 35.689,
-    "lng": 51.389,
-    "zoom": 6,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-two-tankers-hit-by-projectiles-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Two tankers hit by projectiles near Oman in Strait of Hormuz, UKMTO reports",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oaXc4M08tSTdBZ2h2cDRFYVcxd1hjVXZDZWtxSGQxLTVuS0tISm80bkI4ZFhEY2xtemlEcEcwcHd1Q2JoQ2FleXlxUGE1YVVJQTlUQ3B6TUpiYm9oM2ZQNDhhVHVlWFhaTWc?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-29T23:12:58.518Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-the-secret-of-hezbollahs-revival-2026-12-29",
-    "date": "2026-12-29",
-    "title": "The Secret of Hezbollah’s Revival: Looting Syria",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGMxX2xNWWtJWDB4TDljX2ctb2NZYlFHb19lRUpxbk5hV3ZMOWVtSVBkY1dWWm1YQi1zUHQxZU5uOVRVTHFQS0o0T2Y0R29yUWxMblNfQkUtUzg2WTZKNkhVTlFXZHJKQndGN3BEc3htQlFMQXd1OXFoSkwwQmdkY0NxM0U0TEVBY2hj?oc=5",
-    "source": "The New York Times",
-    "fetchedAt": "2026-12-29T23:12:58.519Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 33.366,
-    "lng": 35.433,
-    "zoom": 8,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-oil-prices-dip-despite-gulf-2026-12-29",
-    "date": "2026-12-29",
-    "title": "Oil prices dip despite Gulf tanker attacks",
-    "description": "Via CNBC. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53cUZMM1NLejBnVWpRQjUyMGVWZFhQTjlQTDlqSktvV0xlb2VLNEdqZ3Y0Q0Zmd3hyaFIydWV3MjM1UTFOMGI4NzVUcGNjOVBWaHNOOHBTR080ZmdnUEJnWHotUm1Cam1xaERwSTB5QkNtekVfZ0xpQ9IBfkFVX3lxTE5kNEdHVmlXdFB1dGNnTXhiNmFYd1FZeVBBbGE0bkpDQmRrT0FISkpQRUh4TlVQb2lfUmNibnVEZEhhRGJJMjFCc1o4ZWdpdmRfU2J4REJ4dml3ZHVYLVNvczRyV0xWZWExMEYwcDdNX1F3UmNiRWNMTm9aOXpIUQ?oc=5",
-    "source": "CNBC",
-    "fetchedAt": "2026-12-29T23:12:58.519Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 29.5,
-    "lng": 48.5,
-    "zoom": 5,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-three-explosions-heard-in-hezbollah-2026-12-27",
-    "date": "2026-12-27",
-    "title": "Three explosions heard in Hezbollah stronghold in south Beirut",
-    "description": "Via France 24. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1I1R3ZiQTJzTnZBdzVDLTE2ZU8wQUF5ZV9MUW9nVEd4bFdZUi1PczVhRTZMTjFKRGZudVoxWUNPaXNvaC04R3VwU2ptN1JaSEF6UWJhLXRUcWItRDh5XzcxeTZlS2d1R2NsaFY5QnYzME5KZjhIZXhSaFo2VkxoZlZkajlNUzBUdkN2MU9TNFk5RE5jWWNjeFdoMFp4MHBJbGJ0TzZBei1ST2ZnWVVTZjVGXzg1bUhqeHRLQnlaNEgwX0s0?oc=5",
-    "source": "France 24",
-    "fetchedAt": "2026-12-29T23:12:58.520Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=N5DSrNNFHkM",
-        "label": "Hezbollah supporters block Beirut roads over push to disarm group"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "N5DSrNNFHkM",
-      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-      "confidence": "auto"
-    },
-    "lat": 33.894,
-    "lng": 35.502,
-    "zoom": 11,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-a-rare-happy-ending-the-2026-12-26",
-    "date": "2026-12-26",
-    "title": "A Rare Happy Ending: the Gaza War Tore Them Apart. Four Years Later, Mother and Daughters Reunite",
-    "description": "Via Haaretz. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNdVppRTduODBRNWNLYVBmbVhselhwa014bXV1M0tKb3FWV09mclFrRWQ1VzhXWWZXMXJhU0xhVElIU0Q1UXVXUEROYXNkVlRlaGRMT1c0M0NGakpsdHdEcVFnZmJJSHlOOUNTNVd5WENFb2dpMDUtMDNRY0kyWGRHbzBBbnJtZHY1MXFpaWV2aE9jT2loeVlNQy1BVmU1UzR0VnRmMloya1NVcUNvNTU0YXEwMkdaejRCN0syQ3VOR3BVcGVOZkVUWlU1RDV1YXgteFRDV2EtdUNxYTJzdjZOZXJBQjdnNmVpdkZuel9PR0l6cHZNSDV4VG5TSC1jYXhhMlJ5RGZjOFVnT19OaEtxUFdaVEEzakpjY1ZIeW1EYmVlSW1IUUQzZWtrMA?oc=5",
-    "source": "Haaretz",
-    "fetchedAt": "2026-12-29T23:12:58.520Z",
-    "mediaUrls": [
-      {
-        "type": "youtube",
-        "url": "https://www.youtube.com/watch?v=DAC4VRQGTj4",
-        "label": "Could ending the Ukraine war stop cyber attacks in the UK? | Sir Tony Brenton"
-      }
-    ],
-    "videoMatch": {
-      "videoId": "DAC4VRQGTj4",
-      "title": "Could ending the Ukraine war stop cyber attacks in the UK? | Sir Tony Brenton",
-      "confidence": "auto"
-    },
-    "lat": 31.501,
-    "lng": 34.467,
-    "zoom": 10,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-us-marines-arrive-in-middle-2026-12-14",
-    "date": "2026-12-14",
-    "title": "U.S. Marines Arrive in Middle East After Houthi Missile Attack on Israel",
-    "description": "Via The New York Times. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SUXlyejRmMjFJZWV1M1NlOUVqLWpaY0pOUkZtd3N6M2NDbm5xZGVMYUpuYXZJbFA2bzJ4d05kVUllZmtFcjEtNlU1WW5BSk0wbkViY0hOb2xoekFQSHFYUFdxZklzam9fdENkXzZRYmRjUUZTNFFJMUhZZw?oc=5",
-    "source": "The New York Times",
-    "fetchedAt": "2026-12-29T23:12:58.521Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 15.369,
-    "lng": 44.191,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-sir-jonathan-stephens-to-review-2026-12-02",
-    "date": "2026-12-02",
-    "title": "Sir Jonathan Stephens to review BBC coverage of Israeli-Palestinian conflict",
-    "description": "Via BBC. Auto-detected by headline monitor.",
-    "category": "escalation",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GbFFXZG8xWFFXTF8wNVoxTzBFOXNsZlAwSzk2OGlkLVJqQ3NWSFNCSEZmbURGSDB3MGF2WGRpX3ppMlRUaUFGMEdoSGx4UlRCdnplYmREWFNLb3c?oc=5",
-    "source": "BBC",
-    "fetchedAt": "2026-12-29T23:12:58.521Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 31.768,
-    "lng": 34.851,
-    "zoom": 7,
-    "casualties": null,
-    "status": "published"
-  },
-  {
-    "id": "auto-centcom-destroys-irgc-drone-boat-2026-11-30",
-    "date": "2026-11-30",
-    "title": "CENTCOM destroys IRGC drone boat attempting to mine Strait of Hormuz",
-    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
-    "category": "chokepoint",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BbnhRSXNKbVlfUzVvUTh5RmQzSzlyUEpoRC1keS1OME52cmtZSTJ0OGktSnZmZ1c0UWxBd01IWnAxRzZ5N182X242NHVXSTEwMlIzSFJ0dTd1UHBTRHZmblRTSWJlMTc3OUE?oc=5",
-    "source": "The Jerusalem Post",
-    "fetchedAt": "2026-12-29T23:12:58.522Z",
-    "mediaUrls": [],
-    "videoMatch": null,
-    "lat": 26.566,
-    "lng": 56.25,
-    "zoom": 8,
-    "facilityId": "strait-of-hormuz",
-    "casualties": null,
-    "status": "published"
-  },
-  {
     "id": "auto-video-killed-at-home-the-2026-12-30",
     "date": "2026-12-30",
     "title": "Video: Killed at Home: The Toll of Israeli Strikes on Iran’s Civilians",
@@ -4004,5 +3496,572 @@
     "zoom": 6,
     "casualties": null,
     "status": "published"
+  },
+  {
+    "id": "auto-israelis-fear-internal-violence-more-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Israelis fear internal violence more than war with Iran: Poll",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYWdUSkFQM2ZqdjJjbGtCVTNKWjNzcUVHYVRZRGdHRnBWS0lsNDEwWmtxUnRYWl82R3p6MXV1RmdHSThHWklmaDB2eHdGcG5tWUpzam9SLU9ZRms3THQxeU96LUs4QThiaDVNZGhFZFlhVVhIZFRhZ1EteW1BYzRoNk9nTVcxNTkwbXBFc2V1TUtqSHRrR3BYQXZNM0RYZWdhYkdKeW1ZSTI?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2027-01-01T14:40:23.413Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=Dw4gpBorcTo",
+        "label": "More than 40 dead and dozens missing in Kashmir avalanche that buried village. #BBCNews"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "Dw4gpBorcTo",
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village. #BBCNews",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-hundreds-of-thousands-march-in-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU044RVg4eEtLMTQyTDlyVTNyN0ZBcTBrTzVYZzhkZXlYc2ctUXpZblk3TW05UzNkb24yaEM2cnhXaHBuaVBCV2tXLVRHZ1VXbmRnWkNRME5JUXhiQWpOU2ZqdFFheE1XNzU2SE5wclZPbjRacTdVOWVKT1llWmExandFenhzcXBxRlY0M2JPNmpEQWFadVp6czgxYUxNZTdOdjhGemRQNzZKOUtROHdrcnBZWUg0d9IBuwFBVV95cUxQU2FKZWg0dG50NFd5S2RIZmxvS2Q4SElIRGFSSEdHbDBRUFpZYWtWU0x1SkZOczRzeFFybHJYZFR1d2hQZ08xX1pWb19NSGpmM3ZCTDJIQ2lJZFRWZlJGOWN1T0JoYkp3ZllIMXA5ZVNlOXNUM1ZUZkM3WVMweW5RLTEyWnJKM0lOeFpoRUdYcldreGdvTWhFc3pGUFpfZzFXeHFLQnlWTHNjd2JkblFXNFVyRXdYZUFZdXc0?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2027-01-01T14:40:23.415Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=HXlWbHLeUx4",
+        "label": "Hundreds of thousands march in Istanbul in solidarity with Gaza | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "HXlWbHLeUx4",
+      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-to-host-meeting-with-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Iran to host meeting with five regional countries: Why it matters",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW42U1U3S2p3UnJHWFlEUll5REpwcE1BRXhjRDM3NlZqMzA4MWhNVE4wclVyV01KazdSQjBGNW5BTlZtbE0wcUpuQW15RjZxcGVpTzRZOXJYaU5OUk1vMU1jV2lGdDNMTzB6WVNOa1pLSEptSVU1NEp1WlAtb0hHcXV4cFRxTEJvZnF3VlNraEhpU3ZVeWtjZVl3a2lWcW5hRVppTkw2b9IBrAFBVV95cUxPZTQ5VVFybFpndUM5YzVaYzFIdW82SXh4STBuLUlrZThmVzRVWV9qcUpmaS1qbDRYRFJvV1dELThObHNraS1hS3QyaVlFOWtVSlBPSjVwSkxxdjRQTl9nUW9YS01TUTVmOWtndzVTbnZVNXBzRnl4OFd5YkxqZ25yMHY1ZTlvY2hZUFZjTVl1RFRxeDlvbmVFWEgwMTdPanREOV9XYTYzdW83QnhH?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2027-01-01T14:40:23.415Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ulHba91KkTU",
+        "label": "Qatar Leads Regional Efforts to Prevent Conflict with Iran"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ulHba91KkTU",
+      "title": "Qatar Leads Regional Efforts to Prevent Conflict with Iran",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-lebanon-says-24-soldiers-wounded-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Lebanon says 24 soldiers wounded in Hezbollah’s New Year’s Eve protests",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnR6MWxMQ0I3OXlpclhWaTZQRFVZRHZNVGpMLUE1MWpqb1o3UVJfNkJDZTFURWJZYTc3czdNUEhXRzRBMXhzUXZWVlRRMXRGNEkyclBpWlBySlEtdXd0ZW9XZjBuc3lGdmRfaVJNc3VuVXFTRHRpTWNDVG5EdE1sb0dZdDdhQXBBZFo2ZDcwcVdTNkJ6RGNaazNadjdRbHpweUhTb290TkN6a3p6bFo1b3Jud05TUQ?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2027-01-01T14:40:23.416Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=BQQMzZz9p-w",
+        "label": "LIVE: Thousands celebrate New Year's Eve in Times Square"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "BQQMzZz9p-w",
+      "title": "LIVE: Thousands celebrate New Year's Eve in Times Square",
+      "confidence": "auto"
+    },
+    "lat": 33.366,
+    "lng": 35.433,
+    "zoom": 8,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-war-live-tehran-to-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Iran war live: Tehran to host regional talks; 4 tankers hit around Hormuz",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVJpMHUzMFkwT0xWYVN0SGx4bkFiaDY2MDdfMFFUdGRkWGpUMF85MDdJRWhZMmhmT0FNR3ZYcV9PejlIR2xaX3ZNd0ZreFJKRHQyYjl6X24taFZvZWFTUXdST3V4MlM0Q3ItWGpfN2VXUE5KZnd0OEg3TU9VUHFpSXo1TlU1ZUtyQXNfMlR1TG9Td3diWkpzNE5EX19kWUN2UElHcmUtRDNIRXNrdDEtbWY0dU95QjYxZXpUUNIBwgFBVV95cUxQc2duS09aRFY0dDR0VnRiVjhOMDRPX09zVWV5SmVnUnJrbjhTNHJzcnp5TkxrQzJoQkQxVS1HYWJlOGg3YmFyOFJ0NHBCdGZuZzcxdENtRmJfejZReXFMNVh1Ty1ycGd3YzRfd3V4WGtPb3NRRG56NHZGaDdHTmFkOFJocjB6b3Job2tzV0RNRklFMHZKMU1nX0Jlc2VZb09XRFlXeHFsQWc3RU4zeW1oLWtOT2lpNUxtWWg5RXFITW5rZw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2027-01-01T14:40:23.417Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ulHba91KkTU",
+        "label": "Qatar Leads Regional Efforts to Prevent Conflict with Iran"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ulHba91KkTU",
+      "title": "Qatar Leads Regional Efforts to Prevent Conflict with Iran",
+      "confidence": "auto"
+    },
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "facilityId": "strait-of-hormuz",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israeli-attacks-in-gaza-kill-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Israeli attacks in Gaza kill 15, including two children",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2027-01-01T14:40:23.417Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=T7K2HvtZH00",
+        "label": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "T7K2HvtZH00",
+      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 31.501,
+    "lng": 34.467,
+    "zoom": 10,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-beyond-the-iran-war-can-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Beyond the Iran war: Can Israel help reshape the Middle East in 2027?",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tcjZzcFNUcTF5ZEx3aTUxcVhaREhLSDE2NUFNZ0NUSWVRTGtLc19qUU9yZDByWV9ORWtlYWZMOTBmcFJJai1ia2MzblZuV0RHd1JaWkEwTWRGYVlm?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2027-01-01T14:40:23.418Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=SC2cVMaUsdg",
+        "label": "How Russians really feel about the war as we enter 2027 | BBC News"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "SC2cVMaUsdg",
+      "title": "How Russians really feel about the war as we enter 2027 | BBC News",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-israel-in-2026-four-lessons-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Israel in 2026: Four lessons that could shape the country's future in 2027",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9meExROGd5d2tqMERkekJTTGhMaENzX2dieWY1VVJvOHZ1dFpKd3JmOElydmRacFBqUHdsNGFXQWZTSUtOaUplQnJyNWR2Z042dWpKaUtXVFVoYlhp?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2027-01-01T14:40:23.418Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 31.768,
+    "lng": 34.851,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-exmossad-chief-iran-regime-change-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Ex-Mossad chief: Iran regime change plan would have worked if not for Trump ‘brake’",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTEVPRHNtRml5N0tXMVVwQ19GOUMtb09yYlJEUFlKeHZrN1pZNnJpT0JjNDNMN0l1VTAxbXJBT3pZUXQtR2JWMWltUTZwb3BVN3QzLWtBbnliVjd0RUtES2xvamlCMEYtNWxrdVVBeEljZWdpQ1hDRC11NjY4NHByQWV5clZab3hJck5MVHg2U1ZCeTcxZ1J4TTNremJGR0M0Nm1rTzBrZ2hUVHZJVVVZTdIBtgFBVV95cUxPRWFibUxqdmVjWjQ5eUVuN3VRbXJLaVBGNEdidVBzRWFHZEpEQVdsOHBJQmtPMmtMTkItSlhTazcxYUxPejhkZWwyREpvT05HaUJPRzdadFJpYUtJUUR2OGRISGx3NGdnZzZaODd3UWNnZ21oc1ZfUVUtZUJNc295OHJFaFZqRGJJNEt0U2lrNUVIVnZlWjRoV1JJN0RIMlF4c0pGUGl2czFZNGdrdTdfTXU1dTZ2UQ?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2027-01-01T14:40:23.419Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-from-dubai-to-mecca-iran-2027-01-01",
+    "date": "2027-01-01",
+    "title": "From Dubai to Mecca, Iran war exposes Gulf tourism divide",
+    "description": "Via Al-Monitor. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0xwTTUzZzhoLVNvcVdvNlExMlpCMW5kdVcxNm42YUdMb1dVekJJbEpYQXQ1N0FhRW5zakROTGNOUGxUbUZRNi1JbGF1OVNXVzJ4NFFfcDRyTWhhUVRWTjJuVmZlT29NeGVPN0d5WDhHdGNDUXFFdkZMYlN3SFdmRWhqVXBPMi1pbFI2U0lhRW04LWI4SDg5Sg?oc=5",
+    "source": "Al-Monitor",
+    "fetchedAt": "2027-01-01T14:40:23.419Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=0jwYDaOIu3g",
+        "label": "From Hong Kong to Dubai, colorful displays welcome the New Year"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "0jwYDaOIu3g",
+      "title": "From Hong Kong to Dubai, colorful displays welcome the New Year",
+      "confidence": "auto"
+    },
+    "lat": 24.454,
+    "lng": 54.377,
+    "zoom": 7,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-to-host-foreign-ministers-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Iran to host foreign ministers of five nations for regional security talks",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQjdUSTBMQnNsRldWXzlDcWF1aVMzU3dRWjlUdjVHdTRVYzJmSENtNEROdHFfdHB0VzlreWRHTTBMYm1nQ3FWY2RFa1pVaHhOOGhJR09Xd2tIWVpZTTNkTkROTENEdTBydkNBQzlYb3NBQVF6eU1RTmxiWkJ4WU9YZ0N5QTE1Y1VnVkNmTnp1dWJvQWMzZmxtelZjNWtBbkp6cmJXdW5STHJUMHlfYU9GVWJORjjSAboBQVVfeXFMTzZYUTl0MlhWM3NDeEF5WUxabm5tZVpiZ1N4YlgwbUNWZWRodmVUbGtxdDJJaUQ1ZDhjUWYzRmNPZWdjTVpkYklWc1h0MXZRRldkYjNzSFZTVFZLUzV6RjlnRGRSaWUzOVF1Z3RlTVltazJzTlQzSFFFMVh2NDl2TDhOcEh3V0FKb3pNRlZBYjlLMFBNVTVLc0xXal9ZMTd3YVZsNVU3bFJKTlVMVzNXTG9BYm9OYldDcnBn?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2027-01-01T14:40:23.420Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ulHba91KkTU",
+        "label": "Qatar Leads Regional Efforts to Prevent Conflict with Iran"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ulHba91KkTU",
+      "title": "Qatar Leads Regional Efforts to Prevent Conflict with Iran",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-donald-trump-says-nothing-imminent-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Donald Trump says ‘nothing imminent’ on Iran",
+    "description": "Via Financial Times. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PY2NfQjlFX0xzZUMtUS1tal96U05MUDRjN2pub2xFMTF3SXJZcnRpZ2JZZ0w5QWc5el9jeDRNVWcwQXpGUm0zdUhnemNSOW9TdmtmbUF6cGJtYXJ6aWloeUttdF9kMFVubHVVeG9lem0?oc=5",
+    "source": "Financial Times",
+    "fetchedAt": "2027-01-01T14:40:23.420Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-nothing-imminent-planned-against-iran-2027-01-01",
+    "date": "2027-01-01",
+    "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SN1QtM2NiVTBUb196SlpEVGp5Wkl1TFItWmVpYUhVZi1fZGItdGc5WVc2RHJUWHZvSDNzVFV1Rm5YaG9jOXFwaFo4WGxTdkptMnBKU2xPUFNQb0E?oc=5",
+    "source": "BBC",
+    "fetchedAt": "2027-01-01T14:40:23.421Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-iran-to-host-6nation-meeting-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Iran to host 6-nation meeting of foreign ministers on regional security",
+    "description": "Via Anadolu Ajansı. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTldpT3N1bkJ3UHlrMS1adHBOSWVYWUphOXA4dkxyTHA4Y3BybjVsbWFaSEJ1QlRIdzl1Zi1BZkxqQ0h4Rmd3M052VXc4VFlvN3BpMml4dWhhZFgzUDJFSmRXQmhzenlUMXNnaTRCYVFaRmhOX3h6OF9fWV8xX19lUVpsMGg3S2ZyWFk5WlR3MmE0SlZ0N1N6aHpwcU1yTUJELWlldHI3SU5lQWlVOXRYZUZUT3FOcFk?oc=5",
+    "source": "Anadolu Ajansı",
+    "fetchedAt": "2027-01-01T14:40:23.421Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ulHba91KkTU",
+        "label": "Qatar Leads Regional Efforts to Prevent Conflict with Iran"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ulHba91KkTU",
+      "title": "Qatar Leads Regional Efforts to Prevent Conflict with Iran",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-analysis-trump-weighs-new-strikes-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Analysis • Trump weighs new strikes on Iran, leaving Eisenkot with few options",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNcXMxQUlNWURRZzZTcXluZWNJUmdXUGpvaEFOOFVsMm1BRXVnWTBtNzlCZUs1QmJQd0NCNEdVeGtUcVF2TlZpUnNRNDA4LVJuTXpUb0dRWElKY1d3bFVoS1RLTDROR1h4UXZkdGFEQVc1Tm9rNXJrZUNoRlhwZnlqUkZta3YyRE1ERjM0alpkRU5JcldEQndvOTNfVjVYLUgzZmFxdTg1a1ZRQl9NS3l3LXFwRlNVUjE3NzJtZHl4a2ZCaG80dHI5eGVhc3FmcmExY3FJOEZxdnN6Q0hzQjgtS3d5WXFGNmt0Nk9IVnZXa3pxX0VFaWpOYjUzcTZ1VkktNURnb1JjRnZvX2RwRFotWmVJSkJMdVU?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2027-01-01T14:40:23.423Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-trump-signals-no-imminent-iran-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3htcVFMQ2o4R2lDRlFhUHVjOExYd1Uzell0VEpXTFpvZV9zWTRXVTVzVDA0NXFxR2E1dVpDemFhQWNyZE5XRHdGZ2QxdjF3SFhta0NwUTg2TzZDY1kzQlFWZlN6QVF6cTVPQVc5eDdla2E0bU1SMUladXVTSVBfclM1Z3ZwOG9LYU1WTUY4UHIyM0lHLUZLSUctOVB6UFZiTzI2U1JWeGhyTzRxZ2dzOHRhSdIBuAFBVV95cUxPVWJjZXhBTF9ORXhMQlVJVHk3aHhfVGN0WE13T1ZQWVd0RE5hMDlmM2ljU20zd1Z5VlZqTmg0S1h0T3VwY0ZDYjRGZXBGT1BvLWpwT3NXNVdrblZJOF9zcEVkaWp3S24yY0JJUVZEQ1llQWdLeTFlUUtSdHZ5ZUtkT3VLWDNGSGFMOTgzS1pleWVYMi1GU0E5bTRFTG1xWDViR2h0RC1QeFlzTlczeVlRTlA3dzdUOXBh?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2027-01-01T14:40:23.423Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-gadi-eisenkot-convenes-cabinet-security-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Gadi Eisenkot convenes cabinet security cabinet as Donald Trump considers striking Iran",
+    "description": "Via The Jerusalem Post. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rOEZ2MWV3UlZrcFo1Vjh5M1pQLUF0R2JsX2VRVHI0d3NsMzB5Rl95VmZsakN2ZjllR2ZmWWwxNWd0OHZjZlJOcW5UYmI1VUIydXdDZzZpdUgzTjlldDNyVVJCR3hJblRtSXUzYndB?oc=5",
+    "source": "The Jerusalem Post",
+    "fetchedAt": "2027-01-01T14:40:23.423Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=9dTAQs8cQcs",
+        "label": "What are Donald Trump's military options in Cuba? | The Security Brief"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "9dTAQs8cQcs",
+      "title": "What are Donald Trump's military options in Cuba? | The Security Brief",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-trump-says-nothing-imminent-on-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Trump Says 'Nothing Imminent' on Iran Strikes, but Tehran Is 'Misbehaving'",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVG43bG1BSU1vM3JQTThydU9ZRnlNRU9Wa3piY3NERXZEaF8tQVdyWUJFZGxRUWhnamZkNDRGSFBuZXZNY3lobEdrSE9seU95Vm1MQ0YtZ1hONklKdENTbUJuUHl3RmdXVmhQY0d5RmRWa1RjSUlYNFljNkt5SVBaRlBoZFBNS2dYeWNuRWpFdFFFblFXY1VEMy1GSURVNk9GZzQ4STlCMlFwUnRRY01BT3NGTENnTXJlbHo3aTRiMXVlZjdJMzdzY2U1TkNBX0QxX3ZBa2E3VWlaVjQycVJqOG4zcjR4emNjR0tJUXhLUQ?oc=5",
+    "source": "Haaretz",
+    "fetchedAt": "2027-01-01T14:40:23.424Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-deadly-attacks-deadlocked-talks-a-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+    "description": "Via CNN. Auto-detected by headline monitor.",
+    "category": "diplomatic",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S2h5dXJuREgtZGdyNWV5emQySUxZaEhNTUhfNmE4RkItUFlNcGd1U0hqNTRBT1VHTnlUTlNiSV9vd3A5Q3g1Y25lV1Z5bTNUR1BRNGtFcVo2dFJjWnBYRjNpS2FkZ2lnMkJmRVFVek5UeWYxMkFmcUwzbw?oc=5",
+    "source": "CNN",
+    "fetchedAt": "2027-01-01T14:40:23.424Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-trump-says-no-decisions-yet-2026-12-31",
+    "date": "2026-12-31",
+    "title": "Trump says ‘no decisions yet’ on striking Iran as Israeli security cabinet meets",
+    "description": "Via The Times of Israel. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlVpR0YzMGJCNTVPZ18zSzBGV2hTbFpxeTBXd2UtVGZ6RllsVi1JYmlMNi0yQy1rekJ3bFJNWlUwZUo1emRRUmtvdzlJcHgwQUxqZ1dWNjNyeW55amdfU1pfZ0ZrS3JUMjBuMkVlYjlsLWV5c2FzSk5zUE5mc19sNEFJZXQyYlFnYWRxeDVwUmFpenNCNEVfb3ZNMGFsa3k0ZXczLWRlWlZ2Nk00SG8zWlQwZHRGaFpHbGpwbzN4MFlKcDF4ckMycU1vMWUwOXdL?oc=5",
+    "source": "The Times of Israel",
+    "fetchedAt": "2027-01-01T14:40:23.425Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-yemens-houthis-claim-attacks-on-2026-12-30",
+    "date": "2026-12-30",
+    "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDdhUi1laE4ydjM5Z0NTakRkWU1KTVo3aDRHcnZXbE9xLU9mei1QVHNZazFHWUlXRXBieUYySVJHLXdHTm1pQmxmVTJpcUl0aG05TXF4amY1VGZsaFJnWms5N3YyNmNTYXBmSUZ1UjdJQk5yVloyMVVSem5aR0dUZjUwS1dpQWtuME5SX2o5Vk44UmJ5NFBBZGlBM1FzVWY1dms1QVpDODdkUkMzazhlcdIBtgFBVV95cUxPU1dqbFpKZ2RlM2hjYTlUal9iaUZjUGVjX3BZWUVNdkpoSlp5aXlKa3RaQkpkUnhHY0xELUVrbElRZVJQd3hyQjlEd3hva2YzX0FYV1RZS1BZT25RLTZTcFljYnF6QndqbEZ1ZEJqOGMtb0RCOWFFZWxValhLNldwVldqdUUyYlA3SWxzMmdBV1M0TnFZLU9BcnlybTd3VlR2S09oNjd5SGJTbzYyOXFvNU5lM19ydw?oc=5",
+    "source": "Al Jazeera",
+    "fetchedAt": "2027-01-01T14:40:23.425Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=T7K2HvtZH00",
+        "label": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza | AJ #shorts"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "T7K2HvtZH00",
+      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza | AJ #shorts",
+      "confidence": "auto"
+    },
+    "lat": 12.583,
+    "lng": 43.333,
+    "zoom": 7,
+    "facilityId": "bab-el-mandeb",
+    "casualties": null,
+    "status": "published"
+  },
+  {
+    "id": "auto-middle-east-conflict-trump-says-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Middle East conflict: Trump says no 'imminent' strikes on Iran as Araghchi says nation 'ready for war'",
+    "description": "Via The National. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1diZjhLUjFfTWppQnlqUWx6eUY4S3dYNVA3eGROSWZmZGVOamxnMWg0Rl9DZVkxQzlTU3RCWGtNUXR4dVhlVWZxSkF3VjBMdEhsczdXcDNfQnlQQ2lrZ3UtUFNpX1BDRk5tRGZHMUlUNUZNcjJyeVA1bzlfalQzcTVwai1zeFJUNWhkRXNvcU9xZmFUNFBGNg?oc=5",
+    "source": "The National",
+    "fetchedAt": "2027-01-01T14:40:23.425Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ulHba91KkTU",
+        "label": "Qatar Leads Regional Efforts to Prevent Conflict with Iran"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ulHba91KkTU",
+      "title": "Qatar Leads Regional Efforts to Prevent Conflict with Iran",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-saudi-arabia-turned-to-the-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Saudi Arabia Turned To The Red Sea To Escape Iran's Hormuz Threat. Now Tehran's Allies Are Threatening Its Oil Lifeline.",
+    "description": "Via Yahoo. Auto-detected by headline monitor.",
+    "category": "chokepoint",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ2xad1VHX1BremJEYm5tMFhyNmdEMUtvS2VYYXlCdTNVMWc3Nk9xTnBiRldkZTl2cE1zN2JMbEFVMmxka2MzaFRmMmx1OVR5OUZGYmliOG51cVNlXzRfalB4SlZqbzFBMFVnSS1EMjlqa2RwT01sY0U0STdUcVhxUzl1QWJiUlJGUXFNbw?oc=5",
+    "source": "Yahoo",
+    "fetchedAt": "2027-01-01T14:40:23.426Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 26.566,
+    "lng": 56.25,
+    "zoom": 8,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-trump-says-no-imminent-plans-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Trump says no ‘imminent’ plans for Iran strikes as Gulf readies for conflict",
+    "description": "Via The Times. Auto-detected by headline monitor.",
+    "category": "military_strike",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0RqSjdTQmluajBfNlRHNG94YzdOYTk4R18tdGdodDhUUm1WaklrUExQU25xOFlJUnFtc2lJeExpZFhrbG9wbUNXVkxxOUhsMFhmWHNoNXVyLU5ERjdLZ2w1eDhGN2R0ank0eDU4aXNwUDF3Rmx1NHIwcnhCWTRCcXdzUDFhR0dQWU5rMTFXN2VKc1NmQ0VOeg?oc=5",
+    "source": "The Times",
+    "fetchedAt": "2027-01-01T14:40:23.426Z",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ulHba91KkTU",
+        "label": "Qatar Leads Regional Efforts to Prevent Conflict with Iran"
+      }
+    ],
+    "videoMatch": {
+      "videoId": "ulHba91KkTU",
+      "title": "Qatar Leads Regional Efforts to Prevent Conflict with Iran",
+      "confidence": "auto"
+    },
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
+  },
+  {
+    "id": "auto-eisenkot-vows-calculated-decisions-as-2027-01-01",
+    "date": "2027-01-01",
+    "title": "Eisenkot vows calculated decisions as tensions with Iran mount",
+    "description": "Via Ynetnews. Auto-detected by headline monitor.",
+    "category": "escalation",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42c2VWcDJZaWJyN0tmUVhmcDJRQW1nc3dZRUNsYm5weU1OcGpJYzMzSmE0cWh0d1prd1dQbEJ5dl9oNGRiaWRjcnhwVnBLZ004dUJPTFFB?oc=5",
+    "source": "Ynetnews",
+    "fetchedAt": "2027-01-01T14:40:23.427Z",
+    "mediaUrls": [],
+    "videoMatch": null,
+    "lat": 35.689,
+    "lng": 51.389,
+    "zoom": 6,
+    "casualties": null,
+    "status": "draft"
   }
 ]
