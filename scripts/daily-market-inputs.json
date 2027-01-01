@@ -81,6 +81,11 @@
       "brent": 87.27,
       "natGas": 2.77,
       "source": "Yahoo Finance (BZ=F/NG=F)"
+    },
+    "2027-01-01": {
+      "brent": 90.26,
+      "natGas": 2.7,
+      "source": "Yahoo Finance (BZ=F/NG=F)"
     }
   },
   "revisions": {}
