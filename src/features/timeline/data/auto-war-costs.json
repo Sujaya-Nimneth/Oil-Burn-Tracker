@@ -1510,5 +1510,19 @@
     "label": "Day 306 economic drag — energy & maritime war-risk premium",
     "amountBillions": 0.4,
     "source": "[OBT model: oil risk premium + shipping rerouting drag]"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "weapons",
+    "label": "Day 307 ongoing operations (~$0.2B/day)",
+    "amountBillions": 0.2,
+    "source": "Pentagon / CENTCOM operational tempo estimate"
+  },
+  {
+    "date": "2027-01-01",
+    "category": "economic",
+    "label": "Day 307 economic drag — energy & maritime war-risk premium",
+    "amountBillions": 0.4,
+    "source": "[OBT model: oil risk premium + shipping rerouting drag]"
   }
 ]
