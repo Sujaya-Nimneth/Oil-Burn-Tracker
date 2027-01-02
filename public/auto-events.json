@@ -40491,5 +40491,430 @@
     "lat": 33.366,
     "lng": 35.433,
     "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Iel84c0Iwc0N1aWY1Z3BMaVUtUm53UnNUcmkzRWhqcGdueWY2TFdVVmdJQW1STVp2eFVRaEFjVVRJdHdscUJOaE5sNmhYTjdMc2hfVVB3X3BsMFNh?oc=5"
+  },
+  {
+    "id": "auto-live-updates-iran-fires-missiles-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+    "category": "retaliation",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ra0JJam9ibWxJcjV2Ql96YWRQWE54T184SkFqTGVoUWJpVkwyMWVKdFAtUDlkbHMweFI3eTVTSlY4a1podXRUTHJ5QXhXREZRMzR1VE94WXUwa0FIaEhBbjBQc19OTklPeTN4V1hKZmNwTi1SUmV3?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=xQWQ9NtK7IQ",
+        "label": "US-Israeli strikes hit cities across Iran as casualties mount"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-us-and-israel-escalate-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Iran: US and Israel escalate war with major new strikes",
+    "category": "military_strike",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcUVnb2VTN25lVXh3MjhfRDdYempQS1BLOTRIVE92d1ZwX2hYa3d4WnRIVlpFNWtUc3lBeE1acldoYTgwYkpPQUpNaExlOHI5azR4U09CVjNsN1c3akk1M1JEX1k0WkQ4VXRWZ1lOQlE3SUp5SEt2N3JBTXBDTm1fZXhJTU5hME9uQ3lYa0ZZRzB0ME4xRlBzM0E1bVBldw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=-6bC0coOePI",
+        "label": "US and Israel launch wave of strikes on Iran as Tehran retaliates | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-us-and-israel-launch-renewed-2027-01-02",
+    "date": "2027-01-02",
+    "title": "U.S. and Israel launch renewed strikes on Iran, including an attack targeting supreme leader Mojtaba Khamenei",
+    "category": "military_strike",
+    "description": "Via CBS News. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNYXVSQ2tIX1Z2N3lOVHpxck1kNXdJOWxFdE9tOENlVFdGeFFvN1dMMGVGc0g5Mzh5Ri0zdkNDdDlQYXlfTFljcjlMcEFkVmpNbXloaHN3YnUwREZ6NGFlOGtMX29KbGl3Q1dXS0NJak9nV1FTUnZPcg?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=-6bC0coOePI",
+        "label": "US and Israel launch wave of strikes on Iran as Tehran retaliates | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-retaliates-across-gulf-after-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Iran Retaliates Across Gulf After New Wave of US-Israel Attacks",
+    "category": "retaliation",
+    "description": "Via Bloomberg. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnNVNC1JV1h1d0QyZ0pGd2lKQXJCcGRkbHdQZmR6bzdzWmhqZU9kNEQxcExsMGV2aTYwQzg2Q2V6NWRFX3F2WUtydXdWR2tJdXBYYWxtQjkxaHlDdEVNdS01dTZ0WEp2U2N5VkpycU5jeTJjeFowbWpwMFVqNUJHNm1ZbFJsSDFfbXRFUDBCX1VHX2hXYmtfb05WWUlMQ2hzMUNEZFJWeDQ0Q2psOW1UTUZLTEk?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=6GHRfL46Mz4",
+        "label": "Iran Expands Missile Attacks Across the Gulf and the Wider Region"
+      }
+    ]
+  },
+  {
+    "id": "auto-us-suspends-hormuz-transit-support-2027-01-02",
+    "date": "2027-01-02",
+    "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+    "category": "chokepoint",
+    "description": "Via Bloomberg. Auto-detected by headline monitor.",
+    "lat": 26.566,
+    "lng": 56.25,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFBnVVNVSERGRDNka1hva3pBYlZhQkVSR0NjUjRRekg3R3B0SmZxRXZ0VjdxRzdfZks5YUtZY0pWV2J4X0dYYzBUbFlGRER3VEtobWNoTzRUdFBTc2l1UnhkUDhsbERZTmk2RnFvOXN2N0kxMUw5VWU4bGk5aERweTRRaTJqRmFOcmt2eGFvalU1SHMzWWgteWZ6UXlFMVhIUU9RM09iZU14Z2YwNzJYci1n?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=CeB_x4mqklE",
+        "label": "Escalating Iran Conflict Raises Fears of a Wider Regional War"
+      }
+    ]
+  },
+  {
+    "id": "auto-hezbollah-condemns-strikes-on-iran-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Hezbollah Condemns Strikes on Iran but Does Not Say if It Will Join Renewed War",
+    "category": "military_strike",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNa3lnZG1TZnJieHBPYWs0UDhzYkFDTjdKQWdwSEpYQ0FNNWw0NWItcThwVFFFWkNWSFpQZ25DR1lDSUJEZm9PS1E1QVNjVWYzcEpCUmp4U1A4NnNwOXRuYmdfWXdzNkhJUlNCc0Mtc3g5d25pNXhEWU5mX1hJUUdtS2RmQXZ0NThfSjBjZWU1WnlNZWhhOHV2RFloNGtzd2VxTEF0Z3RyNGJlemVKNlEtM1dsc0R5VU5VbHlMX3NaZy1ram4zMkh3bWZjQVJfVDR0RXBKV1MtQWdZUEtxSVpTRDFnV3I0MjQ5QnlvbHBHdUE4a01SVTRFcFh2QnY1VkFOWVJFTVB4c3FjaVMwZ1ZVNE5KUTRERzBvS1E?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=8_Idz4QkHwQ",
+        "label": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war"
+      }
+    ]
+  },
+  {
+    "id": "auto-podcast-us-and-israel-reignite-2027-01-02",
+    "date": "2027-01-02",
+    "title": "PODCAST: US and Israel reignite war on Iran",
+    "category": "escalation",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=JVp-SwbVqBw",
+        "label": "Israel Reassesses Its Role in the Ongoing War on Iran"
+      }
+    ]
+  },
+  {
+    "id": "auto-analysis-this-is-trumps-iran-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Analysis • This is Trump's Iran war – and Israel faces a tougher fight than ever before",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxPWTg1dHRRcmZnMFBnUi1fVllva0hTbVpHYW5GTUhKSEtmWlBhNWpVLWphZWF0N0pmLWt0dW1tZVY1QmdzaDU3ekYwa3ZnR3ZqNDdwVC1sWXBGTEctUlNSR2l3dVBuYmZoSXVQZlhPbEoxdUpQUDVEa0p0TmMxX3o0SEpZNlhOa2xkd3M3bzhuRGpYeGVCUkJNcm0wYkt0RzZZaVpWeXFFNHRKMUNiTVhSaE9oUUJMVHR2SG1ZWnNfbmhvU2xKWlh4Y2VJa19yTzJqZ1JvTXJJSGhJUnlnc1BsaTRySlJjMlFFTzFHOG9MYkhoMWo3T3VESXQya3ctY0J3a1hVREdVYWphQTc1TW5ocW5TVEY0T3RETldhUDR3?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=JVp-SwbVqBw",
+        "label": "Israel Reassesses Its Role in the Ongoing War on Iran"
+      }
+    ]
+  },
+  {
+    "id": "auto-what-sites-have-been-targeted-2027-01-02",
+    "date": "2027-01-02",
+    "title": "What sites have been targeted by the U.S., Israel and Iran?",
+    "category": "escalation",
+    "description": "Via The New York Times. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM09QTFd6NkRLSk1xQWM2ek1fQi1SM2dhWnFsdUpxT0xlNlFzbWo0TlB1dERwUGUxdVJTOUEzcEtnY0pqQWpPdGtidUtXakdCbkNpbDI1aUJqdnZvOWhSQkhzeXBSdEFuNjdWVjdYQ0MtdlEtZlJSQVltcUM2VTlWUXotWmlXdU5idU1CNkQ4aEF6VGNwWUE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=YSe2SkKLxrA",
+        "label": "What we know so far about new US-Israel strikes on Iran #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-trump-restarts-iran-war-with-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Trump restarts Iran war with massive strikes, says leader may have been killed",
+    "category": "military_strike",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=8_Idz4QkHwQ",
+        "label": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war"
+      }
+    ]
+  },
+  {
+    "id": "auto-live-updates-us-israel-reignite-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Live Updates: U.S., Israel Reignite Iran War With New Strikes",
+    "category": "military_strike",
+    "description": "Via WSJ. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iLVV1UGlDblRuM1drZjRlU0hzOFYtb1BoaTc1VW1RaU0ySWI1TU1pNkxkck5wU2w1cXREWlZzZE1TVUVDVy1zOUNJNmtmT25uTHBTYkZfTXZINVRlRVBhaG5OeHdWVE0?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=-6bC0coOePI",
+        "label": "US and Israel launch wave of strikes on Iran as Tehran retaliates | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-2027-israelusiran-war-iran-threatens-2027-01-02",
+    "date": "2027-01-02",
+    "title": "2027 Israel-U.S.-Iran war • Iran threatens wider attacks if U.S.-Israeli strikes continue, official says",
+    "category": "military_strike",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxOYnp4cDVUeUUzaExOelRXTThqLUliblBrRm5vNUlnaG5fS2JfTnBDTk1GOS01UjNQc0xJV1JkNldaYW1sYjhSaE5QRDZ5ZnBzZFBxMFhGNGV5Z1BEYldIa0ZVN1d3TFJxUFNkekpWelpselltWjFJSFJfRGljekJ6azFIemdWUXpJdTZMcmc4Nm5SMGRIdURxeHRrRVo3Vjk1OW1LbUl5VVAwaWZ2SGVBT18zZHhxZHVFUnJ5ellmSGVveWJxNl9FQnF3Qko0eWdmM2JFekRRb0pKVC0zTFVWZmFjU3ltZ0IzbkJQRE1mUjE2dks4OTBWNGhTeS01SDlTd3U0M21tOTZLQjd6bFVHbTFoTFJpbnNEWThzcFFB?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=CeB_x4mqklE",
+        "label": "Escalating Iran Conflict Raises Fears of a Wider Regional War"
+      }
+    ]
+  },
+  {
+    "id": "auto-at-least-97-people-killed-2027-01-02",
+    "date": "2027-01-02",
+    "title": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live",
+    "category": "military_strike",
+    "description": "Via The Guardian. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEdqNGZKdHM1QndwNEdrQkJjQk5yRXFPN0R6TTVxQnZYOVkwc3NON3B5Q0lIb3hZNkVocnY4U3FVMkxudjZROE4yRk43MzliZWh0aVJKN3pqLTlpZVlEaGxtRTdJWjFBRHYwREliYjdMM1JqWXhkQkhPZTd0eGR5NVVKTDhWZUw2X0t3alhfWno1SHdVLTI3TDBqOXczeEVzelhQU0t6M2pfSHFtc25r?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=YSe2SkKLxrA",
+        "label": "What we know so far about new US-Israel strikes on Iran #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-nearly-100-people-killed-in-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+    "category": "military_strike",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0VXdml6UDVfM1NZendPQ3gtY19Sa0Q5b1UxN3h1eGVlV3VkNnhlN0ltT1pmMWlNQ0diSnM0RXNvWlhFcUktX2lRNHpKTjJwdGloTHBNZkpvZ1FIalIwQVdEMXdLVmhTUXFZRldST1E3VXNOVGtWaVVRUWlkTFZoMFMtTmJJc0ozWXkwSTJvVWVDa0hHVFVGV0c2Zw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ttwGInRNCDA",
+        "label": "Emergency alerts issued across Israel, following US and Israeli strikes on Iran | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-idf-warns-hezbollah-not-to-2027-01-02",
+    "date": "2027-01-02",
+    "title": "IDF warns Hezbollah not to join renewed war as Iran targets Israel, Gulf states",
+    "category": "escalation",
+    "description": "Via Haaretz. Auto-detected by headline monitor.",
+    "lat": 33.366,
+    "lng": 35.433,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcWZxcnM0Q0pnaHRXZk1sQnFXbWJUSl9YRW5JWHR0Ny1jWE9waExBdHNWaFVQVGN6UUh6MndadHpYWTdCOHVpTUpTZ1lLVkRzTzRway1lWGx1WkZCc1BueFZvQ1BFUDVLZUVhcVZHbVhhbVdkV0FZVjM5S3BELXI0NmItOHlOZEdzb0JYYnhJVEZzV3RJbmlYdUF3RmRWV3lwcXUzM0hYdkhEaXN1YktKblo1TzFucWZxbGJWclNnNGROb2JYUC1YOERXcjhsck1wRGVuci02OFBZUmJvdVA1ZzJsYWVjc2VSYzJYM0R3eEdIOXNSazVoZ3dCaUw0M2xJQ2xpaWFUR2I0NmFaVkNDN0dPUm5RUQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=JVp-SwbVqBw",
+        "label": "Israel Reassesses Its Role in the Ongoing War on Iran"
+      }
+    ]
+  },
+  {
+    "id": "auto-irans-health-ministry-says-usisraeli-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+    "category": "military_strike",
+    "description": "Via France 24. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlI1RC1yS3dSX3ZJcGZ4UlZzSzFmREtfbVZwM3hZYnhKekxRRm9WVkJoMFdKYUNOZlY4R2YyN09ueUhrWUg2MERUTUZtNHo0ZUkwTkJNV1A4NVZqUWx4bHJpbFhfRF9yclNhVHhkeU5WU05TLW52NUNGZGQtSXRxRk14aEFPZUtvWDNrS0NGX3JGSWU2Qno5V3pLaF8tV3JPNEhZ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=HAMDQplcRiI",
+        "label": "Smoke seen across Iran's capital Tehran after US-Israel strikes. #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-live-updates-iran-launches-retaliatory-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Live updates: Iran launches retaliatory strikes after major new attack by U.S. and Israel",
+    "category": "retaliation",
+    "description": "Via NBC News. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObmZYYnBidGtoYTZXbnZLWG01WENBdzRoSnRoS0g4TlprZXEzTWRBRmVZLVRZblJWMEo1LXd5NEtSTkJRQVhnMThveXF1d1A5ZUpqR3B4NE5LZEx0S0dOVlMyel9aWEVxRHg1UVJnenk2Y0h5c1Z0Z011TTdHRzA2eExGUFI4SEtvRTBzTmxaN0t1eDI1YXVFSF9NUlRDSGtHdDBaMWhDclR3WkJxN2xYM2xjZ1dMX2JGbkk0WUp3dw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=-6bC0coOePI",
+        "label": "US and Israel launch wave of strikes on Iran as Tehran retaliates | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-photos-aftermath-of-usisraeli-strikes-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+    "category": "military_strike",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdEwtVW1FeEFFeHBwS1h2Zi1oc2dNM1lhZkQtdXVSc0JiZnJYMG0zWFNzVGoxNE5VcldCOEoyTXl1bDhiMmJHcGlnQWFtVVdIbTNQeFAydjJqbnFxcmdWbnZrRGRKMFNNbnEtLUlTbDIzbk1aT2wxZzJvdnV1b2ZMQVNZVkt4cGdGTWV5Z294ZGVVeUnSAZgBQVVfeXFMTWNfRzJKVHo0OHhCZUUxTGZISURNaDIxQTQzcEdFZXlsSm9YdTgzczJvSjBwUldsaDRYcTNzQWcxZzZScXVNMVNtZTJhdE04Y09Vc2M2OXV3Q0E5UUJhMjV2Q25xNDgxbk8tU2VRWUYtLVJyNlpmOExHcmRlYTkxVmFRWEZ0bzNmaUhTMFQzY0Y1NnRvaGtwS3c?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=xQWQ9NtK7IQ",
+        "label": "US-Israeli strikes hit cities across Iran as casualties mount"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-nuclear-sites-hit-but-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Iran nuclear sites hit, but no radiation spikes, IAEA says",
+    "category": "escalation",
+    "description": "Via Axios. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tWlVqVk1lSmRBYjA4RjdTcDVPZnB0UlhadXFfdEUzeWI5Q05oOFVtUmZwMFVrQV9PV01kdEdZN21pZ1E3VWhQYjhlTExnQmw2cWtIamNwVWJmcFRTaDN2LVVqZUw1Zw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=xQWQ9NtK7IQ",
+        "label": "US-Israeli strikes hit cities across Iran as casualties mount"
+      }
+    ]
+  },
+  {
+    "id": "auto-reaction-to-renewed-us-and-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Reaction to renewed US and Israeli strikes on Iran",
+    "category": "military_strike",
+    "description": "Via Reuters. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=ttwGInRNCDA",
+        "label": "Emergency alerts issued across Israel, following US and Israeli strikes on Iran | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-iran-pledges-military-response-after-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Iran pledges military response after new US-Israel attacks on key officials",
+    "category": "retaliation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ21JRnBLNmpRZWdMOEg4M016RHh3dlM3ZlJobE9iUTE4dDI4WURDSklkWjNVTm9WZFp3aVJVb1oxWWpBc1pOeGNZZkZzRU01NGdIU0pLZGppdV85ejFSbmZkdGJnb0JnbG92aFhpNGlrcExyLUp5MVFTNTZvMzRHc1FmSFFkblpJQktxVXFBSU5NZVNXVzFMZ2taMXVSQ2NEUFdvMDQ2aEM5MFdTOU14R2xDVEVSQdIBuwFBVV95cUxOV3Q4eXJ0TDB4QTRIZ1F5eDJQUVBKUGhFZVZ2QVRSVC1RMC1BMGhGYmxENnhocHAxVzhPMmhGQURUQXZSZ3FCaXlYclJ6Ry01WHFGM01BVFZhb0NHTU84RmdWQlZTTWVHaEtDTFA2dC1XdXdYWXZiT2dXM3c2N3BDS21PNFBISDdHeEliemRoZURQWEFfMDh0V3B4XzNzZElZN1dmeHhtLWt5cndXXzBNVXlVUFJSTXVtdW1N?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=YSe2SkKLxrA",
+        "label": "What we know so far about new US-Israel strikes on Iran #BBCNews"
+      }
+    ]
+  },
+  {
+    "id": "auto-us-and-israel-launch-wave-2027-01-02",
+    "date": "2027-01-02",
+    "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks around region",
+    "category": "retaliation",
+    "description": "Via BBC. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpbXdaVWJOVFoyeENxXzNXc0VsTjFpLTdRN1V6WDMwX0pIUmZZTVdlT21tanVxaTlOSWhKeDBNbWV3Q1JnRFlOYUZpVTVvWVAwc2tDZk9yam5tbnBZTVAw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=-6bC0coOePI",
+        "label": "US and Israel launch wave of strikes on Iran as Tehran retaliates | BBC News"
+      }
+    ]
+  },
+  {
+    "id": "auto-middle-east-conflict-as-it-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Middle East conflict as it happened: US and Israel launch strikes against Iran",
+    "category": "military_strike",
+    "description": "Via Financial Times. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaHBncGlsYUkzVnljOXRYSlN6Sk1vYnZESTBINlpHeF9WV1c1a3hMdnRyeU9uajVZWEpfVmlQTGxDUmY0M2hwQW1wZDBHb2JBTlR4M3lwZGllUzZuRDI0NXBDM2FiQkpNUWdTaV9Yd0VpU2dDMEJ2a1E0OVJwc29TdWpkcjI?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=_Wn8v6m5w_k",
+        "label": "US, Israel launch airstrikes against Iran in major escalation of conflict"
+      }
+    ]
+  },
+  {
+    "id": "auto-usisraeli-strikes-on-iran-trigger-2027-01-02",
+    "date": "2027-01-02",
+    "title": "U.S.-Israeli Strikes on Iran Trigger Mideast-Wide Retaliation",
+    "category": "retaliation",
+    "description": "Via WSJ. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmxBaEFGRWZkLU14WUJVak9Da2RIVTBpeGtBOUNZd1Y2aEkxTkg0b2hBTWxNUDVNenNzR09sX0VCUURMel9WZWQxWHdXR2w2TC05SXFqVUhzdzZJTlFrMWRxbWRLcWpMbGM1M3hXNl9Gdld1dEE3UWhDMVJ1bDN1MHctMnF1M1E0TURFY0lqUnRrV1ZXc1o3SzVQVQ?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=xQWQ9NtK7IQ",
+        "label": "US-Israeli strikes hit cities across Iran as casualties mount"
+      }
+    ]
+  },
+  {
+    "id": "auto-irans-top-security-official-vows-2027-01-02",
+    "date": "2027-01-02",
+    "title": "Iran’s top security official vows retaliation",
+    "category": "retaliation",
+    "description": "Via Al Jazeera. Auto-detected by headline monitor.",
+    "lat": 35.689,
+    "lng": 51.389,
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMGk2cUplMUNZTll1Y1VUWmRQbnFwLUZPMndlSFR5anhVR2R2WkJXa3R6UXc5SkxDbmduN2Jjc2txOEZRS2NlejhuVGpWZnVoTmJCZEJpS09yM2taZXpNU2V5NENHSlFSVUQtYnJ0Ym1mTDEwb1hHV2E3aXA1Q1lGUm82dGVVMEV4bEUxZ3JJcTJoQS04c0tCLXZR0gGfAUFVX3lxTE1ZeUo4U3hwb0JLV3RpTm9obzZpS0xURG1UTXZxalB0YUFfQ3l3TGJadVhEaGtNMmVfSWxmOEpxMDZJVkdybWNLYWZBWmxMUTFqZ3laZXJiSElDNUNSdXdWem9JazBvVG5KbXc3SG1HbXc3a3pNbzAxTkJUTkdnd2dxSTdzeUJ2QVlqaVRFcnlqMUR0aGdtd0dXdFAzcWlHcw?oc=5",
+    "mediaUrls": [
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com/watch?v=f1eyMh2IAHc",
+        "label": "‘We will strike them so hard’, Iran’s top security official vows retaliation"
+      }
+    ]
   }
 ]
